@@ -3,6 +3,7 @@ More information by - cradek
 
 You can make your Xylotex board work with EMC1 by
 making a hardware or software change.
+
 (For EMC2 it is even easier, see [Xylotex with EMC2](Xylotex_with_EMC2.html))
 
 To fix in software, edit emc/src/emcmot/emcmot.c and
