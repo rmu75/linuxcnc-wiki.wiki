@@ -10,7 +10,7 @@ The next 2 photos show the Z axis system a little further on. The router has bee
 
 [http://www.quacky.co.uk/~robin/cnc7.jpg](http://www.quacky.co.uk/~robin/cnc7.jpg)
 
-And below is a view from the other side. Note the flexible conduit snake that is ysed to carry the wiring to the carriage assembly (the black object near the back of the carriage withthe red wires coming out of the end. The wiring is ultra flexible 20 Amp cable for the stepper motor feeds. The flexible conduit is wonderful stuff .. rather like an articulated plastic snake.
+And below is a view from the other side. Note the flexible conduit snake that is used to carry the wiring to the carriage assembly (the black object near the back of the carriage with the red wires coming out of the end. The wiring is ultra flexible 20 Amp cable for the stepper motor feeds. The flexible conduit is wonderful stuff .. rather like an articulated plastic snake.
 
 [http://www.quacky.co.uk/~robin/cnc8.jpg](http://www.quacky.co.uk/~robin/cnc8.jpg)
 
