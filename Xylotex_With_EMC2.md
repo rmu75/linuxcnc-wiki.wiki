@@ -25,3 +25,12 @@ linksp Zdir  parport.0.pin-07-out
 You can generate any custom pinout the same way.
 
 For convenience, the two pinouts above are included in the emc2/configs directory, as standard_pinout.hal and xylotex_pinout.hal
+
+If you want to change the polarity of the direction pins (to reverse an axis), just add a line like this:
+
+<pre>
+setp parport.0.pin-03-out-invert 1
+</pre>
+
+That line inverts pin 3 of the parport, which is X direction for Xylotex.  You can invert any pin or pins.
+ 
