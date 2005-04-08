@@ -22,6 +22,8 @@ Topics that have to be addressed at EMC Fest 2005
 * * deb version numbers and CVS tags
 * * Package groups
 * * Debian-policy conformance for emc packages.
+* Other General Issues
+* * Speed of Interpreter when searching to a point in a G-code file
 
 * [Code base queries](Code_base_queries.html)
 
