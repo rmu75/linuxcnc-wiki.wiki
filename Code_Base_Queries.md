@@ -15,6 +15,7 @@ Trajectory Planning.
 ini parameters
 :MAX_OUTPUT & MIN_OUTPUT - Clamps the max outputs of the DACs ?? A value is hard coded in the DAC routines, but causes problems for metric configs.
 :Why does the TRAJ and AXIS_n sections both need UNITS ? (there are no unit conversions done in the servo loops AFAIK).
+:Why is units either 1 or 1/25.4 ... either accept arbitary units or accept "mm" or "in" .. or "1" "0", but 1 and whatever that funny random decimal fraction is ... weird.
 
 IO logic, bridgeport, minimill, tkio, and classicladder
 
