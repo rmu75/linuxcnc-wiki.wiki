@@ -5,7 +5,7 @@ Mark Kenny Products Company, LLC<br>
 55 Main Street<br>
 Newtown, CT 06470<br>
 203-426-4430<br>
-lerman-emc@se-ltd.com
+email: lerman-emc at se-ltd.com
 
 
 
