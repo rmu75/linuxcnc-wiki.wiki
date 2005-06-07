@@ -1,8 +1,10 @@
-## ''Hardware notes''
-
 :TextOfUser.pdf
 :TextOfIntegrator.pdf
 :TextOfDeveloper.pdf
+
+
+## ''Hardware notes''
+
 :ToolChangerImplementation
 :Using the [XylotexBoard](XylotexBoard.html) with EMC
 :Using a [NetMos](NetMos.html) parport card with EMC
