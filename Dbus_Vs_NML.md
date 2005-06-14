@@ -1,5 +1,5 @@
 Here it is, the page you've all been waiting for.
-''Comparing DBUS and NML'' is like comparing apples and oranges.
+'''Comparing DBUS and NML''' is like comparing apples and oranges.
 DBUS is a messaging layer library. NML is an implementation of both a language and a messaging layer. 
 
 [http://www.freedesktop.org/Software/dbus](http://www.freedesktop.org/Software/dbus)
@@ -16,7 +16,7 @@ A discussion on the KDE list about DBUS:
 :Well the whole idea of the system D-BUS is to raise the level of abstraction to not depend on things like kernel events. If someone inserts a CD in the disk drive, the D-BUS signal should be the same on Solaris as Linux even though the origination of the event might differ.
  
 
-''Cross platform'' yadda yadda
+'''Cross platform''' yadda yadda
 :Tor Lillqvist was recently hired into the Novell Desktop group. Tor is the primary mover for the port of Gimp and the Gtk+ toolkit to Windows. According to at Novell, Tor will continue to work on Gtk+ and "various parts of the Linux desktop stack on Windows to improve the experience for cross-platform developers." That's exciting! He is currently working on a dbus port to help complete Fredrik Hedberg's port of Beagle for desktop search to Windows. 
 
 another article
@@ -25,16 +25,16 @@ another article
 :> has a fairly well-abstracted system layer and porting it to a new
 :> operating system is essentially a matter of writing one file.
  
-''Portability''
+'''Portability'''
 :Those who use Fedora (and I"m sure other distros do this too) have D-BUS setup already. I know my install of CUPS uses D-BUS, and there"s talk of D-BUS support being bundled along with the kernel. D-BUS doesn"t really need anything, even glib.
 
 
-''DBUS additional perks:''
+'''DBUS additional perks:'''
 it is well documented
 it has a large number of active developers who are supportive of other develeopers who need help learning how to use DBUS
 there is a large movement underway to provide DBUS as a standard component of many desktop linux distros
 
-''How big is DBus?''
+'''How big is DBus?'''
 1447582 Jun 14 05:11 dbus-0.33.tar.gz
 tar -zxvf dbus*; cd dbus*; du | sort -nr
 7964    .
@@ -62,7 +62,7 @@ Of course this doesn't mean that all of that code will be loaded into memory.
 
 
 
-''DBus notable features''
+'''DBus notable features'''
 
 The D-BUS debug transport is a specialized transport that works in-process. This means that a client and server that exists in the same process can talk to eachother without using a socket. 
 
