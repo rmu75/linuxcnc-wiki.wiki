@@ -5,7 +5,6 @@
 
 ## ''Hardware notes''
 
-:ToolChangerImplementation
 :Using the [XylotexBoard](XylotexBoard.html) with EMC
 :Using a [NetMos](NetMos.html) parport card with EMC
 :Using the [Pico Systems PWM Controller](Pico_Systems_PWM_Controller.html) board with EMC and PWM Servo drives
