@@ -11,4 +11,6 @@ The official announcement and beta test release was made a day early, on Decembe
 
 It may be integrated into the EMC2 tree at some future time.
 
+In the meanwhile, here are some preliminary instructions for [Compiling_Axis_EMC2](Compiling_Axis_EMC2.html)
+
 [http://axis.unpythonic.net/index.cgi-files/about/axis-20041130-manual.png](http://axis.unpythonic.net/index.cgi-files/about/axis-20041130-manual.png)
