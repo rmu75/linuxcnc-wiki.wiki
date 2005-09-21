@@ -1,6 +1,9 @@
 # ISSUES
 
-## Tach feedback to drives
+## ''Contents''
+<toc>
+
+## # Tach feedback to drives
 
 This Mazak V does not have tachs. The initial impressions were that the amps must have been running in current mode rather than velocity mode. It became apparent during axis testing that a signal of some sort was needed. That signals was supplied by the old CNC. 
 
@@ -15,7 +18,7 @@ There are several possible solutions.
 
 If one were to think of the Mazak as a collection of metal and were to build a kit for it's restoration, then upgrading the drives would be the prefered solution. Current mode operation has been shown to be possible with the EMC. This solution will require some careful tuning. 
 
-## Spindle orient
+## # Spindle orient
 
 The Fanuc spindle driver was replaced some time ago with an off-the-shelf drive from another vendor. This fit included a set of relays and circuits that were supposed to allow the new drive to orient the spindle. The spindle dog that drives a tool holder shows the evidence of recent poor alignment during tool changes. A failure in this system was one of the reasons that the machine would not run when delivered.
 
@@ -29,10 +32,14 @@ A second solution would be to add a spindle encoder, read that encoder with the 
 
 UPDATE: The second solution has been chosen, and Matt is working on the mounting method for the encoder.
 
-## Estop Chain
+## # Estop Chain
 
 We decided to replace the Mazak estop (normally open, vulnerable to broken wires) with a single 24 volt loop that included; extreme motion on axes, 
 computer failure, estop switches, and several fault conditions. These signals must be latched so that rapid travel past an estop dog does not restart the machine. 
 
 Latching is accomplished by adding the requirement of an <F1> after a break in the estop chain has been seen.   Details at [MazakEstopChain](MazakEstopChain.html)
+
+## # Tool Change
+
+The Mazak M5 uses a tool carousel which is mounted to the left side (facing the machine) of the head.  There is an intermediate arm that picks the tool from the carousel and orients it so that a tool change arm can grab it and the tool in the spindle at the same time.  This arm pulls both tools down and rotates to exchange them.  See details of this at [MazakToolChange.](MazakToolChange..html)
 
