@@ -11,4 +11,4 @@ feel free to add or modify anything you think.
 * Participants
 * Date (some time this summer)
 * Location (preferably somewhere with a decent internet connection, some machines, hardware, tools, etc. available)
-* Beer - Gotta have beer.
+* Beer - Gotta have beer...
