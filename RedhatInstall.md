@@ -1,4 +1,6 @@
-Currently there are no RPMs to simplify installing realtime or EMC on Redhat.  At least one developer (cradek) is using [ftp://ftp.redhat.com/pub/redhat/linux/9/ Redhat 9] with [RTLinux 3.2pre2](http://www.fsmlabs.com/products/openrtlinux/).  
+Currently there are no RPMs to simplify installing realtime or EMC on Redhat. Please see the [FC3](FC3.html) page for instructions on patching your kernel. It's not that hard, really!
+
+At least one developer (cradek) is using [ftp://ftp.redhat.com/pub/redhat/linux/9/ Redhat 9] with [RTLinux 3.2pre2](http://www.fsmlabs.com/products/openrtlinux/).  
 
 Since Redhat 9 is based on a 2.4 kernel, it is a good choice for using or developing EMC1.
 
