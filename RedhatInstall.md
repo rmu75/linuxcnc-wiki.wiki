@@ -1,4 +1,4 @@
-Currently there are no RPMs to simplify installing realtime or EMC on Redhat. Please see the [FC3](FC3.html) page for instructions on patching your kernel. It's not that hard, really!
+Currently there are no RPMs to simplify installing realtime or EMC on Redhat. Please see the [RtaiSteps](RtaiSteps.html) page for instructions on patching your kernel, or [RtaiInstall](RtaiInstall.html) for a brief overview. It's not that hard, really!
 
 At least one developer (cradek) is using [ftp://ftp.redhat.com/pub/redhat/linux/9/ Redhat 9] with [RTLinux 3.2pre2](http://www.fsmlabs.com/products/openrtlinux/).  
 
