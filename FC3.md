@@ -1,11 +1,12 @@
-Step by step, how to compile emc2 on Fedora Core 3<br>
+Step by step instructions for patching and installing a Realtime kernel. These instructions work verbatim on fedora core 3, but should work on almost any Linux distribution without too much effort. 
 
 Based mostly on the Kernel-Build-HOWTO found at [http://www.digitalhermit.com/linux/Kernel-Build-HOWTO.html](http://www.digitalhermit.com/linux/Kernel-Build-HOWTO.html) and on tldp.org if you're lucky. Also see "installing RTAI 3.0" at [http://www.fdn.fr/~brouchou/rtai/rtai-doc-prj/installation-guide.html](http://www.fdn.fr/~brouchou/rtai/rtai-doc-prj/installation-guide.html)
 
 This document assumes a fast internet connection and some basic knowledge of Linux.. If you don't already have a system up and running that you need to install emc on, you should go with the BDI distro instead, even if you already know how to do all of this in your sleep. 
 
+## Get the Kernel and RTAI Sources
 You need to get the "vanilla" kernel source code:
-version 2.6.10 is the latest version that RTAI has patches for. 
+version 2.6.10 is the latest version that RTAI has patches for. (well, not any more it ain't - oh well)
 <pre>
 cd /usr/local/src/
 sudo chmod a+rwx .
@@ -42,6 +43,9 @@ tar -xf linux-2.6.10.tar
 bunzip2 rtai-3.2.tar.bz2
 tar -xvf rtai-3.2.tar
 </pre>
+
+## Compiling a Test Kernel
+
 It is a good idea to see if you can compile a straight vanilla kernel first just to make sure it works, before attempting to compile one with RTAI support. Let's do this now.
 
 First, configure the kernel. This is a subject in its own right. Suffice to say, I left most values at their default settings.
@@ -110,6 +114,7 @@ title Test Kernel (2.6.10)
 ----
 That's it for installing the plain kernel. Let's reboot and see if it works! If it doesn't work, you can always boot from the old kernel. Also, make sure your CD drive is empty, as it can be annoying if it tries to boot from a CD instead of your kernel. If you manage to  really screw up your grub.conf and are locked out of your system completely, you can still edit it in "rescue mode" with the disc that came with your distribution. 
 ----
+## Patching the Kernel
 Okay, I'm assuming you're now reading this with your new kernel running. Now it's time to patch the kernel sources with RTAI. You kept the original .tar of your kernel sources as a backup, right? Well, if not, then now's a good time to back up the source tree.
 <pre>
 cd /usr/local/src/linux-2.6.10
@@ -160,7 +165,7 @@ change linux source tree to /usr/local/src/linux-2.6.10-adeos
 select "exit", and "yes," you wanna save the configuration.
 
 
-Compile RTAI:
+## Compile RTAI
 
 make sure you're running a realtime kernel before you do this
 <pre>
@@ -180,3 +185,10 @@ That's it! If you've got numbers, it means your RTAI is up and running. Now it's
 
 ------
 I followed these steps on FC4.  I had to install compat-gcc-32 and compat-gcc-32-c++, and build the kernel, rtai, and emc2 with that compiler.  EMC2 runs, but there's an unsolved problem where the keyboard stops working until I reboot.  -- [JeffEpler](JeffEpler.html)
+------
+another bug.. it seems udev deletes the shared memory device files... this is confirmed by rebooting, and /dev/rtai_shm and /dev/rtf[0-9] disappear. a temporary fix to this problem is to re-make the device files, then tell udev not to delete them. 
+<pre>
+sudo (cd /usr/local/src/rtai-3.2/ ; make dev )
+sudo cp -a /dev/rtai_shm /etc/udev/devices/
+sudo cp -a /dev/rtf[0-9] /etc/udev/devices/ 
+</pre>
