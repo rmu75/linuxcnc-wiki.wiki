@@ -1,6 +1,6 @@
 The <b>R</b>eal-<b>T</b>ime <b>A</b>pplication <b>I</b>nterface is a hard real-time extension to the Linux kernel, contributed in accordance with the Free Software guidelines. It provides the features of an industrial-grade RTOS, seamlessly accessible from the powerful and sophisticated GNU/Linux environment.<br><br>
 It is best to read the documentation from RTAI.org, but here are a few directions to get the job done.<br><br>
-There are a few steps you need to follow in order to install RTAI on your linux:
+There are a few steps you need to follow in order to install RTAI on your linux: (for some real handholding see [RtaiSteps)](RtaiSteps).html)
 
 1. Get a kernel source from [http://www.kernel.org](http://www.kernel.org) . For example 2.4.21(http://www.kernel.org/pub/linux/kernel/v2.4/linux-2.4.21.tar.bz2)<br><br>
 
