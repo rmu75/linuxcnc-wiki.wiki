@@ -23,13 +23,6 @@ G is an input to iocontrol from HAL
 
 * When this pin goes high it sends a estop reset status message.
 
-Several possible ladders can be drawn from this combination.  This first is a loopback like we might see in minimillio.  This can easily be expanded to put a real stop solenoid outboard.
+Several possible ladders can be drawn from this combination.  This first is a loopback like we might see in minimillio.  This can easily be expanded to put a real stop solenoid outboard.  That looked like crap so will insert pics in a bit.
 
-<tt>
-    |      E                                     F      |
-    |-----|/|-----------------------------------( )-----|
-    |                                                   |
-    |      F                                     G      |
-    |----|/\|-----------------------------------( )-----|
 
-</tt>
