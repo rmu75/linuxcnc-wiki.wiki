@@ -1,9 +1,9 @@
 There are quite a few interfaces (GUI's) that work with EMC / EMC2:
 
-* The "standard" [Tkemc_Frontend](Tkemc_Frontend.html)
-* The "sherline" [Mini_Frontend](Mini_Frontend.html)
-* The "modern" [Axis_Frontend](Axis_Frontend.html)
-* The "textmode" [Keystick_Frontend](Keystick_Frontend.html)
+* The "standard" [TkEmc](TkEmc.html) Frontend
+* The "sherline" [Mini](Mini.html) Frontend
+* The "modern" [AxisGui](AxisGui.html)
+* The "textmode" [Keystick](Keystick.html) Frontend
 * XEmc
 * YEmc
 * You can even try EMCDisplayOnWindows if you're adventurous
