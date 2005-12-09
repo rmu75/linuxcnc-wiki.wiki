@@ -4,16 +4,13 @@ a servo drive that accepts a PWM drive signal.
 port, to handle more than 4 axes.  The EMC driver doesn't currently support over 4 axes, if anyone needs this feature, let
 me (Jon Elson at mailto://elson@pico-systems.com ) know, and I'll get it working for you.)
 
-Unfortunately, the BDI CD's of EMC do not support this board.
-The best way to set it up right now is to use the BDI-Live! rc46 CD or one of the net mirrors
-with the ISO image of that CD to install Linux and EMC on your computer, then update it with this
-file :  [http://jelinux.pico-systems.com/codes/update.tgz](http://jelinux.pico-systems.com/codes/update.tgz)
-Further instructions for applying this update are at [http://jelinux.pico-systems.com/update.html](http://jelinux.pico-systems.com/update.html)
+Early BDI CD's of EMC do not support this board.
+The best way to set it up right now is to use the BDI 4.30 CD or one of the net mirrors
+with the ISO image of that CD to install Linux and EMC on your computer.
 I can also provide a complete
 computer with the proper drivers added to EMC and completely configured for the controller.  Linux gurus can
 download the original source of EMC (not EMC2) from the [SourceForge](SourceForge.html) repository
-and recompile it.  This is not for the faint of heart!  Otherwise, I can add the files
-to your hard drive if you send it to me.
+and recompile it.  This is not for the faint of heart!
 
 This board produces constant-frequency pulses of varying pulse width to regulate
 the speed and torque of the servo motors.  It also produces a direction
@@ -117,8 +114,7 @@ servo loop!
 
 First, you need to get the plotting package working.  The plotting package included on
 the BDI-Live! and some other BDI CDs is not the X-windows version, so you need to download
-a version of gnuplot with X-11 support.  If you have used my update.tgz file to
-install the EMC updates, this is already taken care of.  Otherwise, get gnuplot-4.0.0, you can download this as
+a version of gnuplot with X-11 support.  Get gnuplot-4.0.0, you can download this as
 source from the gnuplot web site and compile it yourself.  Basically, use ./configure,
 make, make install, and it needs no massaging of the scripts (a major miracle)!
 
