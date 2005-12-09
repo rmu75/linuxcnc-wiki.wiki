@@ -3,8 +3,8 @@ The Pico Systems Universal Stepper Controller board controls up to 4 step & Dire
 port.  The EMC driver doesn't currently support this, if anyone needs this feature, let
 me (Jon Elson) know, and I'll get it working for you.)
 
-Unfortunately, many BDI CD's of EMC do not support the Univ. Stepper Controller.
-The best way to set it up right now is to use the BDI-Live! rc46 CD or one of the net mirrors with the ISO image of that CD to install Linux and EMC on your computer, then update it with this file : [http://jelinux.pico-systems.com/codes/update.tgz](http://jelinux.pico-systems.com/codes/update.tgz) Further instructions for applying this update are at [http://jelinux.pico-systems.com/update.html](http://jelinux.pico-systems.com/update.html) I can also provide a complete computer with the proper drivers added to EMC and completely configured for the controller. Linux gurus can download the original source of EMC (not EMC2) from the [SourceForge](SourceForge.html) repository and recompile it. This is not for the faint of heart! Otherwise, I can add the files to your hard drive if you send it to me.
+Early CD's of EMC do not support the Univ. Stepper Controller.
+The best way to set it up right now is to use the BDI 4.30 CD or one of the net mirrors with the ISO image of that CD to install Linux and EMC on your computer.  I can also provide a complete computer with the proper drivers added to EMC and completely configured for the controller. Linux gurus can download the original source of EMC (not EMC2) from the [SourceForge](SourceForge.html) repository and recompile it. This is not for the faint of heart! 
 
 This board produces step pulses of adjustable pulse width to control any stepper driver
 or servo drive that accepts step and direction signals.  It can also generate full-step
@@ -12,10 +12,9 @@ drive waveforms for stepper drivers that take this signal form.
 
 As of June 3, 2005, I have added the SETUP_TIME and HOLD_TIME parameters from the
 ini file, and made them configure the following: SETUP_TIME sets the setup and hold time between step and
-direction pulses to a value between 0.1 and 25.5 uS.  So, no change in direction can be
+direction pulses to a value between 0.3 and 25.4 uS.  So, no change in direction can be
 closer to the step pulse, either before or after.  HOLD_TIME sets the width of the
-step pulse, from 0.1 to 25.5 uS.  These features have been added to the CVS source as
-well as my update file mentioned above.  Note that these parameters apply to ALL axes, and
+step pulse, from 0.3 to 25.4 uS.   Note that these parameters apply to ALL axes, and
 only the parameters in [AXIS_0] are used.  The big push for this was caused by a user who is
 the first one to try the Gecko G202 stepper drive with the USC, and the EMC default step
 pulses were too narrow to be accepted by the drive.  Mariss at Gecko says there is no
@@ -96,7 +95,7 @@ If it doesn't do this, the FPGA did not load its configuration correctly from
 the serieal PROM, for some reason.
 
 If the bus test has run correctly, then run the communications test :
-./pwmdiags commtest
+./univstepdiags commtest
 
 You should get a report like :<br>
 1000 cycles completed, no errors<br>
