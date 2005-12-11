@@ -1,8 +1,8 @@
-Started with a copy-and-paste from an email from Les Watts to the Developer list
+Started with a copy-and-paste from an email from Les Watts to the Developer list:
 
-Sometimes there is terminology confusion with this stuff, so could we
+"Sometimes there is terminology confusion with this stuff, so could we
 define terms as follows? I know we are all familiar with the functions,
-but might call them different names.
+but might call them different names."
 
 * '''Trajectory planner''': Program for calculating a path based on typically G code input or cannonical functions. Normally deterministic, since the source g-code is time invariant.
 
