@@ -1,3 +1,5 @@
+Some more work on this subject reported by [CncUser](CncUser.html)
+
 <pre>
 How I Adapted Puppy Linux To Host EMC2
 
