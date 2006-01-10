@@ -50,7 +50,7 @@ CYCLE_TIME = 0.001 this is the servo update cycle, in seconds, set to 1 KHz here
 
 INPUT_SCALE = the number of step pulses per user_unit.  (Follow with a 0)<br>
 
-OUTPUT_SCALE = 1.0 0.0 This is an output gain setting, the sign reverses the motor direction.<br>
+OUTPUT_SCALE = 1.0 0.0 This is an output gain setting, the sign reverses the motor direction.  Leave the first parameter at either +1.0 or -1.0, otherwise it divides the possible output range by the value you enter!<br>
 
 MAX_LIMIT = distance from home to the + travel limit, expressed in user_units.<br>
 
