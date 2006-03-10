@@ -11,9 +11,9 @@ A -- Single Main Development Path, based on EMC2
 :User-Space changes
 ::Several diagnostic tools in EMC1 will be recreated in EMC2 (IOShow and the like)
 ::Drivers for the following (needed to get EMC2 going, others to be added later):
-:::Pico-Systems USC/PPMC - <b>almost DONE</b>
+:::Pico-Systems USC/PPMC - <b>DONE</b>
 :::Sensoray
-:::Servo-to-go - <b>almost DONE</b>
+:::Servo-to-go - <b>DONE</b>
 :::Motenc - <b>DONE</b>
 ::HAL-ified <nowiki>BridgeportIO / minimillIO</nowiki> equvalent(s)
 ::HAL-ified motion controller
