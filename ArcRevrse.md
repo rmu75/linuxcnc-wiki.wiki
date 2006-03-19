@@ -1,4 +1,8 @@
-## News
+"Just wait, Gretel, until the moon rises, and then we shall see the crumbs of bread which I have strewn about, they will show us our way home again."
+<br>![charobin_hansel5.jpg]({{ site.baseurl }}/images/charobin_hansel5.jpg)
+Bros. Grimm 
+<br> the backup is done by waypoints/breadcrumbs, we drop info about how to get-away, then how to get-back (home loretta)
+== News =
 <pre>
 2006 03 11: these new data structs mentioned below are unneccsary
             the math and fiddling to determine the beginning and center positions are unneccsary
