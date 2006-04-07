@@ -4,7 +4,7 @@
 <toc>
 
 ## # ''Introduction''
-EMC's major get together this year is during the cnc-workshop (www.cnc-workshop.com) put on by Roland Friestad and the Cardinal Engineering crew.  Both developer and integrator sessions will run throughout the weeklong event.  
+EMC's major get together this year is during the cnc-workshop (www.cnc-workshop.com) put on by Roland Friestad and the Cardinal Engineering crew.  Both developer and integrator sessions will run throughout the weeklong event.  CNC Workshop runs from May 15 (Monday) through May 21 (Sunday).
 
 ## # The cnc-workshop page
 <html>
@@ -19,12 +19,12 @@ coding during the evenings.&nbsp; (Note from Roland - I presume "late morning"
 means that they will have been up all night working on projects)<br>
 <br>
 Ray Henry will present a class and discussion each morning <br>
-&nbsp;&nbsp; Monday --&nbsp;&nbsp;&nbsp;&nbsp; Introduction to EMC2<br>
-&nbsp;&nbsp; Tuesday --&nbsp;&nbsp;&nbsp; Using the Hardware Abstraction Layer part 1<br>
+&nbsp;&nbsp; Monday, May 15 --&nbsp;&nbsp;&nbsp;&nbsp; Introduction to EMC2<br>
+&nbsp;&nbsp; Tuesday, May 16 --&nbsp;&nbsp;&nbsp; Using the Hardware Abstraction Layer part 1<br>
 
-&nbsp;&nbsp; Wednesday --&nbsp; Using the Hardware Abstraction Layer part 2<br>
-&nbsp;&nbsp; Thursday --&nbsp;&nbsp; Ladder logic programming part 1<br>
-&nbsp;&nbsp; Friday --&nbsp;&nbsp;&nbsp;&nbsp; Ladder logic programming part 2<br>
+&nbsp;&nbsp; Wednesday, May 17 --&nbsp; Using the Hardware Abstraction Layer part 2<br>
+&nbsp;&nbsp; Thursday, May 18 --&nbsp;&nbsp; Ladder logic programming part 1<br>
+&nbsp;&nbsp; Friday, May 19 --&nbsp;&nbsp;&nbsp;&nbsp; Ladder logic programming part 2<br>
 <br>
 These sessions will allow for breaks to attend presentations of interest in the 
 regular classroom located in the other building.<br>
