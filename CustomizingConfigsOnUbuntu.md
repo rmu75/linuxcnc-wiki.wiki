@@ -1,7 +1,8 @@
 When running emc2 with pre-built packages, the files in /etc/emc2/configs are just samples.  You should copy them to your home directory before modifying them.  Here's how to do it with the file browser on Ubuntu systems:
 
-From "Places" choose "Computer", then double-click "Filesystem", "etc", "emc2", "sample-configs".
-Right-click "sim" and choose "copy"
+From "Places" choose "Computer", then double-click "Filesystem", "etc", "emc2", "sample-configs".  You will see a number of sample configurations, with names like "sim", "stepper", "motenc", etc.  You can copy any of them to use as the beginning of your customized configuration.  You should pick one that is close to what you ultimately need.  For instance, if your machine uses stepper motors, you probably should choose the "stepper" configuration.  If you are using servos with a Servo-to-Go card, "stg" is for you.
+
+Pick a configuration, right-click it and choose "copy"
 
 From the toolbar, choose "Home".
 From "File" choose "Create Folder".
