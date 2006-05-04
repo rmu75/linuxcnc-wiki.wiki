@@ -133,6 +133,3 @@ Put your name here and list the stuff you plan to bring.  Include specific needs
 * *Pittman motors
 * *500 cpr encoders
 * *M5i20/7i30 drive card set
-* Sherline stepper Lathe
-* *100 cpr spindle encoder
-* *PMDX150/130 drive package
