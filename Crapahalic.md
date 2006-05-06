@@ -1,3 +1,5 @@
+Crapahalic is extremely experimental right now :)  so dont even think about trying to do anything useful with it.
+
 I started this page to present some common problems and workarounds experienced while developing/installing/using crapahalic, and so on, and so forth. 
 
 Problem #1: [ImportError:](ImportError:.html) No module named gnomecanvas
