@@ -1,3 +1,5 @@
+This goes with the [MazakRetro](MazakRetro.html) ?
+
 Hardware Schematic
 
 (need to draw and insert this)
