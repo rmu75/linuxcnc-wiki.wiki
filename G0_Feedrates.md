@@ -20,3 +20,8 @@ G1 X60<br>
 all the G0 moves on a Bosch control would occure at feedrate 50, the G1 moves at feedrate 10. In effect, there are 2 feedrate variables, one for G1, one for G0. The problem is what happens when an F word is encountered on a line on its own, should that apply to G1 feedrates or G0. On Bosch it applies to whatever the current motion mode is. if we are in G0 it affects G0. at the head of a program the motion state is ambiguous, unless a G0 or G1 has been set, the mode is unknown, so an F word could apply to either.
 
 A suggestion from jmk is that anf F word affecting G0 should be allowed on a G0 line ONLY. This would not break any current programs (F words on the G0 line are illegal), and it would provide a facility to alter G0 feeds on the fly from the program.
+
+
+---
+
+Later:  cradek says that F words are currently allowed on G0 lines, and this changes the feed rate for upcoming G1/2/3 moves.  Changing the behavior of G0 Fxxx to do the above breaks existing legal ngc programs and is therefore not a good solution.
