@@ -106,6 +106,12 @@ M5
 
 the selection of a face, with M3 active can only occur if the cutter is positioned at the radius line, ie at one of the positions defined as #2001, #2002 (for the A and C faces) or the respective positions for the B and D faces. Attempting to rotate the tube to a new face, when the torch is not positioned on an edge line ready to track the radius around to the new face, will throw and error of some sort.
 
+It is most important to note that upon selection of a new face, with M3 on, the Y value will change from (for example #2002 (for A2) to #2011 (for B1))  the adjacent pairs of edge lines are:
+
+A1 and D2, A2 and B1, B2 and C1, C2 and D1, D2 and A1
+
+face selection (with M3 active) always starts with the Y position at one edge of a pair, and ends with Y at the other edge of the pair.  Not sure what happens with M3 off, maybe Y will remain umoved.
+
 (later on, I think I'll expand this to allow a planar beyond the edge line, vertically into the radius area. a face selection move at this point will rotate the tube, maintining the position of the torch, until it it normal to the radius, then track the radius until the new face is selected. this should also solve the differences between normal and planar cuts on round tube)
 
 
