@@ -1,3 +1,4 @@
+<pre>
 davidf willing & able :)
 jmkasunich ok, first - base period
 davidf I'll try to 'stand it
@@ -190,3 +191,4 @@ davidf yes.
 davidf I had all that actually.
 jmkasunich (or split the difference - multiply the base period by 1.5 or so, that way you reduce the CPU load, and instead of going at 2/3 of the theoritical frequency you will only go at about 1/2
 robin_sz such a nice and complete explanation though ...
+</pre>
