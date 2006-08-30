@@ -25,3 +25,5 @@ To run,
 cd emc
 env PLAT=linux_2_4_22 ./sim.run
 </pre>
+
+Note that there are differences in the interpreter between emc1 and emc2.  emc2.0 includes O-words, G33 "spindle synchronized motion", and bugfixes, among other changes.
