@@ -1,4 +1,4 @@
-EMC1 can be built in pure simulator mode, requiring no kernel patches or root axis.  G-code files can be previewed and backplotted in AXIS 1.2.1, or be backplotted in tkemc or mini.
+EMC1 can be built in pure simulator mode, requiring no kernel patches or root access.  G-code files can be previewed and backplotted in AXIS 1.2.1, or be backplotted in tkemc or mini.
 
 The following steps download and compile rcslib, emc1, and axis-1.2.1.  This excludes the steps needed to get the build requirements of emc and axis.  The "emc-patch" changes sim.ini to use AXIS instead of tkemc.
 
