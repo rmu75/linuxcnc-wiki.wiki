@@ -1,6 +1,8 @@
 Logs from irc://irc.freenode.net/irc
-For daily logs see alex_joni's logger currently at [http://193.226.12.129/irc/irc.freenode.net:6667/emc/](http://193.226.12.129/irc/irc.freenode.net:6667/emc/)
-This is rather unstable, perhaps it will become more reliable in the future. Any other log repositories around?
+Logs currently at [http://www.linuxcnc.org/irc/irc.freenode.net:6667/emc/](http://www.linuxcnc.org/irc/irc.freenode.net:6667/emc/)
+
+
+<old logs>
 
 Logs of the developer meetings held every sunday:
 This list was mirrored on 5/25/05 from [http://www.linuxcnc.org/EMC_news_history/IRC-logs/](http://www.linuxcnc.org/EMC_news_history/IRC-logs/) 
