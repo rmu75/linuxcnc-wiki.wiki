@@ -37,6 +37,8 @@ Disadvantages:
 # implementation sketch
 the state of each output is maintained in userspace, and included in each trajectory message sent to the motion controller.  when a new motion begins, the motion controller copies each value to the corresponding HAL pin.  Special handling may be necessary for an output change before a dwell or pause (G4, M0, etc).
 
+Other items such as spindle speed, mist/flood coolant should use the same method.
+
 # other considerations
 what happens in the case of error or abort?  what about initial values?
 
