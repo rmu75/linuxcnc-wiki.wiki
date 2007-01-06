@@ -41,5 +41,3 @@ The above image shows one of the successfully-completed planner tests, running o
 
 ## Documenting the Trajectory Controller
 An effort to understand the trajectory controller has resulted in [simple_tp notes](simple_tp_notes.html).
-
-[behaviour at low accel](behaviour_at_low_accel.html)
