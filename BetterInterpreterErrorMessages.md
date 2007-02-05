@@ -8,7 +8,7 @@ The following is an approach that is under consideration:
 
 ----
 
-Add a new error number significantly higher that any existing error number to the file rs274ngc_return.hh -- Give it the symbol: NCE_VARIABLE.
+Add a new error number to the file rs274ngc_return.hh -- Give it the symbol: NCE_VARIABLE.
 
 Add a function: Interp::setError(fmt, ...) that will take an error text and arguments like printf, format the message, and save it within the interpreter data structures.
 
@@ -16,3 +16,4 @@ Modify the function Interp::error_text to return the last such string that has b
 
 Comment are requested.
 ----
+This has been implemented and works. Note that Axis will require a change to handle this the same way the normal interpreter does. Right now, Axis prints the dummy message associated with NCE_VARIABLE.
