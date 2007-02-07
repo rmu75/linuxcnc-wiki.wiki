@@ -272,6 +272,7 @@ local    to boot from local harddisk
 ### # Restarting deamons
 <html><table border="0" bgcolor="#eeeeee"><td align="left"><div class=wikitext><pre>
 /etc/init.d/dhcp3-server restart
+/etc/init.d/openbsd-inetd restart
 /etc/init.d/tftpd-hpa restart
 /etc/init.d/portmap restart
 /etc/init.d/nfs-common restart
@@ -291,9 +292,29 @@ mkdir sys
 
 Change client's hostname in ''/var/lib/tftpboot/client_01/nfsroot/etc/hostname''
 <html><table border="0" bgcolor="#ece7cb"><td align="left"><div class=wikitext><pre>
-client_01
+client01
 </pre></div></td></table></html>
 <br>
+Don't use ''_'' in hostname
+<br>
+<br>
+
+''/var/lib/tftpboot/client_01/nfsroot/etc/hosts''
+<html><table border="0" bgcolor="#ece7cb"><td align="left"><div class=wikitext><pre>
+127.0.0.1     localhost
+192.168.0.11  client01.domain.loc   client01
+
+# The following lines are desirable for IPv6 capable hosts
+::1     ip6-localhost ip6-loopback
+fe00::0 ip6-localnet
+ff00::0 ip6-mcastprefix
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
+ff02::3 ip6-allhosts
+
+</pre></div></td></table></html>
+<br>
+
 
 ''/var/lib/tftpboot/client_01/nfsroot/etc/network/interfaces''
 <html><table border="0" bgcolor="#ece7cb"><td align="left"><div class=wikitext><pre>
