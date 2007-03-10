@@ -99,17 +99,17 @@ subnet 192.168.0.0 netmask 255.255.255.0 {
 	next-server 192.168.0.1;
 	filename "pxelinux.0";
 
-	host client_01 {
+	host client01 {
 		hardware ethernet 08:03:2b:4c:49:33;
 		fixed-address 192.168.0.11;
 	}
 
-	host client_02 {
+	host client02 {
 		hardware ethernet 08:03:2b:4c:49:34;
 		fixed-address 192.168.0.12;
 	}
 
-	host client_03 {
+	host client03 {
 		hardware ethernet 08:03:2b:4c:49:35;
 		fixed-address 192.168.0.13;
 	}
@@ -132,20 +132,20 @@ TFTP server will transfer the initial files to the diskless EMC2 clients.
 apt-get install tftpd-hpa
 cd /var/lib/tftpboot
 
-mkdir client_01
-mkdir client_01/nfsroot
-cp /boot/vmlinuz-2.6.17-rtai client_01/
-cp /boot/initrd.img-2.6.17-rtai client_01/
+mkdir client01
+mkdir client01/nfsroot
+cp /boot/vmlinuz-2.6.17-rtai client01/
+cp /boot/initrd.img-2.6.17-rtai client01/
 
-mkdir client_02
-mkdir client_02/nfsroot
-cp /boot/vmlinuz-2.6.17-rtai client_02/
-cp /boot/initrd.img-2.6.17-rtai client_02/
+mkdir client02
+mkdir client02/nfsroot
+cp /boot/vmlinuz-2.6.17-rtai client02/
+cp /boot/initrd.img-2.6.17-rtai client02/
 
-mkdir client_03
-mkdir client_03/nfsroot
-cp /boot/vmlinuz-2.6.17-rtai client_03/
-cp /boot/initrd.img-2.6.17-rtai client_03/
+mkdir client03
+mkdir client03/nfsroot
+cp /boot/vmlinuz-2.6.17-rtai client03/
+cp /boot/initrd.img-2.6.17-rtai client03/
 </pre></div></td></table></html>
 <br>
 
@@ -183,9 +183,9 @@ options lockd nlm_udpport=32764 nlm_tcpport=32764
 
 Add following lines to ''/etc/exports''
 <html><table border="0" bgcolor="#ece7cb"><td align="left"><div class=wikitext><pre>
-/var/lib/tftpboot/client_01/nfsroot	192.168.0.11(rw,sync,no_root_squash,subtree_check)
-/var/lib/tftpboot/client_02/nfsroot	192.168.0.12(rw,sync,no_root_squash,subtree_check)
-/var/lib/tftpboot/client_03/nfsroot	192.168.0.13(rw,sync,no_root_squash,subtree_check)
+/var/lib/tftpboot/client01/nfsroot	192.168.0.11(rw,sync,no_root_squash,subtree_check)
+/var/lib/tftpboot/client02/nfsroot	192.168.0.12(rw,sync,no_root_squash,subtree_check)
+/var/lib/tftpboot/client03/nfsroot	192.168.0.13(rw,sync,no_root_squash,subtree_check)
 </pre></div></td></table></html>
 <br>
 
@@ -214,8 +214,8 @@ DISPLAY pxelinux.txt
 DEFAULT EMC2
 
 LABEL EMC2
-KERNEL client_01/vmlinuz-2.6.17-rtai
-APPEND initrd=client_01/initrd.img-2.6.17-rtai root=/dev/nfs nfsroot=192.168.0.1:/var/lib/tftpboot/client_01/nfsroot nfsopts="hard,intr,rsize=8192,wsize=8192" ip=dhcp vga=normal ramdisk_size=10240 pnpbios=off rw --
+KERNEL client01/vmlinuz-2.6.17-rtai
+APPEND initrd=client01/initrd.img-2.6.17-rtai root=/dev/nfs nfsroot=192.168.0.1:/var/lib/tftpboot/client01/nfsroot nfsopts="hard,intr" ip=dhcp vga=normal pnpbios=off rw --
 
 LABEL local
 localboot 0
@@ -231,8 +231,8 @@ DISPLAY pxelinux.txt
 DEFAULT EMC2
 
 LABEL EMC2
-KERNEL client_02/vmlinuz-2.6.17-rtai
-APPEND initrd=client_02/initrd.img-2.6.17-rtai root=/dev/nfs nfsroot=192.168.0.1:/var/lib/tftpboot/client_02/nfsroot nfsopts="hard,intr,rsize=8192,wsize=8192" ip=dhcp vga=normal ramdisk_size=10240 pnpbios=off rw --
+KERNEL client02/vmlinuz-2.6.17-rtai
+APPEND initrd=client02/initrd.img-2.6.17-rtai root=/dev/nfs nfsroot=192.168.0.1:/var/lib/tftpboot/client02/nfsroot nfsopts="hard,intr" ip=dhcp vga=normal pnpbios=off rw --
 
 LABEL local
 localboot 0
@@ -248,8 +248,8 @@ DISPLAY pxelinux.txt
 DEFAULT EMC2
 
 LABEL EMC2
-KERNEL client_03/vmlinuz-2.6.17-rtai
-APPEND initrd=client_03/initrd.img-2.6.17-rtai root=/dev/nfs nfsroot=192.168.0.1:/var/lib/tftpboot/client_03/nfsroot nfsopts="hard,intr,rsize=8192,wsize=8192" ip=dhcp vga=normal ramdisk_size=10240 pnpbios=off rw --
+KERNEL client03/vmlinuz-2.6.17-rtai
+APPEND initrd=client03/initrd.img-2.6.17-rtai root=/dev/nfs nfsroot=192.168.0.1:/var/lib/tftpboot/client03/nfsroot nfsopts="hard,intr" ip=dhcp vga=normal pnpbios=off rw --
 
 LABEL local
 localboot 0
@@ -283,26 +283,27 @@ local    to boot from local harddisk
 ### # Configuring the clients' filesystems
 ## # Creating the first client's filesystem
 <html><table border="0" bgcolor="#eeeeee"><td align="left"><div class=wikitext><pre>
-cd /var/lib/tftpboot/client_01/nfsroot
+cd /var/lib/tftpboot/client01/nfsroot
 tar zxf /root.tar.gz
 mkdir proc
 mkdir sys
 </pre></div></td></table></html>
 <br>
 
-Change client's hostname in ''/var/lib/tftpboot/client_01/nfsroot/etc/hostname''
+Change client's hostname in ''/var/lib/tftpboot/client01/nfsroot/etc/hostname''
 <html><table border="0" bgcolor="#ece7cb"><td align="left"><div class=wikitext><pre>
 client01
 </pre></div></td></table></html>
 <br>
-Don't use ''_'' in hostname
-<br>
 <br>
 
-''/var/lib/tftpboot/client_01/nfsroot/etc/hosts''
+''/var/lib/tftpboot/client01/nfsroot/etc/hosts''
 <html><table border="0" bgcolor="#ece7cb"><td align="left"><div class=wikitext><pre>
 127.0.0.1     localhost
+192.168.0.1   server.domain.loc     server
 192.168.0.11  client01.domain.loc   client01
+192.168.0.12  client02.domain.loc   client02
+192.168.0.13  client03.domain.loc   client03
 
 # The following lines are desirable for IPv6 capable hosts
 ::1     ip6-localhost ip6-loopback
@@ -316,7 +317,7 @@ ff02::3 ip6-allhosts
 <br>
 
 
-''/var/lib/tftpboot/client_01/nfsroot/etc/network/interfaces''
+''/var/lib/tftpboot/client01/nfsroot/etc/network/interfaces''
 <html><table border="0" bgcolor="#ece7cb"><td align="left"><div class=wikitext><pre>
 # This file describes the network interfaces available on your system
 # and how to activate them. For more information, see interfaces(5).
@@ -336,7 +337,7 @@ Otherwise, the client's network connection will lost at the boot time.
 <br>
 <br>
 
-Remove all lines from ''/var/lib/tftpboot/client_01/nfsroot/etc/fstab'' and add the followings
+Remove all lines from ''/var/lib/tftpboot/client01/nfsroot/etc/fstab'' and add the followings
 <html><table border="0" bgcolor="#ece7cb"><td align="left"><div class=wikitext><pre>
 proc            /proc           proc    defaults        0       0
 /dev/nfs        /               nfs     defaults        0       0
