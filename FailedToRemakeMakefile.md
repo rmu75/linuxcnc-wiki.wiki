@@ -19,3 +19,4 @@ Updating makefiles....
   File `emc/Submakefile' does not exist.
 make: Failed to remake makefile `Makefile'.
 </pre>
+To cause 'make' to proceed, you can tell it that the file exists and is older than any other file: <tt>make -o emc/kinematics/mmxavg.h</tt>.  Assuming the references to this file were only in old dependency information, this will allow the build to proceed and will also replace the outdated dependency information.  If that doesn't work, the next things to try are <tt>rm -rf depends</tt> to get rid of all cached dependency information, or <tt>make clean</tt> to get rid of all targets, object files, and dependency information.
