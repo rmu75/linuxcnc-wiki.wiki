@@ -26,12 +26,12 @@ to the next one.  Make sure no other wire ends get shorted
 together - you might want to put tape over the ends if they
 are being unruly.
 
-One and only one wire should make it a lot harder to turn when
-connected to wire "1", with strong cogging.  Label that wire "2".
+One and only one wire should make it a lot harder to turn (with
+strong cogging) when connected to wire "1".  Label that wire "2".
 Disconnect all wires, and tape the ends of 1 and 2 so they don't
 accidentally touch anything.
 
-There are unlabeled 6 wires left.  Label one of them "3".  Again, 
+There are 6 unlabeled wires left.  Label one of them "3".  Again, 
 connect one unlabeled wire at at time to "3".  Only one of them
 should make the motor hard to turn, label it "4".  Disconnect
 all wires and tape the ends of 3 and 4. 
