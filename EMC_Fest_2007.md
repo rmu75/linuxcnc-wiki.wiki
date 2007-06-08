@@ -83,6 +83,8 @@ At Cardinal Engineering, Galesburg, Illinois, USA.
 
 * Source code (re)organization (or better documentation of source file locations)
 
+* Motion Synced I/O - review and implement missing parts?
+
 ## # IRC
 IRC sessions for global participants:
 
