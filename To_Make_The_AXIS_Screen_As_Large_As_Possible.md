@@ -27,5 +27,32 @@ Subject: [Emc-users] Axis screen Maximized as default?
 >
 > Jack Ensor
 >
+
+
+
+Later...
+
+From: Chris Radek <chris@timeguy.com>                                           
+To: "Enhanced Machine Controller (EMC)" <emc-users@lists.sourceforge.net>       
+Subject: Re: [Emc-users] Axis screen Maximized as default?                      
+Date: Wed, 11 Jul 2007 20:38:52 -0500                                           
+                                                         
+On Tue, Jul 10, 2007 at 11:24:00PM +0300, Alex Joni wrote:                      
+> - try following these tips:                                                   
+> [http://www.extremetech.com/article2/0,1697,2140149,00.asp](http://www.extremetech.com/article2/0,1697,2140149,00.asp)                     
+                                                                                
+Thanks Alex.  This works great with AXIS!                                       
+                                                                                
+The devilspie configuration expression I tried is:                              
+                                                                                
+(if (contains (application_name) "AXIS") (fullscreen))                          
+                                                                                
+                                                                                
+This makes AXIS as large as possible and removes the window borders,            
+but transient windows like the file/open dialog stay above it just              
+like you'd want.                                                                
+                                                                                
+Chris                                                                           
+
 </pre>
 
