@@ -5,7 +5,6 @@ Figure 1 illustrates the kinematics of a trapezoidal velocity profile Trajectory
 
 upload:trap1.gif
 Figure 1
-(FIXME, uploaded image does not seem to work)
 
 In such a scheme waypoints are parameterized in time- that is each trajectory point is given as a physical location to be reached at a particular time. If the input for this is gcode, a destination and velocity is given. This is easily converted to time by the simple formula time= distance/feed.
 
