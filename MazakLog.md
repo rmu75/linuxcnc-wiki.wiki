@@ -173,8 +173,13 @@ After most of the crowd thinned out we tried bringing up the Mazak.  The changes
 After that the machine came up pretty smoothly, X, Y, and Z all jog and home just fine.  Tried the spindle and found a few classicladder pins numbers 
 that had gotten crossed up, fixed them and the spindle control now works (speed control, gear change, and orient).
 
+# Workshop 2007
 
+A day-to-day log wasn't kept, but improvements included:
 
-
-
-
+* upgrade to latest & greatest emc
+* Tool change including replacement of the old tool in the right pocket
+* use of backlash compensation on "Y" axis
+* Rigid tapping
+* cut some 3D models from image-to-gcode
+* .. and probably more items I've forgotten
