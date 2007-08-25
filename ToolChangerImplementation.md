@@ -1,5 +1,5 @@
 ## ''Tool Changer''
-
+NOTE: this page is largely obsolete, as there is no longer any *io stuff. These have been replaced with the userspace "io" component which is commonly seen as iocontrol.0.xxx in your hal files. The Mazak has been retrofitted with EMC and the toolchanger works - would someone like to link the current documentation here?
 ## ''Contents''
 <toc>
 
