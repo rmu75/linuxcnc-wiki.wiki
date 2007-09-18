@@ -1,7 +1,7 @@
 [KennethLerman](KennethLerman.html) thought this exchange on emc-developers worth capturing for posterity. So, here it is.
 
 ----
-mgouget@ieee.org wrote:
+mgouget AT ieee DOT org wrote:
 Dear all,
 
 I have a Sherline mill with steppers and no encoders (ie. open loop)
