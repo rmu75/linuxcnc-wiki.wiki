@@ -1,7 +1,4 @@
 # Burning
-
-abc
-
 The [Ubuntu Wiki has instructions](https://help.ubuntu.com/community/BurningIsoHowto) on how to burn an ISO image from Windows 2000, Windows XP, Mac<html></html>OS X, or Ubuntu Linux.
 
 The correct way to burn the ISO image depends on your burner software.  You want to create a cd from an image file, the help should show you how.
