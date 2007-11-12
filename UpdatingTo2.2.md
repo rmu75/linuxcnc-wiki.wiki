@@ -4,8 +4,8 @@ to run 2.2, you will have to change to the EMC 2.2 repository by
 following these instructions:
 
 Open the terminal window.  Enter the following commands:
-    sudo gpg --keyserver pgpkeys.mit.edu --recv-key 96935D7D
-    sudo gpg -a --export 96935D7D | apt-key add -      
+    gpg --keyserver pgpkeys.mit.edu --recv-key 96935D7D
+    gpg -a --export 96935D7D | apt-key add -      
 Enter the password where prompted in order to
 run the administrative commands.  If you don't perform this
 step, you will get a warning about "unauthenticated software" when
