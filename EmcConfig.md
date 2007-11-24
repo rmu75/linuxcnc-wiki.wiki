@@ -1,3 +1,9 @@
+## Note: this page is definately obsolete, the information presented is quite old. In the mean time emc2.2.x contains a new configurator called [StepConf](StepConf.html)
+
+
+Old Information, just for historical reasons kept here:
+
+
 The code to access this config file is on the [EmcConfTickle](EmcConfTickle.html) page.
 
 A page describing PROPOSED emcconfig config files,
