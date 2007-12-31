@@ -32,7 +32,5 @@ Follow the links below for the details:
 
 [MazakSpindleGearChange](MazakSpindleGearChange.html) describes the sequencing needed to change speeds on the two speed spindle gearbox.
 
-[Mazak Pictures Link 1](http://www.cardinaleng.com/emc_mazak_project.htm)
-
-[Mazak Pictures Link 2](http://fenn.freeshell.org/retrofest/default.html)
+Mazak Pictures [Link 1](http://www.cardinaleng.com/emc_mazak_project.htm) [Link 2](http://fenn.freeshell.org/retrofest/default.html)
 
