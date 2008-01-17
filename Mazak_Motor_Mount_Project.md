@@ -11,3 +11,7 @@ The image below is a first look at what one of the motor mounts looks like.
 Ray will get CAD drawings linked here as soon as he gets them.
 
 What is the raw material dimensions? It is 6061?
+
+This is a 3-D drawing of the part is it close?
+
+![motormount.jpg]({{ site.baseurl }}/images/motormount.jpg)
