@@ -32,9 +32,10 @@ video cards, USB ports, and a number of other things can hurt the
 latency.  The best way to find out what you are dealing with is to
 run the RTAI latency test.
 
-NEW!! Starting with 2.2.2 to run a latency test just open up a terminal
-window and type in "latency-test" and follow the bouncing ball. Then run
-Stepconf Wizzard... This is getting so easy heck even I can do it, BJT.
+### NEW!! Starting with 2.2.2
+:To run a latency test just open up a terminal
+:window and type in "latency-test" and follow the bouncing ball. Then run
+:Stepconf Wizzard... This is getting so easy heck even I can do it, BJT.==
 
 DO NOT TRY TO RUN EMC2 WHILE THE TEST IS RUNNING
 
