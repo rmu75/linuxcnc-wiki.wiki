@@ -7,11 +7,15 @@ There is a sample configuration in emc2 that allows you to see how EMC2, HAL, an
 The instructions below assume that you've already compiled emc2 on your system;  Instructions on compiling the latest testing release can be found at [Testing](Testing.html).
 The instructions also assume that you know something about [LadderProgramming.](LadderProgramming..html)
 
+This page is quite dated but the ideas are basically the same (Feb 08)
+
 ## # Testing EMC2 with [ClassicLadder](ClassicLadder.html)
 
 Now you can test this same system using [ClassicLadder](ClassicLadder.html) as modified for emc.  The command for this is
 
     scripts/emc  configs/demo_step_cl/demo_step_cl.ini
+
+In the development version of emc2, you can use demo_sim_cl instead.
 
 This command changes the ini file that emc will use to whatever filename you put in there.  This ini file in turn calls a different hal file.  That file demo_step_cl.hal starts up the real-time ladder interpreter and connects it to hal and the emc.  This hal file also causes classicladder to read a ladder logic file named demo_step_cl.clp that provides the logic needed to get this version of emc into and out of estop properly.    
 
@@ -67,7 +71,7 @@ There is one other thing that happens when EMC turns the machine on.  Power is s
 
 The ladder display widgets leave something to be desired and we will need to clean them up and make editing a lot more servicable but for now it is way ahead of where we were with the EMC.
 
-![editor1.png]({{ site.baseurl }}/images/editor1.png)  When you started emc2 using the command "sudo scripts/emc.run scripts/step_cl.ini" all of the widgets needed to edit ladder are available to you.  Move the ladder display to the run you want to edit.  This can be a bit tricky.  There are little gray lines across the display between rungs.  
+![editor1.png]({{ site.baseurl }}/images/editor1.png)  When you started emc2 using the command "scripts/emc configs/demo_step_cl/demo_step_cl.ini" all of the widgets needed to edit ladder are available to you.  Move the ladder display to the run you want to edit.  This can be a bit tricky.  There are little gray lines across the display between rungs.  
 
 Let's start by editing the type of estop we want to use for the system.  Get to the top run of the ladder display.  It should look something like the second row of the estop image above.  Press the modify button on the editor and select the horizontal line.  Selecting these is not real easy, click near the top of the icon and make certain that a box appears around the one that you really want to use.  The horizontal line can be used to turn on a line or off a line.  To turn off the line on the top row left, click it and then move down to the second row and click there.  You should now have the second row connected and ready to run.  Press the okay button and you should see EMC estopped.  
 
