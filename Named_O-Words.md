@@ -1,6 +1,5 @@
-
 # Named o-words for rs274ngc
-<i>(Note: named owords have not been implemented yet)</i>
+<i>(Note: named owords have now been implemented in Trunk (2008-03-15))</i>
 
 Named owords can have a similar syntax.
 
@@ -14,4 +13,4 @@ Named owords can have a similar syntax.
 
 All refer to the same subroutine.
 
-Local named owords are stored internally as the subroutine name, followed by an '_', followed by the local oword name. In the case of a local named oword that is not within a subroutine, the letters 'main_' are prepended to the name. The character '_' may be part of an o_word name, but may NOT be the first character.
+Local named owords are stored internally as the subroutine name, followed by an '#', followed by the local oword name. In the case of a local named oword that is not within a subroutine, '#' is prepended to the name. The character '#' may NOT be part of an o_word name.
