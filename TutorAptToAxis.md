@@ -1,6 +1,6 @@
 # Comix for Crankers
 ## Start with an apt file, end with Emc motion
-if you'd like to use my test file ... upload:squareTJP-1.apt
+## (if you'd like to use my test file ... upload:squareTJP-1.apt   )
 <br>
 ### Begin by opening a terminal and be familiar with where your files are located
 ### You must have apt360, postp, and vapt installed for this to work
