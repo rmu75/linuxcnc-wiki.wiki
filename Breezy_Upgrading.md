@@ -12,9 +12,8 @@ sudo cp /tmp/sources.list /etc/apt/sources.list
 Now, there should be lines in your /etc/apt/sources.list that say:
 <pre>deb [http://www.linuxcnc.org/emc2/](http://www.linuxcnc.org/emc2/) dapper emc2.1
 deb-src [http://www.linuxcnc.org/emc2/](http://www.linuxcnc.org/emc2/) dapper emc2.1</pre>
-
-(If they end in emc2 instead of emc2.1, we recommend changing to 2.1, unless you need to keep running EMC-2.0.x for some specific reason.)
-
+(If they end in emc2 instead of emc2.1, then you are still using emc 2.0)
+We recommend changing 2.2 unless you need to keep using emc 2.0.x or 2.1.x for some specific reason.
 
 Next we begin the arduous, bandwidth-wasting process of upgrading online. Don't even think about doing this on a dialup connection.
 :<pre>
