@@ -13,4 +13,4 @@ Just getting started so stand by or jump in!
 
 ## # Setting Things -- M & F Codes
 
-## # Looping O Codes
+## # Looping -- O Codes
