@@ -102,4 +102,4 @@ The pyVCP panel
 ![remotegui.png]({{ site.baseurl }}/images/remotegui.png)
 
 
-The code for the Rapid to Home button is located <Adding_Custom_MDI_Buttons here>
+The code for the Rapid to Home button is here [Adding Custom MDI buttons](Adding_Custom_MDI_buttons.html)
