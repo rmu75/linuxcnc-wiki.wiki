@@ -24,4 +24,11 @@ Last One Wins!
     -[2]- - - - - -(1)
     No matter what the state of input 1 output 1 will be what input 2 tells it to do...
 
+Seal in Circit
+
+    -[I1]- - - - - -(O1)
+    -[O1]- | 
+
+
+
 More as I get time
