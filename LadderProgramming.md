@@ -1,5 +1,3 @@
-
-
 ## General Info
 
 Ladder logic or the Ladder programming language is a method of drawing electrical logic schematics. It is now a graphical language very popular for programming Programmable Logic Controllers (PLCs). 
@@ -29,3 +27,5 @@ This example is the simplest rung: ![example_link_contact_coil.png]({{ site.base
 The input on the left, a normal open contact is connected to the output on the right Q0. 
 Now imagine a voltage gets applied to the leftmost end, as soon as the B0 turns true (e.g. the input is activated, or the user pushed the NO contact), the voltage reaches the right part Q0. As a consequence, the Q0 output will turn from 0 to 1.
 
+## Reference Material
+[Automating Manufacturing Systems with PLCs](http://www.eod.gvsu.edu/~jackh/books/plcs/pdf/plcbook5_0.pdf), which goes far beyond the capabilities of classicladder.  GFDL.
