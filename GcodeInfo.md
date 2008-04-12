@@ -1,6 +1,9 @@
 Things that make you go hmmm about G Codes...
 
-## # G61 G61.1 G64
+## # G4 Dwell
+    G4 Pn will take a decmil number for example G4 P0.1 is 1/10 of a second pause
+
+## # G61 G61.1 G64 Path Mode
     G64 is set by default.
  
     G61 visits the programmed point exactly, even though that means temporarily coming to a complete stop. 
