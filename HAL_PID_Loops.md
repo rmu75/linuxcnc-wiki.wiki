@@ -1,4 +1,4 @@
-# Tuning <nowiki>LinuxCNC</nowiki>/HAL PID loops
+# Tuning EMC2/HAL PID loops
 
 ## Introduction
 
@@ -6,16 +6,16 @@ Tuning is a difficult topic.  Everybody has their own preferred way to do it, an
 There is usually a lot of trial and error involved.  Experience and intuition both help, but both are very hard to explain
 to others.
 
-This page is a spot for various <nowiki>LinuxCNC</nowiki> users to describe their individual approaches to tuning, and to share hints and tips.
+This page is a spot for various EMC users to describe their individual approaches to tuning, and to share hints and tips.
 Please add any thoughts you have on the subject.  Put your name in front of your comments.
 
 ### John Kasunich
 
 Starting from scratch:
 
-I tend to take a "bottom up" approach to building things.  I don't even start with <nowiki>LinuxCNC</nowiki> at all, I just build single axis position loops with HAL and test them with input signals from a signal generator.  Only when the position loops work do I connect them to <nowiki>LinuxCNC</nowiki> itself.  This is probably NOT the way most folks want to do things, I do it this way because I am very comfortable with HAL.  Someday (when I get around to it) I might make .hal files and instructions that would walk unexperienced HAL users thru my methods, but right now I only have time to describe things in general terms.
+I tend to take a "bottom up" approach to building things.  I don't even start with EMC at all, I just build single axis position loops with HAL and test them with input signals from a signal generator.  Only when the position loops work do I connect them to EMC itself.  This is probably NOT the way most folks want to do things, I do it this way because I am very comfortable with HAL.  Someday (when I get around to it) I might make .hal files and instructions that would walk unexperienced HAL users thru my methods, but right now I only have time to describe things in general terms.
 
-(Note - I use inches for everything here, because I really don't feel like typing "inches (or mm)" a dozen times.  Wherever you see "inches" in this document, you can assume "(or mm)" follows it.  You can actually can use any machine units you want, as long as you are consistent.  The units used for all the HAL blocks are the same as the units defined in the <nowiki>LinuxCNC</nowiki> ini file.  If you are really perverse, you could use furlongs, but most folks use either inches or mm.)
+(Note - I use inches for everything here, because I really don't feel like typing "inches (or mm)" a dozen times.  Wherever you see "inches" in this document, you can assume "(or mm)" follows it.  You can actually can use any machine units you want, as long as you are consistent.  The units used for all the HAL blocks are the same as the units defined in the EMC ini file.  If you are really perverse, you could use furlongs, but most folks use either inches or mm.)
 
 ## Step by step for a new machine
 
@@ -54,6 +54,7 @@ more steps to follow...
 [http://www.ctc-control.com/customer/elearning/servotut/pid.asp](http://www.ctc-control.com/customer/elearning/servotut/pid.asp)
 
 [http://www.ctc-control.com/customer/elearning/servotut/bode.asp](http://www.ctc-control.com/customer/elearning/servotut/bode.asp)
+
 
 
 
