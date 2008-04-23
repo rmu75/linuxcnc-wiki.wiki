@@ -1,7 +1,8 @@
 Things I'd like to do...
 
-    == # Improve the documents for EMC2 ==
-    == # Complete the G-Code generators ==
+    Improve the documents for EMC2
+
+    Complete the G-Code generators
 
 Things I've done here...
 
