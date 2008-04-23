@@ -14,5 +14,5 @@ Add the following to your postgui.hal file
 
 Can it get any easier?
 
-Enjoy
-[BigJohnT](BigJohnT.html)
+    Enjoy
+    [BigJohnT](BigJohnT.html)
