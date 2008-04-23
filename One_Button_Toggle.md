@@ -15,4 +15,4 @@ Add the following to your postgui.hal file
 Can it get any easier?
 
     Enjoy
-    [BigJohnT](BigJohnT.html)
+    Big John T
