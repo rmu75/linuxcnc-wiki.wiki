@@ -11,11 +11,18 @@
 === (EG: all 1/4" holes onto one layer named holes0002500 ) ==
 ### Dont put extra stuff onto these layers ( dimensions , notes ... )
 ### Save the file in .dxf format ( I used Qcad for my tests )
+![qc2.png]({{ site.baseurl }}/images/qc2.png)
+![qc3.png]({{ site.baseurl }}/images/qc3.png)
+![qc4.png]({{ site.baseurl }}/images/qc4.png)
+![qc1.png]({{ site.baseurl }}/images/qc1.png)
+
 <br>
 ## Gcnccam
 ### Run Gcnccam and open the .dxf file
 ### remember that layers are associated with tools,
 ### your work will be to describe the relations
+![g1.png]({{ site.baseurl }}/images/g1.png)
+![g2.png]({{ site.baseurl }}/images/g2.png)
 <br>
 ## Tools
 ### Next, goto the tool tab and add tools that you will use
@@ -23,6 +30,7 @@
 ### enter the tool diameters and length offsets ( I used 0 for all of mine )
 ### the comments will show up in the code
 ### ALWAYS click OK when done changing information
+![g5.png]({{ site.baseurl }}/images/g5.png)
 <br>
 ## Layers
 ### Next click the 'Properties' tab, this is to describe Layers
@@ -39,6 +47,10 @@
 ### (EG: a pocket could be cut in .02" passes )
 ### The final depth is respected even if the 'step' isnt evenly divisible into the depth
 ### The pocket interior is not automatically milled (yet :-)
+![g3.png]({{ site.baseurl }}/images/g3.png)
+![g6.png]({{ site.baseurl }}/images/g6.png)
+![g7.png]({{ site.baseurl }}/images/g7.png)
+![g8.png]({{ site.baseurl }}/images/g8.png)
 <br>
 ## Settings
 ### on the menu bar, choose EDIT | Settings
@@ -55,11 +67,13 @@
 ### If you go back to the Drawing tab, and dbl click the top entry,
 ### you should get a graphic of your job
 ### Opening the tree and dbl clicking layer names will show the individual path for one tool
+![g9.png]({{ site.baseurl }}/images/g9.png)
 <br>
 ## Processing
 ### This is the good part :)
 ### Click that red button to generate gcode
 ### then save the output bu usung the menu File | Save CNC File
+![g10.png]({{ site.baseurl }}/images/g10.png)
 <br>
 ## Using the output in EMC
 ### You may need to edit a few small items but lets get the code into EMC now
@@ -74,6 +88,7 @@
 ### and the tools will look to be the right size ( you may need to edit, save ,and re-run emc to get the tool table correted
 ### Once it loads clean, remove all the tools and workpieces and 'cut air'
 ### Watch the plot and machine tool with a hand on the estop for your first run ;)
+![ea1.png]({{ site.baseurl }}/images/ea1.png)
 ### Then run with the workpiece and no tool ( watch for collisions )
 ### Then run with tools ( still being careful )
 <br>
