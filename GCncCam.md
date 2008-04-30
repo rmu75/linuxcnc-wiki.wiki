@@ -1,4 +1,12 @@
 # Comix for Crankers
+<br>
+## News
+### 27 04 2008
+### Version 0.4.4-1 fixed the G20 Inch item
+### new feature "save Tool File"
+### Arnd Begeman (author) plans pocketing in an upcoming release
+### Arnd says islanding is forthcoming too !
+<br>
 ## Start with a .dxf file, end with Emc motion
 <br>
 ### Begin by reading the documention available at Sourceforge
