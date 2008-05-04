@@ -1,7 +1,7 @@
 ## This page will work as a TODO list for things I want to work on for emc2
 
-* CD artwork
-* packages for hardy i386 (kernel, rtai, emc2)
+* CD artwork (DONE)
+* packages for hardy i386 (kernel, rtai, emc2) (DONE)
 * fix joint/axis issues all over emc2 [JointsVsAxes](JointsVsAxes.html)
 * * first step was cleaning out the motion controller (DONE)
 * * motion controller HAL pins - still TODO, will break configs
