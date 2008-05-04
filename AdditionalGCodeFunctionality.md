@@ -48,7 +48,7 @@ Additonal interpreter functions that are needed:
 * Looping construct
 * Conditional construct
 
-See: [SubroutineSample](SubroutineSample.html) for some code that uses this.
+See: [SubroutineSample](SubroutineSample.html) for some code that uses this. For a fairly complex example see JMKsFusee.
 
 I, Kenneth Lerman, the originator of this page have NO G code experience.  I'm a programmer and compiler designer who does have some idea of what I'd like.  Feel free to change this stuff so that it makes sense for this environment.  Some thoughts:
 
