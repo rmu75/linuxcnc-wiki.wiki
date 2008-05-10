@@ -33,6 +33,17 @@ Location  EMC2 Lab<br>
 <br>
 ----
 <br>
+Title "Pico Systems interfaces & EMC2"<br>
+Time of Day: 10:00 - 11:00 AM<br>
+Instructor: Jon Elson<br>
+Location:  classroom??<br>
+[T.B.A.](http://T.B.A.)
+        Tuesday    -- Pico Systems servo interfaces - basic concepts
+        Wednesday  -- Servo tuning
+        Thursday   -- Basic Linux computer commands with emphasis on EMC2 installation and configuration
+<br>
+----
+<br>
 
 
 # EMC2 Lab Schedule
