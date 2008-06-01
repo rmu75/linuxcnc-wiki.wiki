@@ -1,6 +1,9 @@
 Things related to plasma tables... 
 Under Construction...
 
+## Contents
+<toc>
+
 ## # Drive Systems
 
 * I've used 80/20 with timing belt drive and stepper motors to run a plasma table. I can get speeds of 450 IPM with nema 23 steppers from [automationdirect](http://web6.automationdirect.com/adc/Home/Home) and Gecko [G203V](http://www.geckodrive.com/product.cfm?pid=38) drives.
@@ -51,4 +54,7 @@ M2
 
 ## # Torch Height Controls
 ## # pyVCP Example showing the status of the torch
+## # Getting the best performance from your plasma table
+: When 2.3 is ready or if you are running 2.3 trunk you can take advantage of the G64Pn naive cam detector for short arcs and lines.
+: Just program a G64Pn P tolerance at the start of your file to get higher speeds for short moves when cutting.
 ## # Misc. Plasma Stuff
