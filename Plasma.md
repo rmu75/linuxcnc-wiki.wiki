@@ -8,6 +8,16 @@ Under Construction...
 
 * I've used 80/20 with timing belt drive and stepper motors to run a plasma table. I can get speeds of 450 IPM with nema 23 steppers from [automationdirect](http://web6.automationdirect.com/adc/Home/Home) and Gecko [G203V](http://www.geckodrive.com/product.cfm?pid=38) drives.
 
+## # Finding the material top with Probe
+: If you have a floating head with a switch to detect the material top use a G38 straight probe to locate the material top prior to touching off the torch. To use a probe you have to "hook it up" using hal to motion.probe-input.
+
+:You can choose any input-mode parallel port pin--10, 11, 12, 13, or 15. 
+:connect it in your hal file with a line like
+:    net probe parport.0.pin-10-in => motion.probe-input 
+
+:If the signal is inverted (starts at 5V when probe is not in contact, goes to 0V when the probe makes contact), then use the inverted version of the pin:
+:    net probe parport.0.pin-10-in-not => motion.probe-input 
+
 ## # Turning the Plasma Torch On and Off
 
 * Use the M3 and M5 spindle control to turn on and off your plasma torch and control motion while the plasma torch is on. If the plasma arc stops the motion stops. The way to do this is to AND the motion.spindle-on and the parport.0.nn-not (arc stable from the plasma torch) to the motion.feed-hold.
