@@ -1,6 +1,10 @@
 ## Contents
 <toc>
 
+## # EMC Fest Cam
+
+[http://linuxcnc.org/compile_farm/festcam.shtml](http://linuxcnc.org/compile_farm/festcam.shtml)
+
 ## # Intro
 As they did last year, the EMC developers will meet at this year's [CNC Workshop](http://cnc-workshop.com),  June 16-21, 2008
 At Cardinal Engineering, Galesburg, Illinois, USA.
