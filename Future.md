@@ -22,7 +22,7 @@ The following links are especially for the users, try to use them as a wishlist 
 :Comparison: [Dbus_vs_NML](Dbus_vs_NML.html)
 :BoardOfDirectors
 :[crapahalic](crapahalic.html) hal gui configurator
-:FeatureRequests
+
 
 ## ''Legacy pages''
 :TopicsForDeveloperDiscussionAt_EMC_Fest_2005
