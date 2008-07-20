@@ -8,3 +8,5 @@ Add your name here if you like
 [JohnKasunich](JohnKasunich.html)<br>
 [JeffEpler](JeffEpler.html)<br>
 [Anders Wallin](http://www.anderswallin.net)<br>
+[JohnThornton](JohnThornton.html)<br>
+[Preben Bohn](Preben_Bohn.html)
