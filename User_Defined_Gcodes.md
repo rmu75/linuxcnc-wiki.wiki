@@ -12,9 +12,28 @@ G1
 G2.2
 G2
 M10
+</pre>
+----
+Revised by KL
+
+The CUSTOM section will have custom gcodes and mcodes.
+
+<pre>
+[CUSTOM]
+DIRECTORY = /path/to/directory/containing/custom/codes 
+
+GCODE = 31
+GCODE = 1
+GCODE = 2.2
+GCODE = 2
+
+MCODE = 10
+</pre>
+
+----
 AJ: maybe have it like "G31=/path/to/g31.ngc"
 </pre>
-Each of the above lines declares that the corresponding gcode will be handled by a subroutine of the same name (times ten); eg, O<G310>, O<G10>,  O<G22>, etc. If there is already a "hardwired" gcode with that number, it may be accessed by adding 1000 to the gcode time ten. So, the original G1 will be accessed as G1010, the original M10 will be accessed as M1100, etc.
+Each of the above lines declares that the corresponding gcode will be handled by a variabless subroutine of the same name (times ten); eg, O<G310>, O<G10>,  O<G22>, etc. If there is already a "hardwired" gcode with that number, it may be accessed by adding 1000 to the gcode time ten. So, the original G1 will be accessed as G1010, the original M10 will be accessed as M1100, etc.
 ----
 
 A Subroutine For User Defined Gcode
@@ -42,10 +61,23 @@ I suggest a different approach:
 * #<__A>, #<__B>, .. would contain the actual value for the present words
 
 Additional commodity functions would be present:
+----
 
 * O<neededword> call <_A>
 * * this would check if _A is different from -1, and report an error otherwise 
 * * maybe the current function name can be stored in a global variable, so that <neededword> can reference it (although current filename might also be enough..)
+----
+(KL)
+Instead of the above:
+
+* O<_allow_require> call [mask of optional words] [mask of required words]
+* * This would generate an error if any of the required words was missing and would generate an error if words other than the set of optional words was present. 
+
+The masks could look like: [#<_Mx> OR #<_My>]. The _allow_require subroutine would check the masks against the variable _mask.
+
+Variables _a, _b, ...,_x, _y, _z would contain the values (assuming the proper mask bits were set). Also, variables __a, __b, ..., __x, __y, __Z would be non-zero if the variables were set.
+
+This would let the user test for the presence of variables in a variety of ways.
 
 ----
 
