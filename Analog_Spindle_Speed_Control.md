@@ -50,6 +50,6 @@ Alternately, the offset could be added directly into m5i20_io.hal is this manner
 
 Now that the IO and offsets are configured, when EMC commands 2400 RPM, the value is multiplied by 0.004144 and the DAC outputs 9.945 Vots. The VFD responds to the 9.945 Volt signal by accelerating the motor to 2400 RPM.
 
-Please verify the VFD minimum and maximum settings are appropriate for your motor's duty cycle and cooling setup. I set the minimum speed command to 0.375 Volts, which allows a 90 RPM minimum spindle speed. Note that I have external cooling to allow the motor to safely operate at this low speed. A self-ventilated motor would likely be damaged if operated below 50% of the nameplate speed while under heavy load.
+Please verify the VFD minimum and maximum settings are appropriate for your motor's construction, duty cycle, and cooling setup. I set the minimum speed command to 0.375 Volts, which allows a 90 RPM minimum spindle speed. Note that I have external cooling to allow the motor to safely operate at this low speed. A self-ventilated motor would likely be damaged if operated below 50% of the nameplate speed while under heavy load.
 
 GNieport
