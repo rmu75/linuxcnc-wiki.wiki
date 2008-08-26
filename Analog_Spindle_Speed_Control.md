@@ -1,10 +1,15 @@
-Setting up 0-10V analog spindle speed control with the Mesa Electronics M5i20/7i33:
+This wiki concerns setting up 0-10V analog spindle speed control with the [Mesa Electronics M5i20/7i33](http://mesanet.com/motioncardinfo.html), interfacing to an 3-Phase AC spindle motor and Variable Frequency Drive (VFD). It may be useful for other drive types as well. Be aware that improper connections or settings could damage equipment and/or cause injury.
 
-Caution, these instructions assume that the analog speed control inputs are isolated from the mains voltage.
++++ WARNING
+
+"The KB Electronics style DC speed controller circuit, other similar speed controllers as found in Asian imported mini lathes and mini mills and some VFDs are at mains voltage potential. This voltage is lethal."
+There is a least one low-cost signal isolator that can help in this situation: [Digi Speed GX interface](http://homanndesigns.com/store/index.php?main_page=product_info&products_id=21)
+
++++
 
 I based my HAL setup on the Demo Mazak configuration. My machine, however, is significantly more simple, as there are no gear changes or spindle orientation requirements. I extend my thanks to all those who contributed to the Mazak retrofit and provided these examples.
 
-Once the 5i20 was operational, I connected one of the analog channels on the 7i33 accessory card to my variable frequency drive (VFD) per the manufacturer's documentation. The 7i33 allows 0-10V only; I used 5i20 digital outputs to control spindle enable, forward, reverse, and the other necessary signals. Be sure to consider the need for Emergency Stop and fault interfacing. 
+Once the 5i20 was operational, I connected one of the analog channels on the 7i33 accessory card to my VFD per the drive manufacturer's documentation. The 7i33 allows 0-10V only; I used 5i20 digital outputs to control spindle enable, forward, reverse, and the other necessary signals. Be sure to consider the need for Emergency Stop and fault interfacing. 
 
 The following Demo Mazak snippets are a useful reference: [demo_mazak.hal]
 
@@ -46,3 +51,5 @@ Alternately, the offset could be added directly into m5i20_io.hal is this manner
 Now that the IO and offsets are configured, when EMC commands 2400 RPM, the value is multiplied by 0.004144 and the DAC outputs 9.945 Vots. The VFD responds to the 9.945 Volt signal by accelerating the motor to 2400 RPM.
 
 Please verify the VFD minimum and maximum settings are appropriate for your motor's duty cycle and cooling setup. I set the minimum speed command to 0.375 Volts, which allows a 90 RPM minimum spindle speed. Note that I have external cooling to allow the motor to safely operate at this low speed. A self-ventilated motor would likely be damaged if operated below 50% of the nameplate speed while under heavy load.
+
+GNieport
