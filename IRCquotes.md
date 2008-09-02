@@ -44,7 +44,7 @@ Various funny quotes from #EMC and #EMC-DEVEL on freenode;
 
 2007-09-01
 
-09:30  * jmkasunich looks for his time machine
+09:30  * jmkasunich looks for his time machine<br>
 09:30 < jmkasunich> crap, I really have to clean up this basement, can't find anything
 
 2007-09-02
@@ -54,3 +54,10 @@ Various funny quotes from #EMC and #EMC-DEVEL on freenode;
 <skunkworks> heh - I wonder how many people are going to get vertigo from it ;) <br>
 <SWPadnos> it's the Blair CNC Project!!! 
 
+2008-09-02
+
+21:25 < jepler> is it supposed to make that banging noise?  bam bam bam bam
+21:26 < jepler> (I assume that noise is something else going on in the shop..)
+21:26 < stuste1> riveting
+21:27 < jepler> I know the video is riveting, I was asking about the noise
+21:27 < stuste1> a part is being riveted behind the camera :)
