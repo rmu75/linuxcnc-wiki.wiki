@@ -1,3 +1,12 @@
+## micges corner
+
+## Contents
+<toc>
+
+## # Machines
+
+* Table Mills *
+
 ## Machines built by micges, controlled by emc2 & AXIS
 
 ![s4300071.jpg]({{ site.baseurl }}/images/s4300071.jpg)
