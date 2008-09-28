@@ -1,4 +1,8 @@
 ## Contents
+This page is WAY out of date now .<br>
+The concepts are the same but the version of classicladder is different and HAL has matured.<br>
+Go ahead and look at this page, then go here-> [ClassicLadder<br>](ClassicLadder<br>.html)
+
 <toc>
 
 ## # Introduction
@@ -14,10 +18,7 @@ This page is quite dated but the ideas are basically the same (Feb 08)
 Now you can test this same system using [ClassicLadder](ClassicLadder.html) as modified for emc.  The command for this is
 
     scripts/emc  configs/demo_step_cl/demo_step_cl.ini
-
-In the development version of emc2, you can use demo_sim_cl instead.
-
-This command changes the ini file that emc will use to whatever filename you put in there.  This ini file in turn calls a different hal file.  That file demo_step_cl.hal starts up the real-time ladder interpreter and connects it to hal and the emc.  This hal file also causes classicladder to read a ladder logic file named demo_step_cl.clp that provides the logic needed to get this version of emc into and out of estop properly.    
+   
 
 The demo_step_cl files start up the EMC, HAL, and [ClassicLadder.](ClassicLadder..html)  They also start up the display part of ladder so that you can edit the machine logic to suit your machine.  These displays include the ladder editor, signal display, and ladder.  This starts an overwhelming pile of widgets on the screen.  I've hidden a couple of the screens and moved others around so that you can see the essential stuff in the picture below
 
