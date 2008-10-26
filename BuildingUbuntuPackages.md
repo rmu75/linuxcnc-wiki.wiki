@@ -70,3 +70,7 @@ use dch to edit debian/changelog if necessary
     make clean
     cd /usr/src/linux-headers-2.6.12-magma
     make-kpkg --initrd --revision=xxxxx --stem=linux modules_image
+
+
+## Preparing pbuilder on hardy
+    $ sudo pbuilder --create --othermirror 'deb [http://linuxcnc.org/hardy](http://linuxcnc.org/hardy) hardy base emc2.2' --components "main universe"
