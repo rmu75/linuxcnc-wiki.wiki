@@ -22,6 +22,8 @@ Note: might be pushing into the other extreme.. too many packages. (atm only for
 ;emc2-dev:Development files - to easily add new components to emc2. (depends on emc2-base).
 ;emc2-gui:Different GUI's bundled (depends on emc2-base)
 ;emc2: Pseudo Package allows a complete install (depends on emc2-gui)
+;emc2-mesa-firmware:large device firmwares that are not required by most users
+
 
 ## Peanut gallery
 why have both emc2-base and emc-modules-<kver>? one is useless without the other. 
