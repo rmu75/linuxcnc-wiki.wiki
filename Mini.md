@@ -1,7 +1,7 @@
 ## Introduction
 The mini graphical interface was developed to run Sherline and other small mills.  
 ## Screenshot
-This screenshot shows the mini interface with the emc in auto mode and a tool tip plot of the g-code file.
+This screenshot shows the mini interface with the emc in MDI mode and a tool tip plot of the g-code file.
 <br>
 [http://www.redpoint.org.uk/gallery/emc/mini.png](http://www.redpoint.org.uk/gallery/emc/mini.png)
 <br>
