@@ -52,7 +52,8 @@ o100
 right, you need another M65 to write the command
 M66 is only for reading
 M66 will get the current value
-it works like this: interp starts reading a new program, and sending commands to task which starts executing them (actually sending them to motion and io)
+it works like this: interp starts reading a new program, and sending commands to task 
+which starts executing them (actually sending them to motion and io)
 after a while interp will be quite far ahead than the current execution..
 when interp finds an M66 it stops interpreting the program, and waits for the execution to reach M66
 once it reached, the M66 command is sent to task, which sends it to motion, etc
