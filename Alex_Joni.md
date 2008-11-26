@@ -15,7 +15,7 @@
 * * figure out how to specify in the ini
 * * different types (XY grid, etc).
 * * another approach: integrator beeing able to redefine G and M codes
-* vismach extension to read 3D objects (.obj)
+* vismach extension to read 3D objects (.obj) (jeff did it: stl, but still good enough)
 * documentation work:
 * * developer manual:
 ### Introduction
