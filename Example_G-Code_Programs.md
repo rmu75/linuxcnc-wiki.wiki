@@ -176,7 +176,7 @@ finish cut. Ed
     M2
 
 ## # Convert Line-Line to Line-Arc-Line -- Use to Cut a Ratchet
-
+<pre>
     %
     (Author: Kenneth Lerman)
     (compute the intersection of two lines)
@@ -459,7 +459,7 @@ finish cut. Ed
 
     m2
     %
-
+</pre>
 
 ## # Links to other Examples
 
