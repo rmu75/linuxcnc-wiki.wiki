@@ -11,8 +11,7 @@ bwidget is already the newest version.
 
 With that package in place, and a running EMC2 when you startup halconfig you will get a display a bit like the one shown below.
 
-[http://www.linuxcnc.org/images/halconfig1.png](http://www.linuxcnc.org/images/halconfig1.png)
-<would someone with write access to linuxcnc.org please fix this?>
+[http://wiki.linuxcnc.org/uploads/halconfig1.png](http://wiki.linuxcnc.org/uploads/halconfig1.png)
 
 That display shows an expanded tree under signals and shows the result of clicking on the "Components" word in the tree itself.
 It also shows a command in the entry widget near the bottom of the display.  That command
