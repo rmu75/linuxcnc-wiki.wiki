@@ -223,8 +223,8 @@ KL has made.
 
     17.10 Tolerance setting for arc endpoints, inch
 
-    17.11 Tolerance setting for are endpoints, mm
+    17.11 Tolerance setting for arc endpoints, mm
 
-    18.12 Tolerance setting for concavity, inside corners, cutter compensation.
+    17.12 Tolerance setting for concavity, inside corners, cutter compensation.
 
 
