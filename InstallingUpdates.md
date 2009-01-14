@@ -10,3 +10,8 @@ If you do not have a network connection on the machine where you run emc, you ca
 .deb files can be installed or upgraded from the commandline:
     $ sudo dpkg -i filename.deb
 depending on your system, double-clicking them in the file browser may also install or upgrade the package.
+
+### # 2.2.8 on Hardy 8.04
+This version depends on the following updated package released by Ubuntu:
+
+* http://packages.ubuntu.com/hardy-updates/libs/libpango1.0-0 libpango1.0-0 (>= 1.20.5)
