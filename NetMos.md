@@ -67,5 +67,7 @@ If the IO ports are disabled, you can run the following commands before starting
 
 This will load parport_pc which will initialize parport cards provided they are supported by parport_pc. 
 The above commands can be added to /etc/rc.local so they run at boot time and initialize the ports.
+You must make sure that parport_pc is not loaded before you start EMC2 or it will error. The commands above will 
+unload parport_pc, lp and ppdev.
 
 Once this is working, edit the relevant .hal file and modify loadrt hal_parport cfg line as usual.
