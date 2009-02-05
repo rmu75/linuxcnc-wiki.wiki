@@ -1,3 +1,17 @@
+# Results
+With 1047 ballots distributed and 97 returned, the result of the voting is as follows:
+
+* 84 Chris Radek
+* 80 Alex Joni
+* 79 Jeff Epler
+* 78 John Kasunich
+* 58 Stephen Wille Padnos
+* 47 John Thornton
+* 29 Sam Sokolik
+
+Thanks for taking the time to vote, and congratulations to the elected board members.
+
+
 # Call for Nominations
 From: Alex Joni
 <br>Date: Tue, 6 Jan 2009 21:36:34 +0200
