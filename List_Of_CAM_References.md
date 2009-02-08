@@ -52,9 +52,7 @@ see also the monocam paper list: [http://code.google.com/p/monocam/wiki/PaperLis
 
 * Unsorted:
 # Toolpath generation along directions of maximum kinematic performance; a first cut at machine-optimal paths, Kim T.; Sarma S.E., Computer-Aided Design, Volume 34, Number 6, May 2002, pp. 453-468(16)
-# [Curve fitting with arc splines for NC toolpath generation](http://cam.occ.googlepages.com/curveNC.pdf) Yeung, Millan K; Walton, Desmond J, Computer Aided Design. Vol. 26, no. 11, pp. 845-849. 1994
-
-* this paper has a really clear explanation of biarcs with good diagrams
+# [Curve fitting with arc splines for NC toolpath generation](http://cam.occ.googlepages.com/curveNC.pdf) Yeung, Millan K; Walton, Desmond J, Computer Aided Design. Vol. 26, no. 11, pp. 845-849. 1994  '''this paper has a really clear explanation of biarcs with good diagrams'''
 # Robust Feedrate Selection for 3-Axis NC Machining Using Discrete Models, B. K. Fussell, R. B. Jerard, and J. G. Hemmett, Journal of Manufacturing Science and Engineering -- May 2001 -- Volume 123, Issue 2, pp. 214-224
 # Circular hole recognition for STL-based toolpath generation, Xiuzhi Qu, Brent Stucker, Rapid Prototyping Journal, 11/3 (2005) 132139
 # Die and mold finishing--how fast?, Mason, F, Manufacturing Engineering (USA). Vol. 115, no. 3, pp. 35-36, 39-40, 42, 45, 47-48. Sept. 1995
