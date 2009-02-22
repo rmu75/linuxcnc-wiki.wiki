@@ -36,6 +36,16 @@ copied from awallin's page:
 ## testpanel package
 [upload:testpanel.tar.gz]
 
+
+## This version uses the net command still old hostmot-4
+[upload:pyvcp-m5i20-01.hal]
+[upload:5i20-panel01.xml]
+
+download above files, run hal file in terminal with<br>
+(start realtime if needed)<br>
+/etc/init.d/realtime start<br>
+pyvcp -c panel01 5i20-panel01.xml<br>
+
 <br>
 <PRE>
 tomp wrote some gEDA components 
