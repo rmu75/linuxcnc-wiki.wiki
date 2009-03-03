@@ -123,11 +123,11 @@ and I admit to have little (if almost none) machining experience.
 
 My day job revolves around welding robots (from programming to repairing them),
 my background is that of a CS graduate (you can see my diploma project 
-[http://dsplabs.utt.ro/~juve/yanor/](http://dsplabs.utt.ro/~juve/yanor/) ), and recently I got a IWE (international
+[http://dsplabs.upt.ro/~juve/yanor/](http://dsplabs.upt.ro/~juve/yanor/) ), and recently I got a IWE (international
 welding engineer) degree.
 
 One of the machines I built to use with emc2 is a tripod, you can see some
-pictures/movies [http://dsplabs.utt.ro/~juve/emc/mytoy/](http://dsplabs.utt.ro/~juve/emc/mytoy/) (it's not a serious
+pictures/movies [http://dsplabs.upt.ro/~juve/emc/mytoy/](http://dsplabs.upt.ro/~juve/emc/mytoy/) (it's not a serious
 machine, only a proof of concept, one day I'll build a serious one ~10x10m)
 
 
