@@ -13,7 +13,9 @@ What is EMC?
 
 EMC is a powerful and free software system for controlling machine tools such as milling machines, lathes, laser cutters, robots, hexapods, etc. 
 
-CAD/CAM Software ---(G-code)---> EMC2 ------->motor controllers -------> motors (on a CNC machine)
+CAD/CAM Software -(G-code)-> EMC2 -> motor controllers -> motors (on a CNC machine)
+
+(Above should be a nice little graphic.)
 
 EMC accepts programs in G-code (see below) and generates control signals to motor controllers to precisely control machine toolsand runs on even low-end PCs.
 
