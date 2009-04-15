@@ -4,6 +4,10 @@ I've managed to get closed loop spindle speed control working.  It takes a few s
 
 An encoder is attached to the spindle, in my case a 1 pulse per revolution encoder.  The position of the encoder is scaled using a HAL scale component from pulses per second to pulses per minute thereby giving RPMs.  In my case since I had a single pulse per revolution I scaled by 60 to give spindle RPM.  This spindle RPM is connected to the feedback pin of a HAL pid component.  The commanded spindle RPM is connected to the command pin of the PID.  The PID is tuned to use Pgain=0, Igain=1, Dgain=1.  The output of the PID is added to the commanded spindle RPM and then fed into the pwmgen as the value of the pwm.  
 
+Update: I've managed to better tune my system by using Pgain=1, Igain=1, Dgain=0.5, maxoutput=1500 .  The spindle doesn't overshoot too much and it oscillates down to the commanded RPM within 2 seconds.
+
+Update: I haven't done this yet, but setting FF0=1 will enable you to not have to use the sum2 component since the commanded RPM will be automatically added into the output of the PID, but you will have to adjust the maxoutput to your real maxoutput, not the max amount of error allowed.
+
 <B>Hal file snippet</B>
 
 <PRE>
