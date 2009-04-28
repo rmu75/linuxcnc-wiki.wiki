@@ -9,4 +9,5 @@ Add your name here if you like
 [JeffEpler](JeffEpler.html)<br>
 [Anders Wallin](http://www.anderswallin.net)<br>
 [JohnThornton](JohnThornton.html)<br>
-[Preben Bohn](Preben_Bohn.html)
+[Preben Bohn](Preben_Bohn.html) <br>
+[Thorium](Thorium.html)
