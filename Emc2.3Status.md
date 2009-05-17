@@ -1,3 +1,6 @@
+# Status
+emc 2.3.x is now the stable version of emc.  the information below is kept in case it's interesting to somebody.
+
 # Schedule
 This is the tentative schedule proposed by jepler:
 
