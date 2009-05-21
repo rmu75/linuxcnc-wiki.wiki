@@ -48,6 +48,8 @@ John Ackland - all week - driving minivan, bringing equipment. Staying at Wester
 
 Kim Kirwan - all week - carpooling w/ John, bringing equipment. Staying at Western Holiday. 
 
+Sam Sokolik / Dad - Driving down Friday back tuesday. 
+
 (three more coming in just for the weekend?)
 
   add your name here, see instructions and link at bottom of page under [BasicSteps](BasicSteps.html)
@@ -68,6 +70,8 @@ Kim Kirwan - all week - carpooling w/ John, bringing equipment. Staying at Weste
 * Tek 2465 4-chan 300 MHz scope (it DID fit!) -- J Elson
 * 4-chan scope w/ two probes & two HV diff probes, Hall effect ammeter -- Kim
 * PC w/ Mesa stuff (servo, DC I/O), some random encoders, DC supply, extra PC -- Kim
+* 150v 20a simple current limited H-bridge to play with - and extra parts ;) --sam
+* Pluto and laptop it runs on. --sam
 
 ## # Hope someone else brings
 
