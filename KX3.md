@@ -22,7 +22,7 @@ This howto will assume EMC version 2.2.7 is installed.
 
 * I will spend more time updating this as I get more comfortable with the system. I might also do a step-by-step tutorial using STEPCONF. 
 
-### KX3.INI configuration file
+### Sample KX3.INI configuration file
 Notes 
 
 * This assumes a default installation. 
@@ -43,7 +43,7 @@ POSITION_OFFSET = RELATIVE
 POSITION_FEEDBACK = ACTUAL
 MAX_FEED_OVERRIDE = 1.2
 INTRO_GRAPHIC = emc2.gif
-INTRO_TIME = 5
+INTRO_TIME = 2
 PROGRAM_PREFIX = /home/USERNAME/emc2/nc_files
 INCREMENTS = 5mm 1mm .5mm .1mm .05mm .01mm .005mm
 PYVCP = panel.xml
@@ -60,8 +60,8 @@ EMCMOT = motmod
 SHMEM_KEY = 111
 COMM_TIMEOUT = 1.0
 COMM_WAIT = 0.010
-BASE_PERIOD = 29000
-SERVO_PERIOD = 1000000
+BASE_PERIOD = 30000
+SERVO_PERIOD = 600000
 
 [HAL]
 HALFILE = KX3.hal
@@ -86,16 +86,16 @@ TOOL_TABLE = tool.tbl
 TYPE = LINEAR
 HOME = 0.0
 MAX_VELOCITY = 65.5172413793
-MAX_ACCELERATION = 200.0
-STEPGEN_MAXACCEL = 250.0
+MAX_ACCELERATION = 400.0
+STEPGEN_MAXACCEL = 500.0
 SCALE = 500.0
 FERROR = 1
 MIN_FERROR = .25
 MIN_LIMIT = -2.5
 MAX_LIMIT = 280.0
 HOME_OFFSET = -3.000000
-HOME_SEARCH_VEL = -30.000000
-HOME_LATCH_VEL = 1.000000
+HOME_SEARCH_VEL = -50.000000
+HOME_LATCH_VEL = 5.000000
 HOME_IGNORE_LIMITS = YES
 HOME_SEQUENCE = 1
 
@@ -103,16 +103,16 @@ HOME_SEQUENCE = 1
 TYPE = LINEAR
 HOME = 0.0
 MAX_VELOCITY = 65.5172413793
-MAX_ACCELERATION = 200.0
-STEPGEN_MAXACCEL = 250.0
+MAX_ACCELERATION = 400.0
+STEPGEN_MAXACCEL = 500.0
 SCALE = 500.0
 FERROR = 1
 MIN_FERROR = .25
 MIN_LIMIT = -2.5
 MAX_LIMIT = 110.0
 HOME_OFFSET = -3.000000
-HOME_SEARCH_VEL = -30.000000
-HOME_LATCH_VEL = 1.000000
+HOME_SEARCH_VEL = -50.000000
+HOME_LATCH_VEL = 5.000000
 HOME_IGNORE_LIMITS = YES
 HOME_SEQUENCE = 2
 
@@ -120,47 +120,48 @@ HOME_SEQUENCE = 2
 TYPE = LINEAR
 HOME = 275.0
 MAX_VELOCITY = 65.5172413793
-MAX_ACCELERATION = 200.0
-STEPGEN_MAXACCEL = 250.0
+MAX_ACCELERATION = 400.0
+STEPGEN_MAXACCEL = 500.0
 SCALE = 500.0
 FERROR = 1
 MIN_FERROR = .25
 MIN_LIMIT = 0.0
 MAX_LIMIT = 275.001
 HOME_OFFSET = 275.000000
-HOME_SEARCH_VEL = 40.000000
-HOME_LATCH_VEL = -1.000000
+HOME_SEARCH_VEL = 50.000000
+HOME_LATCH_VEL = -5.000000
 HOME_IGNORE_LIMITS = YES
 HOME_SEQUENCE = 0
+
 
 </PRE>
 
 
-### KX3.HAL configuration file
+### Sample KX3.HAL configuration file
 Notes 
 
 * This assumes a default installation. 
 * Paste the following into a file called KX3.hal and place in the configuration file directory. 
-* This file was originally created using STEPCONF, and then modified to resolve the ESTOP issue. 
-* Todo: I am currently cheating, and tricking the KX3 mill to run with a PWM spindle config (which works). The <i>proper</i> way is to add a 5th step generator for the spindle. 
+* This file was originally created using STEPCONF, and then modified to resolve the ESTOP issue and to add a 5th stepper generator controlling the spindle.  
 
 
 <PRE>
+
 loadrt trivkins
 loadrt [EMCMOT]EMCMOT base_period_nsec=[EMCMOT]BASE_PERIOD servo_period_nsec=[EMCMOT]SERVO_PERIOD traj_period_nsec=[EMCMOT]SERVO_PERIOD key=[EMCMOT]SHMEM_KEY num_joints=[TRAJ]AXES
 loadrt probe_parport
 loadrt hal_parport cfg=0x378
 setp parport.0.reset-time 3000
-loadrt stepgen step_type=0,0,0
+loadrt stepgen step_type=0,0,0,0,0 ctrl_type=p,p,p,p,v
 loadrt charge_pump
-net estop-out iocontrol.0.user-enable-out
+loadrt scale
+net estop-out iocontrol.0.user-enable-out #Charge pump must not be connected to ESTOP!  
 net charge-pump <= charge-pump.out
-loadrt pwmgen output_type=0
+
 
 addf parport.0.read base-thread
 addf stepgen.make-pulses base-thread
 addf charge-pump base-thread
-addf pwmgen.make-pulses base-thread
 addf parport.0.write base-thread
 addf parport.0.reset base-thread
 
@@ -168,19 +169,35 @@ addf stepgen.capture-position servo-thread
 addf motion-command-handler servo-thread
 addf motion-controller servo-thread
 addf stepgen.update-freq servo-thread
-addf pwmgen.update servo-thread
 
-net spindle-cmd <= motion.spindle-speed-out => pwmgen.0.value
-net spindle-enable <= motion.spindle-on => pwmgen.0.enable
-net spindle-pwm <= pwmgen.0.pwm
-setp pwmgen.0.pwm-freq 500.0
-setp pwmgen.0.scale 47500.0
-setp pwmgen.0.offset 0.00789473684211
-setp pwmgen.0.dither-pwm true
-net spindle-cw <= motion.spindle-forward
+setp scale.0.in 0
 
-setp parport.0.pin-01-out-invert 1
-net spindle-cw => parport.0.pin-01-out
+# adjust spindle speed here if required
+setp scale.0.gain 0.9
+
+# The suggested gain was not scientifically tested, but based on the motor speed maxing out at approx S3500, which is the theoretical maximum for a KX3. 
+
+setp scale.0.offset -50 
+# A negative offset appears to yield the best results for low speeds allowing for approx 60 rpm at S60. 
+
+addf scale.0 servo-thread
+setp stepgen.4.position-scale 1
+setp stepgen.4.maxvel 3500 # maximum for standard KX3
+setp stepgen.4.steplen 1
+setp stepgen.4.stepspace 0
+setp stepgen.4.dirhold 20000
+setp stepgen.4.dirsetup 20000
+setp stepgen.4.maxaccel 2000
+
+net spindle-enable <= motion.spindle-on => stepgen.4.enable
+net spindle-cmd motion.spindle-speed-out => scale.0.in 
+
+net spindle-freq <= scale.0.out => stepgen.4.velocity-cmd 
+net spindle-out <= stepgen.4.step => parport.0.pin-14-out 
+
+net spindle-cw => parport.0.pin-16-out
+
+
 net xstep => parport.0.pin-02-out
 setp parport.0.pin-02-out-reset 1
 net xdir => parport.0.pin-03-out
@@ -194,7 +211,6 @@ net astep => parport.0.pin-08-out
 setp parport.0.pin-08-out-reset 1
 net adir => parport.0.pin-09-out
 setp parport.0.pin-14-out-invert 1
-net spindle-pwm => parport.0.pin-14-out
 net charge-pump => parport.0.pin-17-out
 
 net estop-ext <= parport.0.pin-10-in
@@ -255,6 +271,8 @@ net tool-change iocontrol.0.tool-change => hal_manualtoolchange.change
 net tool-changed iocontrol.0.tool-changed <= hal_manualtoolchange.changed
 net tool-number iocontrol.0.tool-prep-number => hal_manualtoolchange.number
 net tool-prepare-loopback iocontrol.0.tool-prepare => iocontrol.0.tool-prepared
+
+
 </PRE>
 
 ## Starting the Beast
