@@ -32,7 +32,7 @@ This .hal file is useful for testing that communication with the pluto-p module 
 * Outputs a sine-wave function on the first PWM module, which also appears as a brightness ramp on the LED
 * sends a quadrature output with index pulse on dout.00, .01 and .02 which is externally looped to the QA1, QB1 and QZ1 inputs, so that the encoder.0 will repeatedly count up to 10160 and then reset because the index pulse is encountered.
 
-Compatability: CVS TRUNK only
+Compatability: 2.3
 <pre>
 
 loadrt pluto_servo test_encoder=1
