@@ -15,16 +15,16 @@ It has always been possible to run multiple GUIs, but it hasn't always been triv
 
 ### When using "run in place"
 
-The following step-by-step instructions assume that you already did your CVS checkout, configure, and build.  Lines starting with "$" are commands to be typed exactly as written, other lines are just for your information and should not be entered into the PC.
+The following step-by-step instructions assume that you already did your clone, configure, and build.  Lines starting with "$" are commands to be typed exactly as written, other lines are just for your information and should not be entered into the PC.
 
-# Switch to the top level directory of your CVS checkout (the command below is appropriate for my system, your directory probably has a different name):
+# Switch to the top level directory of your checkout (the command below is appropriate for my system, your directory probably has a different name):
 # $ cd ~/emcdev/emc2head
 # Set some EMC environment variables (not strictly neccessary here, but it saves some typing):
 # $ . scripts/emc-environment
 # Now start EMC normally - you can just type "emc" and use the config picker, or start it with a specific config by specifying that ini file:
 # $ emc configs/<your-config-directory>/<your-ini-file>
 # Now for the second GUI...   leave the original shell and EMC running, and open another shell.
-# Switch to your CVS checkout directory again:
+# Switch to your checkout directory again:
 # $ cd ~/emcdev/emc2head
 # Then set the environment variables for the new shell (this time it is required):
 # $ . scripts/emc-environment
