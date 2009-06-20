@@ -76,7 +76,7 @@ After booting with the new kernel
                  xlibmesa-dev \
                  pciutils-dev \
                  bwidget \
-                 cvs \
+                 git-core \
                  sudo 
     apt-get install -t sarge-backports \
                     python2.4-imaging \
@@ -114,12 +114,7 @@ Because of dependencies the following packages will be installed too
 
 <br><br>
 ## # Compiling EMC2
-### # Getting source
-<html><table border="0" bgcolor="#eeeeee"><td align="left"><div class=wikitext><pre>
-    export CVS_RSH=ssh
-    cvs -z5 -d:ext:anon@cvs.linuxcnc.org:/cvs co -demc2-head emc2
-</pre></div></td></table></html>
-
+Follow the instructions on [Installing_EMC2](Installing_EMC2.html)
 
 ### # Compiling
 <html><table border="0" bgcolor="#eeeeee"><td align="left"><div class=wikitext><pre>
