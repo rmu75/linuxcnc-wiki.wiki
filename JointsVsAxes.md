@@ -1,4 +1,4 @@
-## Joint Vs. Axes inconsistencies in emc2 pre2.3 CVS
+## Joint Vs. Axes inconsistencies in emc2 pre2.3
 
 # Ini file -> [IniChanges](IniChanges.html)
 ## Both [JOINT_] and [AXIS_X|Y|Z] need to be present for nontrivkins
