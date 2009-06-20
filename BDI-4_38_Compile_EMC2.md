@@ -6,7 +6,7 @@ After the initial installation, prepare apt-get and install updated packages:
 The "apt-get upgrade" step will download a large number of files, unless you've done it before.
 
 Second, add new packages necessary to compile EMC2 and AXIS:
-    sudo apt-get install bwidget tk8.4-dev tcl8.4-dev python-dev cvs 
+    sudo apt-get install bwidget tk8.4-dev tcl8.4-dev python-dev git-core
     sudo apt-get install g++ gcc gcc-2.95 libncurses5-dev pciutils-dev
     sudo apt-get install libgtk2.0-dev rtai-dev-`uname -r` 
     sudo apt-get install xlibmesa-dev libxmu-dev linux-headers-`uname -r`
