@@ -19,7 +19,7 @@ You can always emulate hardware buttons by using HalVCP (as described in the nex
 
 ## # Sample Halui & HalVCP example
 
-Taken from the sample configuration halui_halvcp. If you run that configuration (currently in CVS HEAD, will be included in emc2.1.x),
+Taken from the sample configuration halui_halvcp. If you run that configuration 
 you will get an HalVCP panel (emulates HAL pins using GTK widgets) like this:
 
 ![haluihalvcp.png]({{ site.baseurl }}/images/haluihalvcp.png)
