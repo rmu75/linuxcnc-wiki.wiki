@@ -3,7 +3,7 @@ From old emails - note that some of it is dated material (i.e. 2.4.x kernel book
 
 Rubini's book "Writing Kernel Device Drivers"
   
-[http://cvsbook.red-bean.com/](http://cvsbook.red-bean.com/) - CVS Guide and essential reading 
+[http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html](http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html) - git tutorial
   
 [http://www.tldp.org/](http://www.tldp.org/) - Assorted online guides and a mine of information. 
   
