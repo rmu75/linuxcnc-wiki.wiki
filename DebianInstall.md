@@ -17,7 +17,7 @@ Step 5: type 'emc' at the prompt.
 
 -----
 
-You may wish to compile the latest version of emc2 from [CVS](CVS.html). 
+You may wish to compile the latest version of emc2 from [Git](Git.html). 
 
     sudo apt-get build-dep emc2-axis
 
@@ -25,11 +25,4 @@ edit /usr/realtime*/bin/rtai-config to say:
 RTAI_CC="gcc-4.0"
 instead of RTAI_CC="gcc"
 
-    cvs -z5 -d:ext:anon@cvs.linuxcnc.org:/cvs co emc2
-    cd  emc2/src
-    ./configure --enable-run-in-place
-    make
-    sudo make setuid
-    sudo chmod a+rx ../bin/emc_module_helper
-    ../scripts/emc
-
+then follow the instructions on [Installing_EMC2](Installing_EMC2.html)
