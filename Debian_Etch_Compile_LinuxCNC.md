@@ -41,7 +41,7 @@ apt-get install python \
                 libgl1-mesa-dev \
                 pciutils-dev \
                 bwidget \
-                cvs \
+                git-core \
                 latex2html \
                 preview-latex-style \
                 libaiksaurus-1.2-0c2a \
