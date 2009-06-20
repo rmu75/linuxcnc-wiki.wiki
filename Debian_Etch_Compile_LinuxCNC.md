@@ -80,42 +80,11 @@ Because of dependencies the following packages will be installed too
 ## # Compiling EMC2
 You don't need to use root account to do the followings.
 ### # Getting source
-## # Creating CVS directory
-Create CVS directory only once. Don't repeat this step everytime you compile EMC2.
-
-<html><table border="0" bgcolor="#eeeeee"><td align="left"><div class=wikitext><pre>
-    cd
-    mkdir emc2
-    cd emc2
-    cvs -z5 -d:ext:anon@cvs.linuxcnc.org:/cvs co -dtrunk emc2
-</pre></div></td></table></html>
-<br>
-
-<html><table border="0" bgcolor="#e3c3c3"><td align="left"><div class=wikitext>
-<b>NOTE:</b> To get a particular version of EMC2, use <b>-rRELEASE_X_Y_Z  -drelease_X_Y_Z</b> instead of <b>-dtrunk</b><br>
-For instance, to get released version 2.1.7, use:
-<pre>cvs -z5 -d:ext:anon@cvs.linuxcnc.org:/cvs co -rRELEASE_2_1_7 -drelease_2_1_7 emc2</pre>
-</div></td></table></html>
-
-## # Updating CVS directory
-<html><table border="0" bgcolor="#eeeeee"><td align="left"><div class=wikitext><pre>
-    cd ~/emc2/trunk
-    cvs -z5 update -dP
-</pre></div></td></table></html>
-
+Follow the instructions from [Installing_EMC2](Installing_EMC2.html)
 ### # Compiling
-Don't use CVS directory to compile EMC2 if you want to keep this directory clean. Use its copy.
-
-<html><table border="0" bgcolor="#eeeeee"><td align="left"><div class=wikitext><pre>
-    export KDIR=/usr/src/linux-headers-`uname -r`
-    cd ~/emc2
-    cp trunk myplace -R
-    cd myplace/src 
     ./configure --enable-run-in-place --enable-build-documentation
     make
     su -c "make setuid" 
-</pre></div></td></table></html>
-
 if you don't want to build documentation, remove ''--enable-build-documentation''
 
 ## # Running EMC2
