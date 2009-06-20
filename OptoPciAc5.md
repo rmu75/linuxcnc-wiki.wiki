@@ -1,6 +1,6 @@
 # OPTO22 PCI AC5 ADAPTER CARD / HAL DRIVER
 This page is considered current as of August of 2008. <br>
-<b>This driver is only in CVS right now I would imagine EMC 2.3 would be when it would be released</b><br> 
+<b>This driver is in EMC 2.3</b><br> 
 <toc><br><br>
 
 ## # The adapter card
