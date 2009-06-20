@@ -1,3 +1,5 @@
+<b>This is of historical interest only.  emc2 now uses [Git](Git.html) for source control management.</b>
+
 ## About the move from sourceforge CVS to privately hosted CVS
 When we moved to the new server, Chris posted a message to the
 developers list explaining the process to get write access.  We
