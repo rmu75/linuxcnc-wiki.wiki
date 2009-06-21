@@ -360,12 +360,6 @@ emc.ok: python.ok
 </pre></div></td></table></html>
 and proceed as before up to the point where you have a working python 2.4
 
-* Download emc v2.1x from the CVS, as explained in [Installing EMC2](http:/cgi-bin/emcinfo.pl?Installing_EMC2#gettingemc2)
-    $ CVSROOT=:ext:anon@cvs.linuxcnc.org/cvs cvs co -rv2_1_branch -demc2.1 emc2
-
-* And make the simulator:
-    $ make
-
 * if all went well, goto <tt>emc2.1/src, and start it:
     $  ../scripts/emc ../configs/sim/axis.ini
 
