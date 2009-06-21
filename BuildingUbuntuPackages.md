@@ -7,7 +7,7 @@ These instructions are mostly of historical interest. They describe building emc
     $ fakeroot apt-get -b source emc2 emc2-axis
 
 ## Rebuilding emc2 and emc2-axis debs in pbuilder
-Recently, attempting to build these packages in a 'pbuilder' chroot showed several problems.  First, some dependencies were missing (e.g., rtai-modules-2.6.12-magma for emc2, and python2.4-tk and emc2 for emc2-axis).  Additionally, the linux-image-2.6.12-magma package won't install in the pbuilder chroot unless the hook [D99kernel-img.conf](http://cvs.linuxcnc.org/cvs/emc2/debian/D99kernel-img.conf?rev=1.1) is used, and the actual running kernel must also be linux-image-2.6.12-magma.  Patches to fix any of these problems are happily accepted.
+Recently, attempting to build these packages in a 'pbuilder' chroot showed several problems.  First, some dependencies were missing (e.g., rtai-modules-2.6.12-magma for emc2, and python2.4-tk and emc2 for emc2-axis).  Additionally, the linux-image-2.6.12-magma package won't install in the pbuilder chroot unless the hook [D99kernel-img.conf](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;f=debian/D99kernel-img.conf;hb=HEAD) is used, and the actual running kernel must also be linux-image-2.6.12-magma.  Patches to fix any of these problems are happily accepted.
 
 Create the chroot like this (split across two lines for clarity):
     $ sudo pbuilder create --mirror [http://us.archive.ubuntu.com/ubuntu](http://us.archive.ubuntu.com/ubuntu) --distribution breezy \<br>   --othermirror "deb [http://www.linuxcnc.org/emc2/](http://www.linuxcnc.org/emc2/) breezy emc2"
