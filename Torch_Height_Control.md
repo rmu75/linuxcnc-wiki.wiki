@@ -6,22 +6,19 @@ There is a more recent plasma sample config shipping with EMC, the new config is
 
 The new config uses HAL components instead of [ClassicLadder](ClassicLadder.html) logic, it also features a much more advanced control panel, noise filtering and support for serial interface.<br>
 
-The configs can be browsed in the EMC CVS repository:<br>
+The configs can be browsed in the EMC git repository: [configs/dallur-thc/](http://git.linuxcnc.org/gitweb?p=emc2.git;a=tree;hb=HEAD;f=configs/dallur-thc)
+[configs/plasma-thc/](http://git.linuxcnc.org/gitweb?p=emc2.git;a=tree;hb=HEAD;f=configs/plasma-thc)
 
-[http://cvs.linuxcnc.org/cvs/emc2/configs/dallur-thc/<br>](http://cvs.linuxcnc.org/cvs/emc2/configs/dallur-thc/<br>)
-[http://cvs.linuxcnc.org/cvs/emc2/configs/plasma-thc/<br>](http://cvs.linuxcnc.org/cvs/emc2/configs/plasma-thc/<br>)
 
-There is also a third simulator config, the simulator config has virtual input signals for testing:<br>
-
-[http://cvs.linuxcnc.org/cvs/emc2/configs/plasma-thc-sim/<br>](http://cvs.linuxcnc.org/cvs/emc2/configs/plasma-thc-sim/<br>)
+There is also a third simulator config, the simulator config has virtual input signals for testing: [configs/plasma-thc-sim/](http://git.linuxcnc.org/gitweb?p=emc2.git;a=tree;hb=HEAD;f=configs/plasma-thc-sim)
 
 The new config includes different variants for all THC systems by Bob Campbell and CandCNC:
-<br>
-THC300 [http://cvs.linuxcnc.org/cvs/emc2/configs/plasma-thc/thc300.odg<br>](http://cvs.linuxcnc.org/cvs/emc2/configs/plasma-thc/thc300.odg<br>)
-MP1000A [http://cvs.linuxcnc.org/cvs/emc2/configs/plasma-thc/mp1000A.odg<br>](http://cvs.linuxcnc.org/cvs/emc2/configs/plasma-thc/mp1000A.odg<br>)
-MP1000B/C [http://cvs.linuxcnc.org/cvs/emc2/configs/plasma-thc/mp1000B.odg<br>](http://cvs.linuxcnc.org/cvs/emc2/configs/plasma-thc/mp1000B.odg<br>)
+[configs/plasma-thc/thc300.odg](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;hb=HEAD;f=configs/plasma-thc/thc300.odg)
+[configs/plasma-thc/mp1000A.odg](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;hb=HEAD;f=configs/plasma-thc/mp1000A.odg)
+[configs/plasma-thc/mp10000B.odg](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;hb=HEAD;f=configs/plasma-thc/mp10000B.odg)
 
-See also the README [http://cvs.linuxcnc.org/cgi-bin/cvsweb.cgi/~checkout~/emc2/configs/plasma-thc/README?rev=1.2;content-type=text%2Fplain](http://cvs.linuxcnc.org/cgi-bin/cvsweb.cgi/~checkout~/emc2/configs/plasma-thc/README?rev=1.2;content-type=text%2Fplain)
+See also the [configs/plasma-thc/README](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;hb=HEAD;f=configs/plasma-thc/README)
+
 <br>
 <br> Here is a screenshot of the plasma-thc UI with all panels
 <br>![Screenshot.png]({{ site.baseurl }}/images/Screenshot.png)
