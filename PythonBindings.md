@@ -24,7 +24,7 @@ lerman suggested modifying the python interpreter to read any line starting with
 
 ----
 "rs274.author" provides a bit of what you are asking for, but it outputs g-code instead of calling canon:
-[http://cvs.linuxcnc.org/cgi-bin/cvsweb.cgi/emc2/lib/python/rs274/author.py](http://cvs.linuxcnc.org/cgi-bin/cvsweb.cgi/emc2/lib/python/rs274/author.py)
+[http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;f=lib/python/rs274/author.py;hb=HEAD](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;f=lib/python/rs274/author.py;hb=HEAD)
 
 using a gcode subset is better than using canon, because for instance using canon means you have to account for tool length, coordinate system offsets, and (worst!) cutter radius compensation yourself
 
