@@ -1,4 +1,4 @@
-This page contains a partial description of the EMC2 software stepgen component behavior, as of EMC 2.3.0. It should be read in conjunction with [stepgen.c](http://cvs.linuxcnc.org/cvs/emc2/src/hal/components/stepgen.c).
+This page contains a partial description of the EMC2 software stepgen component behavior, as of EMC 2.3.0. It should be read in conjunction with [src/hal/components/stepgen.c](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;hb=HEAD;f=src/hal/components/stepgen.c)
 
 stepgen provides three functions:
 
