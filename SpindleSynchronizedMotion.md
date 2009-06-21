@@ -5,7 +5,7 @@ The G33 syntax is subject to change.  Right now, the usage is:
     G33 X- Y- Z- K-
 where K- gives the distance moved in XYZ for each revolution of the spindle.  This syntax is subject to change (in particular, to use F- instead of K-).  Support for canned cycles may be in store--more about this is at [Lathe_Code](Lathe_Code.html).
 
-The [sim/lathe](http://cvs.linuxcnc.org/cgi-bin/cvsweb.cgi/emc2/configs/sim/lathe.ini/) sample configuration has an emulated spindle encoder, and the example program [threading.ngc](http://cvs.linuxcnc.org/cgi-bin/cvsweb.cgi/emc2/nc_files/threading.ngc?rev=1.4;content-type=text%2Fplain) shows G33 usage.  
+The [sim/lathe](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;f=configs/sim/lathe.ini;hb=HEAD) sample configuration has an emulated spindle encoder, and the example program [threading.ngc](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;f=nc_files/threading.ngc;hb=HEAD) shows G33 usage.  
 
 Online documentation for G76 (canned threading cycle): [http://www.linuxcnc.org/docview/2.2/html/gcode_main.html#G76](http://www.linuxcnc.org/docview/2.2/html/gcode_main.html#G76)
 
