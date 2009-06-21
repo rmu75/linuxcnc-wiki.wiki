@@ -25,7 +25,7 @@ If you are a developer, simply check in the .po and .msg files after you have up
 
 # Examples
 
-AXIS has translations for German, Hungarian, Italian, Portuguese, Romanian, and a couple more (look at the [http://cvs.linuxcnc.org/cvs/emc2/src/po|CVS](http://cvs.linuxcnc.org/cvs/emc2/src/po|CVS.html) for the latest included files).
+AXIS has translations for German, Hungarian, Italian, Portuguese, Romanian, and a couple more.
 There are translations for German, Romanian, and a partial Japanese translation for mini and [TkEmc.](TkEmc..html) You can use [TkEmc](TkEmc.html) or mini in your language by exporting the LANG variable with the ISO two-letter code for your language.  On Ubuntu machines running AXIS, it may be necessary to set both LANGUAGE and LANG (e.g., LANGUAGE=de LANG=de_DE.UTF-8) or unset LANGUAGE and set only LANG.
 
 Examples
