@@ -1,4 +1,4 @@
-## Info on how to set up a torch heigt controller.
+## Info on how to set up a torch height controller.
 
 ATTENTION! <br>
 
@@ -27,7 +27,7 @@ See also the [configs/plasma-thc/README](http://git.linuxcnc.org/gitweb?p=emc2.g
 <pre>
 This page is intended to help EMC users set up a Plasma Control system with Torch Height Control and Charge Pump (15khz).
 
-At this time this config is still experimental so please be carefull and feel free to report any issues to Rugludallur on IRC or rugludallur@rugludallur.com.
+At this time this config is still experimental so please be careful and feel free to report any issues to Rugludallur on IRC or rugludallur@rugludallur.com.
 
 The attached configs were made with a THC300 from Bob Campbell but is based mostly on documentation from CandCNC
 and should work just fine on the THC1000 from CandCNC.
@@ -39,7 +39,7 @@ Note that this configuration has 4 axis configured, X,Y,Z,A where A is the secon
 The configuration assumes that Z axis is homed to TOP as is tradition with Z axis and that a Torch Float switch is connected via the THC300,
 please note that the Float switch should not be confused/joined with the Z axis home/limit switch.
 
-It is highly recomended to have an inductive or capacative NPN or PNP float switch.
+It is highly recommended to have an inductive or capacative NPN or PNP float switch.
 </pre>
 Here is a list of the parallel pins that are used:<br>
 
