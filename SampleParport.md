@@ -14,7 +14,7 @@ Below is a conversation that is the basis for this page.  (we need to edit this 
 
 ----
 
-[chinamill] (totaly HAL newbe)
+[chinamill] (totally HAL newbie)
 
 >rayh< No problem.  I was the same a few weeks ago.
 
@@ -36,7 +36,7 @@ Below is a conversation that is the basis for this page.  (we need to edit this 
 
 >rayh< and enter the command "./hal_show.tcl"
 
-[chinamill] I have to prepare a little... Im running the realtime kernel on another computer
+[chinamill] I have to prepare a little... I'm running the realtime kernel on another computer
 
 [chinamill] ok...
 
@@ -104,7 +104,7 @@ Below is a conversation that is the basis for this page.  (we need to edit this 
 
 >rayh< good you are getting the idea.
 
-[chinamill] I tried this already (except ading the last zero at home)
+[chinamill] I tried this already (except adding the last zero at home)
 
 >rayh< copy all of one of the axis definitions to just after the last [AXIS_2]
 
@@ -148,7 +148,7 @@ Below is a conversation that is the basis for this page.  (we need to edit this 
 
 >rayh< Have you got emc running?
 
-[chinamill] not on this computer... I will copy theese modyfied files to the mill computer later
+[chinamill] not on this computer... I will copy these modified files to the mill computer later
 
 [chinamill] ok?
 
@@ -238,7 +238,7 @@ Below is a conversation that is the basis for this page.  (we need to edit this 
 
 [chinamill] ok
 
-[chinamill] (alot of FALSE)
+[chinamill] (a lot of FALSE)
 
 >rayh< look at the first line  02    bit   -W     FALSE      axis.0.amp-enable-out ==> Xen
 
@@ -257,6 +257,7 @@ Below is a conversation that is the basis for this page.  (we need to edit this 
 >rayh< place just an X in that search entry and press show signals
 
 >rayh< This shows all of the signals used for the X axis.  Look for the Xen
+
 [chinamill] look beautiful
 
 >rayh< Now you can see that the signal Xen is connected to ==> stepgen.0.enable
