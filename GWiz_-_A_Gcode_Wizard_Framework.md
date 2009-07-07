@@ -7,11 +7,17 @@ If you would like to be an alpha test site, go to: [http://www.se-ltd.com/~lerma
     gwiz_0.1.1_i386.deb         is the gwiz program
     demowiz_0.1.1_i386.deb  is some demo wizards
 
-Install them both in that order.
+Install them both in that order...
+
+    sudo dpkg -i gwiz_0.1.1_i386.deb
+    sudo dpkg -i demowiz_0.1.1_i386.deb
 
 In your .ini file add  in section [FILTER]
-PROGRAM_EXTENSION = .wiz GWiz Wizard File
-wiz = wiz2gcode
+
+    [FILTER]
+    PROGRAM_EXTENSION = .wiz GWiz Wizard File
+    wiz = wiz2gcode
+
 
 You MUST start emc using the axis gui at least once prior to starting GWiz.  That will cause the .ini file to be selected. GWiz uses the file name stored in ~/.emcrc as its init file. To start GWiz, select it from the Applications/CNC menu.
 
@@ -40,3 +46,8 @@ lerman-emc at se dash ltd dot com
 ====
 Please feel free to add notes and comments below this line
 ====
+
+Enhancement Requests:
+
+* Add additional paths for "user" wizards. (Frank Tkalcevic)
+* Add check boxes to wizard variable types (Frank Tkalcevic)
