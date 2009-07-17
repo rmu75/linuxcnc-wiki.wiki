@@ -270,5 +270,3 @@ INPUT_SCALE =          1000
 and so on to JOINT_12
 
 </pre>
-
-upload:joints_axes3.tar.gz
