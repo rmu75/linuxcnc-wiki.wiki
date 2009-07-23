@@ -191,7 +191,7 @@ INPUT_SCALE =                   400
 
 </pre>
 
-Example of a XYZ table mill with 10 spindles(joints)
+Example of a XYZ table mill with 10 z joints with spindles
 ----------------------------------------------------
 
 <pre>
