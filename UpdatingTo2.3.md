@@ -41,21 +41,21 @@ select it and Force Version for it too.  Choose "Apply".
 
 ## Installing off-line (32-bit systems)
 Download the following packages and install them at the commandline using dpkg:
-    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-i386/emc2_2.3.2_i386.deb' 
+    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-i386/emc2_2.3.3_i386.deb' 
     'http://us.archive.ubuntu.com/ubuntu/pool/main/p/pango1.0/libpango1.0-common_1.20.5-0ubuntu1_all.deb'
     'http://us.archive.ubuntu.com/ubuntu/pool/main/p/pango1.0/libpango1.0-0_1.20.5-0ubuntu1_i386.deb' 
 
 Download one or more mesa firmware images if you use the hostmot2 driver:
-    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-all/emc2-firmware-mesa-4i65-hostmot2_2.3.2_all.deb'
-    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-all/emc2-firmware-mesa-4i68-hostmot2_2.3.2_all.deb'
-    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-all/emc2-firmware-mesa-5i20-hostmot2_2.3.2_all.deb'
-    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-all/emc2-firmware-mesa-5i22-hostmot2_2.3.2_all.deb'
-    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-all/emc2-firmware-mesa-5i23-hostmot2_2.3.2_all.deb'
-    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-all/emc2-firmware-mesa-7i43-hostmot2_2.3.2_all.deb'
+    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-all/emc2-firmware-mesa-4i65-hostmot2_2.3.3_all.deb'
+    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-all/emc2-firmware-mesa-4i68-hostmot2_2.3.3_all.deb'
+    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-all/emc2-firmware-mesa-5i20-hostmot2_2.3.3_all.deb'
+    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-all/emc2-firmware-mesa-5i22-hostmot2_2.3.3_all.deb'
+    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-all/emc2-firmware-mesa-5i23-hostmot2_2.3.3_all.deb'
+    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-all/emc2-firmware-mesa-7i43-hostmot2_2.3.3_all.deb'
 
 ## Installing emc2-dev offline
-After installing emc2.3.2, download the following packages and install them at the commandline using dpkg:
-    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-i386/emc2-dev_2.3.2_i386.deb'
+After installing emc2.3.3, download the following packages and install them at the commandline using dpkg:
+    'http://www.linuxcnc.org/hardy/dists/hardy/emc2.3/binary-i386/emc2-dev_2.3.3_i386.deb'
     'http://us.archive.ubuntu.com/ubuntu/pool/main/g/gcc-4.2/libgomp1_4.2.4-1ubuntu3_i386.deb'
     'http://us.archive.ubuntu.com/ubuntu/pool/main/g/gcc-4.2/libgfortran2_4.2.4-1ubuntu3_i386.deb'
     'http://us.archive.ubuntu.com/ubuntu/pool/main/g/gcc-4.2/gcc-4.2-base_4.2.4-1ubuntu3_i386.deb'
