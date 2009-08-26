@@ -1,3 +1,8 @@
+## THAT FUNCTIONALITY WAS ADDED TO MASTER
+
+see [http://www.linuxcnc.org/docview/devel/html//gcode_main.html#sub:G10:-Set-Coordinate](http://www.linuxcnc.org/docview/devel/html//gcode_main.html#sub:G10:-Set-Coordinate)
+
+
 These are some of the ideas and questions surrounding coordinate system rotation.  Pardon the unpolished format.  This is very preliminary talk.  If you have thoughts or you know any of the answers to outstanding questions, please add.
 
 <pre>
