@@ -1,5 +1,8 @@
-see the documentation:
-[http://linuxcnc.org/docs/devel/html/gcode_main.html#r2_3_2](http://linuxcnc.org/docs/devel/html/gcode_main.html#r2_3_2)
+## THIS FUNCTIONALITY WAS IMPLEMENTED
+
+see [http://www.linuxcnc.org/docview/devel/html//gcode_overview.html#sub:Named-Parameters](http://www.linuxcnc.org/docview/devel/html//gcode_overview.html#sub:Named-Parameters)
+
+<br><br><br>
 
 # Named parameters for rs274ngc
 <tt>#<named parameter here></tt> is a <b>local</b> named parameter.  By default, a named parameter is local to the scope in which it is assigned.
