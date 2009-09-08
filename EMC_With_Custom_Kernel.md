@@ -12,14 +12,14 @@ If you are just looking for the smp pre-compiled packages, they can be found her
 ## # Getting Started
 
 It is important to have a machine set up for the desired task. A high capacity drive such as the now relatively inexpensive ones in the 500MB to 1.5 TB capacity will come in handy. The environment used for this tutorial consistend of three bootable partitions as follows:<br><br>
-Partition 1:  Partition for building the original kernal to be applied to EMC. <br>
+Partition 1:  Partition for building the original kernel to be applied to EMC. <br>
 Partition 2:  Partition for building the kernel, rtai and EMC. <br>
 Partition 3:  Partition for binary installation of the built kernel and EMC. <br>
 
 While it is not the purpose of this turorial to show how to modify a kernel for a specific purpose, a kernel must be built with the desired attributes. One good example can be found here: <br>
 [Debian_Lenny_Compile_RTAI](Debian_Lenny_Compile_RTAI.html)
 
-Use partition #1 to build the custom kernel. Once the kernel is built, save the ".config" file created from building the kernel, it will be required later. To prevent package conflicts, using a fresh install of Ubuntu 8.04 is highly recommended. Once Ubuntu is installed, ignore any prompts to install updates at least until after successfully completing the steps described here.
+Use partition #1 to build the custom kernel. Once the kernel is built, save the ".config" file created from building the kernel, it will be required later. To prevent package conflicts, using a fresh install of Ubuntu 8.04 on the second partition is highly recommended. Once Ubuntu is installed, ignore any prompts to install updates at least until after successfully completing the steps described here.
 
 ### # Download the kernel and rtai source code
 
