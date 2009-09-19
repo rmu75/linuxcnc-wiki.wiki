@@ -71,3 +71,6 @@ You must make sure that parport_pc is not loaded before you start EMC2 or it wil
 unload parport_pc, lp and ppdev.
 
 Once this is working, edit the relevant .hal file and modify loadrt hal_parport cfg line as usual.
+
+
+The data sheets from Moschip describe the register layout. Try google "9815 site:moschip.com" or whatever your chip type is.
