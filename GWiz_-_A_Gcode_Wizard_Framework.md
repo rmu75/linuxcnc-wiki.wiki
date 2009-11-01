@@ -51,3 +51,6 @@ Enhancement Requests:
 
 * Add additional paths for "user" wizards. (Frank Tkalcevic)
 * Add check boxes to wizard variable types (Frank Tkalcevic)
+* Load a file from the command line, eg gwiz mywiz.wiz (Frank Tkalcevic)
+* Most recently used file list in the menu (Frank Tkalcevic)
+* Support for python files that generate gcode, rather than just gcode subroutines.  Many gcode "wizards" on the emc web, and on the internet are script files that generate gcode.  It would be nice to support these too. (Frank Tkalcevic)
