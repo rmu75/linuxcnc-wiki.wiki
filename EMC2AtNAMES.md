@@ -1,3 +1,13 @@
+# 2010
+We seem on track to have an exhibitor table at the North American Model Engineering Society (NAMES) Expo [http://www.modelengineeringsoc.com/expo.htm](http://www.modelengineeringsoc.com/expo.htm) on April 24-25, 2010, near Detroit.
+
+Ideas and feedback from last year are welcome (see threads on the EMC user email list).
+
+More information coming.
+
+
+
+# 2009
 Some EMC2-enamored folks promoted/discussed/distributed EMC2 at the North American Model Engineering Society Expo [http://www.modelengineeringsoc.com/expo.htm](http://www.modelengineeringsoc.com/expo.htm) on April 18-19, 2009, in Toledo, OH.  This is a major hobby engineering show, with lots of new and used machining equipment including CNC.
 
 
