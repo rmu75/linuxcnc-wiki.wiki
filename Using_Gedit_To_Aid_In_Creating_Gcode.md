@@ -58,7 +58,31 @@ Here's a screen shot of the Gcode in Gedit and Axis running it in sim mode:
 
 ![gedit%20and%20axis.jpg]({{ site.baseurl }}/images/gedit%20and%20axis.jpg)
 
+## Time saving techniques with Gedit Snippets
+
+Gedit has a plugin called 'Snippets' that is a real time saver. Here's an explanation from the gnome guru's page:
+
+[http://live.gnome.org/Gedit/Plugins/Snippets](http://live.gnome.org/Gedit/Plugins/Snippets)
+
+For editing gcode, snippets can be used for placing a bunch of frequently used text on the page. For instance, 'START' could define header and safety lines in a new program.
+
+![gedit_start.png]({{ site.baseurl }}/images/gedit_start.png)
+
+Then hit the Tab key
+
+![gedit_tabbing.png]({{ site.baseurl }}/images/gedit_tabbing.png)
+
+Then tab through the variables and fill them in.
+
+![gedit_snippets_completed.png]({{ site.baseurl }}/images/gedit_snippets_completed.png)
+
+
+
+
+
+
 ## How to write Python plugins
 
 [http://live.gnome.org/Gedit/PythonPluginHowTo#head-61679b6b7af3f5fee28eb9af5ba39a8729f3d163 Link to Gnome project page on Python plugin programming
 ]
+
