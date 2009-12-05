@@ -33,7 +33,7 @@ Support for conversions to EMC2 using various existing machines, BOBs and drives
         Smithy
         Seig, etc
     Drives:
-        Geckodrive G540
+        Geckodrive G540 ( upload:G540.stepconf )
         Xylotex
         Geckodrives
         The new mini-cpld drives, etc
