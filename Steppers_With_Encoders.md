@@ -1,7 +1,8 @@
+jlmjvm says:
 
 I have been told that EMC could read encoders on steppers and actually stop the program with a position following error(ferror) if the motor lost position due to a stall, drive fault, or loss of power. Although it would not correct itself, it would stop the machine if the motor got out of position.
 
-The ferror setting in the .ini of the EMC controls this value and mine is currently set at .002 inch. This means that if the position error ever exceeds this value at anytime during rapid moves, heavy cuts, dull toll, etc., the program would stop and allow an opportunity to correct the problem. It also provides the added benefit of not having a tool set down out of position after a heavy cut.
+The ferror setting in the .ini of the EMC controls this value and mine is currently set at .002 inch. This means that if the position error ever exceeds this value at anytime during rapid moves, heavy cuts, dull tool, etc., the program would stop and allow an opportunity to correct the problem. It also provides the added benefit of not having a tool set down out of position after a heavy cut.
 
 
 Recently, I purchased some used stepper motors that had encoders already mounted on them, and connected them to my machine using two parallel ports. One port outputs the step and direction commands to the Gecko 203v drives, and, the other port reads the limit switches and encoder counts. I assumed the encoder counts would have to match the motor counts (i.e. 10000 step pulses per inch must equal 10000 encoder counts per inch,) but that is not the case. It appears that EMC can read just about anything that can be interfaced. My encoders are 1024 quadrature=20480 counts per inch, however, my motors only require 10000 steps per inch.
