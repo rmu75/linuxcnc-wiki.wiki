@@ -3,6 +3,15 @@
 Here is sample python code that shows how to create a custom widget<br>
 (an LED) and how to connect to HAL with python: upload:pygtk_HAL.py <br>
 ![pygtk_HAL.png]({{ site.baseurl }}/images/pygtk_HAL.png) <br>
+<br>
+To run the program with realtime:<br>
+cd to the folder that pygtk.py is in.<br>
+type 'halrun'<br>
+type 'loadusr python pygtk.py'<br>
+
+If using simulator<br>
+cd to folder type 'python pygtk.py'<br>
+
 
 I found this pages informative about custom widgets:
 [http://zetcode.com/tutorials/pygtktutorial/customwidget/](http://zetcode.com/tutorials/pygtktutorial/customwidget/) <br>
