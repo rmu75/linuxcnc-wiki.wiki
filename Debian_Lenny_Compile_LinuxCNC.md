@@ -48,6 +48,9 @@ aptitude install git-core \
                 libncurses5-dev \
                 libreadline5-dev \
                 python-tk \
+                python-imaging \
+                python-imaging-tk \
+                python-numarray \
                 pciutils \
                 libpci-dev \
                 python-glade2 \
@@ -105,6 +108,7 @@ Because of dependencies the following packages will be installed too
 			-> librsvg2-common libxml2-dev
     '''libxaw7-dev'''		-> libxpm-dev
     '''python-tk'''		-> blt
+    '''python-numarray'''	-> libblas3gf libgfortran3 liblapack3gf
     '''pciutils'''		-> libpci3
     '''python-glade2'''		-> libffi5 python-cairo python-gobject python-gtk2 python-numeric
     '''libpth-dev'''		-> libpth20
