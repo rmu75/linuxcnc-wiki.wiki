@@ -38,9 +38,8 @@ Current tool - Tool Called =
 ### # Hal Signals
 change the below as needed for your setup.
 
-######
-#Tools Changer
-#####
+Tools Changer signals
+
 (bit, out) TRUE when a tool change is requested
 :net tool-change iocontrol.0.tool-change  => classicladder.0.in-06
 
