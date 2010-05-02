@@ -7,6 +7,9 @@
     [HALUI]
     MDI_COMMAND = G0 X0 Y0 Z0
 
+    To load the panel within axis add the following lines under the [DISPLAY] section:
+    PYVCP=panel.xml
+
     Also, make sure you have the following line in the [HAL] section of your ini file:
     [HAL]
     HALUI=halui
