@@ -13,6 +13,7 @@
     Also, make sure you have the following line in the [HAL] section of your ini file:
     [HAL]
     HALUI=halui
+    POSTGUI_HALFILE = postgui.hal 
 
     In your panel.xml file add the following lines:
     <button>
@@ -26,6 +27,9 @@
     net remote-rapid-to-home halui.mdi-command-00 <= pyvcp.rapid-to-home
 
     Once you test this and understand what it does you can change the input to your pendant by changing the pyvcp reference to your paraport pin.
+
+    Note:
+    If you wish to add more commands, then follow up MDI_COMMAND commands will appear in the postgui.hal file in halui.mdi-command-01 02 03 and so on.
 
 Enjoy
 John
