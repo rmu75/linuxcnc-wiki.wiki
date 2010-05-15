@@ -157,10 +157,10 @@ The packages should be ready to install.<br>
 Need to list all packages needed to get and build emc2 packages. <br>
     git-core gitk git-gui
 
-For building emc2: <br>
-    build-essential devscripts debhelper libpth-dev tcl8.5-dev tk8.5-dev bwidget libxaw7-dev libreadline5-dev python-dev libglu1-mesa-dev libxinerama-dev autoconf python-tk libglib2.0-dev libxft-dev gettext libgtk2.0-dev
+For building and installing emc2: <br>
+    build-essential devscripts debhelper libpth-dev tcl8.5-dev tk8.5-dev bwidget libxaw7-dev libreadline5-dev python-dev libglu1-mesa-dev libxinerama-dev autoconf python-tk libglib2.0-dev libxft-dev gettext libgtk2.0-dev python-imaging-tk
 
-For building the documents - required if building packages.  I use --no-install-recommends is so the donwload is less than 100MB instead 400MB with stuff you don't need. <br>
+For building the documents - required if building packages.  I use --no-install-recommends is so the download is less than 100MB instead 400MB with stuff you don't need. <br>
     apt-get install --no-install-recommends lyx texlive-extra-utils texlive-fonts-recommended texlive-latex-base texlive-font-utils groff dvipng imagemagick ttf-lyx texlive-latex-extra texlive-latex-recommended <br>
 
 # *** LIVECD *************************
