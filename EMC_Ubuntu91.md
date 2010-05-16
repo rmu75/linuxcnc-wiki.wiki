@@ -103,6 +103,9 @@ Precursor notes:
 	If you have a kernel panic (things are not right and it will not run), power cycle the computer and when the word GRUB shows up in the top left
 	of the screen push down the shift key and hold it down.  A menu will pop up, select a non-rtai kernel to run so you can go back and reconfigure and
 	recompile the kernel as somethig was obviously wrong.  :-(
+
+        If you get an error saying that it cannot load the i810 module, see the note at the end of this page.
+
 	
 	Otherwise: At this point your PC is running on the kernel you patched and compiled. 
 
@@ -147,16 +150,19 @@ Precursor notes:
 17.	OK at this point you have a new patched kernel and the realtime system is working ok.  Now to get to EMC2!  
 
 18.	Get a copy of EMC2 source code, and configure it:
-		cd /usr/src
-		wget [http://downloads.sourceforge.net/project/emc/emc2/emc2_2.3.4-1/emc2_2.3.4-1.tar.gz?use_mirror=voxel](http://downloads.sourceforge.net/project/emc/emc2/emc2_2.3.4-1/emc2_2.3.4-1.tar.gz?use_mirror=voxel) && 
-			tar zxf emc2_2.3.4-1.tar.gz && cd emc2-2.3.4 && cd src && ./configure --prefix=/usr
+		
+                go to [http://sourceforge.net/projects/emc](http://sourceforge.net/projects/emc) and download the latest version of EMC2 and make sure it ends up in 
+                  /usr/src  (you might want to log in as root and copy the file to this location)
+                cd /usr/src
+
+		tar zxf emc2_2.3.5.tar.gz && cd emc2-2.3.54 && cd src && ./configure --prefix=/usr
 
 19.	If you don't get any errors compile it:
 
 		Note:  I got an error saying that Python needs TCL 8.5 and TK 8.5 but when I checked my system with the synaptic manager it was already installed,
 			so I ran the ./configure again and added these commands so it could find the TCL 8.5 and TK 8.5:
 
-				The entire command line was:   ./configure --prefix=/usr --with-tclConfig=usr/lib/tcl8.5/tclConfig.sh 
+				The entire command line was:   ./configure --prefix=/usr --with-tclConfig=/usr/lib/tcl8.5/tclConfig.sh 
 											--with-tkConfig=/usr/lib/tk8.5/tkConfig.sh
 20. 	If no errors, compile it:   (remember if this is a retry, do a "sudo make clean" first)
 		sudo make
@@ -263,6 +269,59 @@ Precursor notes:
 	I've been getting max numbers of about 3800 for the servo thread and 4050 for the base thread.
 
 	Now you should be up and running with EMC2 on Ubuntu 9.10 with a low latency setup!!
+
+
+'''Note Relating to "cannot load the i810 module" error when first booting compiled Kernel:'''
+
+        There is a problem that seems to be common with the Intel D510MO board and Ubuntu 9.10.   Upon boot up the default intel video driver that is suppose to be compatible with the GMA 3150 onboard graphics malfunctions.  The intel driver is suppose to communicate with the connected screen and find the available resolutions and refresh rate.  But the driver fails and the result is the "cannot load the i810 module" error.
+
+The fix:  
+Start up the PC and when the error window pops up that says that it cannot load the i810 module,
+go into low resolution mode
+
+Log out and then log in as root
+ 
+go to /etc/X11
+
+Open the file named: xorg.conf.failsafe.   
+
+Do a save-as and save it as "xorg.conf" in the same directory.
+
+Then edit the xorg.conf file to make the "Monitor" section look like this:
+
+	Section "Monitor"
+		Indentifier	"Configured Monitor"
+		[HorizSync](HorizSync.html)	74.54
+		[VertRefresh](VertRefresh.html)	60.0
+	[EndSection](EndSection.html)
+
+
+Then save the file.
+
+The [HorizSync](HorizSync.html) and [VertRefresh](VertRefresh.html) numbers above assume that your screen can support 1600x1200 resolution at a 60 hz refresh rate.
+
+If it cannot, find the maximum horizontal and vertical resolution of your screen.
+
+The specs may be 1280 x 768 at 60 hz for an older screen.
+
+Then at a terminal window enter:
+
+cvt 1280 768 60 
+
+find the hsync value in the results and enter that value in the xorg.conf file for the [HorizSync](HorizSync.html) value.
+
+Save the file.
+
+Restart the computer with a power off-on restart.  (Just a restart will not work)  The computer will now startup using the vesa driver at the frequencies specified instead of trying to derive the video settings by communicating with the monitor.   Ubuntu 9.10 and apparently also 10.4 have some issues with properly identifying the video settings possible when running on Intel IGP boards.  Creating and setting this xorg.conf file basically overrides the automatic identification process and shortcuts the problem.
+
+(Much of the info in this note was derived from this webpage:  [http://ubuntuforums.org/showthread.php?t=1324239](http://ubuntuforums.org/showthread.php?t=1324239) )
+
+
+
+
+
+
+
 
 	Acknowledgements:
 	This information was derived from probably more than 30 different sources including a number of different websites, other contributions
