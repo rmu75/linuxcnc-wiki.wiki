@@ -23,6 +23,10 @@ This shouldn't be hard to realize. Of course if you do something out of program 
     after that Z axis goes to the saved position from step 2
     and voila - safe restart.
 ---
+## Why This Is Hard
+See: [WhyManualWhilePausedIsHard](WhyManualWhilePausedIsHard.html)
+
+----
 
 An alternative view by Steve Blackmore
 
