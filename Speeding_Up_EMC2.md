@@ -6,6 +6,8 @@ There are several factors which slow down the system:
 
 * By default, ECM2 takes 1 ms to execute each line of Gcode. This is due to the "Servo Thread", which limits the maximum speed to 1000 instructions per second (obviously).
 
+* [Put other reasons here]
+
 Consider the following picture:
 
 ![moe-lighthouse.jpg]({{ site.baseurl }}/images/moe-lighthouse.jpg)
@@ -23,6 +25,7 @@ Is this fast or slow?. Well, typically the resolution of laser engravers is grea
 2 minutes to engrave something so small!. Assuming that the motion between pixels does not takes time!!.
 
 
+The aim of this article is to reduce these delay times, and send instructions to a reasonable speed for these applications.
 
 # Speeding UP the Servo Thread with SMP
 
