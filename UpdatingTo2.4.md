@@ -1,4 +1,4 @@
-'''The following instructions only apply to Ubuntu 8.04 "Hardy Heron".  emc 2.4.0 is not available for older releases of Ubuntu.'''
+'''The following instructions only apply to Ubuntu 8.04 "Hardy Heron".  emc 2.4 is not available for older releases of Ubuntu.'''
 
 Because there are several minor incompatabilities between 2.3.5 and 2.4.x, your
 existing install will not automatically be updated to 2.4.x.  If you want to
