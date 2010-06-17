@@ -7,6 +7,8 @@ The EMC Fest for 2010 will be part of the Digital Machinist CNC Workshop (2010) 
 
 The workshop official days are Tuesday June 22 through Friday June 25, 2010, but some may be planning to arrive earlier or stay later, so check all your options. 
 
+See [http://article.gmane.org/gmane.linux.distributions.emc.devel/3194](http://article.gmane.org/gmane.linux.distributions.emc.devel/3194) for a map of the building showing the EMC room, plus vendor information from George Bulliss.  EMC folks will have 24 hour access to the EMC room, but will need to supply a list of EMC folks, plus probably have one or two people appointed to lock up.
+
 Google directions to some of the places mentioned on the official page are available: 
 
 [Washtenaw Community College](http://maps.google.com/maps?f=d&source=s_d&saddr=4800+East+Huron+River+Drive,+Ann+Arbor,+MI+48105-4800+(Washtenaw+Community+College)&daddr=4800+East+Huron+River+Drive,+Ann+Arbor,+MI+48105-4800+(Washtenaw+Community+College)&geocode=FSDnhAIdEmED-yEmHNPesgHI4imx2BLPL6k8iDExfUE4tNHTAQ%3BCQAOq_NYQHuGFSDnhAIdEmED-yEmHNPesgHI4imx2BLPL6k8iDExfUE4tNHTAQ&hl=en&mra=pe&mrcr=0&sll=42.265238,-83.665249&sspn=0.010306,0.01929&ie=UTF8&z=19)
@@ -31,6 +33,10 @@ Chris Radek - all week
 
 Jeff Epler - all week
 
+Dale Grover - all week
+
+Tom Easterday - all week
+
     add your name here, see instructions and link at bottom of page under [BasicSteps](BasicSteps.html)
 
 ## # Planning to bring
@@ -40,6 +46,8 @@ Jeff Epler - all week
 * PMDX-112 PEST boards for EMC interfacing classes --Steve Stallings
 
 * Micro-mill set up with the usual PMDX demo stuff --Steve Stallings
+
+* Emco F1 mill w/Mesa boards --Tom Easterday
 
 * Move this example line down and add what you're bringing and your --name
 
