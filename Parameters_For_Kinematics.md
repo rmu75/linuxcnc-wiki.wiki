@@ -15,7 +15,7 @@ By the following steps:
 * in hal, assign the value of the of the ini parameter to the hal parameter
 
 ### ini parameter
-You can use any existing paramneter or add kinematic specific
+You can use any existing parameter or add a new kinematic specific parameter.
 
 ### create and assign hal parameter
 in the hal file with a line like 
@@ -26,7 +26,7 @@ we create a new parameter and it will receive its value from inifile, section AX
 ### read hal parameter in kinematic module
 with
 
-hal_param_float_new("dualbipod.L0",  HAL_RW, &My_Param, comp_id))
+hal_param_float_new("mykin.L0",  HAL_RW, &My_Param, comp_id))
 
 we assign this value to a previously created kinematic parameter. My_Param is data type hal_float_t.
 
