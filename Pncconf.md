@@ -1,10 +1,10 @@
 pncconf is a graphical configuration program based from Jeff's excellent program stepconf, for use with servo / hardware stepper systems.<br>
-Pncconf is a work in progress. (could be broken at any time) It is available in trunk.<br>
-Right now it supports the Mesa 5i20,5i22,5i23,7i43 cards with a few different firmware each.<br>
-if successful and I would hope to add other hardware cards/systems (eg ppmc) <br>
+Pncconf is a work in progress. Alpha srage<br>
+Right now it supports the Mesa 5i20,5i22,5i23,7i43 3x20 cards with a few different firmware each.<br>
+I would hope to add other hardware cards/systems in the future (eg ppmc) <br>
 It also supports I/O on max 3 parports, though you can't directly control an axis using the parport (it's for I/O like coolant etc)<br>
 I've done some testing and would love to hear about anybody with real hardware to try<br>
-if you have a current master and wish to try it open a terminal, type '. scripts/emc-environment', then 'pncconf'<br>
+if you wish to try it open a terminal, then type 'pncconf'<br>
 comments/feedback welcome: Chris Morley on the emc-developers list or leave a message on emc or cnczone forum<br>
 <toc><br><br>
 
@@ -15,7 +15,6 @@ You can choose which pins are general purpose I/O (GPIO) and whether they are in
 supports pwm and pdm<br>
 users can write custom signal names for components / GPIO to aid in using custom HAL files.<br>
 has a built in pyvcp test panel for Mesa and parport to aid checking connections. <br>
-The Mesa test panel needs more work to cover some of the firmwares but will work to check GPIO.<br>
 test panel to aid in PID tuning (incomplete)<br>
 test panel to aid in step tuning <br>
 ability to add user picked extra HAL components to aid in using custom HAL file <br>
@@ -104,8 +103,13 @@ You can also set up an encoder for PID / threading.<br>
 == # Screenshots ==<br>
 === # Basic info page ===<br>
 
-|| This is the basic info for a machine <br>-similar to stepconf.<br>You can have two Mesa card now.<br>
-The limit and home options change the signal names avalable in the parport and mesa pages||![pncconf.basic.png]({{ site.baseurl }}/images/pncconf.basic.png) ||
+||This is the basic info for a machine <br>-similar to stepconf.<br>You can have two Mesa card now.<br>
+The limit and home options change the signal names avalable in the parport and mesa pages ||![pncconf.basic2.png]({{ site.baseurl }}/images/pncconf.basic2.png) ||
+=== # External Controls page ===<br>
+||This is for external jogging / rapid controls and limit / homing switched. ||![pncconf.external.png]({{ site.baseurl }}/images/pncconf.external.png) ||
+=== # GUI page ===<br>
+||This is for loading different GUI frontends and setting defaults. Pyvcp panels are also selected here. ||![pncconf.gui.png]({{ site.baseurl }}/images/pncconf.gui.png) ||
+
 
 === # Motor Axis setup ===<br>
 ||This is the first of two pages to set up an axis<br>The stepper info is not available because a step generator was not selected for the X axis<br>The open loop test is for running the motor without PID control (just fwd, rev, speed) and observing the encoder count direction. It's important to have the motor and encoder direction right or a servo 'runaway' is possible under PID control<br>  ||![pncconf.mesa.motor.png]({{ site.baseurl }}/images/pncconf.mesa.motor.png) ||
