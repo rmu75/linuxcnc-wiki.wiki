@@ -1,0 +1,1 @@
+DualDC on Granite Devices drives means an alternative operating mode where one servo drive unit can control two independent brush DC servo motors. For example, 4 axis DC servo system requiers 2 DualDC drives.
