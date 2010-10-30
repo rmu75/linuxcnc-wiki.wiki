@@ -10,14 +10,14 @@ Anyone that can add to this page it would help...
 : ![and2.jpg]({{ site.baseurl }}/images/and2.jpg)
 ### # Examples
 : To use and2 you have to create one or more as needed with
-: loadrt and2 count=1
+: <pre>loadrt and2 count=1</pre>
 : If you want to link it to a thread like the servo thread use this
-: addf and2.0 servo-thread
+:<pre> addf and2.0 servo-thread</pre>
 : To use it link two pins to the inputs like this
-: net mypin01 parport.0.pin-01-in and2.0.in0
-: net mypin02 parport.0.pin-02-in and2.0.in1
+: <pre>net mypin01 parport.0.pin-01-in and2.0.in0
+net mypin02 parport.0.pin-02-in and2.0.in1</pre>
 : The output will be on when both pins are on.
-: net my-thing and2.0.out
+: <pre>net my-thing and2.0.out</pre>
 ## # match8
 ### # Description
 : Match8 is an interesting one. If the pattern match between a and b are the same then out is on. 
