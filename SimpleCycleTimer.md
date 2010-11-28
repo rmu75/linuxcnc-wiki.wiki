@@ -1,3 +1,5 @@
+## There is now (in version 2.5) a dedicated HAL component for this task. see the "timer" component in the docs or man timer
+
 Prompted by a query on IRC, this page describes how to add a simple on-screen cycle timer to show how long a program has taken to run. 
 
 It works by using a 1Hz PWM signal as a clock, which is counted by an encoder in "Counter Mode". The PWM is enabled and disabled by a halui pin halui.program.is-running. 
