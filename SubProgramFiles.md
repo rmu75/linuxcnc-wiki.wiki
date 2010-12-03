@@ -1,15 +1,18 @@
-    == Subprograms ==<pre>
+    == Subprograms ==
 The O-word system allows for subprograms.
 If you are executing an ngc file, it can contain 2 types of sub.
 
 Subprograms are files external to the main file.
 Subroutines are contained inside the main file.
 
-the syntax for Subprogram is       example
+the syntax for Subprogram is                                  example
+<pre>
 o<filename> call                   o<clearancedrill> call
+</pre>
   or
+<pre>
 oFilenumber call                   o123  call
-
+</pre>
 
 the angle brackets are neccesary for filename
 they are not needed for labelname
