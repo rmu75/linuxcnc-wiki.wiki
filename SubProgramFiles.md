@@ -31,6 +31,7 @@ in main, what follows the o must be file name.
 Optionally a label or number can be added after the CALL statement. This is ignored by the interpreter, but can be used to clarify things for the opertaor. 
 
 as in:
+<pre>
 o<labelName> call mumblemumble
 </pre>
     == example files ==
