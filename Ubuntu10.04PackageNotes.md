@@ -18,7 +18,7 @@ Installation:
 ### Simulation
 Installation:
 
-* Install a normal Ubuntu 10.04 (official packages are currently available in 32-bit only, [buildbot packages](http://emc2-buildbot.colorado.edu/~buildmaster) are available in 32- and 64-bit)
+* Install a normal Ubuntu 10.04 (official packages are currently available in 32-bit only, [buildbot packages](http://buildbot.linuxcnc.org/~buildmaster) are available in 32- and 64-bit)
 * Create a list file, add the pgp key, and install emc2 by running the following commands in a terminal
 <pre>echo deb [http://www.linuxcnc.org/lucid](http://www.linuxcnc.org/lucid) lucid base emc2.4-sim >  /tmp/linuxcnc.list
 sudo mv /tmp/linuxcnc.list /etc/apt/sources.list.d/
