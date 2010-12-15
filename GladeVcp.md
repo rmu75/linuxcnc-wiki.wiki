@@ -1,5 +1,10 @@
-(The related [GladeVcpSetup](GladeVcpSetup.html) page has more current information).
+There have been major changes and improvements to Gladevcp since this page was written, which is now out of date. These changes have been integrated into the EMC2 master branch as of Dec 14, 2010. Please also visit:
 
+* the related [GladeVcpSetup](GladeVcpSetup.html) page for an introduction and setup
+* [GladeVCPprogramming](GladeVCPprogramming.html) to introduce concepts,  principles of operation, and programming howto
+* [HalWidgets](HalWidgets.html) for  a reference of available HAL widgets
+* the configs/gladevcp directory for application examples.
+----
 Gladevcp is now in the developer version of EMC 'master'<br>
 To use it One must manually add the system links to the glade folders.<br>
 see the READ ME in <EMC master folder name>lib/python/gladevcp.<br>
