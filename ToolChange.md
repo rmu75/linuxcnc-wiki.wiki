@@ -40,7 +40,7 @@ The change operation is initiated by an M6 command, which relies on the number o
 The following signals support the change step:
 
 
-* tool-number: out,s32: the tool number to load, as set by a previous T<toolnumber>  command.
+* tool-number: out,s32: the tool number currently loaded (in spindle).
 * tool-change: out, bit: iocontrol signals to start a tool change operation.
 * tool-changed: in, bit: acknowledge line that the tool-change line has been noticed by the toolchanger, the tool-number has been read if needed, and the change operation has completed.
 
