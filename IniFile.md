@@ -8,38 +8,36 @@ process it for controlling external hardware.
 In the [EMCMOT] section, you need to specify<br>
 EMCMOT =              motmod<br>
 this is the real-time kernel module that handles all motion control.
-# Base task period, in nanoseconds - this is the fastest thread in the machine
+    # Base task period, in nanoseconds - this is the fastest thread in the machine
 BASE_PERIOD =                1000000
 Unless you have need for a faster running thread for other purposes, running the base
 period the same as the servo period reduces CPU overhead.
 
-# Servo task period, in nanoseconds - will be rounded to an integer multiple
-#   of BASE_PERIOD
+    # Servo task period, in nanoseconds - will be rounded to an integer multiple
+    #   of BASE_PERIOD
 SERVO_PERIOD =               1000000
 The above is in ns units, and is equivalent to 1000 servo updates a second.
 
 In the [HAL] section, you need to specify<br>
-The standard hal files for PWM are :
-HALFILE =                    univpwm_load.hal
+The standard hal files for PWM are :<br>
+HALFILE =                    univpwm_load.hal<br>
+HALFILE =                    univpwm_servo.hal<br>
+HALFILE =                    univpwm_motion.hal<br>
+HALFILE =                    univpwm_io.hal<br>
 
-HALFILE =                    univpwm_servo.hal
-HALFILE =                    univpwm_motion.hal
-HALFILE =                    univpwm_io.hal
-
-The traj section sets parameters for all axes and the trajectory planner.
-[TRAJ]
-
-AXES =                  4
-# COORDINATES =         X Y Z R P W
-COORDINATES =           X Y Z A
-HOME =                  0 0 0 0
-LINEAR_UNITS =          mm
-ANGULAR_UNITS =         degree
-CYCLE_TIME =            0.010
-DEFAULT_VELOCITY =      5.0
-MAX_VELOCITY =          28.0
-DEFAULT_ACCELERATION =  40.0
-MAX_ACCELERATION =      60.0
+The traj section sets parameters for all axes and the trajectory planner.<br>
+[TRAJ]<br>
+AXES =                  4<br>
+    # COORDINATES =         X Y Z R P W<br>
+COORDINATES =           X Y Z A<br>
+HOME =                  0 0 0 0<br>
+LINEAR_UNITS =          mm<br>
+ANGULAR_UNITS =         degree<br>
+CYCLE_TIME =            0.010<br>
+DEFAULT_VELOCITY =      5.0<br>
+MAX_VELOCITY =          28.0<br>
+DEFAULT_ACCELERATION =  40.0<br>
+MAX_ACCELERATION =      60.0<br>
 The velocity units are in user units/second, so the above MAX_VELOCITY is 28 mm/second, the DEFAULT_ACCELERATION
 is in user units/second -squared, or 40 mm/sec/sec.
 
