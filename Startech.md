@@ -1,4 +1,4 @@
-### Startech / Sunix PCI Parallel Port Card
+## Startech / Sunix PCI Parallel Port Card
 ![4008T.jpg]({{ site.baseurl }}/images/4008T.jpg)
 <br>
 This is a SUN1888 based parallel port card. 4008T is a single port card, 4018T is a dual port card.
@@ -90,6 +90,22 @@ int main(int argc, char *argv[])
 
 }
 </pre>
-
+----
+<b>Sunix 4018A</b> Dual Parallel Port PCI Card <br>
+![sunix_4018a.jpg]({{ site.baseurl }}/images/sunix_4018a.jpg)
+<br><br>
+I got a Pico UPC to pass the diagnostic test on both ports after setting the ECR to EPP as described above.
+<br><br>
+Example "lspci -v"<br>
+<pre>
+00:06.0 Parallel controller: Timedia Technology Co Ltd Unknown device 7268 (rev 01) (prog-if 02 [ECP])
+	Subsystem: Timedia Technology Co Ltd Unknown device 0104
+	Flags: stepping, medium devsel
+	I/O ports at 2400 [size=8]
+	I/O ports at 2408 [size=8]
+	I/O ports at 2410 [size=8]
+	I/O ports at 2418 [size=8]
+</pre>
+2400 and 2410 are the base addresses, 2408 and 2418 are the extended addresses
 ----
 (Created 2011/2/4 Kirk Wallace)
