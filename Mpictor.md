@@ -1,5 +1,12 @@
-Bought a foreclosed house, fixing it up.  Dirty, screwed-up wiring, you name it...
+EMC-related interests:
 
-I'm trying to write a CAM program using [OCC](http://www.opencascade.org). [Cam-occ](http://code.google.com/p/cam-occ/)
+* communicating with FPGAs via plain ethernet and RTnet
+* CAM
+* the opposite of CAM (solid model from gcode)
 
-contact mpictor@gmail.com
+
+[http://www.opencascade.org](http://www.opencascade.org)
+
+[http://code.google.com/p/cam-occ/](http://code.google.com/p/cam-occ/)
+
+contact mpictor at gmail
