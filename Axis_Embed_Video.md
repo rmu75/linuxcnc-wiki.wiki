@@ -16,7 +16,10 @@ Example config for it would be
 
 ## Camunits
 Another option to embed would be camutils [1] based camview-emc program. You need to
-add repository [2] and install camview-emc package. Then add following lines to INI file:
+add repository [2] and install camview-emc package. Note that you don't need "reparent" patch,
+it's already included in packages. For more info about them check [3].
+
+Then add following lines to INI file:
 
     EMBED_TAB_NAME = Camera
     EMBED_TAB_COMMAND = camview-emc  -w {XID}
@@ -38,6 +41,8 @@ upload:axisrc-dynamic-tabs
 [1] [http://code.google.com/p/camunits/](http://code.google.com/p/camunits/)
 
 [2] [http://psha.org.ru/debian/](http://psha.org.ru/debian/)
+
+[3] [http://psha.org.ru/b/camview-emc.html](http://psha.org.ru/b/camview-emc.html)
 
 upload:added-reparent.patch
 
