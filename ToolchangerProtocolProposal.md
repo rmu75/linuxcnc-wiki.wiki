@@ -10,14 +10,14 @@ For an overview of the old toolchange process, see [ToolChange.](ToolChange..htm
 #'''''communicate abort/fault cause ''''': let iocontrol/EMC know why toolchanger caused an fault, and why iocontrol/EMC aborted. This is for UI purposes. It would be a candidate for a #5xxx parameter, and selective display in the UI.
 #'''''no race conditions between iocontrol and toolchanger''''': the protocol between iocontrol and toolchanger must be unambigous with respect to which operation is signalled, and if a change operation is aborted or complete.
 #'''''consistent view of state''''': Both parties must have a consistent view of the state at any point in time with respect to aborted versus completed, and tool number and pocket
-#'''''handshaked signaling an abort/fault''''':  from emc to toolchanger, and from toolchanger to emc to make sure an abort is reliably signaled in both directions, and optionally cause lock-step behaviour. Handshaking is optional and can be jumpered in HAL if not needed. 	
+#'''''handshaked signaling an abort/fault''''':  an abort signaled by emc to the toolchanger, and a fault indicated from the toolchanger is handshaked to assure reliable signaling, and optionally force lock-step behaviour. Handshaking is optional and can be jumpered in HAL if not needed. 	
 #'''''Backwards compatibility''''': A toolchanger ignoring the iocontrol <tt>emc-abort</tt> line and sticking to old handling will "continue to work" (subject to race condition) 
 
 ## Semantics of abort and fault
 
 * '''''Difference between an abort and a fault''''': 
-* * An '''''abort''''' is originated by EMC and will always cause immediate termination of the program, and the interpreter goes into idle mode. An abort is passed on to iocontrol with an associated reason code, and will terminate a tool prepare or change process under way. It is signalled to the toolchanger together with the reason code.
-* * A '''''fault''''' is a notification from toolchanger to iocontrol together with a reason code.  A toolchanger may fault at any point in time. A fault indication  will  cause the next M6 to abort.
+* * An '''''abort''''' is originated by EMC and will always cause immediate termination of the program. The interpreter goes into idle mode. An abort is passed on to iocontrol with an associated reason code, and will terminate a tool prepare or change process under way. It is signalled to the toolchanger together with the reason code.
+* * A '''''fault''''' is a notification from toolchanger to iocontrol together with a reason code.  A toolchanger may fault at any point in time. A fault indication  will  cause the next M6 to abort (to be precise, as soon as the start-change pin is about to be raised).
 
 * '''''EMC-caused abort during M6 change phase''''': The result of an aborted tool change shall be: EMC aborts at the M6 line and falls into manual mode. The current tool is still considered loaded (change to new tool was not comitted). The toolchanger shall have the same tool number considered loaded as EMC. This means that the program can be restarted exactly at the M6 line with ''run-from-line'', as this will cause a re-do of the change operation.
 
@@ -46,7 +46,7 @@ For an overview of the old toolchange process, see [ToolChange.](ToolChange..htm
 
 * '''''toolchanger-fault''''': BIT,IN:		toolchanger signals  fault. This line is contionuously monitored. A fault toogles a flag in iocontrol which is reflected in the toolchanger-faulted pin.	
 * '''''toolchanger-fault-ack''''': BIT,OUT: 		handshake line for above signal. will be set by iov2 after above fault line True is recognized and deasserted when toolchanger-fault drops. Toolchanger is free to interpret the ack; reading the -ack lines assures fault has been received and acted upon.
-* '''''toolchanger-reason''''': S32,IN:	convey reason code for toolchanger-originated fault to  iov2.  Usage: UI informational. Read during  toolchanger-fault True. Non-zero values will cause an Axis operator  operator message or error message, see below.
+* '''''toolchanger-reason''''': S32,IN:	convey reason code for toolchanger-originated fault to  iov2.  Usage: signal wether to continue or abort the program, plus UI informational if negative. Read during  toolchanger-fault True. Non-zero values will cause an Axis operator  operator message or error message, see below.
 
 
 Other:
@@ -60,25 +60,24 @@ Other:
 ### INIFILE options
 
 * '''''[EMCIO] PROTOCOL_VERSION''''' : either 1 or 2. Defaults to 2. Setting to 1 will emulate old iocontrol behaviour.
-* '''''[EMCIO] EMCIO''''' : use '''''iov2''''' here. 
-* '''''[TASK] IO_MSG''''' :  printf-style template for operator display (positive toolchanger fault codes) . No quoting needed. Example: <tt>IO_MSG = Toolchanger message %d</tt> . Default: <tt>toolchanger message %d</tt> .
+* '''''[EMCIO] EMCIO''''' : use '''''iov2''''' here. You need to explicitly enable the start-change protocol by adding the " -support-start-change" option; otherwise the start-change pin remains low and start-change-ack is ignored. The reason for this is better backwards compatibility.
 * '''''[TASK] IO_ERROR''''' :  printf-style template for operator error display (negative toolchanger fault codes) . No quoting needed. Example: <tt>IO_ERROR = Toolchanger fault %d</tt> .  Default: <tt>toolchanger error %d</tt> .
 * '''''[EMC] DEBUG''''' :  To get a (quite detailed) trace, set either the RCS debugging flag (0x00000200) in the ini file, section EMC, value DEBUG, or use the new iocontrol debugging bit (0x00001000). The former will turn on RCS debugging messages all over EMC, the latter only for iov2.
 
-The '''''state''''' pin reflects iov2's internal state, which is one of: IDLE (0), PREPARING(1), CHANGING(2), WAITING_FOR_ABORT_ACK(3).
+The '''''state''''' pin reflects iov2's internal state, which is one of: IDLE (0), PREPARING(1), START_CHANGE(2), CHANGING(3), WAITING_FOR_ABORT_ACK(4).
 ### HAL wiring
-See the wiring example v2_gladevcp_postgui.hal . This connects iocontrol to a 'toolchanger' implemented as a gladevcp panel and shows the usage of all pins.
+See the wiring example v2_gladevcp_postgui.hal . This connects iocontrol to a 'toolchanger' implemented as a gladevcp panel and shows the usage and current values of all pins.
 
 ==== Prepare - related pins ===
 This is unchanged WRT the old iocontrol behaviour. If you do not need the prepare/prepared signals (for instance, a manual toolchanger), jumper them as follows:
     net tool-prepare iocontrol.0.tool-prepare iocontrol.0.tool-prepared
 
 ==== Start-of-Change indication - related pins ===
-The start-change and start-change-ack lines are new. If you dont use that signal in the toolchanger, jumper in HAL as follows:
+The start-change and start-change-ack lines are new. If you dont use that signal in the toolchanger, jumper in HAL as follows (this is needed only if the " -support-start-change" option is explicitly given to iov2):
 
     net start-change iocontrol.0.start-change iocontrol.0.start-change-ack
 
-This feature was requested by skunkworks and helps speed up toolchanges by maximizing parallel operation of toolchanger and spindle change preparation.
+This feature was requested by skunkworks and helps speed up toolchanges by maximizing parallel operation of toolchanger and spindle change preparation. 
 ==== Change - related pins ===
 Either wire to the toolchanger as with the old iocontrol, or - for instance for simulator mode - wire change and changed pins for immedate change acknowledgement:
 
@@ -104,18 +103,16 @@ The reason codes are as follows for EMC-internally generated aborts (see emc.hh 
 
 iov2 adds one more code, namely EMC_ABORT_BY_TOOLCHANGER_FAULT (101) which is signaled when an M6 aborts due to the toolchanger-faulted pin being true.
 
-'''''NB: emc-abort is only signalled after EMC is out of the initial ESTOP.''''' 
-
 ==== Communicating a toolchanger fault to EMC ===
-To signal toolchanger faults to EMC, wire the toolchanger-fault pin, and optionally the toolchanger-reason and toolchanger-ack pins. As stated above, a toolchanger fault will fail the next M6 operation. 
+To signal toolchanger faults to EMC, wire the toolchanger-fault pin, and optionally the toolchanger-reason and toolchanger-ack pins. 
 
 The toolchanger-fault triggers the fault condition, which is reflected in the toolchanger-faulted pin. This condition can be cleared by asserting the toolchanger-clear-fault pin, provided the toolchanger-fault pin is false.
 
 The value of the toolchanger-reason pin is used as follows:
 
-* toolchanger-reason > 0 : An operator display message will be sent using the IO_MESSAGE template described above.
-* toolchanger-reason <  0 : An operator error message is displayed by using the IO_ERROR template.
-* toolchanger-reason = 0 : Silent - neither message or display. 
+* toolchanger-reason > 0 :  The toolchange process is not completed and the program continues, however parameter #5060 is set to 1.0 to indicate the fault. Parameter #5601 contains the value of the toolchanger-reason pin.
+* toolchanger-reason = 0 : the program is aborted
+* toolchanger-reason < 0 : the program is aborted and an operator error message is displayed by using the IO_ERROR template.
 
 Other than that, toolchanger-reason underlies no further interpretation.
 
