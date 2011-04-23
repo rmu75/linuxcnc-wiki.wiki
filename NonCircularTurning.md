@@ -9,7 +9,7 @@ Videos:
 
 [http://www.youtube.com/watch?v=FpP7iTKuWpw](http://www.youtube.com/watch?v=FpP7iTKuWpw)
 
-The offsets are calculated with the simple HAL component listed before. Unfortunately it is necessary to re-compile to change the profile. That could be changed, but this was just a proof of concept. 
+The offsets are calculated with the simple HAL component listed below. Unfortunately it is necessary to re-compile to change the profile. That could be changed, but this was just a proof of concept. 
 
 <pre>component oval "Add a spindle-position related offset to an axis for oval turning";
 pin in float encoder-pos "encoder position, should be scaled 0-1";
