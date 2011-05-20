@@ -184,6 +184,13 @@ or<br> t_m = sqrt( 2 * (T-P) / a_m )<br>and that gives us the suggested velocity
 
 This is the math for the continuous time case. In the actual code there are correction terms which are required due to the discrete time sampling... these should be described here.
 
+## # simple_tp math (update 2011 May)
+
+The above diagrams and math are for a continuous-time case and does not take into account the current velocity or the cycle time.
+
+When we take into account the current velocity we are travelling at, as well as the cycle time we get slightly different picture:
+
+
 ### # The EMC 2.1.0 TP
 
 Compared to simple_tp, the current EMC (pre-2.1) implements a number of important new features:
