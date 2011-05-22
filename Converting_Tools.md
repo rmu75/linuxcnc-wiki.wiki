@@ -25,6 +25,9 @@
 * ** ![gerber2emc2.jpg]({{ site.baseurl }}/images/gerber2emc2.jpg)
 
 * * SAMMEL Lothar W-Germany im the Programmer, and the Script is free of rights ,feel free in all things you might to do with it !!
+* ** here is a video tutorial how to use [http://www.youtube.com/watch?v=eKMT6y1WnWU](http://www.youtube.com/watch?v=eKMT6y1WnWU)
+![gerber_text_platine.jpg]({{ site.baseurl }}/images/gerber_text_platine.jpg)
+
 * ** This script was written by myself, Lothar Sammel. It is issued under the terms of the GPL. Feel free to use, re-use or modify in any way you wish.  
 
 
