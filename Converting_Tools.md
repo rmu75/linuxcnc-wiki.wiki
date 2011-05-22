@@ -1,0 +1,30 @@
+## Here are some Converting Tools to get your EMC2 G_code
+<toc>
+
+
+## # From Inch to Metric
+
+* *V2 now does convert most of a normal NC-Code 
+  *** including G10 G03 G02 
+
+* ** upload:inch_mm_tk.py
+
+* ** screen shot of the GUI
+* ** ![inch_mm_tk_klein.jpg]({{ site.baseurl }}/images/inch_mm_tk_klein.jpg)
+
+* * SAMMEL Lothar W-Germany im the Programmer, and the Script is free of rights ,feel free in all things you might to do with it !!
+
+* ** This script was written by myself, Lothar Sammel. It is issued under the terms of the GPL. Feel free to use, re-use or modify in any way you wish.  
+
+## # Gerber (eagleBottemTEXT) to EMC2
+
+* ** this is another Python Tkinter for converting the Eagle Bottom Text POSITIVE not outline to a short G-code
+* ** upload:gerber2emc2.py
+
+* ** screen shot of the GUI
+* ** ![gerber2emc2.jpg]({{ site.baseurl }}/images/gerber2emc2.jpg)
+
+* * SAMMEL Lothar W-Germany im the Programmer, and the Script is free of rights ,feel free in all things you might to do with it !!
+* ** This script was written by myself, Lothar Sammel. It is issued under the terms of the GPL. Feel free to use, re-use or modify in any way you wish.  
+
+
