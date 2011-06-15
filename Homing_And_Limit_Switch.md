@@ -104,4 +104,20 @@ Regards,
 
 John Kasunich
 
+<br>
+<B>Hall based Limit Switches</B><br><br>
+At the request of folks on the mailing list I have posted the (Eagle PCB) design for the limit switches I use on my machines here:<br>
+
+upload:CNC-Hall%20Board.sch<br>
+upload:CNC-Hall%20Board.brd<br>
+
+All passives are 0603 except for C1 which is 1206<br>
+The hall is an allegro A3213 (A3213ELHLT-T)<br>
+The connector is an RJ11-6P4C Digikey A31421-ND<br>
+
+The board is designed such that the RJ connector can be reversed at assembly time.
+
+Doug Metzler
+
+
 ## # Servo Systems
