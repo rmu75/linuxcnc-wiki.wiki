@@ -200,6 +200,6 @@ upload:pyvcp.py is a linbrary of widgets that are basically inherited from Tkint
 
 upload:pyvcp_test.py is a test program that will generate the screenshot shown above
 
-upload:myvcp.xml  is my example of a XML file for the beginner.
+upload:mpvcp.xml example of XML file(20jun2011)
 
 
