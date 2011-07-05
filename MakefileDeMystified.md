@@ -43,6 +43,19 @@ Eg. for  a submakefile in "hal/foofolder" <br>
 Now add a submakefile and your source code into the foofolder<br>
 look at submakefile.skel in the src folder for more information about how to write a submakefile<br>
 
+## Passing flags to the Makefile
+to see actual compilation commands:  
+  make V=1
+
+non-standard compiler flags: pass via a DEBUG= argument to make (default is currently = '-g -Wall' - see DEBUG= in src/Makefile)
+
+non-standard linker flags: pass via a LDFLAGS= argument to make (see LDFLAGS= in src/Makefile)
+
+for instance, compile and link for gprof profiling, which involves adding '-pg' to compile and link phases:
+
+    . scripts/emc-environment
+    make V=1 DEBUG='-g -Wall -pg' LDFLAGS="-L"$LD_LIBRARY_PATH" -Wl,-rpath,"$LD_LIBRARY_PATH" -pg"
+
 ## Adding a new source file to "task"
 
 
