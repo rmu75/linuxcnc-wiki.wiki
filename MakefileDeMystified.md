@@ -47,6 +47,9 @@ look at submakefile.skel in the src folder for more information about how to wri
 to see actual compilation commands:  
   make V=1
 
+The default optimizer flag is -Os (optimize for size) which might be inconvenient for debugging as code rearrangement and optimized-out variables
+get in the way; to turn off all optimization for easier debugging, call make as 'make OPT=-O0' (disable optimization)
+
 non-standard compiler flags: pass via a DEBUG= argument to make (default is currently = '-g -Wall' - see DEBUG= in src/Makefile)
 
 non-standard linker flags: pass via a LDFLAGS= argument to make (see LDFLAGS= in src/Makefile)
