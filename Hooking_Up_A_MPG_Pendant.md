@@ -37,7 +37,7 @@ You need to supply the interface board with 5 vdc. I just hacked a plug from a b
 
 ## # Add some code
 
-In your custom.hal file or other .hal file add the following making sure you don't have mux4 or an encoder already in use. If you do just increase the counts and change the reference number.
+In your custom.hal file or other .hal file add the following making sure you don't have mux4 or an encoder already in use. If you do just increase the counts and change the encoder and or mux4 reference number as needed. Delete the addf lines for any components you already have in your main hal file.
 
     # Jog Pendant
     loadrt encoder num_chan=1
