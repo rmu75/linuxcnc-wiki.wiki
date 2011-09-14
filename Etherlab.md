@@ -569,3 +569,5 @@ SDO configuration:
   None.
 
 </pre>
+
+[EtherCat (EtherLab) Experience with Xubuntu 8.04](EtherCat_(EtherLab)_Experience_with_Xubuntu_8.04.html)
