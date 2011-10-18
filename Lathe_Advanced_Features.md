@@ -6,7 +6,7 @@
 
 Note: These features are <strong>not yet implemented</strong> in EMC, and this page is mainly meant to be a discussion/wishlist of sorts, where after a consensus is reached the features can be added to EMC. For Lathe-specific features already implemented in EMC, check [Lathe Code](Lathe_Code.html).
 
-## # Feedrate as units/rev
+== # Feedrate as units/rev (Done)==
 A G-code (possibly G96) that would change the feedrate from the standard units/min to units/rev. This would be a good feature becuase typically all feedrates are programmed in mm/rev (so that rpm changes don't affect the surface & feedrate/turn). This feature coupled with CSS also gives a much more optimised time for making a part, and a longer lifespan for the cutting tool.
 
 Typically this is the default unit for feedrate
@@ -20,7 +20,7 @@ G94 F100 (Sets feedrate back to units/min, and sets feedrate to 100 units/min)<b
 G96/G94 without the F parameter should give an error<br>
 
 
-## # CSS (Constant Surface Speed)
+## # CSS (Constant Surface Speed)(Done)
 A G-code (possibly G97) that would change the speed defined by S from RPM to the peripherial speed of the part being turned. The effect of this being that turning something with a smaller diameter gives a higher RPM, and that this adjustment of the rotational speed is constantly changing during facing.  For example a face turning operation that begins at the outside edge of the part would start with a low speed, and then reach a predefined max RPM. Somewhere (in commercial lathes this is defined either as a G-code or in a seperate register) there is a max RPM defined, that limits the RPM range so it doesn't go over a certian speed.
 
 Example code:<br>
@@ -107,7 +107,7 @@ N70 G01 X20 Z2 (start of finished profile)<br>
 N150 G01 X50 Z-30 (end of finished profile)<br>
 
 
-## # Canned thread turning cycle
+## # Canned thread turning cycle (Done)
 
 As it stands today we don't know of any sane canned cycle spec, so probably EMC will have it's own canned cycle (see: [CannedCycleProposal),](CannedCycleProposal),.html) with these parameters:
 
