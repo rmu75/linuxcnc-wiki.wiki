@@ -1,3 +1,5 @@
+# EMC no longer uses Lyx!!
+
 # Formal EMC Documents
 
 ## Contents
