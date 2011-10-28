@@ -148,7 +148,7 @@ task 'deduces' what the state of the interpreter is.
 This was a great idea when the interpreter had no o-word control
 structures (if/then/else, subs etc) because from a language
 perspective each line (aka block) was a self contained item. In
-lanuage terms (barring expressions), RS274NGC was pretty much a
+lanuage terms (barring expressions, but those are intra-line), RS274NGC was pretty much a
 regular language.
 
 That changed by introduction of context-free features, like oword
