@@ -16,7 +16,7 @@ them verifying bug fixes. They might be educational reading.
 
 Since this branch (currently at
 [http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-1)](http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-1))
-contains several areas of work, here's a rundown and their status.
+contains several areas of work, here's a rundown and their status. It's also meant as an aide to reviewers (hint, hint, handwave!):
 
 
 ## Items
@@ -26,8 +26,9 @@ contains several areas of work, here's a rundown and their status.
 Remapping basically means 'you can define the behaviour of a code by means of an NGC oword procedure'. 
 
 This entails two features:
-- the capability to extend the interpreter by defining an arbitrary number of new codes (G and M)
-- the capability to redefine a small set of existing codes (T,M6,M61,F,S)
+
+* the capability to extend the interpreter by defining an arbitrary number of new codes (G and M)
+* the capability to redefine a small set of existing codes (T,M6,M61,F,S)
 
 The second item was the original motivation - namely to make
 toolchanging more configurable. It turned out that solving the general
@@ -61,10 +62,10 @@ breathe heavily.
 The homebrew data structures, in particular named params, oword label
 offsets etc have been replaced by STL containers. That means that some
 fixed-size arrays are now gone; there is, for instance, no more hard
-limit on the number of Oword labels in a program.
+limit on the number of Oword labels in a program. As a side effect struct _setup is quite a bit smaller now.
 
-Banging on malloc() and free() is asking for trouble wrt memory
-leaks. Towards that end all immutable strings are treated differently
+Banging on malloc() and free() is asking for trouble, or memory
+leaks for that matter. Towards that end all immutable strings are treated differently
 now: they are stored in a unique string table (see strstore()), which
 means string compare of immutable strings becomes a pointer
 comparison.
@@ -126,8 +127,8 @@ backwards incompatible. So I made them configurable - see
 
 All of the remapping stuff is documented, but I think it's not in 
 final shape - I guess this needs to be split into a 'Configuring
-Toolchange' and 'Remapping reference' section. For the milltask plugin
-currently only headlines exist.
+Toolchange' and 'Remapping reference' section. The current single file mixes too many themes at too much varying level of detail.
+For the milltask plugin currently only headlines exist.
 
 I keep formatted documentation around at [http://emc.mah.priv.at/docs/remap/html/remap/structure.html](http://emc.mah.priv.at/docs/remap/html/remap/structure.html) .
 
@@ -150,10 +151,10 @@ perspective each line (aka block) was a self contained item. In
 lanuage terms (barring expressions), RS274NGC was pretty much a
 regular language.
 
-This was changed by introduction of context-free features, like oword
+That changed by introduction of context-free features, like oword
 control structures, which require a stack automaton as a
 recognizer. Suddenly, you couldnt read()/execute() by just by looking
-at an isolated block, you had to look at the stack as well (aka
+at an isolated block, you had to look at the stack as well (and task needs to peep into the interpreter internals, like
 _setup.call_level).
 
 That means that the read-block/execute-block usage model became
@@ -169,8 +170,7 @@ figure what to do next and what the interpreter's state could be at
 that point, it should be inverted:
 
 The interpreter should be given a file, or a string to execute, and
-
-* execute it on its own* until done, or some action on the using code
+'execute it on its own' until done, or some action on the using code
 is needed. Properly done, this could be either a coroutine-like
 approach, or making the interpreter a thread in the first place - the approach I favor. 
 
@@ -208,8 +208,8 @@ this is intertwined with the next issue:
 emcStatus is really the peek on the EMC2 world model. It is suitable
 for hard realtime, but it is severly limited by two issues:
 
-. it is size-limited by NML limits (which, for instance, brings with it some tooltable limitations)
-. it is a hard-coded, early-binding,  and non-extensible (except for the very determined).
+# it is size-limited by NML limits (which, for instance, brings with it some tooltable limitations)
+# it is a hard-coded, early-binding,  and non-extensible (except for the very determined).
 
 This is why several items of what would properly belong into the world
 model are left out and are therefore per-instance variables in
@@ -218,42 +218,34 @@ with.
 
 Impact examples are:
 
-- communication between several UI's and task, for instance gladevcp, Axis and milltask.
-- lack of sync between preview and actual execution
-- non-extensible tooltable (2)
+* communication between several UI's and task, for instance gladevcp, Axis and milltask.
+* lack of sync between preview and actual execution
+* non-extensible tooltable (due to (2) above)
 
 The work items I see here are:
 
-- classifiying interpreter state into
--- shared world model/machine state
--- shared config/UI shared information
--- shared interpreter state (modal state)
--- per-instance unshared execution state (oword, call stack etc)
-- redesign interp _setup appropriately, by splitting it into classes
-- introduce a 'extensible distributed shared memory mechanism with late binding' to enable sharing of the stuff 
-which isnt currently shared, but should be, and which is not hard-realtime (eg tooltable + extensions, UI 
-parameterization etc).
+* classifiying interpreter state into:
+* * shared world model/machine state
+* * shared config/UI shared information
+* * shared interpreter state (modal state)
+* * per-instance unshared execution state (oword, call stack etc)
+* redesign interp _setup appropriately, by splitting it into classes
+* introduce a 'extensible distributed shared memory mechanism with late binding' to enable sharing of the stuff which isnt currently shared, but should be, and which is not hard-realtime (eg tooltable + extensions, UI parameterization etc).
 
-The last item sounds complex, but isnt. There is a good candidate IMV,
+The last item sounds complex, but isnt IMV. There is a good candidate,
 which is redis (see www.redis.io). It retains the distributed setup
 property and could be even made to work over RCS channels. Btw this
 doesnt necessarily mean a lot of code changes to the interpreter; a
 decent class design with appropriate assignment operators will go a
-long way.
+long way. And it's really fast and low overhead.
 
+I've done an experimental stab at refactoring _setup along the lines of top two item above. It is nasty work. However, the good news is that a) quite a bit of it can be automated by putting some thought into refactoring scripts, eg. for Eclipse C++ refactoring, and b) it lends itself very much to regression tests. I would guess the work for items 1+2 to be 1-2 weeks full time.
 
 ## Other work items, not necessarily related to remapping
 
-logging: this is a mess, and dysfunctional (eg a separate interpreter
-log not intertwined with task logging is next to useless).  a unified
-logging approach is overdue. I guess selecting a logging framework is
-the next step. I'd see Apache's log4cxx as a candidate. Probably a
-similar decision should be made for Python code.
+;logging: this is a mess, and dysfunctional (eg a separate interpreter log not intertwined with task logging is next to useless).  a unified logging approach is overdue. I guess selecting a logging framework is the next step. I'd see Apache's log4cxx as a candidate. Probably a similar decision should be made for Python code.
 
-interpretive language plethora: EMC2 uses whatever developers
-personally enjoy, it seems. I would think Python is good enough and
-the use of TCL for new code should be deprecated. I suggest to make
-that a decision item.
+;interpretive language plethora: EMC2 uses whatever developers personally enjoy, it seems. I would think Python is good enough and the use of TCL for new code should be deprecated. I suggest to make that a decision item.
 
 
 
