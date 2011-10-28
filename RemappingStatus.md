@@ -233,7 +233,7 @@ The work items I see here are:
 * introduce a 'extensible distributed shared memory mechanism with late binding' to enable sharing of the stuff which isnt currently shared, but should be, and which is not hard-realtime (eg tooltable + extensions, UI parameterization etc).
 * relegate to emcStatus only these items which need to be shared under hard realtime constraints, and share the rest through the above mechanism
 
-The last item sounds complex, but isnt IMV. There is a good candidate,
+The second to last item sounds complex, but isnt IMV. There is a good candidate,
 which is redis (see www.redis.io). It retains the distributed setup
 property and could be even made to work over RCS channels. Btw this
 doesnt necessarily mean a lot of code changes to the interpreter; a
@@ -248,7 +248,7 @@ I've done an experimental stab at refactoring _setup along the lines of top two 
 
 ;interpretive language plethora: EMC2 uses whatever developers personally enjoy, it seems. I would think Python is good enough and the use of TCL for new code should be deprecated. I suggest to make that a decision item.
 
-
+;Axis-NG: Axis is a great piece of work. That said, it is extensible probably only by jepler, which is why people come up with desparate extension workarounds like pyvcp or gladevcp. Second, the Tkinter/Tcl usage was appropriate at the time, but that base is deprecating. It would be great to come up with a direction statement which addresses those two issues: a extension/plugin mechanism, and the Gui software vehicle. IMO for the latter GTK and Qt are candidates; wxWidgets i'd prefer to avoid. If if nobody starts working on this tomorrow, it would be good to have a direction, even if only to read up on the prerequisites.
 
 # Feedback expectations
 
