@@ -35,6 +35,8 @@ toolchanging more configurable. It turned out that solving the general
 problem was more useful (and at times simpler) than just patching up
 Tx and M6, so I went for that.
 
+'''Please note that the current support for user-defined toolchange in master (M6_COMMAND, T_COMMAND in the ini file) is badly broken and must be replaced anyway'''. It does not deal with queuebusters properly, which I didnt sufficiently understand at the time.
+
 Remapping calls for glue code between the interpreter and the NGC
 procedure, which is handled by Embedded Python. This is new in EMC2 -
 there are several Python *extension* modules (Pyhton is the main
