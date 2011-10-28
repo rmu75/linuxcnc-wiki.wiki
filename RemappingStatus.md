@@ -130,6 +130,8 @@ final shape - I guess this needs to be split into a 'Configuring
 Toolchange' and 'Remapping reference' section. The current single file mixes too many themes at too much varying level of detail.
 For the milltask plugin currently only headlines exist.
 
+The way interpreter internals and canon are exposed currently requires reading of interpmodule.cc and canonmodule.cc. But then I'm in good company wrt to the level of documentation of emcmodule.cc and gcodemodule.cc ;-)
+
 I keep formatted documentation around at [http://emc.mah.priv.at/docs/remap/html/remap/structure.html](http://emc.mah.priv.at/docs/remap/html/remap/structure.html) .
 
 ## Problem areas of EMC2
