@@ -232,7 +232,7 @@ The work items I see here are:
 
 * classifiying interpreter state into:
 * * shared world model/machine state
-* * shared config/UI shared information
+* * shared config/UI parameter information
 * * shared interpreter state (modal state)
 * * per-instance unshared execution state (oword, call stack etc)
 * redesign interp _setup appropriately, by splitting it into classes
