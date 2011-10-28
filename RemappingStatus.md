@@ -231,6 +231,7 @@ The work items I see here are:
 * * per-instance unshared execution state (oword, call stack etc)
 * redesign interp _setup appropriately, by splitting it into classes
 * introduce a 'extensible distributed shared memory mechanism with late binding' to enable sharing of the stuff which isnt currently shared, but should be, and which is not hard-realtime (eg tooltable + extensions, UI parameterization etc).
+* relegate to emcStatus only these items which need to be shared under hard realtime constraints, and share the rest through the above mechanism
 
 The last item sounds complex, but isnt IMV. There is a good candidate,
 which is redis (see www.redis.io). It retains the distributed setup
