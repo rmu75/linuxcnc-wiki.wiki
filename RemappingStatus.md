@@ -14,6 +14,8 @@ The number of regression tests has been largely expanded,
 to currently 69 or so, most of them exercising the new features, some of
 them verifying bug fixes. They might be educational reading.
 
+Configurations to explore would be under configs/sim/remap . A simulator build is good enough to exercise them.
+
 Since this branch (currently at
 [http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-1)](http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-1))
 contains several areas of work, here's a rundown and their status. It's also meant as an aide to reviewers (hint, hint, handwave!):
