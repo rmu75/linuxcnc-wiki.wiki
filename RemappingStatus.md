@@ -97,7 +97,7 @@ from an INI variable in a HAL file, and reading that pin with
 M66). The syntax is #<_ini[section]name>. Since this is potentially
 backwards incompatible (remote chance, but present) this has been made
 configurable. See the FEATURES ini variable. The same goes for reading
-HAL pins with #<_hal[component.pin]> similar as used by halscope.
+HAL pins with #<_hal[component.pin]> similar as used by halscope, halshow and halcmd.
 
 ### Python plugin
 
