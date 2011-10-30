@@ -20,6 +20,7 @@ Since this branch (currently at
 [http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-1)](http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-1))
 contains several areas of work, here's a rundown and their status. It's also meant as an aide to reviewers (hint, hint, handwave!):
 
+'''Update: it's now [http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-2](http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-2) - rebased on master (wont fast-forward) '''
 
 ## Items
 
