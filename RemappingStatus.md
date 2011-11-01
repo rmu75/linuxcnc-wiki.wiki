@@ -14,7 +14,13 @@ The number of regression tests has been largely expanded,
 to currently 69 or so, most of them exercising the new features, some of
 them verifying bug fixes. They might be educational reading.
 
-Configurations to explore would be under configs/sim/remap . A simulator build is good enough to exercise them.
+Configurations to explore would be under configs/sim/remap . A simulator build is good enough to exercise them. These is what the example configs do:
+
+* getting-started: introduces defining new codes in NGC procedures and Python
+* extend-builtins: demonstrates remapping builtins T,M6,M61,S,F. This could be a starting point for your own configuration. Also shows how to refer to the builtin behaviour of codes.
+* manual-toolchange-with-tool-length-switch: extend M6 so it does a tool length probe after the change. 
+* rack-toolchange: this tries to mimick the racktoolchanger patch - without a patch, but with remapping codes
+* iocontrol-removed:  a 'research part' of the remapping branch: It demonstrates removing iocontrol altogether, and replacing it by a Python plugin in task. Other than that, the rack-toolchanger example is used. Also, experimentally use sqlite3 for tooltable storage. Not suggested for production use.
 
 Since this branch (currently at
 [http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-1)](http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-1))
