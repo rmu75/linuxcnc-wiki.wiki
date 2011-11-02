@@ -102,7 +102,7 @@ feature (great idea, Chris!).
 The set of predefined named parameters has been extended quite a bit
 (interp_namedparams.cc). I need to check wether they are all documented (done).
 
-INI file variables can now be referenced by the interpreter directly,
+INI file variables can now be referenced read-only by the interpreter directly,
 without going through some pathetic HAL cludge (like setting a pin
 from an INI variable in a HAL file, and reading that pin with
 M66). The syntax is #<_ini[section]name>. Since this is potentially
