@@ -95,12 +95,12 @@ primary key into the tool table is a design defect which should be
 overcome eventually.
 
 PLUGIN_CALL() and IO_PLUGIN_CALL() are experimental.  INTERP_ABORT()
-probably will be deleted. This is superseded by the '(abort, msg)'
+probably will be deleted (done). This is superseded by the '(abort, msg)'
 feature (great idea, Chris!).
 
 ### Predefined named variables, INI vars,  hal vars
 The set of predefined named parameters has been extended quite a bit
-(interp_namedparams.cc). I need to check wether they are all documented.
+(interp_namedparams.cc). I need to check wether they are all documented (done).
 
 INI file variables can now be referenced by the interpreter directly,
 without going through some pathetic HAL cludge (like setting a pin
@@ -133,6 +133,10 @@ default, it does no harm (ha!), which is why I suggest leaving it in.
 Some of the features I wasnt sure about, some are potentially
 backwards incompatible. So I made them configurable - see
 [http://emc.mah.priv.at/docs/remap/html/remap/structure.html#_optional_interpreter_features_ini_file_configuration](http://emc.mah.priv.at/docs/remap/html/remap/structure.html#_optional_interpreter_features_ini_file_configuration).
+
+### rs274 -i <inifile> option
+
+The standalone interpreter, aka 'sai' (src/emc/sai), which is used mostly for regression tests, now sports a '-i <inifile>' option. That was was essential for remap regression tests, and reduces the excuse potential for not writing regression tests 'because that cant be tested with rs274'.
 
 ### Documentation
 
@@ -205,7 +209,7 @@ I have worked around them. Still I think this should be remedied.
 
 The interpreter is a C++ class. It would be useful to have more than
 one instance at hand at times; for instance, have a separate instance
-for handling MDI commands.
+for handling MDI commands, or executing a remapped code for that matter.
 
 The way interpreter state is structured is - well - 'less than
 enlightened' with its (mostly static!) struct _setup, which pretty
