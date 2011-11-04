@@ -255,7 +255,7 @@ which is redis (see www.redis.io). It retains the distributed setup
 property and could be even made to work over RCS channels. Btw this
 doesnt necessarily mean a lot of code changes to the interpreter; a
 decent class design with appropriate assignment operators will go a
-long way. And it's really fast and low overhead.
+long way. And it's really fast and low overhead. Here's a 5-slide introduction: [http://www.slideshare.net/jasoncbooth/exploring-redis](http://www.slideshare.net/jasoncbooth/exploring-redis)
 
 I've done an experimental stab at refactoring _setup along the lines of top two item above. It is nasty work. However, the good news is that a) quite a bit of it can be automated by putting some thought into refactoring scripts, eg. for Eclipse C++ refactoring, and b) it lends itself very much to regression tests. I would guess the work for items 1+2 to be 1-2 weeks full time.
 
