@@ -2,7 +2,7 @@
 
 Over most of 2011 I've worked on remapping codes in the interpreter,
 and several other issues. This has now reached steady state and a
-merge could be considered, barring outside review. Note I'm not saying
+merge could be considered, barring outside review (done-merged into master; dust still settling). Note I'm not saying
 it has no bugs - but I'm taking on a maintainer promise to see it
 through. It is a large number of commits - currently some 763 commits
 ontop of master. Many of those are cleanups; a few times backing out a
@@ -22,12 +22,8 @@ Configurations to explore would be under configs/sim/remap . A simulator build i
 * rack-toolchange: this tries to mimick the racktoolchanger patch - without a patch, but with remapping codes
 * iocontrol-removed:  a 'research part' of the remapping branch: It demonstrates removing iocontrol altogether, and replacing it by a Python plugin in task. Other than that, the rack-toolchanger example is used. Also, experimentally use sqlite3 for tooltable storage. Not suggested for production use.
 
-Since this branch (currently at
-[http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-1)](http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-1))
-contains several areas of work, here's a rundown and their status. It's also meant as an aide to reviewers (hint, hint, handwave!):
-
-'''Update: it's now [http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-2](http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/remapping-preview-2) - rebased on master (wont fast-forward) '''
-
+Since this work
+contains several areas of changes, here's a rundown and their status. It's also meant as an aide to reviewers (hint, hint, handwave!):
 ## Items
 
 ### Remapping of RS274NGC codes
