@@ -16,7 +16,11 @@ them verifying bug fixes. They might be educational reading.
 
 Configurations to explore would be under configs/sim/remap .  Those arent listed in the configuration selector - cd to the directory of the demo and run 'emc <the ini file>'.  
 
-A simulator build is good enough to exercise them. This is what the example configs do:
+A simulator build is good enough to exercise them. 
+
+'''If you are building yourself by pulling from git.linuxcnc.org, you need to 'sudo apt-get install libboost-python-dev'''.
+
+This is what the example configs do:
 
 * getting-started: introduces defining new codes in NGC procedures and Python
 * extend-builtins: demonstrates remapping builtins T,M6,M61,S,F. This could be a starting point for your own configuration. Also shows how to refer to the builtin behaviour of codes.
