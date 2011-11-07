@@ -18,7 +18,7 @@ Configurations to explore would be under configs/sim/remap .  Those arent listed
 
 A simulator build is good enough to exercise them. 
 
-'''If you are building yourself by pulling from git.linuxcnc.org, you need to 'sudo apt-get install libboost-python-dev'''.
+'''If you are building yourself by pulling from git.linuxcnc.org, you need to 'sudo apt-get install libboost-python-dev' '''.
 
 This is what the example configs do:
 
