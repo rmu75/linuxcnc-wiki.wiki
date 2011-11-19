@@ -2,9 +2,11 @@ This page is intended to collect information about automated GUI testing for EMC
 
 The intent is to come up to automatically test a GUI in 'headless mode', and compare the screen result against a pre-recorded screenshot.
 
-There isnt a whole lot of free and good tools for that purpose. The android tool is nice as it allows to record a session, start the program, record interactions, compare the screenshot, and exit. Unfortunately the components are very old and unsuitable - xscope is too limited, and nowadays tools mostly work directly with the X server through the XTEST and record extensions. Some also use ATSPI, which I didnt get to work on ubuntu (http://en.wikipedia.org/wiki/Assistive_Technology_Service_Provider_Interface)
+There isnt a whole lot of free and good tools for that purpose. The android tool is nice as it allows to record a session, start the program, record interactions, compare the screenshot, and exit. Unfortunately the components are very old and unsuitable - xscope is too limited and cant deal with OpenGL windows properly.
 
-After some googling and dead ends, the most promising root seems a combination of 
+Nowadays tools mostly work directly with the X server through the XTEST and record extensions. Some also use ATSPI, which I didnt get to work on ubuntu (http://en.wikipedia.org/wiki/Assistive_Technology_Service_Provider_Interface).
+
+After some googling and dead ends, the most promising route seems to be a combination of 
 
 - Xvfb - virtual framebuffer X server - lets one run an X application headless and get at the screen content
 
