@@ -13,11 +13,16 @@ very limited - uses a proxy between client and server, which fails to record/pla
     cd /tmp
     xwud -in Xvfb_screen0
 
+
 - computing xwd visual differences:
 
     $ xwdtopnm /tmp/screenshot1.xwd screenshot1.pnm
     $ xwdtopnm /tmp/screenshot2.xwd screenshot2.pnm
     $ composite screenshot1.pnm screenshot2.pnm -compose difference  difference.jpg
+
+Perl binding to X11 recording extension: [http://search.cpan.org/dist/X11-GUITest-record/lib/X11/GUITest/record.pm](http://search.cpan.org/dist/X11-GUITest-record/lib/X11/GUITest/record.pm)
+
+This module can track basic events in the Xvfb setup above (KeyPress, X_CreateWindow, X_DestroyWindow, X_PolyText8, [KeyRelease,ButtonPress,](KeyRelease,ButtonPress,.html) ButtonRelease, [MotionNotify)](MotionNotify).html)
 
 - xscope notes: recording/playback of an axis session
 
