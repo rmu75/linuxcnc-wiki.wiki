@@ -7,22 +7,24 @@ very limited - uses a proxy between client and server, which fails to record/pla
 
 
 - Xvfb: both axis and touchy in principle can run under Xvfb. 
-Xvfb :1 -fbdir /tmp/ &
-emc2-dev/configs/sim$ env DISPLAY=localhost:1 emc touchy.ini &
-cd /tmp
-xwud -in Xvfb_screen0
+
+    Xvfb :1 -fbdir /tmp/ &
+    emc2-dev/configs/sim$ env DISPLAY=localhost:1 emc touchy.ini &
+    cd /tmp
+    xwud -in Xvfb_screen0
 
 - computing xwd visual differences:
 
-$ xwdtopnm /tmp/screenshot1.xwd screenshot1.pnm
-$ xwdtopnm /tmp/screenshot2.xwd screenshot2.pnm
-$ composite screenshot1.pnm screenshot2.pnm -compose difference  difference.jpg
+    $ xwdtopnm /tmp/screenshot1.xwd screenshot1.pnm
+    $ xwdtopnm /tmp/screenshot2.xwd screenshot2.pnm
+    $ composite screenshot1.pnm screenshot2.pnm -compose difference  difference.jpg
 
 - xscope notes: recording/playback of an axis session
 
-* enable X11 TCP connections:
+enable X11 TCP connections:
 
-sudo gedit /etc/gdm/gdm.schemas
+    sudo gedit /etc/gdm/gdm.schemas
+
 find:
 
 <schema>
