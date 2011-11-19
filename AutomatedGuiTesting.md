@@ -16,10 +16,8 @@ very limited - uses a proxy between client and server, which fails to record/pla
 
 - computing xwd visual differences:
 
-    $ xwdtopnm /tmp/screenshot1.xwd screenshot1.pnm
-    $ xwdtopnm /tmp/screenshot2.xwd screenshot2.pnm
-    $ composite screenshot1.pnm screenshot2.pnm -compose difference  difference.jpg
-
+    $ composite screenshot1.xwd screenshot2.xwd -compose difference  difference.jpg
+    $ eog /tmp/difference.jpg
 
 - Xnee: looks promising : [http://itupw056.itu.chalmers.se/xnee/nightly-dists/](http://itupw056.itu.chalmers.se/xnee/nightly-dists/) , [http://itupw056.itu.chalmers.se/xnee/doc/xnee.html](http://itupw056.itu.chalmers.se/xnee/doc/xnee.html)
 can record and playback touchy session, cops out on Axis session with an error (Xnee error
