@@ -20,6 +20,13 @@ very limited - uses a proxy between client and server, which fails to record/pla
     $ xwdtopnm /tmp/screenshot2.xwd screenshot2.pnm
     $ composite screenshot1.pnm screenshot2.pnm -compose difference  difference.jpg
 
+
+- Xnee: looks promising : [http://itupw056.itu.chalmers.se/xnee/nightly-dists/](http://itupw056.itu.chalmers.se/xnee/nightly-dists/) , [http://itupw056.itu.chalmers.se/xnee/doc/xnee.html](http://itupw056.itu.chalmers.se/xnee/doc/xnee.html)
+can record and playback touchy session, cops out on Axis session with an error (Xnee error
+Description: Fatal error while adjusting window position
+Solution:    Xnee could not adjust window position. Report the problem)
+
+
 Perl binding to X11 recording extension: [http://search.cpan.org/dist/X11-GUITest-record/lib/X11/GUITest/record.pm](http://search.cpan.org/dist/X11-GUITest-record/lib/X11/GUITest/record.pm)
 
 This module can track basic events in the Xvfb setup above (KeyPress, X_CreateWindow, X_DestroyWindow, X_PolyText8, [KeyRelease,ButtonPress,](KeyRelease,ButtonPress,.html) ButtonRelease, [MotionNotify)](MotionNotify).html)
