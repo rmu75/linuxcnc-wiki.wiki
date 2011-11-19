@@ -12,7 +12,7 @@ After some googling and dead ends, the most promising route seems to be a combin
 
 - Xnee: looks promising : [http://itupw056.itu.chalmers.se/xnee/nightly-dists/](http://itupw056.itu.chalmers.se/xnee/nightly-dists/) , [http://itupw056.itu.chalmers.se/xnee/doc/xnee.html](http://itupw056.itu.chalmers.se/xnee/doc/xnee.html) - needs to be installed from source
 
-Those could be glued together like so (this is theory - I dont have tried the full flow):
+Those could be glued together like so (this is theory - I didnt try the full flow):
 
 - record a session cnee and take  a screenshot without window manager decoration (eg at left top corner)
 
