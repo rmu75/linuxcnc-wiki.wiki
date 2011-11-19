@@ -36,10 +36,13 @@ Problems:
 
 - recording with cnee is very lowlevel although there is a semi-helpful gnee gtk app
 
-Xnee can record and playback touchy and axis sessions.
+Xnee can record and playback touchy and axis sessions. This records the first 3000 events (just move the mouse until cnee stops)
 
-  env DISPLAY=:0 cnee --record --events-to-record 3000 --mouse --keyboard -o /tmp/axis6.xns
-  env DISPLAY=:0 cnee --no-synchronise --replay --file /tmp/axis6.xns
+  env DISPLAY=:0 cnee --record --events-to-record 3000 --mouse --keyboard -o /tmp/axis.xns
+
+This replays the session - application must be in exactly same starting state (buttons etc):
+
+  env DISPLAY=:0 cnee --no-synchronise --replay --file /tmp/axis.xns
 
 Xnee build notes:
 
