@@ -51,10 +51,6 @@ Xnee build notes:
    make
    sudo make install
 
-- android: see [http://drdobbs.com/tools/184404691](http://drdobbs.com/tools/184404691) and [http://web.archive.org/web/20040604025740/http://www.wildopensource.com/larry-projects/android.html](http://web.archive.org/web/20040604025740/http://www.wildopensource.com/larry-projects/android.html)
-
-can record a Touchy (gtk) session. Cannot record an Axis session (probably OpenGL related - loops with a [PutImage](PutImage.html) request).
-very limited - uses a proxy between client and server, which fails to record/playback window manager events
 
 
 - Xvfb: both axis and touchy in principle can run under Xvfb as follows:
@@ -63,8 +59,10 @@ very limited - uses a proxy between client and server, which fails to record/pla
     cd /tmp
     xwud -in Xvfb_screen0
 
+The output is terminally ugly and missing detail, can maybe improved with proper Xvfb options
 
 - computing xwd visual differences:
+
     #!/bin/bash
     if [ ! $# -eq  2 ] ; then 
    echo usage: wdiff window1.xwd window2.xwd
@@ -79,5 +77,12 @@ very limited - uses a proxy between client and server, which fails to record/pla
 	#rm -f /tmp/difference.jpg
 	exit 1
     fi
+
+- android: see [http://drdobbs.com/tools/184404691](http://drdobbs.com/tools/184404691) and [http://web.archive.org/web/20040604025740/http://www.wildopensource.com/larry-projects/android.html](http://web.archive.org/web/20040604025740/http://www.wildopensource.com/larry-projects/android.html)
+
+can record a Touchy (gtk) session. Cannot record an Axis session (probably OpenGL related - loops with a [PutImage](PutImage.html) request).
+very limited - uses a proxy between client and server, which fails to record/playback window manager events
+
+
 
     Android: [http://web.archive.org/web/20040604025740/http://www.wildopensource.com/larry-projects/android.html](http://web.archive.org/web/20040604025740/http://www.wildopensource.com/larry-projects/android.html)
