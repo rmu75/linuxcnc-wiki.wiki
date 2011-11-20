@@ -16,6 +16,8 @@ The export script does not check for any errors, so debugging is made by startin
 * [Eagle CAD](http://www.cadsoft.de) (tested with version 4.16r1)
 * [Eagle2HAL](http://wiki.linuxcnc.org/uploads/eagle2hal.tar.gz) for eagle (includes library with hal-components and an export-script to generate hal-files)
 
+* [eagle2hal-2.4](http://wiki.linuxcnc.org/uploads/eagle2hal-2.4.zip) library + export script updated for EMC2 2.4 / Eagle 5.13 -- Ed Nisley [Logitech gamepad schematics](http:http://softsolder.com/2010/10/23/logitech-gamepad-as-emc2-pendant-eagle-schematics-for-the-joggy-thing/)
+
 
 
 ## # Installing eagle2hal
