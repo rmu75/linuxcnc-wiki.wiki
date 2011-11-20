@@ -10,7 +10,7 @@ Gladevcp is a GUI component for EMC2.
 
 * <b>to edit </b> gladevcp panels, you must have the <b>minium Glade version 3.6.7 </b> installed which is default on a <b>10.04 </b>-based platform, but which is <b> not available on 8.04</b>.
 * to install glade, run 'sudo apt-get install glade' .
-* <b>to both edit and run</b> gladevcp panels, you must be running on a <b>10.04 </b>-based platform.
+* hence, <b>to both edit and run</b> gladevcp panels, you must be running on a <b>10.04 </b>-based platform.
 * <b>you can run gladevcp panels on an 8.04 platform, but you will not be able to edit them</b>. You need to edit them on 10.04, and save the files in <b>libglade format</b>, and with <b>gtk catalog version 2.12</b> (see glade preferences tab). Then transfer them to the 8.04 platform.
 * Not all gladevcp widgets are available on 8.04.
 
