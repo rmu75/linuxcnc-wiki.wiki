@@ -46,7 +46,9 @@ The latest version of EMC is EMC 2.4.7.  [Released|View a list of changes in thi
 * * [QuickStart](QuickStart.html) - A guide to get up and running.
 * * [ClassicLadder](ClassicLadder.html) version 7.100 (EMC 2.1-EMC 2.2.9) online docs.
 * * [Authors](Authors.html) - People working on the wiki (hint: we always need more)
-* * Contributing to formal EMC documentation:  [BeyondWiki](BeyondWiki.html)
+* * Contributing to formal EMC documentation:
+* ** EMC2 V2.4 [BeyondWiki](BeyondWiki.html)
+* ** EMC2 V2.5 [BeyondWikiToo](BeyondWikiToo.html)
 * * [BasicSteps](BasicSteps.html) shows how to edit the wiki to add new info
 
 
