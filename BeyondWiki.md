@@ -1,4 +1,4 @@
-# As of V2.5, EMC2 no longer uses Lyx!!
+# As of V2.5, EMC2 no longer uses Lyx!! see [BeyondWikiToo](BeyondWikiToo.html)
 
 # Formal EMC Documents
 
