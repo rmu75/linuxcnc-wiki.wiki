@@ -1,4 +1,4 @@
-Note to reader: this page is essentially complete. Notably, two figures have not yet been inserted and several cross references are missing. This will be fixed soonest.
+Note to reader: this page is essentially complete. Notably, the figures are a bit squiggy and several cross references are missing. This will be fixed soonest.
 
 # # Formal EMC2 Documents in V2.5
 
@@ -36,7 +36,7 @@ The resulting PDF files are placed into the <tt>./docs</tt> directory.
 
 There is a lively, ongoing debate among the EMC2 developers about how to organize the PDF documentation. The existing organization into individual manuals based on themes like <b>Developer</b>, <b>Integrator</b>, and <b>User</b> is subject to change; one possibility is that the team will decide to produce a single, comprehensive PDF manual. The current organization is imposed in <tt>make</tt> process, not in the individual source files.
 
-<insert image file here>
+<html><img style="float:center" src="http://wiki.linuxcnc.org/uploads/EMC2PDFDocChain-Cairo-ink.png"></html>
 
 ## # The HTML Documentation Toolchain
 
@@ -46,7 +46,7 @@ The resulting HTML files are placed into the <tt>./docs/html</tt> directory and 
 
 At the moment, the EMC2 Development Team is experimenting with several different approaches for realizing mathematical expressions (entered into <nowiki>AsciiDoc</nowiki> source files in <tt>latexmath</tt> notation) in the HTML documentation. One approach embeds the expressions as data in the HTML file to be rendered by the browser, another renders the expressions into image files that are referenced from the HTML file and must be stored along with the HTML files.
 
-<insert image file here>
+<html><img style="float:center" src="http://wiki.linuxcnc.org/uploads/EMC2HTMLDocChain-Cairo-ink.png"></html>
 
 ## # The Man-Page Documentation Toolchains
 
