@@ -7,16 +7,16 @@ Note to reader: this page is essentially complete. Notably, the figures are a bi
 
 ## # Introduction
 
-With the introduction of EMC2 V2.5 comes a new method of generating the formal EMC2 documentation. The <nowiki>LyX</nowiki> document processor is no longer used. It has been replaced by a collection of tools known familiarly as <nowiki>AsciiDoc</nowiki>. This collection consists of <nowiki>AsciiDoc</nowiki>, dblatex, PDFTex, the a2x toolchain manager, and assorted scripts, filters, and stylesheets. Documentation about <nowiki>AsciiDoc</nowiki> and associated tools is available at [http://www.methods.co.nz/asciidoc/](http://www.methods.co.nz/asciidoc/).
+With the introduction of EMC2 V2.5 comes a new method of generating the formal EMC2 documentation. The <nowiki>LyX</nowiki> document processor is no longer used. It has been replaced by a collection of tools known familiarly as <nowiki>AsciiDoc</nowiki>. This collection consists of <nowiki>AsciiDoc</nowiki>, dblatex, PDFTex, the a2x toolchain manager, and assorted scripts, filters, and stylesheets. Documentation about <nowiki>AsciiDoc</nowiki> and associated tools is available on the [AsciiDoc website](http://www.methods.co.nz/asciidoc/).
 
-The purpose of this note is to provide EMC2 documentation writers with an overview of the new process. All directory locations discussed below are relative to the top-level directory in an EMC2 distribution.
+The purpose of this note is to provide EMC2 documentation writers with an overview of the new process. All directory locations discussed below are relative to the top-level directory in an EMC2 distribution. These locations can be changed by modifying variables defined in the supporting <nowiki>(Sub)Makefile</nowiki>.
 
 [the following statement is copied directly from [BeyondWiki]](BeyondWiki].html) The EMC documentation is licensed under the GFDL with no cover texts and no invariant texts, and some portions are dual licensed under the GFDL and the GPL (the dual license makes it clear that those portions of the documentation may be used freely within the source code, for instance in source code comments or in user interface text).  All new contributions should be dual licensed.
 
 
 ## # Source File Preparation
 
-Unlike <nowiki>LyX</nowiki>, <nowiki>AsciiDoc</nowiki> does not have a specialized GUI-based editor available. A documentation writer uses an ordinary text editor to create a <nowiki>AsciiDoc</nowiki> source file which contain plain text with text-based <nowiki>AsciiDoc</nowiki> markup. The markup is described on the <nowiki>AsciiDoc</nowiki> website. Markup cheatsheets are available for the impatient at [http://powerman.name/doc/asciidoc-index](http://powerman.name/doc/asciidoc-index). Be sure to follow the cheatsheet for the version of <nowiki>AsciiDoc</nowiki> being used. Version 8.5.2 is distributed with Ubuntu 10.04LTS. The easiest way to get familiar with the markup is to choose an interesting existing document and examine its source file(s).
+Unlike <nowiki>LyX</nowiki>, <nowiki>AsciiDoc</nowiki> does not have a specialized GUI-based editor available. A documentation writer uses an ordinary text editor to create a <nowiki>AsciiDoc</nowiki> source file which contain plain text with text-based <nowiki>AsciiDoc</nowiki> markup. The markup is described on the [AsciiDoc website](http://www.methods.co.nz/asciidoc/). Markup cheatsheets are available for the impatient at [http://powerman.name/doc/asciidoc-index](http://powerman.name/doc/asciidoc-index). Be sure to follow the cheatsheet for the version of <nowiki>AsciiDoc</nowiki> being used. <nowiki>AsciiDoc</nowiki> Version 8.5.2 is distributed with Ubuntu 10.04LTS. The easiest way to get familiar with the markup is to choose an interesting existing EMC2 document and examine its source file(s).
 
 The V2.5 documentation effort was jump-started by mechanically translating the V2.4 <nowiki>LyX</nowiki> source files into <nowiki>AsciiDoc</nowiki> source files. In the process, "place keeper" source files for a number of languages were created by simply copying over the English-language files. There is an active effort to generate French-language versions of the files, but most other language versions need contributors.
 
@@ -32,21 +32,21 @@ Good file-management practice dictates placing the image files into appropriate 
 
 The <nowiki>AsciiDoc</nowiki> source files are processed into PDF via the toolchain shown below. Note that the processing of image files is not depicted, nor is the extraction, aggregation, and processing of information needed to create tables of contents, indices, and the like. 
 
-The resulting PDF files are placed into the <tt>./docs</tt> directory.
+[http://wiki.linuxcnc.org/uploads/EMC2PDFDocChain-Cairo-ink.png](http://wiki.linuxcnc.org/uploads/EMC2PDFDocChain-Cairo-ink.png)
+
+The resulting PDF files are placed into the <tt>./docs/src</tt> directory and hard links to them are created in the <tt>./docs</tt> directory.
 
 There is a lively, ongoing debate among the EMC2 developers about how to organize the PDF documentation. The existing organization into individual manuals based on themes like <b>Developer</b>, <b>Integrator</b>, and <b>User</b> is subject to change; one possibility is that the team will decide to produce a single, comprehensive PDF manual. The current organization is imposed in the <tt>make</tt> process, not in the individual source files.
-
-[http://wiki.linuxcnc.org/uploads/EMC2PDFDocChain-Cairo-ink.png](http://wiki.linuxcnc.org/uploads/EMC2PDFDocChain-Cairo-ink.png)
 
 ## # The HTML Documentation Toolchain
 
 The same <nowiki>AsciiDoc</nowiki> source files are processed into HTML via the toolchain shown below. Note that the processing of image files is not depicted, nor is the extraction, aggregation, and processing of information needed to create tables of contents, indices, and to resolve hyperlinks (cross references). The HTML is being generated in such a way that it can be browsed locally, without accessing the Internet, as well as accessed in the normal way via a Web server. 
 
-The resulting HTML files are placed into the <tt>./docs/html</tt> directory and below, as are the image files that the HTML references.
+[http://wiki.linuxcnc.org/uploads/EMC2HTMLDocChain-Cairo-ink.png](http://wiki.linuxcnc.org/uploads/EMC2HTMLDocChain-Cairo-ink.png)
+
+The resulting HTML files are placed into the <tt>./docs/html</tt> directory and below, as are any local image files that the HTML references.
 
 At the moment, the EMC2 Development Team is experimenting with several different approaches for realizing mathematical expressions (entered into <nowiki>AsciiDoc</nowiki> source files in <tt>latexmath</tt> notation) in the HTML documentation. One approach embeds the expressions as data in the HTML file to be rendered by the browser, another renders the expressions into image files that are referenced from the HTML file and must be stored along with the HTML files.
-
-[http://wiki.linuxcnc.org/uploads/EMC2HTMLDocChain-Cairo-ink.png](http://wiki.linuxcnc.org/uploads/EMC2HTMLDocChain-Cairo-ink.png)
 
 ## # The Man-Page Documentation Toolchains
 
@@ -84,4 +84,4 @@ Parties interested in contributing to the formal EMC2 V2.5 documentation are urg
 
 ## # What I Didn't Tell You
 
-I've left out lots of details, for example, about the creation of the tables of content, the indices, and the cross references, which concerns other files in the <tt>./docs/src</tt> directory and their processing. There is more esoterica concerning files in the <tt>./debian</tt> and their processing. There's probably things I don't know I don't know. You'll learn as you go along.
+I've left out lots of details, for example, about the image file processing and about the creation of the tables of content, the indices, and the cross references, which concerns other files in the <tt>./docs/src</tt> directory and their processing. There is more esoterica concerning files in the <tt>./debian</tt> directory and their processing. There's probably things I don't know I don't know. You'll learn as you go along.
