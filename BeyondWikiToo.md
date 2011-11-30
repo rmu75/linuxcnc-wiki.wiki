@@ -1,4 +1,4 @@
-Note to reader: this page is essentially complete. Notably, the figures are a bit squidgy and several cross references are missing. This will be fixed soonest.
+Note to reader: this page is essentially complete. Notably, the figures are a bit squidgy. This will be fixed soonest.
 
 # # Formal EMC2 Documents in V2.5
 
@@ -74,11 +74,13 @@ When in the <tt>./docs/src</tt> directory, invoking <tt>make</tt> with an approp
 
 ## # Getting and Submitting Material
 
-The EMC2 Development Team uses a distributed revision control system named <tt>git</tt> to manage all of the EMC2 software including its documentation. See [Getting the source with git](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Installing_EMC2#Getting_the_source_with_git) for instruction on downloading the latest V2.5 sources. Authorization will be required before edited and new files can be submitted to the <tt>git</tt> server.
+The EMC2 Development Team uses a distributed revision control system named <tt>git</tt> to manage all of the EMC2 software including its documentation. See [Getting the source with git](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Installing_EMC2#Getting_the_source_with_git) for instruction on downloading the latest V2.5 sources. The sources also can be browsed through the [linuxcnc gitweb](http://git.linuxcnc.org), although this is an inconvenient keyhole through which to look if one is just coming to grips with the distribution.  The EMC2 <nowiki>BuildBot</nowiki> processes relevant <tt>git</tt> branches, including the V2.5 branch, frequently and posts the resulting EMC2 documentation to [http://www.linuxcnc.org/docs/](http://www.linuxcnc.org/docs/) for browsing and download.
 
-The EMC2 Development Team tracks bugs and feature-requests in, what else, online [bug and feature trackers](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Trackers). These are the preferred methods of submitting problem statements and suggestions for new capabilities. The EMC2 <nowiki>BuildBot</nowiki> processes relevant <tt>git</tt> branches, including the V2.5 branch, frequently and posts the resulting documentation to [http://www.linuxcnc.org/docs/](http://www.linuxcnc.org/docs/)
+Authorization will be required before edited and new files can be submitted to the <tt>git</tt> server.
 
-Parties interested in contributing to the formal EMC2 V2.5 documentation are urged first to join the relevant communication channels such as the emc-developers mail list or the emc-developers IRC. See the Communications Section in the [EmcKnowledgeBase.](EmcKnowledgeBase..html)
+The EMC2 Development Team tracks bugs and feature-requests in, what else, online [bug and feature trackers](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Trackers). These are the preferred methods of submitting problem statements and suggestions for new capabilities.
+
+Parties interested in contributing to the formal EMC2 V2.5 documentation are urged, before anything else, to join the relevant communication channels such as the emc-developers mail list or the emc-developers IRC. See the Communications Section in the [EmcKnowledgeBase.](EmcKnowledgeBase..html)
 
 ## # What I Didn't Tell You
 
