@@ -1,4 +1,4 @@
-Note to reader: this page is essentially complete. Notably, the figures are a bit squiggy and several cross references are missing. This will be fixed soonest.
+Note to reader: this page is essentially complete. Notably, the figures are a bit squidgy and several cross references are missing. This will be fixed soonest.
 
 # # Formal EMC2 Documents in V2.5
 
@@ -16,7 +16,7 @@ The purpose of this note is to provide EMC2 documentation writers with an overvi
 
 ## # Source File Preparation
 
-Unlike <nowiki>LyX</nowiki>, <nowiki>AsciiDoc</nowiki> does not have a specialized GUI-based editor available. A documentation writer uses an ordinary text editor to create a <nowiki>AsciiDoc</nowiki> source file which contain plain text with text-based <nowiki>AsciiDoc</nowiki> markup. The markup is described on the <nowiki>AsciiDoc</nowiki> website. Markup cheatsheets is available for the impatient at [http://powerman.name/doc/asciidoc-index](http://powerman.name/doc/asciidoc-index). Be sure to follow the cheatsheet for the version of <nowiki>AsciiDoc</nowiki> being used. Version 8.5.2 is distributed with Ubuntu 10.04LTS. The easiest way to get familiar with the markup is to choose an interesting existing document and examine its source file(s).
+Unlike <nowiki>LyX</nowiki>, <nowiki>AsciiDoc</nowiki> does not have a specialized GUI-based editor available. A documentation writer uses an ordinary text editor to create a <nowiki>AsciiDoc</nowiki> source file which contain plain text with text-based <nowiki>AsciiDoc</nowiki> markup. The markup is described on the <nowiki>AsciiDoc</nowiki> website. Markup cheatsheets are available for the impatient at [http://powerman.name/doc/asciidoc-index](http://powerman.name/doc/asciidoc-index). Be sure to follow the cheatsheet for the version of <nowiki>AsciiDoc</nowiki> being used. Version 8.5.2 is distributed with Ubuntu 10.04LTS. The easiest way to get familiar with the markup is to choose an interesting existing document and examine its source file(s).
 
 The V2.5 documentation effort was jump-started by mechanically translating the V2.4 <nowiki>LyX</nowiki> source files into <nowiki>AsciiDoc</nowiki> source files. In the process, "place keeper" source files for a number of languages were created by simply copying over the English-language files. There is an active effort to generate French-language versions of the files, but most other language versions need contributors.
 
@@ -34,9 +34,9 @@ The <nowiki>AsciiDoc</nowiki> source files are processed into PDF via the toolch
 
 The resulting PDF files are placed into the <tt>./docs</tt> directory.
 
-There is a lively, ongoing debate among the EMC2 developers about how to organize the PDF documentation. The existing organization into individual manuals based on themes like <b>Developer</b>, <b>Integrator</b>, and <b>User</b> is subject to change; one possibility is that the team will decide to produce a single, comprehensive PDF manual. The current organization is imposed in <tt>make</tt> process, not in the individual source files.
+There is a lively, ongoing debate among the EMC2 developers about how to organize the PDF documentation. The existing organization into individual manuals based on themes like <b>Developer</b>, <b>Integrator</b>, and <b>User</b> is subject to change; one possibility is that the team will decide to produce a single, comprehensive PDF manual. The current organization is imposed in the <tt>make</tt> process, not in the individual source files.
 
-<html><img style="float:center" src="http://wiki.linuxcnc.org/uploads/EMC2PDFDocChain-Cairo-ink.png"></html>
+[http://wiki.linuxcnc.org/uploads/EMC2PDFDocChain-Cairo-ink.png](http://wiki.linuxcnc.org/uploads/EMC2PDFDocChain-Cairo-ink.png)
 
 ## # The HTML Documentation Toolchain
 
@@ -46,7 +46,7 @@ The resulting HTML files are placed into the <tt>./docs/html</tt> directory and 
 
 At the moment, the EMC2 Development Team is experimenting with several different approaches for realizing mathematical expressions (entered into <nowiki>AsciiDoc</nowiki> source files in <tt>latexmath</tt> notation) in the HTML documentation. One approach embeds the expressions as data in the HTML file to be rendered by the browser, another renders the expressions into image files that are referenced from the HTML file and must be stored along with the HTML files.
 
-<html><img style="float:center" src="http://wiki.linuxcnc.org/uploads/EMC2HTMLDocChain-Cairo-ink.png"></html>
+[http://wiki.linuxcnc.org/uploads/EMC2HTMLDocChain-Cairo-ink.png](http://wiki.linuxcnc.org/uploads/EMC2HTMLDocChain-Cairo-ink.png)
 
 ## # The Man-Page Documentation Toolchains
 
@@ -72,12 +72,14 @@ When in the <tt>./src</tt> directory, invoking <tt>make</tt> with an appropriate
 
 When in the <tt>./docs/src</tt> directory, invoking <tt>make</tt> with an appropriate target triggers recipes in the local <tt>Makefile</tt> which (recursively) invoke <tt>make</tt> running in the <tt>./src</tt> directory with the same target, which reduces to the previous case. The difference is visible to the user in messages emitted by <tt>make</tt>. The primary <tt>make</tt> process prefaces its messages with the string '<tt>make:</tt>'. The secondary <tt>make</tt> prefaces its messages with the string '<tt>make[1]:</tt>'. The <tt>BUILD_...</tt> variables have to have been defined properly before invoking <tt>make</tt> in the <tt>./doc/src</tt> directory.
 
-## # Submitting New or Edited Material
+## # Getting and Submitting Material
 
-The EMC2 development team uses a distributed revision control system named <tt>git</tt> to manage all of the EMC2 software including its documentation and the team tracks bugs and feature-requests in, what else, online bug and feature trackers. These are the preferred methods of submitting edited and new documentation files and associated problem statements and discussions of new capabilities. The EMC2 <nowiki>BuildBot</nowiki> processes relevant <tt>git</tt> branches, including the V2.5 branch, frequently and posts the resulting documentation to [http://www.linuxcnc.org/docs/](http://www.linuxcnc.org/docs/)
+The EMC2 Development Team uses a distributed revision control system named <tt>git</tt> to manage all of the EMC2 software including its documentation. See [Getting the source with git](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Installing_EMC2#Getting_the_source_with_git) for instruction on downloading the latest V2.5 sources. Authorization will be required before edited and new files can be submitted to the <tt>git</tt> server.
 
-For guidance and collaboration on documentation development and submission, join the relevant communication channels such as the emc-developers mail list or the emc-developers IRC.
+The EMC2 Development Team tracks bugs and feature-requests in, what else, online [bug and feature trackers](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Trackers). These are the preferred methods of submitting problem statements and suggestions for new capabilities. The EMC2 <nowiki>BuildBot</nowiki> processes relevant <tt>git</tt> branches, including the V2.5 branch, frequently and posts the resulting documentation to [http://www.linuxcnc.org/docs/](http://www.linuxcnc.org/docs/)
+
+Parties interested in contributing to the formal EMC2 V2.5 documentation are urged first to join the relevant communication channels such as the emc-developers mail list or the emc-developers IRC. See the Communications Section in the [EmcKnowledgeBase.](EmcKnowledgeBase..html)
 
 ## # What I Didn't Tell You
 
-I've left out lots of details. There is more esoterica concerning files in the <tt>./debian</tt> and their processing. There is more esoterica concerning other files in the <tt>./docs/src</tt> directory and their processing. You'll learn as you go along.
+I've left out lots of details, for example, about the creation of the tables of content, the indices, and the cross references, which concerns other files in the <tt>./docs/src</tt> directory and their processing. There is more esoterica concerning files in the <tt>./debian</tt> and their processing. There's probably things I don't know I don't know. You'll learn as you go along.
