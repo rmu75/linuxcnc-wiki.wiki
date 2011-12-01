@@ -1,5 +1,3 @@
-Note to reader: this page is essentially complete. Notably, the figures are a bit squidgy. This will be fixed soonest.
-
 # # Formal EMC2 Documents in V2.5
 
 ## Contents
@@ -32,7 +30,7 @@ Good file-management practice dictates placing the image files into appropriate 
 
 The <nowiki>AsciiDoc</nowiki> source files are processed into PDF via the toolchain shown below. Note that the processing of image files is not depicted, nor is the extraction, aggregation, and processing of information needed to create tables of contents, indices, and the like. 
 
-[http://wiki.linuxcnc.org/uploads/EMC2PDFDocChain-Cairo-ink.png](http://wiki.linuxcnc.org/uploads/EMC2PDFDocChain-Cairo-ink.png)
+<html><img style="right" src="http://wiki.linuxcnc.org/uploads/EMC2PDFDocChain-50scale-Cairo.png"></html>
 
 The resulting PDF files are placed into the <tt>./docs/src</tt> directory and hard links to them are created in the <tt>./docs</tt> directory.
 
@@ -42,7 +40,7 @@ There is a lively, ongoing debate among the EMC2 developers about how to organiz
 
 The same <nowiki>AsciiDoc</nowiki> source files are processed into HTML via the toolchain shown below. Note that the processing of image files is not depicted, nor is the extraction, aggregation, and processing of information needed to create tables of contents, indices, and to resolve hyperlinks (cross references). The HTML is being generated in such a way that it can be browsed locally, without accessing the Internet, as well as accessed in the normal way via a Web server. 
 
-[http://wiki.linuxcnc.org/uploads/EMC2HTMLDocChain-Cairo-ink.png](http://wiki.linuxcnc.org/uploads/EMC2HTMLDocChain-Cairo-ink.png)
+<html><img style="center" src="http://wiki.linuxcnc.org/uploads/EMC2HTMLDocChain-Cairo.png"></html>
 
 The resulting HTML files are placed into the <tt>./docs/html</tt> directory and below, as are any local image files that the HTML references.
 
@@ -74,14 +72,17 @@ When in the <tt>./docs/src</tt> directory, invoking <tt>make</tt> with an approp
 
 ## # Getting and Submitting Material
 
+Parties interested in contributing to the formal EMC2 V2.5 documentation are urged, before anything else, to join the relevant communication channels such as the emc-developers mail list or the emc-developers IRC. See the Communications Section in the [EmcKnowledgeBase.](EmcKnowledgeBase..html)
+
 The EMC2 Development Team uses a distributed revision control system named <tt>git</tt> to manage all of the EMC2 software including its documentation. See [Getting the source with git](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Installing_EMC2#Getting_the_source_with_git) for instruction on downloading the latest V2.5 sources. The sources also can be browsed through the [linuxcnc gitweb](http://git.linuxcnc.org), although this is an inconvenient keyhole through which to look if one is just coming to grips with the distribution.  The EMC2 <nowiki>BuildBot</nowiki> processes relevant <tt>git</tt> branches, including the V2.5 branch, frequently and posts the resulting EMC2 documentation to [http://www.linuxcnc.org/docs/](http://www.linuxcnc.org/docs/) for browsing and download.
 
 Authorization will be required before edited and new files can be submitted to the <tt>git</tt> server.
 
 The EMC2 Development Team tracks bugs and feature-requests in, what else, online [bug and feature trackers](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Trackers). These are the preferred methods of submitting problem statements and suggestions for new capabilities.
 
-Parties interested in contributing to the formal EMC2 V2.5 documentation are urged, before anything else, to join the relevant communication channels such as the emc-developers mail list or the emc-developers IRC. See the Communications Section in the [EmcKnowledgeBase.](EmcKnowledgeBase..html)
-
 ## # What I Didn't Tell You
 
-I've left out lots of details, for example, about the image file processing and about the creation of the tables of content, the indices, and the cross references, which concerns other files in the <tt>./docs/src</tt> directory and their processing. There is more esoterica concerning files in the <tt>./debian</tt> directory and their processing. There's probably things I don't know I don't know. You'll learn as you go along.
+I've left out lots of details, for example, about the image file processing and about the creation of the tables of content, the indices, and the cross references, which concerns other files in the <tt>./docs/src</tt> directory and their processing. There is more esoterica concerning files in the <tt>./debian</tt> directory and their processing. There are undoubtedly things I don't know I don't know. You'll learn as you go along.
+
+
+This page was created 20111129 by Kent A Reed
