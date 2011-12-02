@@ -14,7 +14,7 @@ The purpose of this note is to provide EMC2 documentation writers with an overvi
 
 ## # Source File Preparation
 
-Unlike <nowiki>LyX</nowiki>, <nowiki>AsciiDoc</nowiki> does not have a specialized GUI-based editor available. A documentation writer uses an ordinary text editor to create a <nowiki>AsciiDoc</nowiki> source file which contain plain text with text-based <nowiki>AsciiDoc</nowiki> markup. The markup is described on the [AsciiDoc website](http://www.methods.co.nz/asciidoc/). Markup cheatsheets are available for the impatient at [http://powerman.name/doc/asciidoc-index](http://powerman.name/doc/asciidoc-index). Be sure to follow the cheatsheet for the version of <nowiki>AsciiDoc</nowiki> being used. <nowiki>AsciiDoc</nowiki> Version 8.5.2 is distributed with Ubuntu 10.04LTS. The easiest way to get familiar with the markup is to choose an interesting existing EMC2 document and examine its source file(s).
+Unlike <nowiki>LyX</nowiki>, <nowiki>AsciiDoc</nowiki> does not have a specialized GUI-based editor available. A documentation writer uses an ordinary text editor to create a <nowiki>AsciiDoc</nowiki> source file which contain plains text with text-based <nowiki>AsciiDoc</nowiki> markup. The markup is described on the [AsciiDoc website](http://www.methods.co.nz/asciidoc/). Markup cheatsheets are available for the impatient at [http://powerman.name/doc/asciidoc-index](http://powerman.name/doc/asciidoc-index). Be sure to follow the cheatsheet for the version of <nowiki>AsciiDoc</nowiki> being used. <nowiki>AsciiDoc</nowiki> Version 8.5.2 is distributed with Ubuntu 10.04LTS. The easiest way to get familiar with the markup is to choose an interesting existing EMC2 document and examine its source file(s).
 
 The V2.5 documentation effort was jump-started by mechanically translating the V2.4 <nowiki>LyX</nowiki> source files into <nowiki>AsciiDoc</nowiki> source files. In the process, "place keeper" source files for a number of languages were created by simply copying over the English-language files. There is an active effort to generate French-language versions of the files, but most other language versions need contributors.
 
@@ -30,7 +30,7 @@ Good file-management practice dictates placing the image files into appropriate 
 
 The <nowiki>AsciiDoc</nowiki> source files are processed into PDF via the toolchain shown below. Note that the processing of image files is not depicted, nor is the extraction, aggregation, and processing of information needed to create tables of contents, indices, and the like. 
 
-<html><img style="right" src="http://wiki.linuxcnc.org/uploads/EMC2PDFDocChain-50scale-Cairo.png"></html>
+<html><center><img src="http://wiki.linuxcnc.org/uploads/EMC2PDFDocChain-50scale-Cairo.png"></center></html>
 
 The resulting PDF files are placed into the <tt>./docs/src</tt> directory and hard links to them are created in the <tt>./docs</tt> directory.
 
@@ -40,7 +40,7 @@ There is a lively, ongoing debate among the EMC2 developers about how to organiz
 
 The same <nowiki>AsciiDoc</nowiki> source files are processed into HTML via the toolchain shown below. Note that the processing of image files is not depicted, nor is the extraction, aggregation, and processing of information needed to create tables of contents, indices, and to resolve hyperlinks (cross references). The HTML is being generated in such a way that it can be browsed locally, without accessing the Internet, as well as accessed in the normal way via a Web server. 
 
-<html><img style="center" src="http://wiki.linuxcnc.org/uploads/EMC2HTMLDocChain-Cairo.png"></html>
+<html><center><img src="http://wiki.linuxcnc.org/uploads/EMC2HTMLDocChain-Cairo.png"></center></html>
 
 The resulting HTML files are placed into the <tt>./docs/html</tt> directory and below, as are any local image files that the HTML references.
 
