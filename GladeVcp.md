@@ -19,7 +19,7 @@ To edit gladevcp panels, the minimum required Glade version 3.6.7.
 ## If you are building from source / git
 the package dependenices will <b>not be automatically installed</b>. To do so:
 
-    $ apt-get install python-gnome2 python-glade2 python-numpy python-imaging  python-imaging-tk python-xlib python-gtkglext1 python-configobj gtksourceview2 glade
+    $ apt-get install python-gnome2 python-glade2 python-numpy python-imaging  python-imaging-tk python-xlib python-gtkglext1 python-configobj python-gtksourceview2 glade
 
 ## All up-to-date documentation is now in [http://www.linuxcnc.org/docs/2.5/html/gui/gladevcp.html](http://www.linuxcnc.org/docs/2.5/html/gui/gladevcp.html)
 
