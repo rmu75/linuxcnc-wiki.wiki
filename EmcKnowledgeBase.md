@@ -134,6 +134,7 @@ The latest version of EMC is EMC 2.4.7.  [Released|View a list of changes in thi
 * *** [Preventing probe crashes using HAL](Preventing_probe_crashes_using_HAL.html)
 * *** [Touch_Probe](Touch_Probe.html) - Using and building a Touch Probe
 * *** [single button touch-off](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?ClassicLadderExamples#Single_button_probe_touchoff) using a touch-off plate (or probe) for setting Z origin.
+* *** [AcceleroMeter + Fourier transform Tool Height Detection](AcceleroMeter_+_Fourier_transform_Tool_Height_Detection.html)
 * ** Tool changing:
 * *** [Tool Changes](Tool_Changes.html) - Installing and Using the Manual Tool Changer
 * *** [RackToolChanger](RackToolChanger.html) - Configuring EMC2 to use Rack Tool Changer
@@ -212,7 +213,6 @@ The latest version of EMC is EMC 2.4.7.  [Released|View a list of changes in thi
 * * [EMC2RunningInsideVirtualbox](EMC2RunningInsideVirtualbox.html) EMC2 runs inside virtualbox 3.2.6
 * * [JTAG boundary scan example for a mesanet 7i43](JTAG_boundary_scan_example_for_a_mesanet_7i43.html)
 * * [The isolcpus boot parameter and GRUB2](The_isolcpus_boot_parameter_and_GRUB2.html)
-* * [AcceleroMeter + Fourier transform Tool Height Detection](AcceleroMeter_+_Fourier_transform_Tool_Height_Detection.html)
 * * [Example of New Page](Example_of_New_Page.html) This is an example of how to create a new page
 
 ## Linux Distributions
