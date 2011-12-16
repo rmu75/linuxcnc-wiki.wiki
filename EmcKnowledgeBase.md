@@ -212,6 +212,7 @@ The latest version of EMC is EMC 2.4.7.  [Released|View a list of changes in thi
 * * [EMC2RunningInsideVirtualbox](EMC2RunningInsideVirtualbox.html) EMC2 runs inside virtualbox 3.2.6
 * * [JTAG boundary scan example for a mesanet 7i43](JTAG_boundary_scan_example_for_a_mesanet_7i43.html)
 * * [The isolcpus boot parameter and GRUB2](The_isolcpus_boot_parameter_and_GRUB2.html)
+* * [Accelerometer + Fourier transform Tool Height Detection](Accelerometer_+_Fourier_transform_Tool_Height_Detection.html)
 * * [Example of New Page](Example_of_New_Page.html) This is an example of how to create a new page
 
 ## Linux Distributions
