@@ -18,6 +18,8 @@ The export script does not check for any errors, so debugging is made by startin
 
 * [eagle2hal-2.4](http://wiki.linuxcnc.org/uploads/eagle2hal-2.4.zip) library + export script updated for EMC2 2.4 / Eagle 5.13 -- Ed Nisley [Logitech gamepad schematics](http:http://softsolder.com/2010/10/23/logitech-gamepad-as-emc2-pendant-eagle-schematics-for-the-joggy-thing/)
 
+* [upload:eagle2hal.tar.gz] The same with eagle2hal-2.4 with more hal components. I add paragraph 6 for hal component creation in eagle library. Charalampos Alexopoulos
+
 
 
 ## # Installing eagle2hal
@@ -90,7 +92,26 @@ It is very important to consider some rules and naming conventions:
 * Connect only pins of the same kind to one net (DOT: parameters, CLK: functions)
 * Don't wonder about trailing '_' or '.' in some components' names. The export script needs them - just ignore them.
 
+## # Create library components
+I spend several hours to understood how to make a library part for a hal-component. In order to help incapable people like me, i wrote some tips.
+=== # Symbol ====
 
+* Add a text [>Name] on the Names layer
+* For each pin set the properties<br>Name : the name as is in the man page<br>Visible: Pin
+
+=== # Device ====
+
+* Create a device with a name as is in the Name part of man pages. eg. conv_float_u32
+* Add the symbol that you create <br>Name: Live it empty<br>Add Level: Must
+* Add symbol [PIN-FUCTION]<br>Name: . (Just a dot)<br> Add level: Must
+* add symbol [PIN-PARAMETER] as many as required by the component.<br>Name: .name(A dot followed by the parameter name)<br> Add Level: I am not sure what is going here. I use [Must] and works.
+* Connect all pins to the DUMMY package.
+* Set the Prefix to the component name as is in the Functions part of the man page followed by a dot. e.g. conv-float-u32.
+* Add a description from man page. This is optional, but it takes just a few seconds and we have a nice help for the component<br>Copy the html code from man page.Copy only the part from Name down to Licence.
+=== # Modify the ulp script ====
+In the [hal-write-2.4.ulp[ file add your component name in the [dev_names] array. Thats it.
+### # Warning
+Those are things that i found in a trial and error procedure. It works for me but may contain errors.
 ----
 
 [mailto:cnc@martinschoeneck.de Contact the author] for feedback or questions.<br>
