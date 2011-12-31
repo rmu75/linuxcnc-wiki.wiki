@@ -57,6 +57,10 @@ some for emc interesting projects: <br>
 :http://www.fpga4fun.com/EPP.html
 :http://www.fpga4fun.com/PCI-Express.html
 
+### # Aeroflex Gaisler
+:Information about GRETH 10/100 MAC with RMII: [http://www.gaisler.com/cms/index.php?option=com_content&task=view&id=199&Itemid=145](http://www.gaisler.com/cms/index.php?option=com_content&task=view&id=199&Itemid=145)
+:GRLIB VHDL library, GPL license (includes GRETH): [http://www.gaisler.com/cms/index.php?option=com_content&task=section&id=13&Itemid=125](http://www.gaisler.com/cms/index.php?option=com_content&task=section&id=13&Itemid=125)
+
 ## # Non-realtime communication via ethernet
 
 ### # Udp Rx Tx in FPGA
