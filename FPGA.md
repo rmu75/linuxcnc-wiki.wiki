@@ -40,6 +40,8 @@ Digilent Spartan 3E Starter Board<br>
 :http://www.digilentinc.com/Products/Detail.cfm?Prod=S3EBOARD<br>
 :Breakout board upload:s3ebowiki.tar.gz <br>
 
+Cheap DP83848-based RMII PHY: [http://www.ebay.com/sch/i.html?_nkw=dp83848+kit](http://www.ebay.com/sch/i.html?_nkw=dp83848+kit)
+
 ## # Software (HDL)
 ### # [http://opencores.org/](http://opencores.org/)
 some for emc interesting projects: <br>
