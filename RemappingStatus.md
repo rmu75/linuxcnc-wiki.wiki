@@ -250,7 +250,7 @@ The work items I see here are:
 * * potentially shared interpreter state (modal state)
 * * per-instance unshared execution state (Oword, call stack etc)
 * redesign interp _setup appropriately, by splitting it into classes (side effect: making the world model instantiable as a class paves the way for multiple-spindle machines)
-* introduce a 'extensible distributed shared memory mechanism with late binding' to enable sharing of the stuff which isn't currently shared, but should be, and which is not hard-realtime (eg tooltable + extensions, UI parameterization etc).
+* introduce a 'extensible distributed shared memory mechanism with late binding' to enable sharing of the stuff which isn't currently shared, but should be, and which is not hard-realtime (e.g., tooltable + extensions, UI parameterization, etc.)
 * relegate to emcStatus only these items which need to be shared under hard realtime constraints, and share the rest through the above mechanism
 
 The second to last item sounds complex, but isn't, in my view. There is a good candidate,
