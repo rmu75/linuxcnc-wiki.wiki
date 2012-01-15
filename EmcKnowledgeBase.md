@@ -62,6 +62,7 @@ The latest version of EMC is EMC 2.4.7.  [Released|View a list of changes in thi
 * * commit RSS Feed: [git RSS](http://cia.navi.cx/stats/project/emc/.rss)
 * * Bug and Feature [Trackers](Trackers.html)
 * * IRC: #emc and #emc-devel on irc.freenode.net
+* ** Searchable IRC logs: [Austria](http://emc.mah.priv.at/irc/) [Russia](http://psha.org.ru/irc/)
 * ** #emc [IRC Archive](http://www.linuxcnc.org/irc/irc.freenode.net:6667/emc/)
 * ** #emc-devel [IRC Archive](http://www.linuxcnc.org/irc/irc.freenode.net:6667/emcdevel/)
 * ** Try the [embedded Java client](http://www.linuxcnc.org/component/option,com_mospjirc/Itemid,8/lang,en/)
