@@ -1,3 +1,9 @@
+Searchable IRC logs are kept at:
+
+[http://emc.mah.priv.at/irc/](http://emc.mah.priv.at/irc/) (#emc, #emc-devel, #cam, #heekscad)
+
+[http://psha.org.ru/irc/](http://psha.org.ru/irc/) (#emc, #emc-devel, #osm-ru)
+
 Logs from irc://irc.freenode.net/irc
 Logs currently at [http://www.linuxcnc.org/irc/irc.freenode.net:6667/emc/](http://www.linuxcnc.org/irc/irc.freenode.net:6667/emc/)
 
