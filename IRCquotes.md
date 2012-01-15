@@ -61,3 +61,7 @@ Various funny quotes from #EMC and #EMC-DEVEL on freenode;
 21:26 < stuste1> riveting
 21:27 < jepler> I know the video is riveting, I was asking about the noise
 21:27 < stuste1> a part is being riveted behind the camera :)
+
+practically any day:
+
+[http://emc.mah.priv.at/irc/search?q=jt+nap&channel=&go=Go](http://emc.mah.priv.at/irc/search?q=jt+nap&channel=&go=Go)
