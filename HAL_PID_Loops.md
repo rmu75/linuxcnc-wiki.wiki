@@ -1,4 +1,4 @@
-# Tuning EMC2/HAL PID loops
+# Tuning <nowiki>LinuxCNC</nowiki>/HAL PID loops
 
 ## Introduction
 
@@ -6,16 +6,16 @@ Tuning is a difficult topic.  Everybody has their own preferred way to do it, an
 There is usually a lot of trial and error involved.  Experience and intuition both help, but both are very hard to explain
 to others.
 
-This page is a spot for various EMC users to describe their individual approaches to tuning, and to share hints and tips.
+This page is a spot for various <nowiki>LinuxCNC</nowiki> users to describe their individual approaches to tuning, and to share hints and tips.
 Please add any thoughts you have on the subject.  Put your name in front of your comments.
 
 ### John Kasunich
 
 Starting from scratch:
 
-I tend to take a "bottom up" approach to building things.  I don't even start with EMC at all, I just build single axis position loops with HAL and test them with input signals from a signal generator.  Only when the position loops work do I connect them to EMC itself.  This is probably NOT the way most folks want to do things, I do it this way because I am very comfortable with HAL.  Someday (when I get around to it) I might make .hal files and instructions that would walk unexperienced HAL users thru my methods, but right now I only have time to describe things in general terms.
+I tend to take a "bottom up" approach to building things.  I don't even start with <nowiki>LinuxCNC</nowiki> at all, I just build single axis position loops with HAL and test them with input signals from a signal generator.  Only when the position loops work do I connect them to <nowiki>LinuxCNC</nowiki> itself.  This is probably NOT the way most folks want to do things, I do it this way because I am very comfortable with HAL.  Someday (when I get around to it) I might make .hal files and instructions that would walk unexperienced HAL users thru my methods, but right now I only have time to describe things in general terms.
 
-(Note - I use inches for everything here, because I really don't feel like typing "inches (or mm)" a dozen times.  Wherever you see "inches" in this document, you can assume "(or mm)" follows it.  You can actually can use any machine units you want, as long as you are consistent.  The units used for all the HAL blocks are the same as the units defined in the EMC ini file.  If you are really perverse, you could use furlongs, but most folks use either inches or mm.)
+(Note - I use inches for everything here, because I really don't feel like typing "inches (or mm)" a dozen times.  Wherever you see "inches" in this document, you can assume "(or mm)" follows it.  You can actually can use any machine units you want, as long as you are consistent.  The units used for all the HAL blocks are the same as the units defined in the <nowiki>LinuxCNC</nowiki> ini file.  If you are really perverse, you could use furlongs, but most folks use either inches or mm.)
 
 ## Step by step for a new machine
 
@@ -29,6 +29,9 @@ I tend to take a "bottom up" approach to building things.  I don't even start wi
 
 ; Velocity or Torque mode? : A servo system can run in one of two modes, based on the meaning of the command signal to the servo amps.  If the amp signal represents the desired motor torque, the system is in torque mode.  If the signal to the amp represents the desired motor speed, the system is in velocity mode.  (Note: with brush DC motors, torque is proportional to armature current, and velocity is proportional to armature voltage.  So if the amp input controls the output current, your system is torque mode.  If the amp input controls the output voltage, your system is in velocity mode.  These steps are primarily for velocity mode, the tuning parameters and approach <b>will</b> be different for torque mode.
 
+
+: Addition from jros (not an expert): I think that some of the non-standard PID module tuning parameters like FF0, FF1, FF2 and bias, have more sense if in torque mode, because they tend to represent a physical estimation of a priori needed torque (i.e.: FF1 viscous, FF2 inertial, bias gravity,...). I can not figure out FF1 meaning -for example- if controlling in velocity mode.
+ 
 ; Verify DAC outputs : Connect a HAL signal to the DAC outputs, set the DAC scaling set to 1.0.  Then <b>with motor/amp power off</b>, set the HAL signal to 1.0 volts and verify (with a meter) that the output is correct.  Repeat with -1.0 volts.  Then verify with larger values, depending on the range of the DAC, for example 5.0 volts, and -5.0 volts.
 
 The following steps need more detail, but I'm out of time tonight.
@@ -51,7 +54,6 @@ more steps to follow...
 [http://www.ctc-control.com/customer/elearning/servotut/pid.asp](http://www.ctc-control.com/customer/elearning/servotut/pid.asp)
 
 [http://www.ctc-control.com/customer/elearning/servotut/bode.asp](http://www.ctc-control.com/customer/elearning/servotut/bode.asp)
-
 
 
 
