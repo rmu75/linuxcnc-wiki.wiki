@@ -1,6 +1,6 @@
 # Charge Pump Overview
 
-In the most basic terms, in the EMC2 context, a charge pump is an HAL component that toggles a logic state at the rate of the thread that invokes it ( [http://www.linuxcnc.org/docview/html/man/man9/charge_pump.9.html](http://www.linuxcnc.org/docview/html/man/man9/charge_pump.9.html) ). There is one input, charge-pump.enable which allows the output to toggle when no signal is connected (defaults to TRUE) or the input is TRUE. There is one output, charge-pump.out, which is either toggling TRUE/FALSE or is FALSE when the input is FALSE.
+In the most basic terms, in the LinuxCNC context, a charge pump is an HAL component that toggles a logic state at the rate of the thread that invokes it ( [http://www.linuxcnc.org/docview/html/man/man9/charge_pump.9.html](http://www.linuxcnc.org/docview/html/man/man9/charge_pump.9.html) ). There is one input, charge-pump.enable which allows the output to toggle when no signal is connected (defaults to TRUE) or the input is TRUE. There is one output, charge-pump.out, which is either toggling TRUE/FALSE or is FALSE when the input is FALSE.
 
     Input     |  Output
     ___________________
@@ -8,11 +8,11 @@ In the most basic terms, in the EMC2 context, a charge pump is an HAL component 
     TRUE      |  Toggle
     FALSE     |  FALSE
 
-Typically, the charge pump is used as a check for EMC2 being up and running, also known as a watchdog.
+Typically, the charge pump is used as a check for LinuxCNC being up and running, also known as a watchdog.
 
 The HAL component estop_latch ( [http://www.linuxcnc.org/docview/html/man/man9/estop_latch.9.html](http://www.linuxcnc.org/docview/html/man/man9/estop_latch.9.html) ) also contains a charge pump, but is calls it a watchdog. The watchdog toggles while ok-out is TRUE. If a fault occurs, making fault-in TRUE, the watchdog stops at the last state and won't restart until the fault is cleared and estop_latch is reset (fault-in=FALSE, ok-in=TRUE, and reset=goes FALSE to TRUE). The watchdog frequency is the same as the charge_pump would be, or 1/(2 * thread period) (example below).
 
-For systems that use the parallel ports for axes and/or peripheral control, the parallel port pins can be in unknown states as the computer boots up and EMC2 loads. This can invoke unwanted or unsafe action of the machine. To fix this, the axes and peripherals can be designed to be disabled or powered off until the charge pump becomes active. For machines that use hardware signal generators, this usually isn't a problem because EMC2 needs to be up and running in order for EMC2 to communicate to the signal generator. If any part of the machine is directly controlled by a parallel port pin, then the use of the charge pump should be considered. The charge pump can also be used to check for signals that could be shorted to ground or a DC voltage, such as limit switches and sensors (verify).
+For systems that use the parallel ports for axes and/or peripheral control, the parallel port pins can be in unknown states as the computer boots up and LinuxCNC loads. This can invoke unwanted or unsafe action of the machine. To fix this, the axes and peripherals can be designed to be disabled or powered off until the charge pump becomes active. For machines that use hardware signal generators, this usually isn't a problem because LinuxCNC needs to be up and running in order for LinuxCNC to communicate to the signal generator. If any part of the machine is directly controlled by a parallel port pin, then the use of the charge pump should be considered. The charge pump can also be used to check for signals that could be shorted to ground or a DC voltage, such as limit switches and sensors (verify).
 
 The term charge pump is used because when the charge pump signal is connected to a parallel port pin, the resulting 0 and 5 Volt toggling output can be considered a stream of 5 Volt charge packets. A common way to detect the charge pump signal is to "pump" the charge packets into a circuit that collects the packets and charges up a capacitor (charge bucket). If there are enough packets to charge up the capacitor, the capacitor voltage gets high enough to trip the detector circuit's output. If the charge pump is stuck TRUE or FALSE no packets get pumped, just a constant 0 or 5 Volts result, which the detector will not pass on. When the charge pump is toggling and stable, the capacitor will charge and the detector output will change.
 
@@ -30,7 +30,7 @@ A common base period is 50000 nanoseconds (see your .ini file), or .00005 second
 The next step is to connect the charge pump signal to the outside world. Typically, the output would be connected to a parallel port pin such as,
     "net myCPname charge-pump.out => parport.0.pin-17-out". 
 
-With this, pin 17 would toggle when EMC2 starts. For more control, the enable could be connected to a signal that would control it. An example is,
+With this, pin 17 would toggle when LinuxCNC starts. For more control, the enable could be connected to a signal that would control it. An example is,
     "net notEstop iocontrol.0.user-enable-out => charge-pump.enable" 
 
 to have the charge pump run except with an e-stop, or
@@ -82,7 +82,7 @@ The PMDX-121, PMDX-122, PMDX-131, and PMDX-132 utilize an analog charge pump lik
 The PMDX-125 and PMDX-126 (and probably any future products) utilize a micro-controller to count a minimum number of valid charge pump cycles before activation and to force deactivation after a fixed time interval without a charge pump cycle.
 ----
   (CNC4PC)
-CNC4PC has a stand alone detector along with a detector on many of their breakout boards. They are intended to work with Mach's 12.5kHz pump. Information that could help someone understand how these detectors work and how to use these with EMC2 could be inserted here.
+CNC4PC has a stand alone detector along with a detector on many of their breakout boards. They are intended to work with Mach's 12.5kHz pump. Information that could help someone understand how these detectors work and how to use these with LinuxCNC could be inserted here.
 ----
   (AVR)
 I have made up a breadboard with an ATtiny2313 with software that times the interval between charge pump rising edges. The interval value is then compared to a parameter value. Any interval over the parameter is considered CP_GOOD. The reaction time to a fault condition can be less than 1ms, depending on the fault sensing algorithm. This could be very flexible. The following C file is just a first attempt. The serial connection is for getting a status display, but will move to a means for a user interface. The LEDs will will move to being a status display for normal use when the serial port is not connected.
