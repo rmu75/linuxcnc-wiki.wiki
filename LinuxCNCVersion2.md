@@ -10,7 +10,7 @@
 
 # What is different about <nowiki>LinuxCNC</nowiki>?
 
-The RCSlib (Real-time Control System) was replaced with libNML (Neutral Messaging Language) which is a pruned version with just the functionality needed to support the NML communications needed by <nowiki>LinuxCNC</nowiki>. The new libNML is part of the <nowiki>LinuxCNC</nowiki> code tree so it is no longer necessary to compile or include the original RCSlib. Some recent discussion on the IRC channel has lead to ideas as to how, in an ideal world we would implement the messaging layer within <nowiki>LinuxCNC</nowiki> ... as ideas form they are documented on the Emc2MessagingLayer page.
+The RCSlib (Real-time Control System) was replaced with libNML (Neutral Messaging Language) which is a pruned version with just the functionality needed to support the NML communications needed by <nowiki>LinuxCNC</nowiki>. The new libNML is part of the <nowiki>LinuxCNC</nowiki> code tree so it is no longer necessary to compile or include the original RCSlib. Some recent discussion on the IRC channel has lead to ideas as to how, in an ideal world we would implement the messaging layer within <nowiki>LinuxCNC</nowiki> ... as ideas form they are documented on the [MessagingLayer](MessagingLayer.html) page.
 
 Other parts of the code have been pruned somewhat to remove abandoned, non-Linux, platforms (Windows-NT and Sun-OS) and code with licensing restrictions incompatible with the open source nature of the project.
 
@@ -20,6 +20,6 @@ Documentation of concepts and code are being given much greater attention so tha
 
 GPL license terms have been applied to the newly derived code. 
 
-There are Documents available online in PDF and HTML format. Go to the www.LinuxCNC.org homepage and click Documents, or just click here: [[www.LinuxCNC.org Documents](http://www.linuxcnc.org/content/view/5/5/lang,english/)]
+There are Documents available online in PDF and HTML format. Go to the <nowiki>www.LinuxCNC.org</nowiki> homepage and click Documents, or just click here: [[www.LinuxCNC.org Documents](http://www.linuxcnc.org/content/view/5/5/lang,english/)]
 
 
