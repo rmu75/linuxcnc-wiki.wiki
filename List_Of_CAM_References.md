@@ -1,6 +1,6 @@
 # Links and references to CAM papers (toolpath generation algorithms)
 
-see also [Whitepapers_For_Reference](Whitepapers_For_Reference.html) for EMC related references
+see also [Whitepapers_For_Reference](Whitepapers_For_Reference.html) for <nowiki>LinuxCNC</nowiki> related references
 
 see also the monocam paper list: [http://code.google.com/p/monocam/wiki/PaperList](http://code.google.com/p/monocam/wiki/PaperList)
 
