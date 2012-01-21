@@ -1,7 +1,7 @@
 # KINEMATICS
 
 The following is a simplified explanation of kinematics, and how
-they work with EMC.  This was originally written as a post to one
+they work with <nowiki>LinuxCNC</nowiki>.  This was originally written as a post to one
 of the mailing lists, but was placed here instead so that it could
 be referred to later.
 
@@ -127,10 +127,10 @@ part and machine coordinates, kinematics is easy.  <b>Kinematics</b> is nothing
 more than the translation between part and machine coordinates, and back again.
 
 Unlike programs that ignore the difference between part and machine
-coordinates, EMC always makes the distinction, even when it 
-doesn't have to.  EMC uses kinematics to translate from one to the other.
+coordinates, <nowiki>LinuxCNC</nowiki> always makes the distinction, even when it 
+doesn't have to.  <nowiki>LinuxCNC</nowiki> uses kinematics to translate from one to the other.
 For machines like Sherlines and Bridgeports, where the part and machine 
-coordinates are the same, EMC uses a kinematics module called "trivkins",
+coordinates are the same, <nowiki>LinuxCNC</nowiki> uses a kinematics module called "trivkins",
 which stands for "trivial kinematics".  It is definitely trivial - it 
 simply copies the coordinates from one side to the other.
 
@@ -151,7 +151,7 @@ module is the ideal place to make such a correction.
 ### Leadscrew Compensation
  
 Leadscrew correction <b>could</b> be done in the kinematics module as
-well, but EMC treats it as a special case.  Since the error is parallel
+well, but <nowiki>LinuxCNC</nowiki> treats it as a special case.  Since the error is parallel
 to the travel of the screw, the correction is applied directly to the
 motor in question, not to any other machine coordinate.  That means it
 can be done downstream of the kinematics module, right before the commands
@@ -160,8 +160,8 @@ the coordinates are a single entity that consists of three linear and
 three angular values.  But after the kinematics, each "machine coordinate"
 is an independent value and can be compensated individually.)
 
-EMC1 had leadscrew compensation downstream of the kinematics, so that even
-with trivkins you could still do screw compensation.  EMC2 has hooks for
+The NIST version of what is now <nowiki>LinuxCNC</nowiki> had leadscrew compensation downstream of the kinematics, so that even
+with trivkins you could still do screw compensation.  <nowiki>LinuxCNC</nowiki> has hooks for
 the same thing, but the code is currently commented out.  (The actual
 compensation code is simple, but the method used for getting the compensation
 data from a file on disk to the realtime code that does the work was rather
