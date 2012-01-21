@@ -48,7 +48,7 @@ Here's what I got to highlight before giving up:
 
 Cool extras:
 
-* everything is case-insensitive, as w/ NGC/EMC2 (g1, and G1 are the same)
+* everything is case-insensitive, as w/ NGC/<nowiki>LinuxCNC</nowiki> (g1, and G1 are the same)
 * line breaks in comments break their highlighting to indicate the error
 * special comments allow whitespace around keyword (e.g. ( MSG , etc...)
 * identifiers inside special comments have their own highlight type
