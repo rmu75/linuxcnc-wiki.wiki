@@ -16,7 +16,7 @@ The next step is to tie the encoder to the appropriate halui control;
   setp halui.spindle-override.scale 0.01
   net tweekwheel-counts encoder.2.counts halui.spindle-override.counts 
 
-You should modify the halui.spindle-override.scale value to suite your encoder, 0.001 will give a slower update of the spindle speed than 0.1 for example. Once EMC2 is running, you can use the HAL-Meter to check the values increment and decrement appropriately. If they do, but in the wrong way compared to the direction of the control knob on the encoder, simply swap the phases around, A becomes B and B becomes A.
+You should modify the halui.spindle-override.scale value to suite your encoder, 0.001 will give a slower update of the spindle speed than 0.1 for example. Once <nowiki>LinuxCNC</nowiki> is running, you can use the HAL-Meter to check the values increment and decrement appropriately. If they do, but in the wrong way compared to the direction of the control knob on the encoder, simply swap the phases around, A becomes B and B becomes A.
 
 Once this is done, edit the ini file (my-mill.ini for example) and add in the following under the display section;
 
