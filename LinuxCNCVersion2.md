@@ -1,20 +1,16 @@
-THIS PAGE IS IN PROCESS OF BEING EDITED TO REFLECT THE AGREEMENT TO REBRAND EMC2 AS LINUXCNC
+# What is <nowiki>LinuxCNC</nowiki>?
 
-----
+<nowiki>LinuxCNC</nowiki> is software that runs on Linux, on most standard PCs, that can interpret G-code and run a CNC machine. It was originally developed on a milling machine, but support was added for lathes and many other types of machine. It can be used with mills, lathes, plasma cutters, routers, robots, and so on.
 
-# What is EMC2?
+# <nowiki>LinuxCNC</nowiki> vs its progenitor
 
-EMC2 is software that runs on Linux, on most standard PCs, that can interpret G-code and run a CNC machine. It was originally developed on a milling machine, but support was added for lathes and many other types of machine. It can be used with mills, lathes, plasma cutters, routers, robots, and so on.
+<nowiki>LinuxCNC</nowiki> is an effort currently underway to simplify, organize, and extend the original NIST-developed software in order to make it more developer friendly.  It got under way after meetings in 2003 where the difficulty in understanding and modifying the original version was a major topic of discussion.
 
-# EMC2 vs EMC1
+<nowiki>LinuxCNC</nowiki> is actively developed, so if you want to try the latest features you should run [Head](Head.html).  If you just want to make parts, you should run the latest [Released](Released.html) version.
 
-EMC2 is an effort currently underway to simplify, organize, and extend the original EMC software in order to make it more developer friendly.  It got under way after the 2003 EMC meetings where the difficulty in understanding and modifying the original version of EMC was a major topic of discussion.
+# What is different about <nowiki>LinuxCNC</nowiki>?
 
-EMC2 is actively developed, so if you want to try the latest features you should run [Head](Head.html).  If you just want to make parts, you should run the latest [Released](Released.html) version.
-
-# What is different about EMC2?
-
-The RCSlib (Real-time Control System) was replaced with libNML (Neutral Messaging Language) which is a pruned version with just the functionality needed to support the NML communications needed by EMC. The new libNML is part of the EMC2 code tree so it is no longer necessary to compile or include the original RCSlib. Some recent discussion on the IRC channel has lead to ideas as to how, in an ideal world we would implement the messaging layer within EMC2 ... as ideas form they are documented on the Emc2MessagingLayer page.
+The RCSlib (Real-time Control System) was replaced with libNML (Neutral Messaging Language) which is a pruned version with just the functionality needed to support the NML communications needed by <nowiki>LinuxCNC</nowiki>. The new libNML is part of the <nowiki>LinuxCNC</nowiki> code tree so it is no longer necessary to compile or include the original RCSlib. Some recent discussion on the IRC channel has lead to ideas as to how, in an ideal world we would implement the messaging layer within <nowiki>LinuxCNC</nowiki> ... as ideas form they are documented on the Emc2MessagingLayer page.
 
 Other parts of the code have been pruned somewhat to remove abandoned, non-Linux, platforms (Windows-NT and Sun-OS) and code with licensing restrictions incompatible with the open source nature of the project.
 
