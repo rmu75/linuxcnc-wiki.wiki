@@ -1,4 +1,4 @@
-Limit Switch and Homing Switch configurations and how they interact with each other and EMC2.<br>
+Limit Switch and Homing Switch configurations and how they interact with each other and <nowiki>LinuxCNC</nowiki>.<br>
 Home and limit switches are very desirable because they add protection and consistency to your machine.<br>
 Using a home switch allows soft limits to be consistently applied and if accurate enough, allow machining without re-touch-off of tools after power down.<br>
 Soft limits act just like physical limit switches do, they stop the axis when it tries to move beyond the set limit, though if the software is miss configured or the encoder is wrong etc they are not reliable.<br>
@@ -91,7 +91,7 @@ there.  Write something that will make sense to you when you are
 troubleshooting five years from now.
 
 Lines beginning with "net" create a HAL signal that connects things 
-together.  In this case, it connects a parport pin to EMC.  Everything 
+together.  In this case, it connects a parport pin to <nowiki>LinuxCNC</nowiki>.  Everything 
 after "net" is on one line (my mail client is wrapping the long lines, 
 and yours might too).  "X-home", "Y-home", "Z-home", and "XYZ-max-lim" 
 are signal names, and can be whatever makes sense to you.  The remaining 
