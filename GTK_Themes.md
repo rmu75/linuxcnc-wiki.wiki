@@ -1,4 +1,4 @@
-Starting in EMC 2.5 you may have Touchy and Gladevcp display using different themes then what the desktop uses.<br>
+Starting in <nowiki>LinuxCNC</nowiki> 2.5 you may have Touchy and Gladevcp display using different themes then what the desktop uses.<br>
 GTK themes control the look and feel of the windows such as basic color, icons, the way combo boxes work etc.<br>
 <br>
 Stock themes can be found in /usr/share/themes folder<br>
