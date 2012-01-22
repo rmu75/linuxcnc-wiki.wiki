@@ -463,4 +463,4 @@ finish cut. Ed
 
 ## # Links to other Examples
 
-[http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Oword](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Oword)
+[LinuxCNC Oword](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Oword)
