@@ -4,7 +4,7 @@
 ### # Purpose
 This page is a place for users to contribute useful .hal files and hal file snippets. See also: [ContributedComponents](ContributedComponents.html)
 
-### # How to use a .hal file with emc
+### # How to use a .hal file with <nowiki>LinuxCNC</nowiki>
 Edit the .hal file to customize it for your environment and put it in the same directory as your .ini file.
 Then add a new HALFILE = line to the [HAL] section of the .ini file.
 
@@ -62,5 +62,5 @@ net phZ sim-encoder.0.phase-Z => pluto-servo.dout.02
 
 start
 </pre>
-## # Files for use with emc
+## # Files for use with <nowiki>LinuxCNC</nowiki>
 
