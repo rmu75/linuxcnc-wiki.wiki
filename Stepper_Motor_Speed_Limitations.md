@@ -1,4 +1,4 @@
-# What Limits the Speed of a Stepper Motor in EMC2
+# What Limits the Speed of a Stepper Motor in <nowiki>LinuxCNC</nowiki>
 
 
 Among the things that slow down a stepper motor are:  Coil Inductance, drive voltage, resonance, decay mode,  microstepping, and the clocking limitations introduced by using the main thread to drive through the parallel port.  Here at the beginning I would like to discuss what the implications are for using stepper motors instead of very high speed (and high cost) servo systems.
