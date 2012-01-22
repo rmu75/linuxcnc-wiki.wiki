@@ -31,6 +31,11 @@ or [http://yoyo.ghost.pl/fb/?subPage=na_tapecie&tag=mGcodeGenerator](http://yoyo
 
 ## # download
 
+* *ver 0.2.02
+:New features:
+: - now you can define drill / impact speed in Z axis :)( usefully in case using two or leas leaf drills tools ) 
+:http://yoyo.ghost.pl/down/mGcodeGenerator_120122_1223_0.2.02.tar.bz2
+
 * *ver 0.2.01
 :New features:
 : - work path manager
