@@ -33,9 +33,9 @@ Typical coordinate systems used include:
 <tr><td>G59.3<td>G10 L2 P9
 </table>
 </html>
-At any time, one G5x coordinate system is in effect.  The G54 coordinate is in effect at EMC startup and after read ahead reaches M2.<br>
+At any time, one G5x coordinate system is in effect.  The G54 coordinate is in effect at <nowiki>LinuxCNC</nowiki> startup and after read ahead reaches M2.<br>
 
-G5x offsets are saved in the "var file" when exiting EMC and will retain their values until set via the below methods.
+G5x offsets are saved in the "var file" when exiting <nowiki>LinuxCNC</nowiki> and will retain their values until set via the below methods.
 
 The coordinate system offsets are modified by <tt>G10 L2 Pn
 ''(axes)''</tt>.  For instance, <tt>G10 L2 P1 Y-2</tt> changes the G54
@@ -139,7 +139,7 @@ system marker at the origin of the relative coordinate system.
 ### # Home and Home All
 In a machine with home switches, use these home switches to move the axis to its home location.<br>
 <br>
-In a machine without home switches, notify emc that the current axis position has been manually jogged to the home position.<br>
+In a machine without home switches, notify <nowiki>LinuxCNC</nowiki> that the current axis position has been manually jogged to the home position.<br>
 <br>
 Even in a machine without home switches, you should establish and use a home position.  After homing, the inifile soft limits are    applied, so you can be confident that the machine will not walk the    table right off the end of the leadscrew.<br>
 <br>
@@ -180,12 +180,12 @@ For example, the following procedure can be used to set the material origin usin
 
 ## # Other reasons for nonzero coordinates at start
 If you specified [TRAJ]POSITION_FILE, the contents of that file are read at startup and define initial axis positions.<br>
-    To forget these values once, exit emc and remove the file.  To never store these values, remove the POSITION_FILE line from your inifile.<br>
+    To forget these values once, exit <nowiki>LinuxCNC</nowiki> and remove the file.  To never store these values, remove the POSITION_FILE line from your inifile.<br>
 
-## # Features from other control systems not EMC related
+## # Features from other control systems not <nowiki>LinuxCNC</nowiki> related
 
 ### # G52 coordinate offset (not yet implemented)
-: -- this feature is not yet implemented into EMC but the below is an outline of how it would work -- <br>
+: -- this feature is not yet implemented into <nowiki>LinuxCNC</nowiki> but the below is an outline of how it would work -- <br>
 <br>
 The G52 command works very much like the above G92 when used but is very much more forgiving and operator friendly in use.<br>
 G52 works like having a child coordinate system G52 specifies an incremental shift to be added to the part zero location. Each G52 replaced the last G52 command <b>NOT</b> adding to it. 
@@ -225,7 +225,7 @@ There is not lathe code for G52<br>
 <br>
 
 ### # Common work coordinate offset (not yet implemented)
-: -- this feature is not yet implemented into EMC but the below is an outline of how it would work --
+: -- this feature is not yet implemented into <nowiki>LinuxCNC</nowiki> but the below is an outline of how it would work --
 <br>
 The Common work coordinate offset value becomes valid for all G5x coordinate values and is added to the machine Zero point.<br>
 eg, if we added a external coordinate offset value of X50.0mm Y-10.0mm all our work offsets (G5X) will stand of 50mm in X and -10mm in the Y axis planes respective.<br>
