@@ -1,7 +1,7 @@
-## Screenshots related to emc2
+## Screenshots related to <nowiki>LinuxCNC</nowiki>
 <toc>
 
-## # emc2 GUIS
+## # <nowiki>LinuxCNC</nowiki> GUIs
 
 ### # AXIS
 
@@ -12,6 +12,7 @@ Axis in lathe mode:
 ![axis-lathe-mm.png]({{ site.baseurl }}/images/axis-lathe-mm.png)
 
 Axis in Mill mode:
+
 ![axis_pcboard.png]({{ site.baseurl }}/images/axis_pcboard.png)
 
 Axis with PyVCP
@@ -20,21 +21,21 @@ Axis with PyVCP
 
 ![lathe_sim_pyvcp.png]({{ site.baseurl }}/images/lathe_sim_pyvcp.png)
 
-### # [TkEmc](TkEmc.html)
+### # <nowiki>TkLinuxCNC</nowiki>
 
 ![tkemc.png]({{ site.baseurl }}/images/tkemc.png)
 
-[TkEmc](TkEmc.html) & a custom panel
+<nowiki>TkLinuxCNC</nowiki> & a custom panel
 
 ![Dallur_vcp.png]({{ site.baseurl }}/images/Dallur_vcp.png)
 
-[TkEmc](TkEmc.html) & classicladder
+<nowiki>TkLinuxCNC</nowiki> & classicladder
 
 ![display_all.png]({{ site.baseurl }}/images/display_all.png)
 
 ### # HALUI
 
-HALUI pins represented by HalVCP
+HALUI pins represented by <nowiki>HalVCP</nowiki>
 
 ![haluihalvcp.png]({{ site.baseurl }}/images/haluihalvcp.png)
 
