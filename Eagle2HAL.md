@@ -4,19 +4,19 @@
 <toc>
 <br>
 
-With this workaround the EMC hardware abstraction (HAL-) layer can be configured with the aid of Eagle CAD Schematics editor.<br>
+With this workaround the <nowiki>LinuxCNC</nowiki> hardware abstraction (HAL-) layer can be configured with the aid of Eagle CAD Schematics editor.<br>
 Since the export script and the library are a workaround for configuring hal-layer, basic knowledge about EAGLE and the hal-components are required.<br>
 The library contains only part of the hal components and makes no claim to be complete!<br>
-The export script does not check for any errors, so debugging is made by starting emc and checking stdout/stderr-debug-prints
+The export script does not check for any errors, so debugging is made by starting <nowiki>LinuxCNC</nowiki> and checking stdout/stderr-debug-prints
 
 
 ## # Requirements
 
-* [EMC2](http://www.linuxcnc.org) (tested with version 2.2.2)
+* [LinuxCNC](http://www.linuxcnc.org) (tested with version 2.2.2)
 * [Eagle CAD](http://www.cadsoft.de) (tested with version 4.16r1)
 * [Eagle2HAL](http://wiki.linuxcnc.org/uploads/eagle2hal.tar.gz) for eagle (includes library with hal-components and an export-script to generate hal-files)
 
-* [eagle2hal-2.4](http://wiki.linuxcnc.org/uploads/eagle2hal-2.4.zip) library + export script updated for EMC2 2.4 / Eagle 5.13 -- Ed Nisley [Logitech gamepad schematics](http:http://softsolder.com/2010/10/23/logitech-gamepad-as-emc2-pendant-eagle-schematics-for-the-joggy-thing/)
+* [eagle2hal-2.4](http://wiki.linuxcnc.org/uploads/eagle2hal-2.4.zip) library + export script updated for <nowiki>LinuxCNC</nowiki> 2.4 / Eagle 5.13 -- Ed Nisley [Logitech gamepad schematics](http:http://softsolder.com/2010/10/23/logitech-gamepad-as-emc2-pendant-eagle-schematics-for-the-joggy-thing/)
 
 * [upload:eagle2hal.tar.gz] The same with eagle2hal-2.4 with more hal components. I add paragraph 6 for hal component creation in eagle library. Charalampos Alexopoulos
 
@@ -38,7 +38,7 @@ Now add a value to that device and enter the complete line to be written to the 
 There are some predefined LOADRT_... - devices in the library that have no real special meaning and are treated as a generic 'LOADRT'-device.
 
 ### # thread
-I know of two threads that are running im EMC realtime: BASE-THREAD and SERVO-THREAD (maybe there are more...).
+I know of two threads that are running im <nowiki>LinuxCNC</nowiki> realtime: BASE-THREAD and SERVO-THREAD (maybe there are more...).
 If you want to hook functions into a thread you can do this by adding a 'THREAD'-Device to the schematic. Name this instance correctly, the export-script will use the name too hook the functions into this thread.
 
 If the time-slot is important, you can choose between serveral time slots (negative and positive ones). If they are not sufficiant, just edit the device in the library and add some more pins by keeping the naming conventions...
