@@ -37,7 +37,7 @@ run the RTAI latency test.
 :window and type in "latency-test" and follow the bouncing ball. Then run
 :Stepconf Wizzard... This is getting so easy heck even I can do it, BJT.==
 
-DO NOT TRY TO RUN EMC2 WHILE THE TEST IS RUNNING
+DO NOT TRY TO RUN <nowiki>LinuxCNC</nowiki> WHILE THE TEST IS RUNNING
 
 On Ubuntu Dapper, you can run the test by opening a shell and doing:
 
@@ -100,11 +100,11 @@ be a little dissapointing, especially if you use microstepping or have very
 fine pitch leadscrews.  If the numbers are 100uS or more (100,000 nanoseconds),
 then the PC is not a good candidate for software stepping.  Numbers over 
 1 millisecond (1,000,000 nanoseconds) mean the PC is not a good candidate for
-EMC, regardless of whether you use software stepping or not.
+<nowiki>LinuxCNC</nowiki>, regardless of whether you use software stepping or not.
 
 Note that if you get high numbers, there may be ways to improve them.  For
 example, one PC had very bad latency (several milliseconds) when using the
-onboard video.  But a $5 used Matrox video card solved the problem - EMC
+onboard video.  But a $5 used Matrox video card solved the problem - <nowiki>LinuxCNC</nowiki>
 does not require bleeding edge hardware.  See the [TroubleShooting](TroubleShooting.html) page
 for more on this topic.
 
@@ -147,7 +147,7 @@ Once you find the numbers, write them down too - you need them in the next step.
 
 ### # Choose your BASE_PERIOD
 
-BASE_PERIOD is the "heartbeat" of your EMC computer.  Every period,
+BASE_PERIOD is the "heartbeat" of your <nowiki>LinuxCNC</nowiki> computer.  Every period,
 the software step generator decides if it is time for another step
 pulse.  A shorter period will allow you to generate more pulses per
 second, within limits.  But if you go too short, your computer will
@@ -206,7 +206,7 @@ But you can't start celebrating yet.  Note that 13uS is a very short
 period.  If you try to run the step generator every 13uS, there might
 not be enough time left to run anything else, and your computer will
 lock up.  If you are aiming for periods of less than 25uS, you should
-start at 25uS or more, run EMC, and see how things respond.  If all is
+start at 25uS or more, run <nowiki>LinuxCNC</nowiki>, and see how things respond.  If all is
 well, you can gradually decrease the period.  If the mouse pointer
 starts getting sluggish, and everything else on the PC slows down,
 your period is a little too short. Go back to the previous value that
@@ -232,7 +232,7 @@ is as good as we can make it.  But the Gecko can be improved.
 
 The problem with the G202 is the 20uS hold time requirement.  That
 plus the 11uS latency is what forces us to use a slow 31uS period.
-But the EMC2 software step generator has some parameters that let
+But the <nowiki>LinuxCNC</nowiki> software step generator has some parameters that let
 you increase the various time from one period to several.  For example,
 if steplen is changed from 1 to 2, then it there will be two periods
 between the beginning and end of the step pulse.  Likewise, if dirhold
