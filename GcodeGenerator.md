@@ -3,7 +3,7 @@
 <toc>
 
 ## # about
-It is a script for Blender. It can generate gcode ideal for emc^2 :) it export from mesh  ( vertex / edge / edges (outlines) / objects ) to 2d, 2.5d and full 3d  for (3axis mill). 
+It is a script for Blender. It can generate gcode ideal for <nowiki>LinuxCNC</nowiki> :) it export from mesh  ( vertex / edge / edges (outlines) / objects ) to 2d, 2.5d and full 3d  for (3axis mill). 
 
 ## # donation
 :collect on the new hardware to write code.
@@ -13,7 +13,7 @@ It is a script for Blender. It can generate gcode ideal for emc^2 :) it export f
 
 ## # requirements
 
-* *program capable of reading the file type gcode. not necessarily emc:)
+* *program capable of reading the file type gcode. not necessarily <nowiki>LinuxCNC</nowiki>)
 * *blender
 * *python
 * *linux / windows
