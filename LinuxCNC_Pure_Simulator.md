@@ -6,7 +6,7 @@
 The simulator mode is useful for playing with gcode onscreen, but not for measuring jitter or driving actual machinery.
 
 ### Ubuntu Oneiric 11.10
-There is no precompiled package for this release, but the simulator can be installed manually by following [these steps](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Build_A_Simulator_Manually,)
+There is no precompiled package for this release, but the simulator can be installed manually by following [these steps](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Build_A_Simulator_Manually)
 
 ### Ubuntu Natty Narwhal 11.04
 EMC2 is not supporting 11.04, but the simulator can be installed on 64-bit hardware with following package:<br>
