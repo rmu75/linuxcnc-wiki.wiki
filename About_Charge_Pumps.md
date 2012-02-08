@@ -1,6 +1,6 @@
 # Charge Pump Overview
 
-In the most basic terms, in the LinuxCNC context, a charge pump is an HAL component that toggles a logic state at the rate of the thread that invokes it ( [http://www.linuxcnc.org/docview/html/man/man9/charge_pump.9.html](http://www.linuxcnc.org/docview/html/man/man9/charge_pump.9.html) ). There is one input, charge-pump.enable which allows the output to toggle when no signal is connected (defaults to TRUE) or the input is TRUE. There is one output, charge-pump.out, which is either toggling TRUE/FALSE or is FALSE when the input is FALSE.
+In the most basic terms, in the <nowiki>LinuxCNC</nowiki> context, a charge pump is an HAL component that toggles a logic state at the rate of the thread that invokes it ( [http://www.linuxcnc.org/docview/html/man/man9/charge_pump.9.html](http://www.linuxcnc.org/docview/html/man/man9/charge_pump.9.html) ). There is one input, charge-pump.enable which allows the output to toggle when no signal is connected (defaults to TRUE) or the input is TRUE. There is one output, charge-pump.out, which is either toggling TRUE/FALSE or is FALSE when the input is FALSE.
 
     Input     |  Output
     ___________________
@@ -8,11 +8,11 @@ In the most basic terms, in the LinuxCNC context, a charge pump is an HAL compon
     TRUE      |  Toggle
     FALSE     |  FALSE
 
-Typically, the charge pump is used as a check for LinuxCNC being up and running, also known as a watchdog.
+Typically, the charge pump is used as a check for <nowiki>LinuxCNC</nowiki> being up and running, also known as a watchdog.
 
 The HAL component estop_latch ( [http://www.linuxcnc.org/docview/html/man/man9/estop_latch.9.html](http://www.linuxcnc.org/docview/html/man/man9/estop_latch.9.html) ) also contains a charge pump, but is calls it a watchdog. The watchdog toggles while ok-out is TRUE. If a fault occurs, making fault-in TRUE, the watchdog stops at the last state and won't restart until the fault is cleared and estop_latch is reset (fault-in=FALSE, ok-in=TRUE, and reset=goes FALSE to TRUE). The watchdog frequency is the same as the charge_pump would be, or 1/(2 * thread period) (example below).
 
-For systems that use the parallel ports for axes and/or peripheral control, the parallel port pins can be in unknown states as the computer boots up and LinuxCNC loads. This can invoke unwanted or unsafe action of the machine. To fix this, the axes and peripherals can be designed to be disabled or powered off until the charge pump becomes active. For machines that use hardware signal generators, this usually isn't a problem because LinuxCNC needs to be up and running in order for LinuxCNC to communicate to the signal generator. If any part of the machine is directly controlled by a parallel port pin, then the use of the charge pump should be considered. The charge pump can also be used to check for signals that could be shorted to ground or a DC voltage, such as limit switches and sensors (verify).
+For systems that use the parallel ports for axes and/or peripheral control, the parallel port pins can be in unknown states as the computer boots up and <nowiki>LinuxCNC</nowiki> loads. This can invoke unwanted or unsafe action of the machine. To fix this, the axes and peripherals can be designed to be disabled or powered off until the charge pump becomes active. For machines that use hardware signal generators, this usually isn't a problem because <nowiki>LinuxCNC</nowiki> needs to be up and running in order for <nowiki>LinuxCNC</nowiki> to communicate to the signal generator. If any part of the machine is directly controlled by a parallel port pin, then the use of the charge pump should be considered. The charge pump can also be used to check for signals that could be shorted to ground or a DC voltage, such as limit switches and sensors (verify).
 
 The term charge pump is used because when the charge pump signal is connected to a parallel port pin, the resulting 0 and 5 Volt toggling output can be considered a stream of 5 Volt charge packets. A common way to detect the charge pump signal is to "pump" the charge packets into a circuit that collects the packets and charges up a capacitor (charge bucket). If there are enough packets to charge up the capacitor, the capacitor voltage gets high enough to trip the detector circuit's output. If the charge pump is stuck TRUE or FALSE no packets get pumped, just a constant 0 or 5 Volts result, which the detector will not pass on. When the charge pump is toggling and stable, the capacitor will charge and the detector output will change.
 
@@ -30,7 +30,7 @@ A common base period is 50000 nanoseconds (see your .ini file), or .00005 second
 The next step is to connect the charge pump signal to the outside world. Typically, the output would be connected to a parallel port pin such as,
     "net myCPname charge-pump.out => parport.0.pin-17-out". 
 
-With this, pin 17 would toggle when LinuxCNC starts. For more control, the enable could be connected to a signal that would control it. An example is,
+With this, pin 17 would toggle when <nowiki>LinuxCNC</nowiki> starts. For more control, the enable could be connected to a signal that would control it. An example is,
     "net notEstop iocontrol.0.user-enable-out => charge-pump.enable" 
 
 to have the charge pump run except with an e-stop, or
@@ -46,45 +46,65 @@ estop_latch is used in a similar way to the charge_pump usage described above,
 
 This Tormach configuration uses an estop_latch watchdog: [http://git.linuxcnc.org/gitweb?p=emc2.git;a=tree;f=configs/tormach;hb=HEAD](http://git.linuxcnc.org/gitweb?p=emc2.git;a=tree;f=configs/tormach;hb=HEAD)
 
-![cp_overview-1a.png]({{ site.baseurl }}/images/cp_overview-1a.png)
-
 ----
-<b>Charge Pump Detectors</b>
-
-Charge pump detectors can range from the capacitor circuit mentioned above to a PLC (verify) controller. Some examples are shown below.
-
+## Charge Pump Detectors
+<html>
+  <table>
+    <tr>
+      <td style="font-size:smaller">Charge pump detectors can range from the capacitor circuit mentioned above to a PLC (verify?) controller. Some examples are shown below.</td>
+      <td><img style="float:right" src="http://wiki.linuxcnc.org/uploads/cp_overview-1a.png"></td>
+    </tr>
+  </table>
+</html>
 (This is a work in progress and needs to be filled in. Those with information are invited to add or revise anything on this page.)
 ----
-  (diode/cap/schmitt)
-![cp1.png]({{ site.baseurl }}/images/cp1.png) <br>
-<br>
-The circuit above should output CP_GOOD high for a wide range of input frequencies, so may not catch an intermittent fault or change in frequency, but would also be tolerant of input noise. The 1MOhm bucket leak resistor shown will delay the output around .4 seconds (400ms) after the loss of AC input. Reducing the resistance can reduce this lag time, but will increase the minimum frequency to keep CP_GOOD high, which may not be a bad thing. The output is unstable around the frequency fault trip points, so the normal input frequency should be a fair bit away from the trip point frequency.
+## <nowiki>Diode/Cap/Schmitt Method</nowiki>
+<html>
+  <table>
+    <tr>
+      <td style="font-size:smaller">This circuit should output CP_GOOD high for a wide range of input frequencies, so may not catch an intermittent fault or change in frequency, but would also be tolerant of input noise. The 1MOhm bucket leak resistor shown will delay the output around .4 seconds (400ms) after the loss of AC input. Reducing the resistance can reduce this lag time, but will increase the minimum frequency to keep CP_GOOD high, which may not be a bad thing. The output is unstable around the frequency fault trip points, so the normal input frequency should be a fair bit away from the trip point frequency.</td>
+      <td><img style="float:right" src="http://wiki.linuxcnc.org/uploads/cp1.png"></td>
+    </tr>
+  </table>
+</html>
 ----
-  (lm567 tone decoder)
-![lm567_decoder.png]({{ site.baseurl }}/images/lm567_decoder.png) <br>
-<br>
-This chip could be the basis for charge pump detector with a means to control the low and high frequency trip points. A reaction time is not known. The plan is to breadboard a circuit in the near future (maybe, as of 2011/01/09).
-
-I played with the above circuit on a breadboard but could not get a reliable output. My first guess is that this analog chip doesn't like a square wave input. A square wave has harmonics that the chip may be picking up. I may need to condition the input to look more like a sine wave. More to come.
+## <nowiki>lm567 Tone Decoder Method</nowiki>
+<html>
+  <table>
+    <tr>
+      <td style="font-size:smaller">This chip could be the basis for charge pump detector with a means to control the low and high frequency trip points. A reaction time is not known. The plan is to breadboard a circuit in the near future (maybe, as of 2011/01/09).
+<br><br>
+I played with the above circuit on a breadboard but could not get a reliable output. My first guess is that this analog chip doesn't like a square wave input. A square wave has harmonics that the chip may be picking up. I may need to condition the input to look more like a sine wave. More to come.</td>
+      <td><img style="float:right" src="http://wiki.linuxcnc.org/uploads/lm567_decoder.png"></td>
+    </tr>
+  </table>
+</html>
   ---
-I made another try with fairly good success.<br>
-![lm567_base_thd-1a.jpg]({{ site.baseurl }}/images/lm567_base_thd-1a.jpg)
+<html>
+  <table>
+    <tr>
+      <td style="font-size:smaller">I made another try with fairly good success.
 <br><br>
 I may have had a bad connection, or changing to a twisted pair on the input, or new component values may have helped. The output starts coming on at 8.7kHz and goes back off around 10.2kHz. The on/off transition is pretty small and stable. The output remained off at all other frequencies. Using Stepgen to produce short pulses instead of a 50% duty signal did not work well. I didn't measure reaction time, but it seemed instant, so should be less than 100ms. The VCO (voltage controlled oscillator) resistor and capacitor will need to be tuned to have the VCO run at the charge pump frequency. A potentiometer voltage divider is recommended to get the 5 Volt input signal down to .1V to .2V RMS range. The higher the input voltage the wider the output "on" region. The filter capacitor on pin 2 also is used to adjust this "on" region.
+<br><br>
+An opto-isolator chip on the input might be a good thing. The (open collector) output can sink up to 100mA, so a small mechanical relay or an SSR (solid state rely) can be connected to control mains voltage to power supplies, or DC to drivers. (See National datasheet: <a href="http://www.national.com/ds/LM/LM567.pdf">http://www.national.com/ds/LM/LM567.pdf</a> )
+<br><br>
+This kit, with changes to some of the component values, may come in handy: <a href="http://www.ramseyelectronics.com/cgi-bin/commerce.exe?preadd=action&key=TD1">http://www.ramseyelectronics.com/cgi-bin/commerce.exe?preadd=action&key=TD1</a></td>
+      <td><img style="float:right" src="http://wiki.linuxcnc.org/uploads/lm567_base_thd-1a.jpg"></td>
+    </tr>
+  </table>
+</html>
 
-An opto-isolator chip on the input might be a good thing. The (open collector) output can sink up to 100mA, so a small mechanical relay or an SSR (solid state rely) can be connected to control mains voltage to power supplies, or DC to drivers. (See National datasheet: [http://www.national.com/ds/LM/LM567.pdf](http://www.national.com/ds/LM/LM567.pdf) )
-
-This kit, with changes to some of the component values, may come in handy: [http://www.ramseyelectronics.com/cgi-bin/commerce.exe?preadd=action&key=TD1](http://www.ramseyelectronics.com/cgi-bin/commerce.exe?preadd=action&key=TD1)
 ----
-  (PMDX)
+## PMDX
 The PMDX-121, PMDX-122, PMDX-131, and PMDX-132 utilize an analog charge pump like the first schematic above except for the component values. They are optimized for operation with a charge pump with a minimum frequency of 100 Hz and a maximum of greater than 1 MHz. The values are chosen to require at least 3 full cycles of the charge pump signal before activation in order to ignore most BIOS and Windows boot sequences that test the parallel port.
 
 The PMDX-125 and PMDX-126 (and probably any future products) utilize a micro-controller to count a minimum number of valid charge pump cycles before activation and to force deactivation after a fixed time interval without a charge pump cycle.
 ----
-  (CNC4PC)
-CNC4PC has a stand alone detector along with a detector on many of their breakout boards. They are intended to work with Mach's 12.5kHz pump. Information that could help someone understand how these detectors work and how to use these with LinuxCNC could be inserted here.
+## CNC4PC
+CNC4PC has a stand alone detector along with a detector on many of their breakout boards. They are intended to work with Mach's 12.5kHz pump. Information that could help someone understand how these detectors work and how to use these with <nowiki>LinuxCNC</nowiki> could be inserted here.
 ----
-  (AVR)
+## AVR Method
 I have made up a breadboard with an ATtiny2313 with software that times the interval between charge pump rising edges. The interval value is then compared to a parameter value. Any interval over the parameter is considered CP_GOOD. The reaction time to a fault condition can be less than 1ms, depending on the fault sensing algorithm. This could be very flexible. The following C file is just a first attempt. The serial connection is for getting a status display, but will move to a means for a user interface. The LEDs will will move to being a status display for normal use when the serial port is not connected.
 
 <pre>~~~~~~~~~~
@@ -188,24 +208,24 @@ void
 
 ~~~~~~~~~~
 ----
-  (PLC)
+## PLC Method
 
 I know nothing about PLC's but I suspect there are Ladder components that could be assembled into a pump detector.
 ----
-<b>System Examples</b>
+# System Examples
 
-  (KX3)
+## KX3
 
 An example of a KX3 mill using a CNC4PC pump detector is here:<br>
 [http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?KX3](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?KX3)
 
 ----
-  (Mazak)
+## Mazak
 An example of a Mazak mill mentioning a PMDX pump detector is here:<br>
 [http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?MazakEstopChain](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?MazakEstopChain)
 
 ----
-  (Tormach)
+## Tormach
 This Tormach configuration uses an estop_latch watchdog:<br>
 [http://git.linuxcnc.org/gitweb?p=emc2.git;a=tree;f=configs/tormach;hb=HEAD](http://git.linuxcnc.org/gitweb?p=emc2.git;a=tree;f=configs/tormach;hb=HEAD)
 ----
