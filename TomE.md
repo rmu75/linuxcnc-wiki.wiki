@@ -1,1 +1,1 @@
-You can contact me with questions at: tom-emc@bgp.nu
+You can contact me with questions about this page at: tom-emc@bgp.nu
