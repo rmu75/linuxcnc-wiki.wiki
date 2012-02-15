@@ -244,7 +244,7 @@ the machine will not make a move unless this position is specified in the [EMCIO
 with a statement that follows the format: TOOL_CHANGE_POSITION = 0 0 2 (In this example 0 0 2 refers to X Y Z absolute machine coordinates)
 This is specified in more detail here:
 
-[http://www.linuxcnc.org/docs/devel/html/config_ini_config.html#sub:[EMCIO]-Section](http://www.linuxcnc.org/docs/devel/html/config_ini_config.html#sub:[EMCIO]-Section)
+[http://www.linuxcnc.org/docs/html/config_ini_config.html#sub:%5BEMCIO%5D-Section](http://www.linuxcnc.org/docs/html/config_ini_config.html#sub:%5BEMCIO%5D-Section)
 
 Add in reference to upcoming EMC 2.3 options for faster tool offset 
 calibration.
