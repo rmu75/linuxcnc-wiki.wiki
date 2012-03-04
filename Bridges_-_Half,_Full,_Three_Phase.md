@@ -6,7 +6,7 @@ The most common EMC2 application of a bridge, would be a pair of h-bridges drivi
 
 (The L298 found elsewhere in this wiki should be considered part of the bridge category. Some controllers have bridges included as part of the assembly, so more insight may be found in consulting those sources.)
 ----
-<b>BLDC FAN7382 for review (not tested!!!)  </b><br>
+<b>BLDC FAN7382 (tested 2012-03-04)  </b><br>
 :FAN7382, a monolithic half-bridge gate driver IC, can drive MOSFETs and IGBTs that operate up to +600V <br>
 :upload:bldc-fan7382_02.01_wiki_sch.pdf
 
@@ -15,9 +15,12 @@ The most common EMC2 application of a bridge, would be a pair of h-bridges drivi
 :(Ed: I presume to be used with a gate driver, but I could be wrong -kw) <br>
 :upload:bldc-IR3120_00.03_wiki_sch.pdf
 
-<b>BLDC BUZ11 for review (not tested!!!)  </b><br>
+<b>BLDC BUZ11 (tested 2012-03-04)  </b><br>
 :Three-phase half-bridge based on BUZ11's, 30A, 50V, 0.040 Ohm, N-Channel Power MOSFET <br>
 :upload:bldc-buz11_01.07_wiki_sch.pdf
+
+<b>Test setup for FAN7382 and BUZ11 board </b><br>
+:![IMG_2856.JPG]({{ site.baseurl }}/images/IMG_2856.JPG)
 
 <b>PMSM Inverter for review (not tested!!!)  </b><br>
 :FSAM10SH60A IGBT inverter bridge based, 600V-10A 3-phase<br>
@@ -39,3 +42,4 @@ The most common EMC2 application of a bridge, would be a pair of h-bridges drivi
 :upload:SI9978-small-DC-motor.tar.gz <br>
 ----
 (Draft 2011/02/13 Kirk Wallace) <br>
+(edited 2012-03-04 Joachim Franek) <br>
