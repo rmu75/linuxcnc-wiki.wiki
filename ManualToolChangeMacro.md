@@ -1,6 +1,6 @@
 Les N. originally came up with this work around to allow jogging while paused in LinuxCNC a few years ago to make tool changes easier. 
 
-I have added it here as it has been passed around between a few people on the email list and as such it needs to be included in the Wiki.
+This has been passed around between a few people on the email list and as such it needs to be included in the Wiki.
 
 There have been some safety concerns regarding this change, but several people are using it.  So as usual take safety precautions and keep you hand near the Estop button while testing this.  
 
