@@ -34,8 +34,7 @@ EMC won't close properly while the manual tool change dialog is showing
 
 The existing file is called "hal_manualtoolchange" and if your system is "installed" and not a rip setup (run in place development setup), look in /usr/bin for it.  
 
-This is the altered tool change macro.  You probably need to right click this file and alter the properties and set it to be executable
-once you get it into your system.
+This is the altered tool change macro.  Save the text into a file and set it to be executable or simply alter the original file.
 
 upload:toolchange
 
