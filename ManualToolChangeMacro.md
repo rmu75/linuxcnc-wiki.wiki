@@ -1,4 +1,4 @@
-Note: this file will not work with 2.4 or newer versions of LinuxCNC unless modified to not look for the [EMC]NML_FILE in the ini file.
+<b>Note: this file will not work with 2.4 or newer versions of LinuxCNC unless modified to not look for the [EMC]NML_FILE in the ini file.</b>
 
 Les N. originally came up with this work around to allow jogging while paused in LinuxCNC a few years ago to make tool changes easier. 
 
