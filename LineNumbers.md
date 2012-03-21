@@ -38,6 +38,7 @@ sloc's shall have the following features:
 * retrieving the source context: given an sloc, retrieve the corresponding source context, with type, coordinates (file/string, start, end)
 * * ubiquitous retrieval of source context: given an sloc, ideally one should be able to look up a source contexts from everywhere within linuxcnc. This includes all userland components and kernel modules, and shall work regardless whether the UI is run on the same or a different machine than task.
 
+Note that support for source location and source context are independent of the language being used, be it rs274ngc, canterp, python, any new pluggable interpreter. A good implementation should be able to handle any current or future language.
 
 Please add/change as you see fit.
 
@@ -57,4 +58,14 @@ This might or might not be an issue or make sense, I'm posing this to discussion
 
 * Affected components: interpreter, task, motion, UI and related python modules; the tcl bindings I didnt look at.
 
-* representing an sloc in HAL: unclear. A type/id/offset start/end tuple could do, but is less than elegant.
+* representing an sloc in HAL: unclear. A type/id/offset start/end tuple could do, but is less than elegant. Very easy to do in redis.
+
+
+## Related bugs + missing features:
+
+[http://sourceforge.net/tracker/index.php?func=detail&aid=3440704&group_id=6744&atid=106744](http://sourceforge.net/tracker/index.php?func=detail&aid=3440704&group_id=6744&atid=106744)
+[http://sourceforge.net/tracker/index.php?func=detail&aid=2005148&group_id=6744&atid=106744](http://sourceforge.net/tracker/index.php?func=detail&aid=2005148&group_id=6744&atid=106744)
+
+Note there are several 'close bugs' with RFL, but some have less-than-optimal solutions.
+
+[http://git.linuxcnc.org/gitweb?p=emc2.git;a=commit;h=73dcf03ed13064416219f2eff7150bb683e53530](http://git.linuxcnc.org/gitweb?p=emc2.git;a=commit;h=73dcf03ed13064416219f2eff7150bb683e53530)
