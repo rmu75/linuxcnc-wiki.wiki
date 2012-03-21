@@ -57,7 +57,12 @@ This might or might not be an issue or make sense, I'm posing this to discussion
 
 * unique line numbers in MDI mode:  Looking at the task code and some comments for pseudoMdiLineNumber I think there's a requirement for non-repeating line numbers in MDI execution. I would like to know where this comes from (IOW: what would break if they werent). A potential answer is: to uniquely correlate an MDI statement with a pseudoMdiLineNumber if several MDI statements are queued. I am unsure about this and looking for clarification.
 
-* Affected components: interpreter, task, motion, UI and related python modules; the tcl bindings I didnt look at.
+* Affected components/impact: 
+* * interpreter: extensive
+* * task: some
+* * motion: some (cosmetic, e.g. command.c around line 236)
+* * UI and related python modules
+* * tcl bindings: I didnt look at it yet.
 
 * representing an sloc in HAL: unclear. A type/id/offset start/end tuple could do, but is less than elegant. Very easy to do in redis.
 
@@ -65,8 +70,9 @@ This might or might not be an issue or make sense, I'm posing this to discussion
 ## Related bugs + missing features:
 
 [http://sourceforge.net/tracker/index.php?func=detail&aid=3440704&group_id=6744&atid=106744](http://sourceforge.net/tracker/index.php?func=detail&aid=3440704&group_id=6744&atid=106744)
+
 [http://sourceforge.net/tracker/index.php?func=detail&aid=2005148&group_id=6744&atid=106744](http://sourceforge.net/tracker/index.php?func=detail&aid=2005148&group_id=6744&atid=106744)
 
-Note there are several 'close bugs' with RFL, but some have less-than-optimal solutions.
+Note there are several closed bugs with RFL, but some have less-than-optimal solutions.
 
 [http://git.linuxcnc.org/gitweb?p=emc2.git;a=commit;h=73dcf03ed13064416219f2eff7150bb683e53530](http://git.linuxcnc.org/gitweb?p=emc2.git;a=commit;h=73dcf03ed13064416219f2eff7150bb683e53530)
