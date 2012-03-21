@@ -22,7 +22,7 @@ Revisiting the original idea of an integer for source location, it becomes prett
 
 ## Reparing 'line numbers' : introducing 'source location'
 
-To make a terminologic cut, I will name the replacement for line numbers 'source location' (sloc). This will be a new datatype, less trivial than 'line numbers', and able to uniquely denote a 'source context'. A 'source context' will likely be a range of characters of some form (a range of bytes in an MDI string, a line or a word in a NGC file, a line in a Python file). Note that a 'line' may contain one or several source contexts.
+To make a terminologic cut, I will name the replacement for line numbers 'source location' (sloc). This will be a new datatype which will encompass the current line numbers, and able to uniquely denote a 'source context'. A 'source context' will likely be a range of characters of some form (a range of bytes in an MDI string, a line or a word in a NGC file, a line in a Python file). Note that a 'line' may contain one or several source contexts.
 
 ### Preliminary requirements
 
