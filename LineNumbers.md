@@ -1,6 +1,6 @@
 # Line Number handling in Linuxcnc
 
-One of the glaring linuxcnc defects which I think is due for repair is the current sorry state of affairs with respect to "line numbers".
+One linuxcnc defect which I think is due for repair is the current  state of affairs with respect to "line numbers".
 
 The issue is quite complex, touches many corners of linuxcnc and has substantial breakage potential. Repair will not be achieved by a casual evening fix - some planning and design is required.
 
