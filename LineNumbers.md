@@ -53,8 +53,8 @@ This might or might not be an issue or make sense, I'm posing this to discussion
 
 ## Open questions:
 
-* "unique line numbers in MDI mode": 
-Looking at the task code and some comments for pseudoMdiLineNumber I think there's a requirement for non-repeating line numbers in MDI execution. I would like to know where this comes from (IOW: what would break if they werent). A potential answer is: to uniquely correlate an MDI statement with a pseudoMdiLineNumber if several MDI statements are queued. I am unsure about this and looking for clarification.
+* unique line numbers in MDI mode:  Looking at the task code and some comments for pseudoMdiLineNumber I think there's a requirement for non-repeating line numbers in MDI execution. I would like to know where this comes from (IOW: what would break if they werent). A potential answer is: to uniquely correlate an MDI statement with a pseudoMdiLineNumber if several MDI statements are queued. I am unsure about this and looking for clarification.
 
-* "Affected components": interpreter, task, motion, UI and related python modules; the tcl bindings I didnt look at.
+* Affected components: interpreter, task, motion, UI and related python modules; the tcl bindings I didnt look at.
 
+* representing an sloc in HAL: unclear. A type/id/offset start/end tuple could do, but is less than elegant.
