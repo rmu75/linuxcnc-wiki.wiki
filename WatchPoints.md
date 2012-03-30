@@ -126,6 +126,31 @@ to call arbitrary Python code (eg a boundary test). However, there is
 currently no action associated with such a statement (like aborting
 the interpreter).
 
+## Example for a complex start condition
+
+The watchpoint in the following example reads as:
+
+* start executing when in Oword subroutine 'mysub' AND
+* the named parameter '#<val>' exists AND
+* #<val> is < 2
+
+    ;load and point on the next line in Axis, then RFL - this will override the default run-from-line watchpoint
+    ;py,this.set_watchpoint(0,"this.sub_context[this.call_level].subname == 'mysub' and this.params.exists('val') and this.params['val'] < 3")
+
+    o<mysub> sub
+
+    o200 if [#1 GT 0]
+    (debug, before val assignment)
+    #<val> = #1
+    (debug,val=#<val>)
+    o<mysub> call [#1 - 1]
+    o200 endif
+    o<mysub> endsub
+
+    o<mysub> call [5]
+    m2
+
+
 ## Performance
 
 "Oh my god, he's executing Python code on every block". To gauge the problem, I did some ballpark measurements. The upshot is:
