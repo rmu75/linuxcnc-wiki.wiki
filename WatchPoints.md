@@ -108,8 +108,7 @@ uses could be:
 * more complex start conditions (up to the outright whacky), like: "run from line X in procedure Y  but only if parameter Z has value foo", or "start after third  recursion of procedure X"
 * assertions, for instance arbitrary axis/joint boundary tests: "assert that the controlled point fulfills condition X", where X is some arbitrary test of a geometric property defined in Python.
 * stop conditions: RFL could easily be supplemented by a Run-To-line.
-* breakpoints: doable, but pending better support of multiple interpreter
-    contexts in Linuxcnc
+* breakpoints: doable, but pending better support of multiple interpreter contexts in Linuxcnc
 
 I havent fully thought through the implications for stepping, and
 motion for that matter. I think some use can be made, but for that I
