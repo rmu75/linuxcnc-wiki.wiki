@@ -83,6 +83,21 @@ To see how it works, build this branch, turn on debugging to
 should see the WATCHPOINT_UPDATE changes and the moves only starting
 after the given line.
 
+## Python bindings
+
+The new methods are exposed to Python internally and can be used through the ';py,...python code...' pseudocomment feature, see tests/interp/watchpoints .
+
+Example:
+
+    ; define two watchpoints (default to active)
+    ;py,this.set_watchpoint(0,"this.sequence_number > 7")
+    ;py,this.set_watchpoint(1,"this.sequence_number < 10")
+    ;py,this.set_watchpoint(1,"if this.sequence_number > 10: print 'l>10:',this.sequence_number")
+
+    ;py,print "line=",this.sequence_number
+    ;py,this.print_watchpoints()
+    ;py,this.execute_watchpoints()
+
 ## Other uses
 
 Watchpoints are not limited to emulating run-from-line. Some other
