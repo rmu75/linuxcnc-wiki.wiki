@@ -66,10 +66,8 @@ shows how it can be done. What is does is:
 
 * introduce some new interpreter methods to add and manipulate watchpoints
 * * set_watchpoint(int num, const char *expression)
-* * delete_watchpoint(int num)
 * * print_watchpoints()
 * * execute_watchpoints()
-* * modify_watchpoint(int num, int flags)
 * add a canon method to convey the current state of watchpoints  (currently up to 32):  WATCHPOINT_UPDATE(unsigned condition)
 * add methods to interpl.hh/cc to accept and convey the condition mask
 * add rudimentary support in task to inspect the current command's condition mask as a run-from-line replacement.
@@ -101,6 +99,8 @@ Example:
     ;py,print "line=",this.sequence_number
     ;py,this.execute_watchpoints()
     ;py,this.print_watchpoints()
+
+    ;py,this.set_watchpoint(1,0)  # disable wp 1
 
 ## Other uses
 
