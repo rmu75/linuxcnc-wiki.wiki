@@ -145,6 +145,16 @@ improves upon the kind of conditions considerably.
 
 Stepping: not clear yet how this fits in. 
 
+Motion stepping: Looking at src/emc/motion I find:
+
+  /motion_debug.h:96:	int idForStep;
+  ./command.c:1043:                emcmotDebug->idForStep = emcmotStatus->id;
+  ./control.c:1955:    if (emcmotDebug->stepping && emcmotDebug->idForStep != emcmotStatus->id) {
+
+which I read as: when stepping, motion is looking for a change in idForStep (which is the line_number). Since only inequality is used, I conjecture it would be enough to have a single bit which changes on each line. A different bit in the condition mask could fulfill this purpose, and a watchpoint which changes this bit on every new line encountered. Sounds right ?
+
+
+
 Motion: Passing the watchpoint condition mask down to motion along
 with the linenumber is easy. Not sure about the use scenario.
 
