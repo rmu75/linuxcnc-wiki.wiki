@@ -1,1 +1,1 @@
-[LinuxCNCKnowledgeBase](LinuxCNCKnowledgeBase.html)
+#REDIRECT [LinuxCNCKnowledgeBase](LinuxCNCKnowledgeBase.html)
