@@ -83,6 +83,8 @@ To see how it works, build this branch, turn on debugging to
 should see the WATCHPOINT_UPDATE changes and the moves only starting
 after the given line.
 
+The watchpoint mask might change often; the Run-From-Line condition is derived as ' execute commands after watchpoint 0 has been found true for the first time'.
+
 ## Python bindings
 
 The new methods are exposed to Python internally and can be used through the ';py,...python code...' pseudocomment feature, see tests/interp/watchpoints .
