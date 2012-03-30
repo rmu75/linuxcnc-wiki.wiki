@@ -92,6 +92,8 @@ Example:
     ; define two watchpoints (default to active)
     ;py,this.set_watchpoint(0,"this.sequence_number > 7")
     ;py,this.set_watchpoint(1,"this.sequence_number < 10")
+
+    ; this is a watch statement - it has no value, but might execute some Python code:
     ;py,this.set_watchpoint(1,"if this.sequence_number > 10: print 'l>10:',this.sequence_number")
 
     ;py,print "line=",this.sequence_number
