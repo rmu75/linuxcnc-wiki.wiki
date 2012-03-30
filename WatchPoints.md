@@ -97,8 +97,8 @@ Example:
     ;py,this.set_watchpoint(1,"if this.sequence_number > 10: print 'l>10:',this.sequence_number")
 
     ;py,print "line=",this.sequence_number
-    ;py,this.print_watchpoints()
     ;py,this.execute_watchpoints()
+    ;py,this.print_watchpoints()
 
 ## Other uses
 
