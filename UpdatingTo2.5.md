@@ -1,4 +1,60 @@
-The LinuxCNC 2.5 release switched the name from "EMC2" to "LinuxCNC".  All programs with "emc" in the name changed to "linuxcnc" instead.  All documentation was updated.
+## Getting LinuxCNC 2.5
+
+As of version 2.5.0, the name of the project has changed from EMC2 to <b>LinuxCNC</b>.  All programs with "emc" in the name have been changed to "linuxcnc" instead.  All documentation has been updated.
+
+Additionally, the name of the debian package containing the software has changed.  Unfortunately this breaks automatic upgrades.  To upgrade from emc2 2.4.X to linuxcnc 2.5.X, do the following:
+
+### On Ubuntu Lucid 10.04
+
+First you need to tell your computer where to find the new LinuxCNC software:
+
+* Click on the <b>System</b> menu in the top panel and select Administration->Software Sources.
+* Select the Other Software tab.
+* Select the entry that says 
+    <tt>http://linuxcnc.org/lucid lucid base emc2.4</tt>
+    or 
+    <tt>http://linuxcnc.org/lucid lucid base emc2.4-sim</tt>
+    and click the Edit button.
+
+* In the Components field, change <tt>emc2.4</tt> to <tt>linuxcnc2.5</tt>, or change <tt>emc2.4-sim</tt> to <tt>linuxcnc2.5-sim</tt>
+* Click the OK button.
+* Back in the Software Sources window, Other Software tab, click the Close button.
+* It will pop up a window informing you that the information about available software is out-of-date.  Click the Reload button.
+
+Now your computer knows about the new software, next we need to tell it to install it:
+
+* Click on the <b>System</b> menu in the top panel and select Administration->Synaptic Package Manager
+* In the Quick Search bar at the top, type <tt>linuxcnc</tt>.
+* Click the check box to mark the new linuxcnc package for installation.
+* Click the Apply button, and let your computer install the new package.  The old emc 2.4 package will be automatically removed to make room for the new LinuxCNC 2.5 package.
+
+### On Ubuntu Hardy 8.04
+
+First you need to tell your computer where to find the new LinuxCNC software:
+
+* Click on the <b>System</b> menu in the top panel and select Administration->Synaptic Package Manager
+* Go to Settings->Repositories.
+* Select the "Third-Party Software" tab.
+* Select the entry that says
+    <tt>http://linuxcnc.org/hardy hard emc2.4</tt>
+    or 
+    <tt>http://linuxcnc.org/hardy hardy emc2.4-sim</tt>
+    and click the Edit button.
+
+* In the Components field, change <tt>emc2.4</tt> to <tt>linuxcnc2.5</tt> or <tt>emc2.4-sim</tt> to <tt>linuxcnc2.5-sim</tt>.
+* Click the OK button.
+* Back in the Software Sources window, click the Close button.
+* Back in the Synaptic Package Manager window, click the Reload button.
+
+Now your computer knows about the new software, next we need to tell it to install it:
+
+* In the Synaptic Package Manager, click the Search button.
+* In the Find dialog window that pops up, type <tt>linuxcnc</tt> and click the Search button.
+* Click the check-box to mark the linuxcnc package for installation.
+* Back in the Synaptic Package Manager, click the Apply button.
+* Click acceptance until it downloads and installs all the new packages.
+
+## Changes to your configuration
 
 The user configs moved from $HOME/emc2 to $HOME/linuxcnc, so you will need to rename your directory, or move your files to the new place.
 
