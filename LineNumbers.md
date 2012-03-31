@@ -45,11 +45,11 @@ Please add/change as you see fit.
 
 ### line numbers and motion id's
 
-Line numbers are used to tag motion commands processed in motion and the trajectory planner. I found out that a zero value motion id obviously means "the motion queue is empty", so that's a value to be careful about.
+Line numbers are used to tag motion commands processed in motion and the trajectory planner. 
 
 Motion id's are used to distinguish separate motions when stepping. It is decided here (line 1955): [http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob;f=src/emc/motion/control.c;h=d3590a26e969e11777d487d46d3e8711e86b9ac6;hb=2cea8d434c775a3abcc28ac0f61930135b4e86c8#l1955](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob;f=src/emc/motion/control.c;h=d3590a26e969e11777d487d46d3e8711e86b9ac6;hb=2cea8d434c775a3abcc28ac0f61930135b4e86c8#l1955)
 
-Through experimentation I determined: valid motion id's better not be zero, and for stepping between motions to work, they need to be different (they need not be in ascending order). 
+Through experimentation I determined: valid motion id's better not be zero (this seems to mean: "the motion queue is empty"), and for stepping between motions to work, they need to be different (they need not be in ascending order). 
 
 ### 'source location' versus  'source context'
 
