@@ -53,7 +53,7 @@ Please add/change as you see fit.
 
 ### line numbers and motion id's
 
-Line numbers are used to tag motion commands processed in motion and the trajectory planner. 
+Line numbers are used to tag motion commands processed in motion and the trajectory planner. They are treated as signed int in tp and motion.
 
 Motion id's are used to distinguish separate motions when stepping. It is decided here (line 1955): [http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob;f=src/emc/motion/control.c;h=d3590a26e969e11777d487d46d3e8711e86b9ac6;hb=2cea8d434c775a3abcc28ac0f61930135b4e86c8#l1955](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob;f=src/emc/motion/control.c;h=d3590a26e969e11777d487d46d3e8711e86b9ac6;hb=2cea8d434c775a3abcc28ac0f61930135b4e86c8#l1955)
 
