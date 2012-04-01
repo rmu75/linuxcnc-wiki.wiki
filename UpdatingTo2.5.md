@@ -1,4 +1,4 @@
-## Getting LinuxCNC 2.5
+## Getting <nowiki>LinuxCNC</nowiki> 2.5
 
 As of version 2.5.0, the name of the project has changed from EMC2 to <b>LinuxCNC</b>.  All programs with "emc" in the name have been changed to "linuxcnc" instead.  All documentation has been updated.
 
