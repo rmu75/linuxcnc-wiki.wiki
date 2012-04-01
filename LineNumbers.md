@@ -96,8 +96,71 @@ this would leave us with 32-3-8-3-8 = 10 bits of line number, or 1024. Not good 
 
 Processing: either define a few macros to extract/set subfields, or make it a struct with bitfields.
 
+A tentative implementation could look like so:
+<pre>
+#include <stdio.h>
+#include <stdlib.h>
+#include <unistd.h>
 
 
+typedef struct sloc {
+    union upper {
+	unsigned long upr;
+	struct {
+	    unsigned watchpoints:8;
+	    unsigned execserial:8;
+	    unsigned un_used:16;
+	} udetail;
+    } upper;
+    union lower {
+	unsigned long lwr;
+
+	struct {
+	    unsigned lineno:21;  //2097152 lines.. ok
+	    unsigned type:3;
+	    unsigned context:8;
+	} ldetail;
+    } lower;
+} sloc_t;
+
+#define exec_serial(x)  (x).upper.udetail.execserial
+#define watch_points(x) (x).upper.udetail.watchpoints
+#define sloc_type(x)    (x).lower.ldetail.type
+#define sloc_context(x) (x).lower.ldetail.context
+#define sloc_lineno(x)  (x).lower.ldetail.lineno
+#define unused(x)       (x).upper.udetail.un_used
+
+#define upper32(x)  (x).upper.upr
+#define lower32(x)  (x).lower.lwr
+
+
+void foo(sloc_t s)
+{
+    printf("exec_serial=%d\n", exec_serial(s));
+    printf("watch_points=%d\n", watch_points(s));
+    printf("sloc_type=%d\n", sloc_type(s));
+    printf("sloc_context=%d\n", sloc_context(s));
+    printf("sloc_lineno=%d\n", sloc_lineno(s));
+}
+
+int main(int argc, char **argv)
+{
+    sloc_t s;
+    printf("sizeof sloc_t=%d\n",sizeof(sloc_t));
+    exec_serial(s) = 1;
+    watch_points(s) = 2;
+    sloc_type(s) = 3;
+    sloc_context(s) = 4;
+    sloc_lineno(s)   = 0xbeef;
+    unused(s)   = 0;
+
+    printf("upper32=0x%8.8lx\n",upper32(s));
+    printf("lower32=0x%8.8lx\n",lower32(s));
+
+    foo(s);
+    exit(0);
+}
+</pre>
 
 
 
