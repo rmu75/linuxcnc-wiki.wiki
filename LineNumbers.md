@@ -75,7 +75,36 @@ This might or might not be an issue or make sense, I'm posing this to discussion
 
 ## execution serials
 
-Currently, separate interpreter invocations cannot be distinguished at the motion level. Since there is currently also no way, for instance, to break out of auto mode into mdi and execute some other code, there is no use case for that concept. However, as soon that becomes possible, it would be desirable to distinguish them.
+Currently, separate interpreter invocations cannot be distinguished at the motion level. Since there is currently also no way, for instance, to break out of auto mode into mdi and execute some other code, there is no use case for that concept. However, as soon that becomes possible, it would be desirable to distinguish them. For instance, it would permit 
+
+
+## Implementation options
+
+I see the following options:
+
+* passing extra parameters through canon calls, NML messages, to task down to motion and tp. That would likely become extra fields in various structures, and argument lists of many functions are affected. a *lot* of work, and easy to overlook something.
+
+* reinterpreting the current line_number (as used in interpl.cc/hh, and various id's in motion and tp). This would mean leaving it as an int from a parameter passing/id storage perspective, but internally split it up into several bit fields: sloc type, source id, line number, potentially adding execution serial and watchpoint conditions while we are at it. This means it's getting a bit crammed. An example:
+* * 3 bits for source type = 8 different source types
+* * 8 bits for source context = 255 different source files supported (for instance the main ngc program and 254 named subs)
+* * 3 bits of execution serial means we'd able to distinguish 8 queued interpreter invocations down to the motion/tp level.
+* * watchpoints: a few would be desirable. Say max 8bits.
+
+this would leave us with 32-3-8-3-8 = 10 bits of line number, or 1024. Not good enough. Now we could chop of some bits from source context (fewer files supported) or watchpoints but still less than ideal. Maybe not using the MSB to avoid sign extension is a good idea too.
+
+* widening the current line_number to an unsigned long long. Also keep those bits which make up a distinct non-zero motion id in the lower 32 bits, so a comparison for different motion id becomes a comparison of the lower 32 bits.
+
+Processing: either define a few macros to extract/set subfields, or make it a struct with bitfields.
+
+
+
+
+
+
+
+
+
+
 
 ## Open questions:
 
