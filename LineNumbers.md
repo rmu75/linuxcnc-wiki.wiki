@@ -90,11 +90,11 @@ I see the following options:
 * * watchpoints: a few would be desirable. Say max 8bits.
 this would leave us with 32-3-8-3-8 = 10 bits of line number, or 1024. Not good enough. Now we could chop of some bits from source context (fewer files supported) or watchpoints but still less than ideal. Maybe not using the MSB to avoid sign extension is a good idea too.
 
-* (3) widening the current line_number to an unsigned long long. Also keep those bits which make up a distinct non-zero motion id in the lower 32 bits, so a comparison for different motion id becomes a comparison of the lower 32 bits.
+* (3) widening the current line_number to an unsigned long long. Also keep those bits which make up a distinct non-zero motion id in the lower 32 bits, so a comparison for different motion id becomes a comparison of the lower 32 bits. This would give the option of leaving motion/tp types untouched while still having most of the new information except execserial and watchpoints.
 
 Processing: either define a few macros to extract/set subfields, or make it a struct with bitfields.
 
-A tentative implementation of option 3 could look like so:
+A tentative implementation of option 3 with bitfields could look like so:
 <pre>
 #include <stdio.h>
 #include <stdlib.h>
@@ -110,6 +110,7 @@ typedef struct sloc {
 	    unsigned un_used:16;
 	} udetail;
     } upper;
+    // this is the 'unique non-zero motion id' part of the aggregate:
     union lower {
 	unsigned long lwr;
 
