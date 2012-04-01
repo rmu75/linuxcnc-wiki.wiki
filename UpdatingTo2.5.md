@@ -6,19 +6,16 @@ Additionally, the name of the debian package containing the software has changed
 
 ### On Ubuntu Lucid 10.04
 
+![lucid-add-apt-line.png]({{ site.baseurl }}/images/lucid-add-apt-line.png)
+
 First you need to tell your computer where to find the new LinuxCNC software:
 
 * Click on the <b>System</b> menu in the top panel and select Administration->Software Sources.
 * Select the Other Software tab.
-* Select the entry that says 
-    <tt>http://linuxcnc.org/lucid lucid base emc2.4</tt>
-    or 
-    <tt>http://linuxcnc.org/lucid lucid base emc2.4-sim</tt>
-    and click the Edit button.
+* Disable or delete all the old linuxcnc.org entries.
+* Add a new Apt line that looks like this:
+  <tt>deb [http://linuxcnc.org/](http://linuxcnc.org/) lucid base linuxcnc2.5</tt>
 
-* In the Components field, change <tt>emc2.4</tt> to <tt>linuxcnc2.5</tt>, or change <tt>emc2.4-sim</tt> to <tt>linuxcnc2.5-sim</tt>
-* Click the OK button.
-* Back in the Software Sources window, Other Software tab, click the Close button.
 * It will pop up a window informing you that the information about available software is out-of-date.  Click the Reload button.
 
 Now your computer knows about the new software, next we need to tell it to install it:
@@ -30,29 +27,26 @@ Now your computer knows about the new software, next we need to tell it to insta
 
 ### On Ubuntu Hardy 8.04
 
+![hardy-add-apt-line.png]({{ site.baseurl }}/images/hardy-add-apt-line.png)
+
 First you need to tell your computer where to find the new LinuxCNC software:
 
-* Click on the <b>System</b> menu in the top panel and select Administration->Synaptic Package Manager
-* Go to Settings->Repositories.
+* Click on the <b>System</b> menu in the top panel and select Administration->Software Sources
 * Select the "Third-Party Software" tab.
-* Select the entry that says
-    <tt>http://linuxcnc.org/hardy hard emc2.4</tt>
-    or 
-    <tt>http://linuxcnc.org/hardy hardy emc2.4-sim</tt>
-    and click the Edit button.
+* Disable or delete all the old linuxcnc.org entries.
+* Add a new Apt line that looks like this:
+    <tt>deb [http://linuxcnc.org/](http://linuxcnc.org/) hardy base linuxcnc2.5</tt>
 
-* In the Components field, change <tt>emc2.4</tt> to <tt>linuxcnc2.5</tt> or <tt>emc2.4-sim</tt> to <tt>linuxcnc2.5-sim</tt>.
-* Click the OK button.
-* Back in the Software Sources window, click the Close button.
-* Back in the Synaptic Package Manager window, click the Reload button.
+* Close the Software Sources window.  It will pop up a window saying the information about available software is out of date.  Click the Reload button.
 
 Now your computer knows about the new software, next we need to tell it to install it:
 
+* Click on the <b>System</b> menu in the top panel and select Administration->Synaptic Package Manager
 * In the Synaptic Package Manager, click the Search button.
 * In the Find dialog window that pops up, type <tt>linuxcnc</tt> and click the Search button.
 * Click the check-box to mark the linuxcnc package for installation.
 * Back in the Synaptic Package Manager, click the Apply button.
-* Click acceptance until it downloads and installs all the new packages.
+* Click acceptance until it downloads and installs all the new packages.  The old emc 2.4 package will be automatically removed to make room for the new LinuxCNC 2.5 package. 
 
 ## Changes to your configuration
 
