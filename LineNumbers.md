@@ -61,6 +61,10 @@ Note that the granularity of source contexts impacts the storage and retrieval m
 
 This might or might not be an issue or make sense, I'm posing this to discussion. Maybe we have enough memory today to repeat the filename or underlying string in every canon command.
 
+## execution serials
+
+Currently, separate interpreter invocations cannot be distinguished at the motion level. Since there is currently also no way, for instance, to break out of auto mode into mdi and execute some other code, there is no use case for that concept. However, as soon that becomes possible, it would be desirable to distinguish them.
+
 ## Open questions:
 
 * unique line numbers in MDI mode:  Looking at the task code and some comments for pseudoMdiLineNumber I think there's a requirement for non-repeating line numbers in MDI execution. I would like to know where this comes from (IOW: what would break if they werent). A potential answer is: to uniquely correlate an MDI statement with a pseudoMdiLineNumber if several MDI statements are queued. I am unsure about this and looking for clarification.
