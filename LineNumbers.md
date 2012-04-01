@@ -92,6 +92,8 @@ this would leave us with 32-3-8-3-8 = 10 bits of line number, or 1024. Not good 
 
 * (3) widening the current line_number to an unsigned long long. Also keep those bits which make up a distinct non-zero motion id in the lower 32 bits, so a comparison for different motion id becomes a comparison of the lower 32 bits. This would give the option of leaving motion/tp types untouched while still having most of the new information except execserial and watchpoints.
 
+Changing all int references where line numbers are stored to an sloc_t looks relatively harmless. It also has minimal impact on nml.
+
 Processing: either define a few macros to extract/set subfields, or make it a struct with bitfields.
 
 A tentative implementation of option 3 with bitfields could look like so:
