@@ -112,14 +112,13 @@ typedef struct sloc {
 	    unsigned un_used:16;
 	} udetail;
     } upper;
-    // this is the 'unique non-zero motion id' part of the aggregate:
     union lower {
 	unsigned long lwr;
-
 	struct {
-	    unsigned lineno:21;  //2097152 lines.. ok
+	    unsigned lineno:20;  // > 1mio lines of NGC..ok.
 	    unsigned type:3;
 	    unsigned context:8;
+	    unsigned unused_signbit:1; // dont tickle sign extension
 	} ldetail;
     } lower;
 } sloc_t;
@@ -161,6 +160,7 @@ int main(int argc, char **argv)
     foo(s);
     exit(0);
 }
+
 </pre>
 
 
