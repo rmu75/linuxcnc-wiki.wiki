@@ -11,8 +11,9 @@ Typical coordinate systems used include:
 * G92 coordinates, typically used for ganged fixtures
 * * Write to the current G92 coordinate origin using "G92 X0 Y0 Z0".  This forces the current location to have the given coordinates in G92.
 * * Clear G92 coordinates to machine zero using "G92.1".
-* G5x coordinates, typically used for sub-parts
+* G54 coordinates, typically used for the workpiece. This is the default coordinate system.
 * * Write to the G54 coordinate origin using "G10 L2 P1 X0 Y0 Z0".  This overwrites the G54 origin with the given coordinates.
+* G55 ... G59.3 coordinates, typically used for sub-parts
 * * Switch to G55 coordinates using "G55".  Switch back to G54 with "G54".
 * G43 coordinates, typically used to compensate for tooling lengths.
 * * Turn off G43 shift using "G49".
