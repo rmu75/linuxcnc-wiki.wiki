@@ -3,16 +3,32 @@
 The current method of cross-linking motion ids to line numbers is
 inadaequate. Consequences are:
 
-# run-from-line is very limited
-# no current-source-line feedback in the gui's if external oword subroutines are used
-# no way to step subroutines
-# no call stack display
+* run-from-line is very limited and has misfeatures which are impossible to fix in the current framework
+* no current-source-line feedback in the gui's if external oword subroutines are used
+* no way to step subroutines
+* no call stack display
 
 This was acerbated by a problem in motion which let to the
 introduction of fake line numbers in MDI mode. As a consequence,
 stepping and source tracking in MDI mode was impossible, as well as
 some other consistency checks.
 
+## What will work once we have it
+
+* GUI's will be able to highlight source location wherever it comes from: main.ngc, an oword subroutine, Python code, MDI strings ..
+* run-from-line should become more bullet-proof.
+* run-from-line will work on arbitrary conditions, not just line numbers; from locations in subroutines, or depending on variables.
+* a new 'Run and pause here' GUI option similar to RFL should be easy to add.
+* a call stack display should be easy to do
+* the Interpreter's handling of O-words can be firmed up substantially, the following statements now cause an error message during parsing:
+* * a 'return' or 'endsub' not within a sub defintion
+* * a label on 'repeat' which is defined elsewhere
+* * a label on 'while' which is defi&#324;ed elsewhere and not referring to a 'do'
+* * a label on 'if' defined elsewhere
+* * a undefined label on 'else' or 'elseif'
+* * a label on 'else', 'elseif' or 'endif' not pointing to a matching 'if'
+* * a label on 'break' or 'continue' which does not point to a matching 'while' or 'do'
+* * a label on 'endrepeat' or 'endwhile' no referring to a corresponding 'while' or 'repeat'
 
 ## Source contexts:
 
@@ -68,10 +84,11 @@ from emc_interface.py ca line 481 (used in touchy):
      self.listing.highlight_line(self.emcstat.id or self.emcstat.motion_line)
 </pre>
 
-I understand this is:
-- if interpreter paused or delaying, highlight the last line read.
-- if motion is not currently executing a motion, highlight the line which generated the last motion in auto mode.
-- else hightlight the line which generated the current motion.
+I understand this is to mean:
+
+* if interpreter paused or delaying, highlight the last line read.
+* if motion is not currently executing a motion, highlight the line which generated the last motion in auto mode.
+* else hightlight the line which generated the current motion.
 
 ### New highlight logic
 
@@ -81,11 +98,11 @@ Motion will have a new pin: motion.source_context_id (s32).
 
 emcStatus will have new fields:
 
-    emcstatus.current_source_context_id 
+    emcstatus.current_source_context_id      (the context of the current command processed by task pulled from the interplist)
     emcstatus.current_source_context_type 
     emcstatus.current_source_name
 
-    emcstatus.motion_source_context_id 
+    emcstatus.motion_source_context_id      (as currently executed in motion)
     emcstatus.motion_source_context_type
     emcstatus.motion_source_name
     emcstatus.call_level             (this could be used to display the call stack of source locations currently executing.)
