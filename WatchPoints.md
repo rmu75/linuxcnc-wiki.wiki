@@ -128,6 +128,8 @@ to call arbitrary Python code (eg a boundary test). However, there is
 currently no action associated with such a statement (like aborting
 the interpreter).
 
+Update: the easiest method to deal with it: in the action, raise [InterpreterException,"message".](InterpreterException,"message"..html) In the calling code, detect that and abort the interpreter with that message.
+
 ## Example for a complex start condition
 
 The watchpoint in the following example reads as:
