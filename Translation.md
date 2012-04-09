@@ -42,8 +42,14 @@ the correct branches file.
 
 ## # Files
 The documentation files are in /linuxcnc-dev/docs/src. The master docs are
-Master_xxx.txt. The master docs contain only the titles of the documents so
-normally you won't edit them. In each 
+Master_xxx.txt. The master docs contain mostly the filenames of the documents so
+normally you won't edit them The only text you can edit is text that starts with
+the equal sign like this:
+    = Getting Started
+
+In each directory of docs/src the text files for each section are located. To edit
+a file first do a git pull --rebase to make sure your current and then copy the English
+over the one to be translated with the proper extension.
 
 You must be very careful not to change formatting of links, anchors and
 titles or it will not build. For example:
@@ -82,10 +88,12 @@ This creates two files on your desktop, the reason I redirect the output
 to a file is to not loose any information. After make is done open the
 make.txt file and search for warning and error. If you have any then fix
 them before creating a patch. Also look at the end of the make file to see
-that is says
+that is says ????
 
 ## # Committing your Changes
 Next run git-gui in a terminal and you should see the file you changed.
+    cd linuxcnc-dev
+    git gui
 Stage the change by either clicking on the file name or the stage
 changed button. Next enter a description in the Commit Message box.
 
@@ -96,3 +104,15 @@ email in the commit message box. Next press commit. You can click on
 repository visualize 2.5 branch history and see your commit.
 
 ## # Creating a Patch
+Make sure your current with 
+    git pull --rebase
+then create the patch of your last commit
+    git format-patch -1
+
+When the patch is ok you can email or post the .patch file.
+If you make several commits and want to put them in a single mbox file:
+
+    mv *.patch /tmp                ;# move old patches somewhere else
+    git format-patch -3            ;# -3 is for your last three commits
+    cat 0*.patch >| shortname.mbox ;# catenate all patches into single mbox file
+
