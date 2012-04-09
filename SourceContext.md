@@ -4,7 +4,7 @@ The current method of cross-linking motion ids to line numbers is
 inadaequate. Consequences are:
 
 * run-from-line is very limited and has misfeatures which are impossible to fix in the current framework
-* no current-source-line feedback in the gui's if external oword subroutines are used
+* no current-source-line feedback in the gui's if external oword subroutines or MDI commands are used
 * no way to step subroutines
 * no call stack display
 
