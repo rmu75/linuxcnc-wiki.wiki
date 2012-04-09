@@ -118,4 +118,4 @@ If you make several commits and want to put them in a single mbox file:
 
 ## # Translating LinuxCNC messages
 
-Information on translating the messages used when a GUI is displayed look [url=http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Internationalization]here[/url].
+Information on translating the messages used when a GUI is displayed look [here](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Internationalization).
