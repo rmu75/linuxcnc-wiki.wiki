@@ -116,3 +116,6 @@ If you make several commits and want to put them in a single mbox file:
     git format-patch -3            ;# -3 is for your last three commits
     cat 0*.patch >| shortname.mbox ;# catenate all patches into single mbox file
 
+## # Translating LinuxCNC messages
+
+Information on translating the messages used when a GUI is displayed look [url=http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Internationalization]here[/url].
