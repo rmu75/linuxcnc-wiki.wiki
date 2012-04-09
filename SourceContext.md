@@ -45,8 +45,8 @@ Conceptually a unique command origin is identified by a tuple (line number, 'whe
 
 The 'where did it come from' part is the source context. It consists of:
 
-* a source type (NGC file, MDI string, Python source, epilog, prolog, Canterp command etc)
-* a source name, which either refers to files or strings, depending upon type.
+* a source name, which either refers to files, strings, the name of a Python callable etc depending upon type.
+* a source type which determines the interpretation of the source name (NGC file, MDI string, Python source, epilog, prolog, Canterp command etc) 
 
 For ease of handling, a source context is referenced by a unique ID. The interpreter tracks source contexts, and can be queried for the current source context by id through a new method - get_source_context(), which will pass all parts needed to uniquely denote the origin of a motion command:
 
