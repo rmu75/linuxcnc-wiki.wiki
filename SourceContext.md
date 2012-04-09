@@ -143,18 +143,17 @@ The best place to detect a start condition for run-from-line is the
 interpreter itself. For this purpose, watchpoints will be used (see
 [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?WatchPoints)](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?WatchPoints)). The interpreter will support several watchpoints, of which 2 are predefined:
 
-- watchpoint zero: run-from-line condition
-- watchpoint one: pause condition (this adds a new 'run and pause here' option to the GUI's)
+* watchpoint zero: run-from-line condition
+* watchpoint one: pause condition (this adds a new 'run and pause here' option to the GUI's)
 
 The usage pattern in task is as follows:
 
-- for run-from-line say line 7, execute: 
-  interp.set_watchpoint(0, "this.sequence_number >= 7")
-- run the command or file.
-- examine the watchpoint mask (an interplist attribute which can be retrieved with interp.get_XXX(&watchpoints))
-- if the relevant bit (0 for RFL, 1 for pause) has a positive edge for the first time, this sets the start conditon 
-- for pause (bit 1), every positive edge triggers a pause.
-- at program end or abort, disable the watchpoint with: interp.set_watchpoint(0,0) 
+* for run-from-line say line 7, execute:   interp.set_watchpoint(0, "this.sequence_number >= 7")
+* run the command or file.
+* examine the watchpoint mask (an interplist attribute which can be retrieved with interp.get_XXX(&watchpoints))
+* if the relevant bit (0 for RFL, 1 for pause) has a positive edge for the first time, this sets the start conditon 
+* for pause (bit 1), every positive edge triggers a pause.
+* at program end or abort, disable the watchpoint with: interp.set_watchpoint(0,0) 
 
 # Status:
 
