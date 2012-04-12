@@ -1,3 +1,8 @@
+## Upgrading from 2.3 to 2.5
+Follow the instructions to upgrade from 2.3 to 2.4 first.
+
+[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UpdatingTo2.4](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UpdatingTo2.4)
+
 ## Getting <nowiki>LinuxCNC</nowiki> 2.5
 
 As of version 2.5.0, the name of the project has changed from EMC2 to <b>LinuxCNC</b>.  All programs with "emc" in the name have been changed to "linuxcnc" instead.  All documentation has been updated.
