@@ -89,3 +89,8 @@ very limited - uses a proxy between client and server, which fails to record/pla
 
 
     Android: [http://web.archive.org/web/20040604025740/http://www.wildopensource.com/larry-projects/android.html](http://web.archive.org/web/20040604025740/http://www.wildopensource.com/larry-projects/android.html)
+
+
+## Other related utilities
+
+* xmacro: [http://xmacro.sourceforge.net/](http://xmacro.sourceforge.net/)
