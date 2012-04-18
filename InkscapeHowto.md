@@ -1,13 +1,15 @@
-There are two separate extension to Inkscape to greate gcode. The newer extension is called "Gcodetools"and the older extebsion is called "gcode." both extensin work. This page describes both ways to convert Inkscape paths to gcode files.
+Inkscape is a powerful [OpenSource](OpenSource.html) 2D drawing package. Among other capabilities, it is a fully-functional 2D CAD program. You can think of it as either a drawing package that uses the Scalable Vector Graphics (SVG) format as its native format, or as a graphical editor for SVG files. It is easy to add extensions to Inkscape for special functions.
+
+There are two separate extensions to Inkscape to create gcode. The newer extension is called "Gcodetools"and the older extension is called "gcode." both extensios work. This page describes both ways to convert Inkscape paths to gcode files. Gcodetools has been accepted into the main code base of Inkscape and will be available without any extra effort starting with the 0.48 release.
 
 * Inkscape is a 2D vector drawing program that can be used for drafting
 * Paths are the drawing elements.
 * Inkscape can manipulate bitmaps, fonts and objects, all of which can be converted to paths.
-* Making Millimeters Default Units
+* Inkscape can operate in "pixels", "millimeters", or "inches".
 
 
-# First way using gcode tools extension
-## Setup of Inkscape (and gcode tools scripts) on Ubuntu
+# Gcodetools
+## Setup of Inkscape (and Gcodetools scripts) on Ubuntu
 
 * From Ubuntu package manager, install Inkscape or just run in console 'sudo apt-get install inkscape'
 * Get the latest version of Gcode Tools (extensions.tar.gz) from [here](http://www.cnc-club.ru/forum/viewtopic.php?f=15&t=35&start=0) for English users, and [here](http://www.cnc-club.ru/forum/viewtopic.php?f=15&t=34) for Russian users.
