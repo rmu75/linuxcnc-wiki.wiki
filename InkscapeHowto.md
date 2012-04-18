@@ -1,4 +1,4 @@
-This page describes an two ways to convert Inkscape paths to gcode files.
+There are two separate extension to Inkscape to greate gcode. The newer extension is called "Gcodetools"and the older extebsion is called "gcode." both extensin work. This page describes both ways to convert Inkscape paths to gcode files.
 
 * Inkscape is a 2D vector drawing program that can be used for drafting
 * Paths are the drawing elements.
