@@ -1,7 +1,5 @@
-## Upgrading from 2.3 to 2.5
-Follow the instructions to upgrade from 2.3 to 2.4 first.
-
-[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UpdatingTo2.4](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UpdatingTo2.4)
+## Overview
+This page describes how to upgrade from LinuxCNC 2.4.x to LinuxCNC 2.5.x.  There is no one-step upgrade from EMC 2.3 to LinuxCNC 2.5. to perform such an upgrade,  follow the instructions to upgrade from 2.3 to 2.4 first. (http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UpdatingTo2.4) and then follow the steps on this page.
 
 ## Getting <nowiki>LinuxCNC</nowiki> 2.5
 
