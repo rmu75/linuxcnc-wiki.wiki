@@ -49,7 +49,7 @@ Some machine operations 'taint' certain parameters. For instance,
 'probe' taints the current point, and params #5061 up to #5070. 
 
 Tainting here means: 'the result of the affected parameter
-cannot be determined at thos point (readahead time)'. Not every change to a
+cannot be determined at this point (readahead time)'. Not every change to a
 parameter taints it: for instance, for endpoint calculation, if the
 starting point is known, then the endpoint will be known to match
 between interp and machine, so for instance a move does not taint the
@@ -57,8 +57,7 @@ current point..
 
 ### tainting example
 
-Lets look at an example program under the angle 'what information gets
-    tainted by which operation':
+Lets look at an example program under the angle 'what information gets  tainted by which operation':
 
     N10    G90
     N20    G38.2 (taints current point, i.e. #5420-#5428, plus #5061 and #5070)
