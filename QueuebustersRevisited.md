@@ -15,7 +15,7 @@ explicitly handle 'queuebusters'.
 * classify *operations* into 'queuebuster' and 'non-queuebuster'  operations
 * when a block containing a queuebuster is parsed, stop the interpreter at this block, and wait 'until the machine has caught up'
 * synchronize interpreter state with the machine state (the 'sync'  operation)
-* continued - now the parameters reflect what actually happened.
+* continue - now the parameters reflect what actually happened.
 
 
 ## A different perspective at the 'queuebuster problem'
