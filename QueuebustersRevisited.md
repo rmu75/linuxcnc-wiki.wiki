@@ -12,24 +12,24 @@ explicitly handle 'queuebusters'.
 
 ## The current interpreter execution model
 
-* classify *operations* into 'queuebuster' and 'non-queuebuster'  operations
+* classify *operations* into 'queuebuster' and 'non-queuebuster' operations
 * when a block containing a queuebuster is parsed, stop the interpreter at this block, and wait 'until the machine has caught up'
 * synchronize interpreter state with the machine state (the 'sync'  operation)
 * continue - now the parameters reflect what actually happened.
 
 
-## A different perspective at the 'queuebuster problem'
+## A different perspective on the 'queuebuster problem'
 
 Standing back a bit we see:
 
 * there is distributed state in the system (interpreter/machine/user interface/what have you)
 * references to state in one component need to take into account the fact that either:
 * * state may have changed (eg any HAL pin value)
-* * a desired property of some state does not yet hold (eg probe result)
+* * a desired property of some state does not yet hold (e.g., probe result)
 
-So this is really a cache consistency
-problem. A cache always brings a tradeoff between consistency and
-performance.  Under this angle 'readahead' really means 'generate
+So this is really a cache consistency problem. 
+A cache always brings a tradeoff between consistency and performance. 
+Under this angle 'readahead' really means 'generate 
 blocks as long as the state cache is valid'.
 
 ## Explicit and implicit state references
@@ -46,7 +46,7 @@ referred to, either implicitly or explicitly.
 ## Tainted references and the syncing requirement
 
 Some machine operations 'taint' certain parameters. For instance,
-'probe' taints the current point, and params #5061 up to #5070. 
+'probe' taints the current point, and parameters #5061 up to #5070. 
 
 Tainting here means: 'the result of the affected parameter
 cannot be determined at this point (readahead time)'. Not every change to a
@@ -65,7 +65,7 @@ Lets look at an example program under the angle 'what information gets  tainted 
     N40    G0 X5 (implicit state reference to current point, #5420-#5428)
     N50    o100 if [#5070 EQ 1]   (explicit state reference to #5070)
 
-By tracking the taining behavior of an intruction, it is possible to
+By tracking the tainting behavior of an instruction, it is possible to
 automatically determine that a synchronization of the tainted state is
 required, and where that must happen the latest. In the above example,
 syncing #5420-#5428 must happen before N40 is executed, and syncing #5070 must happen before N50 is executed.
@@ -75,7 +75,7 @@ syncing #5420-#5428 must happen before N40 is executed, and syncing #5070 must h
 If we classify interpreter state with respect to tainting we find:
 
 * Some parameters never get tainted - for instance local variables, #31-#5000. 
-* some parameters must be assumed always tainted, for instance paramters which implicitly refer to HAL  pins may never be assumed to have a valid cached value. Assuming changing tool length offset or cutter radius during pause is possible, both tool length offset and cutter radius  need to be assumed "always  tainted" as well. 
+* some parameters must be assumed always tainted, for instance parameters which implicitly refer to HAL pins may never be assumed to have a valid cached value. Assuming changing tool length offset or cutter radius during pause is possible, both tool length offset and cutter radius  need to be assumed "always tainted" as well. 
 * some parameters are tainted by a a given G-code operation. 
 
 === The #5XXX parameters by tainting category ==  
@@ -107,7 +107,7 @@ we find:
 * * 5070
 * * 5420-5428 current position
 
-Since the current point is often used, we define an own category for
+Since the current point is often used, we define its own category for
 it:
 
 * category 'currentpoint' (also tainted by 'byprobe'):
@@ -137,7 +137,7 @@ When a category gets tainted, all parameters which are
 in that category become stale cache values. When any stale parameter
 is needed as reference, it needs to be refreshed 'by sync'.
 
-### Example: Introducing and  categorizing  a new parameter
+### Example: Introducing and categorizing a new parameter
 
 Let's assume we want to introduce a new parameter, 'execution
 time', and give it #5500 for now. We want it to reflect the execution
@@ -149,7 +149,7 @@ case would be:
 Clearly, this is a parameter which must be considered 'always
 tainted' - it is a queuebuster parameter. So to create meaningful output, readahead must stop before
 this block, wait until the machine 'executes' this statement,
-signalling that point in execution has reached. Then it would be ok to
+signaling that point in execution has been reached. Then it would be ok to
 determine the elapsed time, set #5500, and continue. 
 
 So we'd add #5500 to the 'always tainted' category above.
@@ -175,17 +175,17 @@ state reference level, not at the operation model.
 For each block, we can determine the static pre- and
 postconditions with respect to state references at parse time:
 
-* block precondition: a  set of state categories required to be untainted before the block can execute. The union of all requirements of all words, and parameters referenced in this block.
+* block precondition: a set of state categories required to be untainted before the block can execute. The union of all requirements of all words, and parameters referenced in this block.
 
-* taint set:: the  set of  state categories tainted after the block has been executed.
+* taint set:: the set of state categories tainted after the block has been executed.
 
 Then we have a 'current cache condition' which describes which state
-categories are currently in sync. At program start, there's an inital
+categories are currently in sync. At program start, there's an initial
 sync, so we have 
 
        valid = {'byprobe','bytoolchange', 'currentpoint'}. 
 
-We dont record the 'never' category. Also, we do not add the 'always'
+We do not record the 'never' category. Also, we do not add the 'always'
 category.
 
 ### Outline of cache coherency algorithm
@@ -203,7 +203,7 @@ parse time or later.
       if m != {} # current block references some tainted state
       	 sync(m)
 	 wait for sync to succeed
-	 s = uinion(s,m)
+	 s = union(s,m)
 	 goto redo:
       q = {...} # set of categories tainted by current block
       s = s - p # invalidate these in current valid set
@@ -227,16 +227,16 @@ parse time or later.
     needed.
     Post-sync we have:
     s = {'currentpoint','byprobe','bytoolchange'}
-    so the execution succeds
+    so the execution succeeds
 
     ; s = {'currentpoint','byprobe','bytoolchange'}
     o100 if [#5070 EQ 1]  ;p = {'byprobe'}, q = {} 
-    ; no sync needed since byprobe category valid
+    ; no sync needed since 'byprobe' category valid
 
 ## Determining the precondition set of a block
 
 * G91 (relative) and a motion is generated: add 'currentpoint' to   preconditions
-* expressions: for each parameter referenced in the expression, add  the taint category to the preconditon set. (above 'o100' example:  the reference to #5070 adds 'byprobe' to the preconditon set.
+* expressions: for each parameter referenced in the expression, add  the taint category to the precondition set. (above 'o100' example:  the reference to #5070 adds 'byprobe' to the precondition set.
 
 ## Determining the taint set of a block:
 
@@ -253,17 +253,17 @@ and really simple):
 * parameter management: spin out into separate class
 * the rs274 codes (interp_arrays.cc) need descriptor masks added  (really state category masks, preconditions and taint sets)
 * the parameters need descriptor masks
-* active modes/gcodes may add to the precondition of a block; in one   point in the code only, namely after parse, and before execute
-* the current mask needs to be set on sync, and adapted after each   block
+* active modes/gcodes may add to the precondition of a block; in one point in the code only, namely after parse, and before execute
+* the current mask needs to be set on sync, and adapted after each block
 * access to parameters needs to go through 'getters/setters' instead of directly accessing float values; the getter determines whether a sync is needed and returns only thereafter
 * ANY SYNC OPERATION HAPPENS ONLY IN A STATE 'getter', and as such is in principle language-independent
 
 ## Summary
 
-* Dealing with queuebuster can be handled at the state access level
-* this access is completely language indepedent
-* * an interpreter for a  new language need only define the operation preconditions and taint sets, which are static descriptors
-* changing the handling of a parameter due to a different execution semantics can be achieved *by only changing the static descriptor of that parameter
+* Dealing with queuebusters can be handled at the state access level
+* this access is completely language independent
+* * an interpreter for a new language need only define the operation preconditions and taint sets, which are static descriptors
+* changing the handling of a parameter due to different execution semantics can be achieved by only changing the static descriptor of that parameter
 * the implementation cost is low: two bit masks per block, one bit  mask per parameter
 
 
