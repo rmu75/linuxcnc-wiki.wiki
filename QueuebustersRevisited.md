@@ -84,7 +84,7 @@ Going through the #5xxx parameters at
 [http://www.linuxcnc.org/docs/devel/html/gcode/overview.html#_numbered_parameters_a_id_sub_numbered_parameters_a](http://www.linuxcnc.org/docs/devel/html/gcode/overview.html#_numbered_parameters_a_id_sub_numbered_parameters_a)
 we find:
 
-* never tainted: 
+* never tainted (I assume here origins and g28, g30 are frozen at program start)
 * * 31-5000 (local variables)
 * * 5161-5169
 * * 5181-5189
