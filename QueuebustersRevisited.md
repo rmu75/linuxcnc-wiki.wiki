@@ -165,6 +165,8 @@ The important conclusion is: readahead needs stopping *when stale
 state is referenced*, not when 'some queuebuster operation is
 executed'.
 
+The inverse is also true: Not all programs containing our former 'queuebuster operations' actually need syncing - only those referencing stale state do.
+
 That realization suggests that 'queuebusting' better be handled at the
 state reference level, not at the operation model. 
 
