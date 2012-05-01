@@ -5,15 +5,18 @@
 ## Installing a precompiled binary package
 The simulator mode is useful for playing with gcode onscreen, but not for measuring jitter or driving actual machinery.
 
-### Ubuntu Oneiric 11.10
+### Ubuntu 12.04 (Precise Pangolin)
 There is no precompiled package for this release, but the simulator can be installed manually by following [these steps](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Build_A_Simulator_Manually)
 
-### Ubuntu Natty Narwhal 11.04
+### Ubuntu 11.10 (Oneiric)
+There is no precompiled package for this release, but the simulator can be installed manually by following [these steps](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Build_A_Simulator_Manually)
+
+### Ubuntu 11.04 (Natty Narwhal)
 EMC2 is not supporting 11.04, but the simulator can be installed on 64-bit hardware with following package:<br>
 [http://dl.dropbox.com/u/45105575/emc2_2.4_SIM_for_U11.04.deb<br>](http://dl.dropbox.com/u/45105575/emc2_2.4_SIM_for_U11.04.deb<br>)
 This is a static made package with no planned release, use as is.
 
-### Ubuntu Lucid Lynx 10.04
+### Ubuntu 10.04 (Lucid Lynx)
 It's very easy.  On a 32-bit machine (where "uname -m" gives i386):
 
   sudo apt-get install wget
@@ -32,7 +35,7 @@ Once this is done, just run "emc".  You've got to pick a "sim" configuration fro
 
 The above uses version 2.4.6.  Version 2.4.5 has a spurious dependency on fglrx.
 
-### Ubuntu Hardy Heron 8.04
+### Ubuntu 8.04 (Hardy Heron)
 
 For 2.3.1
 add the following 2 lines to your /etc/apt/sources.list :
@@ -48,7 +51,7 @@ Then run the following commands:
 and you should be set.
 
 
-### Ubuntu Dapper Drake 6.06
+### Ubuntu 6.06 (Dapper Drake)
 
 add the following 2 lines to your /etc/apt/sources.list :
      deb [http://www.linuxcnc.org/emc2](http://www.linuxcnc.org/emc2) dapper emc2.3-sim
