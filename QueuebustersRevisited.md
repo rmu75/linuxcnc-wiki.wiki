@@ -174,13 +174,9 @@ state reference level, not at the operation model.
 For each block, we can determine the static pre- and
 postconditions with respect to state references at parse time:
 
-block precondition:: 
-a  set of state categories required to be
-untainted before the block can execute. The union of all requirements
-of all words, and parameters referenced in this block.
+* block precondition: a  set of state categories required to be untainted before the block can execute. The union of all requirements of all words, and parameters referenced in this block.
 
-taint set:: the  set of  state categories tainted after the
-block has been executed.
+* taint set:: the  set of  state categories tainted after the block has been executed.
 
 Then we have a 'current cache condition' which describes which state
 categories are currently in sync. At program start, there's an inital
@@ -267,8 +263,7 @@ and really simple):
 * this access is completely language indepedent
 * * an interpreter for a  new language need only define the operation preconditions and taint sets, which are static descriptors
 * changing the handling of a parameter due to a different execution semantics can be achieved *by only changing the static descriptor of that parameter
-* the implementation cost is low: two bit masks per block, one bit
-  mask per parameter
+* the implementation cost is low: two bit masks per block, one bit  mask per parameter
 
 
 
