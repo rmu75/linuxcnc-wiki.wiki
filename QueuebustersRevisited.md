@@ -75,7 +75,7 @@ syncing #5420-#5428 must happen before N40 is executed, and syncing #5070 must h
 
 If we classify interpreter state with respect to tainting we find:
 
-* Some parameters never taint - for instance local variables. 
+* Some parameters never get tainted - for instance local variables, #31-#5000. 
 * some parameters must be assumed always tainted, for instance paramters which implicitly refer to HAL  pins may never be assumed to have a valid cached value. Assuming changing tool length offset or cutter radius during pause is possible, both tool length offset and cutter radius  need to be assumed "always  tainted" as well. 
 * some parameters are tainted by a a given G-code operation. 
 
