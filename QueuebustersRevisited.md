@@ -6,7 +6,7 @@ are no 'queuebuster operations', there are only 'queuebuster state
 references'. I sketch a different, more flexible, less error prone
 model which is data-driven, not operation-driven. 
 
-It turns out this model enables support for any language in the
+It turns out this model  supports any language in the
 frontend, without requiring that yet-to-be-defined language having to
 explicitly handle 'queuebusters'. 
 
