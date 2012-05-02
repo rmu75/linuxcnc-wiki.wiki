@@ -267,7 +267,7 @@ set size:  given that all features including save/restore are recorded here an u
 * per M/G-code: two sets: the precondition, and the taint set. probably best held in interp_array.cc .
 * per block: the union of preconditions and taint sets of all codes in the block.
 
-### processing requirements
+### Processing requirements
 
 * during parsing a block: on a per-block basis, accumulate the preconditions and taint sets in the corresponding per-block sets. An unsigned32 'or' operation. 
 * during parsing an expression: collect the taint set of the expression. An unsigned32 or operation. 
