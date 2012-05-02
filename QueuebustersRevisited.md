@@ -176,7 +176,6 @@ For each block, we can determine the static pre- and
 postconditions with respect to state references at parse time:
 
 * block precondition: a set of state categories required to be untainted before the block can execute. The union of all requirements of all words, and parameters referenced in this block.
-
 * taint set:: the set of state categories tainted after the block has been executed.
 
 Then we have a 'current cache condition' which describes which state
@@ -234,7 +233,7 @@ parse time or later.
 
 ## Determining the precondition set of a block
 
-* expressions: for each parameter referenced in the expression, add  the taint category to the precondition set. (above 'o100' example:  the reference to #5070 adds 'byprobe' to the precondition set.
+* expressions: for each parameter referenced in the expression, add  the taint category to the precondition set. (above 'o100' example:  the reference to #5070 adds 'byprobe' to the precondition set)
 * The precondition of a block is the union set of the preconditions of all words in the block, and all expressions.
 * G91 (relative) and a motion is generated: add 'currentpoint' to   preconditions
 
