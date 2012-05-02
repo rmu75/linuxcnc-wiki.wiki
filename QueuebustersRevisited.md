@@ -295,7 +295,7 @@ In terms of number of syncs generated, 2 and 3 are  identical. not sure whether 
 
 The current interpreter doesnt have a lot of state introspection capabilites, and none are used during stepping, but other interpreter code bases might.
 
-Since performance is not an issue while stepping the interpreter, it could just as well sync at every step. The only change needed to achieve this is to set the current-cache-validity set to 'all values tainted' before a block is evaluated, which will cause a sync before every block evalutaion.
+Since performance is not an issue while stepping the interpreter, it could just as well sync at every step. The only change needed to achieve this is to set the current-cache-validity set to 'all values tainted' before a block is evaluated, which will cause a sync before every block evalutaion. There is no point in doing that when using the automatic scheme (options 1 or 2).
 
 
 ## Summary
