@@ -290,6 +290,13 @@ Option 3 is likely the easiest to do in the current interpreter code. In this ca
 
 In terms of number of syncs generated, 2 and 3 are  identical. not sure whether the difference between 1 and 2 is worth making configurable.
 
+### Stepping
+
+The current interpreter doesnt have a lot of state introspection capabilites, and none are used during stepping, but other interpreter code bases might.
+
+Since performance is not an issue while stepping the interpreter, it could just as well sync at every step. The only change needed to achieve this is to set the current-cache-validity set to 'all values tainted' before a block is evaluated, which will cause a sync before every block evalutaion.
+
+
 ## Summary
 
 * Dealing with queuebusters can be handled at the state access level
