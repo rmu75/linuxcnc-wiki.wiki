@@ -258,13 +258,33 @@ and really simple):
 * access to parameters needs to go through 'getters/setters' instead of directly accessing float values; the getter determines whether a sync is needed and returns only thereafter
 * ANY SYNC OPERATION HAPPENS ONLY IN A STATE 'getter', and as such is in principle language-independent
 
+### Memory requirements
+
+set size:  given that all features including save/restore are recorded here an unsigned32 is fine with lots of reserve.
+
+* the current-cache-validity descriptor: a set
+* per parameter: a set; Note named parameters already have an attribute mask; numbered params dont.
+* per M/G-code: two sets: the precondition, and the taint set. probably best held in interp_array.cc .
+* per block: the union of preconditions and taint sets of all codes in the block.
+
+### processing requirements
+
+* during parsing a block: on a per-block basis, accumulate the preconditions and taint sets in the corresponding per-block sets. An unsigned32 'or' operation. 
+* during parsing an expression: collect the taint set of the expression. An unsigned32 or operation. 
+* during block evaluation: if a precondition is missing, a sync needs to generated in advance. This may either happen at the block level, or on the parameter reference level. The block level scheme looks more compatible with the current control structure. The parameter reference-driven scheme seems more the future to me because it's invisible to the interpreter code.
+
+* parameter reference: if sync is done at the block level: no change - direct reference to underlying float possible. If reference-driven, a parameter reference can cause a sync and hence must go through getter method.
+* parameter assignment: no change, I dont see any tainted r/w parameters around, so at this point a setter isnt needed. It might make sense long term. Since it can be inlined it could be very lightweight.
+* interpreter init: clear the current-cache-validity set.
+* interpreter sync: tradeoff possible between 'sync everything under the sun' and 'sync what is needed'. Either sync all taint categories at once, or do them lazy as-needed. Probably not worth the effort distinguishing.
+
 ## Summary
 
 * Dealing with queuebusters can be handled at the state access level
 * this access is completely language independent
 * * an interpreter for a new language need only define the operation preconditions and taint sets, which are static descriptors
 * changing the handling of a parameter due to different execution semantics can be achieved by only changing the static descriptor of that parameter
-* the implementation cost is low: two bit masks per block, one bit  mask per parameter
+
 
 
 
