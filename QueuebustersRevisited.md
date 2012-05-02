@@ -196,8 +196,7 @@ parse time or later.
     initial sync. # start cache condition now: s = {'byprobe','bytoolchange', 'currentpoint'}. 
     while not end of program
    redo:
-      inspect current block and determine set of preconditions p =
-      {...}
+      inspect current block and determine set of preconditions p =  {...}
       i = intersect( p, s)
       m = i - p # determine missing categories
       if m != {} # current block references some tainted state
