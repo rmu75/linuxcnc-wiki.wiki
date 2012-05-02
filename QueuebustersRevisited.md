@@ -285,7 +285,7 @@ I see the following ways to deal with syncing tainted values:
 # automatic full sync  (less syncs but all possibly tainted parameters synced)
 # sync explicitly triggered by interpreter when a block is evaluated
 
-Options 1 and 2 mean 'the interpreter has no need to know about tainted parameters'; this would be the future as any new interpreter could choose to just ignore the problem at the block level, but it needs to go through getter methods.
+Options 1 and 2 mean 'the interpreter has no need to know about tainted parameters'; this would be the future as any new interpreter could choose to just ignore the problem, but it needs to go through getter methods.
 
 Option 3 is likely the easiest to do in the current interpreter code. In this case, getters are optional.
 
