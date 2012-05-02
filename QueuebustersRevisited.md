@@ -271,6 +271,7 @@ set size:  given that all features including save/restore are recorded here an u
 
 * during parsing a block: on a per-block basis, accumulate the preconditions and taint sets in the corresponding per-block sets. An unsigned32 'or' operation. 
 * during parsing an expression: collect the taint set of the expression. An unsigned32 or operation. 
+* modal state: depending on modal state, preconditons might need to be added to the current block, for instance 'G91 relative mode' adds the 'current point valid' preconditon.
 * during block evaluation: if a precondition is missing, a sync needs to generated in advance. This may either happen at the block level, or on the parameter reference level. The block level scheme looks more compatible with the current control structure. The parameter reference-driven scheme seems more the future to me because it's invisible to the interpreter code.
 
 * parameter reference: if sync is done at the block level: no change - direct reference to underlying float possible. If reference-driven, a parameter reference can cause a sync and hence must go through getter method.
