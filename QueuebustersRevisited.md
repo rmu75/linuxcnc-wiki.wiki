@@ -193,7 +193,7 @@ category.
 This would be executed as the blocks list is generated, which could be
 parse time or later.
 
-    initial sync. # start cache condition now: s = {'byprobe','bytoolchange'}. 
+    initial sync. # start cache condition now: s = {'byprobe','bytoolchange', 'currentpoint'}. 
     while not end of program
    redo:
       inspect current block and determine set of preconditions p =
@@ -225,9 +225,9 @@ parse time or later.
 
     --> s is missing the 'currentpoint' category here, so a sync is
     needed.
-    Post-sync we have:
-    s = {'currentpoint','byprobe','bytoolchange'}
-    so the execution succeeds
+    Post-sync we again have
+    s = {'byprobe','bytoolchange','currentpoint'}
+    so the execution succeeds since 'currentpoint' is in the valid set.
 
     ; s = {'currentpoint','byprobe','bytoolchange'}
     o100 if [#5070 EQ 1]  ;p = {'byprobe'}, q = {} 
