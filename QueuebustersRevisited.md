@@ -234,8 +234,10 @@ parse time or later.
 
 ## Determining the precondition set of a block
 
-* G91 (relative) and a motion is generated: add 'currentpoint' to   preconditions
 * expressions: for each parameter referenced in the expression, add  the taint category to the precondition set. (above 'o100' example:  the reference to #5070 adds 'byprobe' to the precondition set.
+* The precondition of a block is the union set of the preconditions of all words in the block, and all expressions.
+* G91 (relative) and a motion is generated: add 'currentpoint' to   preconditions
+
 
 ## Determining the taint set of a block:
 
