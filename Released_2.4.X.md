@@ -1,3 +1,5 @@
+2.5.x releases here:
+[Released 2.5.X](Released_2.5.X.html)
 # <nowiki>LinuxCNC</nowiki> 2.4.x Release History
 
 
