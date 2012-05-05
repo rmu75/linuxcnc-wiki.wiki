@@ -1,5 +1,5 @@
 2.4.x releases here:
-[http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Released](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Released)
+[Released 2.4.X](Released_2.4.X.html)
 
 # March 3, 2010 EMC 2.3.5 released
 
