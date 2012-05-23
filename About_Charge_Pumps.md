@@ -44,7 +44,7 @@ estop_latch is used in a similar way to the charge_pump usage described above,
     "net myWDname estop-latch.N.watchdog => parport.0.pin-17-out"
     "net ...."            (connect up rest of estop_latch)
 
-This Tormach configuration uses an estop_latch watchdog: [http://git.linuxcnc.org/gitweb?p=emc2.git;a=tree;f=configs/tormach;hb=HEAD](http://git.linuxcnc.org/gitweb?p=emc2.git;a=tree;f=configs/tormach;hb=HEAD)
+This Tormach configuration uses an estop_latch watchdog: [http://git.linuxcnc.org/gitweb?p=linuxcnc.git;a=tree;f=configs/tormach;hb=HEAD](http://git.linuxcnc.org/gitweb?p=linuxcnc.git;a=tree;f=configs/tormach;hb=HEAD)
 
 ----
 ## Charge Pump Detectors
@@ -227,7 +227,7 @@ An example of a Mazak mill mentioning a PMDX pump detector is here:<br>
 ----
 ## Tormach
 This Tormach configuration uses an estop_latch watchdog:<br>
-[http://git.linuxcnc.org/gitweb?p=emc2.git;a=tree;f=configs/tormach;hb=HEAD](http://git.linuxcnc.org/gitweb?p=emc2.git;a=tree;f=configs/tormach;hb=HEAD)
+[http://git.linuxcnc.org/gitweb?p=linuxcnc.git;a=tree;f=configs/tormach;hb=HEAD](http://git.linuxcnc.org/gitweb?p=linuxcnc.git;a=tree;f=configs/tormach;hb=HEAD)
 ----
   (more?)
 ----
