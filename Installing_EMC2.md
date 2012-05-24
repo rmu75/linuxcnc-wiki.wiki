@@ -329,3 +329,5 @@ export SRCPATH=<path to your emc build>
 You may need to apt-get remove --purge emc2 if you installed it "over" the existing install, otherwise you will get the wrong /etc/init.d/realtime script (or no script!)
 
 One way to avoid this predicament is instead of "make install", to use the "checkinstall" program, which monitors the install process and creates a package for you that can easily be uninstalled. 
+
+[mother of the bride dresses](http://www.5hiva.com/mother-of-the-bride-dresses-mother-of-the-groom-dresses/)
