@@ -16,7 +16,7 @@ It will display a calculator and pushing keys will change the display and pushin
 ### # What do we start with?
 When building a custom widget we pick an object that is close to what we want and then add to it from there.(thats the calculator example)<br>
 In the case of a really custom widget - one where you want to draw things you pick a widget and 'override' its original function calls and make it do what you want.<br>
-here is an example for a clock using gtkDrawingArea:,br>
+here is an example for a clock using gtkDrawingArea:<br>
 [http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets.htm](http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets.htm) <br>
 [http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets2.htm<br>](http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets2.htm<br>)
 here is another one: <br>
