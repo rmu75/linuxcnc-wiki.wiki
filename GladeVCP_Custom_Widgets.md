@@ -14,9 +14,13 @@ I apologize - this program uses leading tabs instead of spaces -that sucks but t
 If you run this with: python newcalculatorglade.py<br>
 It will display a calculator and pushing keys will change the display and pushing equals will do the math.<br>
 ### # What do we start with?
-When building a custom widget we pick an object that is close to what we want and then add to it from there.<br>
+When building a custom widget we pick an object that is close to what we want and then add to it from there.(thats the calculator example)<br>
 In the case of a really custom widget - one where you want to draw things you pick a widget and 'override' its original function calls and make it do what you want.<br>
+here is an example for a clock using gtkDrawingArea:,br>
 [http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets.htm](http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets.htm)
+[http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets2.htm](http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets2.htm)
+here is another one:
+[http://www.pygtk.org/articles/writing-a-custom-widget-using-pygtk/writing-a-custom-widget-using-pygtk.htm](http://www.pygtk.org/articles/writing-a-custom-widget-using-pygtk/writing-a-custom-widget-using-pygtk.htm)
 ## # Custom GTK widget in glade editor
 Now we want it to show up in the glade editor so we can add it to other containers.<br>
 The first problem is that by building it with the GLADE editor we had to add it to a top window.<br>
