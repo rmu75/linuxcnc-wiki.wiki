@@ -1,13 +1,23 @@
-Here we attempt to describe how to build a custom glade widget using python.
+Here we attempt to describe how to build a custom glade widget using python.<br>
 This is current as of June 2012 (under construction)
 
 We will use a calculator widget that is already in linuxcnc (master) 
-
-We will start with a regular custom widget program that used glade to build the display but this widget is not included in the glade interface.
+<toc><br><br>
+## # Custom stand-alone GTK widget
+We will start with a regular custom widget program that uses GLADE to build the display but this widget is not included in the GLADE interface.
 
 I found this calculator widget on the net: [http://sraji.wordpress.com/2009/09/08/calculator-using-python-and-glade/](http://sraji.wordpress.com/2009/09/08/calculator-using-python-and-glade/) <br>
-I changed the keys a a bit for my use : here is the source code: upload:custom_calculator.zip<br>
-I apologize - this program uses tabs instead of spaces -that sucks but thats what the original program used.<br> 
+I changed the keys a a bit for my use and switched to glade builder from libraryglade<br> 
+here is the source code: upload:custom_calculator.zip<br>
+I apologize - this program uses leading tabs instead of spaces -that sucks but thats what the original program used.<br> 
 ![calculator.png]({{ site.baseurl }}/images/calculator.png)
 If you run this with: python newcalculatorglade.py<br>
-It will display a calculator and pushing keys will change the display and pushing equals will do the math.
+It will display a calculator and pushing keys will change the display and pushing equals will do the math.<br>
+### # What do we start with?
+When building a custom widget we pick an object that is close to what we want and then add to it from there.<br>
+In the case of a really custom widget - one where you want to draw things you pick a widget and 'override' its original function calls and make it do what you want.<br>
+[http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets.htm](http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets.htm)
+## # Custom GTK widget in glade editor
+Now we want it to show up in the glade editor so we can add it to other containers.<br>
+The first problem is that by building it with the GLADE editor we had to add it to a top window.<br>
+A top window can not be put into anything else so we must re-parent the custom widget.<br>
