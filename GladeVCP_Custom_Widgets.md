@@ -9,5 +9,5 @@ I found this calculator widget on the net: [http://sraji.wordpress.com/2009/09/0
 I changed the keys a a bit for my use : here is the source code: upload:custom_calculator.zip<br>
 I apologize - this program uses tabs instead of spaces -that sucks but thats what the original program used.<br> 
 ![calculator.png]({{ site.baseurl }}/images/calculator.png)
-If you run this with: python newcalculatorglade.py
+If you run this with: python newcalculatorglade.py<br>
 It will display a calculator and pushing keys will change the display and pushing equals will do the math.
