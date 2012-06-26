@@ -23,7 +23,7 @@ here is an example for a clock using gtkDrawingArea:<br>
 here is another one - this one use the base class widget: <br>
 [http://www.pygtk.org/articles/writing-a-custom-widget-using-pygtk/writing-a-custom-widget-using-pygtk.htm](http://www.pygtk.org/articles/writing-a-custom-widget-using-pygtk/writing-a-custom-widget-using-pygtk.htm) <br>
 ### # looking at the code
-![calculatorcode1.png]({{ site.baseurl }}/images/calculatorcode1.png)
+![calculator_code1.png]({{ site.baseurl }}/images/calculator_code1.png)
 <pre>
 #!/usr/bin/env python
 
