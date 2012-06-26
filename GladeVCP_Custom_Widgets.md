@@ -24,7 +24,7 @@ here is another one - this one use the base class widget: <br>
 [http://www.pygtk.org/articles/writing-a-custom-widget-using-pygtk/writing-a-custom-widget-using-pygtk.htm](http://www.pygtk.org/articles/writing-a-custom-widget-using-pygtk/writing-a-custom-widget-using-pygtk.htm) <br>
 ### # looking at the code
 || This is the pre amble to set things up<br>The first line lets you run this program from the gui by clicking on it<br>Importing sys and math allows system calls and math functions<br>importing pygtk actually seems not necessary - you could remove it.<br> importing gtk is necessary<br>If importing gtk fails an error message is printed and the program ends<br>  || ![calculator_code1.png]({{ site.baseurl }}/images/calculator_code1.png) ||
-|| Here we load the GLADE file that defines our widget || ![calculator_code2.png]({{ site.baseurl }}/images/calculator_code2.png) ||
+|| Here we initialize the class <br> The class name is the generic name for our widget - calculator<br> the eval_string is a variable used through out the program<br>gladefile is the path/name of the glade file we have produced for this widget. in this case it asumes that the glade file in in the path that the program was launched from which is probably not a good asumtion.<br>  || ![calculator_code2.png]({{ site.baseurl }}/images/calculator_code2.png) ||
 ## # Custom GTK widget in glade editor
 Now we want it to show up in the glade editor so we can add it to other containers.<br>
 The first problem is that by building it with the GLADE editor we had to add it to a top window.<br>
