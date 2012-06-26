@@ -19,7 +19,7 @@ In the case of a really custom widget - one where you want to draw things you pi
 here is an example for a clock using gtkDrawingArea:<br>
 [http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets.htm](http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets.htm) <br>
 [http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets2.htm<br>](http://www.pygtk.org/articles/cairo-pygtk-widgets/cairo-pygtk-widgets2.htm<br>)
-here is another one: <br>
+here is another one - this one use the base class widget: <br>
 [http://www.pygtk.org/articles/writing-a-custom-widget-using-pygtk/writing-a-custom-widget-using-pygtk.htm](http://www.pygtk.org/articles/writing-a-custom-widget-using-pygtk/writing-a-custom-widget-using-pygtk.htm) <br>
 ## # Custom GTK widget in glade editor
 Now we want it to show up in the glade editor so we can add it to other containers.<br>
