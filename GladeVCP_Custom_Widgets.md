@@ -28,6 +28,7 @@ here is another one - this one use the base class widget: <br>
 ||We skipped a few lines here.<br> here is the code that the signals from the calculator buttons call<br>.At the bottom is the funny if __name__ = __main__ command. This lets the program know if it is launched stand alone to run the commands under it. other wise it will just call the initialization code. The cal = Calculator() is the instantiation command, it creates an object of class Calculator, then the next command calls gtk.main() so it listens for signals from the buttons<br>|| ![calculator_code3.png]({{ site.baseurl }}/images/calculator_code3.png) ||
 ## # Custom GTK widget in glade editor
 Now we want it to show up in the glade editor so we can add it to other containers.<br>
+upload:calculator_widget.zip <br>
 The first problem is that by building it with the GLADE editor we had to add it to a top window.<br>
 A top window can not be put into anything else so we must re-parent the custom widget.<br>
 (This would not be true if we had built the widget without the GLADE editor.)<br>
