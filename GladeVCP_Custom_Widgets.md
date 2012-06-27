@@ -31,3 +31,6 @@ Now we want it to show up in the glade editor so we can add it to other containe
 The first problem is that by building it with the GLADE editor we had to add it to a top window.<br>
 A top window can not be put into anything else so we must re-parent the custom widget.<br>
 (This would not be true if we had built the widget without the GLADE editor.)<br>
+|| || ![widget_code1.png]({{ site.baseurl }}/images/widget_code1.png) ||<br>
+|| || ![widget_code2.png]({{ site.baseurl }}/images/widget_code2.png) ||<br>
+|| || ![widget_code3.png]({{ site.baseurl }}/images/widget_code3.png) ||<br>
