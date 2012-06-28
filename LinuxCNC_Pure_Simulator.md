@@ -20,6 +20,7 @@ This is a static made package with no planned release, use as is.
 It's very easy.  On a 32-bit machine (where "uname -m" gives i386):
 
   sudo apt-get install wget
+  wget [http://www.linuxcnc.org/lucid/dists/lucid/linuxcnc2.5-sim/binary-i386/linuxcnc-sim_2.5.0_i386.deb](http://www.linuxcnc.org/lucid/dists/lucid/linuxcnc2.5-sim/binary-i386/linuxcnc-sim_2.5.0_i386.deb)
   wget [http://www.linuxcnc.org/lucid/dists/lucid/emc2.4-sim/binary-i386/emc2-sim_2.4.6_i386.deb](http://www.linuxcnc.org/lucid/dists/lucid/emc2.4-sim/binary-i386/emc2-sim_2.4.6_i386.deb)
   sudo dpkg -i emc2-sim*.deb
   sudo apt-get -f install
