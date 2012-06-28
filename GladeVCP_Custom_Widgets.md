@@ -33,6 +33,6 @@ The first problem is that by building it with the GLADE editor we had to add it 
 A top window can not be put into anything else so we must re-parent the custom widget.<br>
 (This would not be true if we had built the widget without the GLADE editor.)<br>
 I have found out that if you right click any widget in the glade editor that you can force it to be a top widget - so you then you wouldn't need to re-parent <br>
-|| || ![widget_code1.png]({{ site.baseurl }}/images/widget_code1.png) ||<br>
-|| || ![widget_code2.png]({{ site.baseurl }}/images/widget_code2.png) ||<br>
-|| || ![widget_code3.png]({{ site.baseurl }}/images/widget_code3.png) ||<br>
+||The arrow points to code that finds the path to where the program actually is rather then where it was called from. This is used later to load the glade file, which is assumed in the same folder as this program <br><br> The first purple box shows the Gobject code for some attributes that we would like to be able to change in the glade editor<br>The second shows some new variables - note font and is_editable are the same as the Gobject attributes names -|| ![widget_code1.png]({{ site.baseurl }}/images/widget_code1.png) ||
+||This arrow points to where we re-parent out widget to our Vbox<br> The rest of the code is the functions to get and set the attributes<br> || ![widget_code2.png]({{ site.baseurl }}/images/widget_code2.png) ||<br>
+||These are the functions that Gobject calls when attributes changes<br> Note that when when are attributes are set we call the appropriate function to actually do the work.<br>|| ![widget_code3.png]({{ site.baseurl }}/images/widget_code3.png) ||<br>
