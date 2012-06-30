@@ -39,4 +39,7 @@ The GLADE editor uses Gobject to interact with the widget while displaying it, s
 ||We import pango so we can do font changes.The arrow points to code that finds the path to where the program actually is rather then where it was called from. This is used later to load the glade file, which is assumed in the same folder as this program. We also import Gobject needed for GLADE interaction. <br><br> Note that our calculator class is now subclassed from VBox. Meaning it is based on (and acts like) GTK's VBox widget.  The first purple box shows the Gobject code for some attributes that we would like to be able to change in the glade editor<br><br>The second shows some new variables - note font and is_editable are the same as the Gobject attributes names -|| ![widget_code1.png]({{ site.baseurl }}/images/widget_code1.png) ||
 ||This arrow points to where we re-parent out widget to our Vbox<br> The rest of the code is the functions to get and set the attributes<br> || ![widget_code2.png]({{ site.baseurl }}/images/widget_code2.png) ||
 ||These are the functions that Gobject calls when attributes changes<br> Note that when when are attributes are set we call the appropriate function to actually do the work.<br><br>In the main function (used for testing) note that you can set the attributes directly by calling their function directly.|| ![widget_code3.png]({{ site.baseurl }}/images/widget_code3.png) ||
-## # How to add widget to GLADE editor
+### # How to add widget to GLADE editor
+
+There are two files that we must edit (talking about RIP compiled version)<br>
+HAL_python.xml and halpythonplugin.py <br>
