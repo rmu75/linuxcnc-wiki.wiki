@@ -17,3 +17,6 @@ Designed with a touch screen in mind though keyboard is needed for MDI and Gcode
 has a graphical display of the tool movement like AXIS (it use some of the same code)<br>
 can have two display screens (monitors)<br>
 Can edit Gcode on screen<br>
+supports XYZA mills and XZ lathes<br>
+Hoping for a more natural industrial look and feel<br>
+supports embeded windows such as webcams<br>
