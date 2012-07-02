@@ -1,2 +1,2 @@
-![gscreen1.png]({{ site.baseurl }}/images/gscreen1.png)
+![gscreen2.png]({{ site.baseurl }}/images/gscreen2.png)
 
