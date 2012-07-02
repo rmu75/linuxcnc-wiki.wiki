@@ -49,5 +49,4 @@ HAL_python.xml and halpythonplugin.py <br>
 ![xml_03.png]({{ site.baseurl }}/images/xml_03.png)
 ![xml_01.png]({{ site.baseurl }}/images/xml_01.png)
 <br>
-|| Here we add some commands so that the number-of-items question is not asked and some other option are not shown<br>
-These come up because thw widget is based on the VBox widget.|| ![xml_02.png]({{ site.baseurl }}/images/xml_02.png) ||
+|| Here we add some commands so that the number-of-items question is not asked and some other option are not shown<br>These come up because thw widget is based on the VBox widget. || ![xml_02.png]({{ site.baseurl }}/images/xml_02.png) ||
