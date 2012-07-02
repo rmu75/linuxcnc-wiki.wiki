@@ -43,3 +43,9 @@ The GLADE editor uses Gobject to interact with the widget while displaying it, s
 
 There are two files that we must edit (talking about RIP compiled version)<br>
 HAL_python.xml and halpythonplugin.py <br>
+## # halpythonplugin
+![halpythonplugin_01.png]({{ site.baseurl }}/images/halpythonplugin_01.png)
+## # HAL_python.xml
+![xml_03.png]({{ site.baseurl }}/images/xml_03.png)
+![xml_02.png]({{ site.baseurl }}/images/xml_02.png)
+![xml_01.png]({{ site.baseurl }}/images/xml_01.png)
