@@ -44,10 +44,11 @@ The GLADE editor uses Gobject to interact with the widget while displaying it, s
 There are two files that we must edit (talking about RIP compiled version)<br>
 HAL_python.xml and halpythonplugin.py <br>
 ## # hal_pythonplugin
-![halpythonplugin_01.png]({{ site.baseurl }}/images/halpythonplugin_01.png)
+![hal_pythonplugin_01.png]({{ site.baseurl }}/images/hal_pythonplugin_01.png)
 ## # HAL_python.xml
 ![xml_03.png]({{ site.baseurl }}/images/xml_03.png)
 ![xml_01.png]({{ site.baseurl }}/images/xml_01.png)
+<br>
 Here we add some commands so that the number-of-items question is not asked and some other option are not shown<br>
 These come up because thw widget is based on the VBox widget.<br>
 ![xml_02.png]({{ site.baseurl }}/images/xml_02.png)
