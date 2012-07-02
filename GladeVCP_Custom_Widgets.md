@@ -1,5 +1,5 @@
 Here we attempt to describe how to build a custom glade widget using python.<br>
-Note i am not a programmer by trade, more of a hacker, so what I so you works, but there may be better ways.<br>
+Note i am not a programmer by trade, more of a hacker, so what I show you works, but there may be better ways.<br>
 This is current as of June 2012 (under construction)
 
 We will use a calculator widget that is already in linuxcnc (master) 
