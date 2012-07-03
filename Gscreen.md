@@ -1,6 +1,8 @@
 # Gscreen Development / Docs
 Gscreen is a screen for running gcode in linuxcnc.<br>
 The mandate for it's development is a more natural screen for machinists and relative ease of customization<br>
+I'm open to suggestions and code patches - send them to the linuxcnc dev maillist or post on the forum<br>
+ 
 <toc><br><br>
 ![gscreen2.png]({{ site.baseurl }}/images/gscreen2.png)
 
@@ -19,3 +21,5 @@ Can edit Gcode on screen<br>
 supports XYZA mills and XZ lathes<br>
 Hoping for a more natural industrial look and feel<br>
 supports embeded windows such as webcams<br>
+![gscreen3.png]({{ site.baseurl }}/images/gscreen3.png)
+## # Operation
