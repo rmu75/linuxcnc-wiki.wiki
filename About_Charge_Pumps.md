@@ -217,12 +217,12 @@ I know nothing about PLC's but I suspect there are Ladder components that could 
 ## KX3
 
 An example of a KX3 mill using a CNC4PC pump detector is here:<br>
-[http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?KX3](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?KX3)
+[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?KX3](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?KX3)
 
 ----
 ## Mazak
 An example of a Mazak mill mentioning a PMDX pump detector is here:<br>
-[http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?MazakEstopChain](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?MazakEstopChain)
+[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?MazakEstopChain](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?MazakEstopChain)
 
 ----
 ## Tormach
