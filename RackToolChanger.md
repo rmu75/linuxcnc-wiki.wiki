@@ -8,7 +8,7 @@ NOTE: BE VERY CAREFULL TESTING THIS !
 ## # Preparing
 
 * Before you can get a copy of EMC2 from our git server you will need to install the git program: 
-[http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Installing_EMC2#Getting_the_source_with_git](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Installing_EMC2#Getting_the_source_with_git)
+[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Installing_EMC2#Getting_the_source_with_git](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Installing_EMC2#Getting_the_source_with_git)
 
 * Download EMC2 source code of 2.4 version:
     git clone git://git.linuxcnc.org/git/emc2.git emc2-dev
