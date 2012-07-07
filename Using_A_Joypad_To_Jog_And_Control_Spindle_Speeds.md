@@ -1,7 +1,7 @@
 ## hal_joystick has been depreciated from EMC 2.4
 
 Note that halui now has analog jog inputs so there is no need to use the sim-encoder components
-A much simpler way to use a joypad is described here: [http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Simple_Remote_Pendant](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Simple_Remote_Pendant)
+A much simpler way to use a joypad is described here: [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Simple_Remote_Pendant](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Simple_Remote_Pendant)
 However this page stil contains useful information
 
 In the previous section, we looked at how to use a basic joypad configuration. There is a lot more you can do with a joypad.
