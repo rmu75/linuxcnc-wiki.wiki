@@ -6,7 +6,7 @@
 [http://en.wikipedia.org/wiki/Field-programmable_gate_array](http://en.wikipedia.org/wiki/Field-programmable_gate_array)
 
 ## # How to Section
-See the page [http://wiki.linuxcnc.org/emcinfo.pl?JTAG_Boundary_Scan_Example_For_A_Mesanet_7i43](http://wiki.linuxcnc.org/emcinfo.pl?JTAG_Boundary_Scan_Example_For_A_Mesanet_7i43) <br>
+See the page [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?JTAG_Boundary_Scan_Example_For_A_Mesanet_7i43](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?JTAG_Boundary_Scan_Example_For_A_Mesanet_7i43) <br>
 for information how to get the Xilinx software working.
 
 Simulation:
