@@ -3,13 +3,13 @@ This is an attempt to record the good, bad, and the ugly of various motherboard 
 # news 2008 05 18
 : This page was a great idea, tho others had different ideas and began another list 
 : Please use THIS test  , just run 'latency-test' from a terminal 
-: Please use THIS page to post results [http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Latency-Test](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Latency-Test) 
+: Please use THIS page to post results [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Latency-Test](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Latency-Test) 
 <br>
 ----
 If you happen to have a motherboard/cpu combination already listed, please do NOT edit/delete any existing entry, but just add your own test results.
 
 Please use the 'RTAI Latency test' listed on this page to collect the results of your system:
-[http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?TroubleShooting#RTAI_Latency_test](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?TroubleShooting#RTAI_Latency_test)
+[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?TroubleShooting#RTAI_Latency_test](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?TroubleShooting#RTAI_Latency_test)
 
 Runs the test for at least 15 minutes, 24 hours is better, especially on laptops.
 
