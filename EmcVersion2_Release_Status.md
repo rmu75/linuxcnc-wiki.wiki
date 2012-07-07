@@ -18,10 +18,10 @@ using Ubuntu you will get automatic updates to the latest minor release).
 Major releases add new features, and may not be 100% compatible with the previous major release.  When there is incompatibility we describe the necessary configuration changes in the wiki.
 
 Changes to go from prior versions to 2.3:
-[http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?UPDATING](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?UPDATING)
+[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UPDATING](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UPDATING)
 
 Changes to go from prior versions to the current development version:
-[http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?UpdatingConfigurationsForDevelopmentVersions](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?UpdatingConfigurationsForDevelopmentVersions)
+[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UpdatingConfigurationsForDevelopmentVersions](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UpdatingConfigurationsForDevelopmentVersions)
 
 We try to avoid incompatibility between major releases as much as possible, but sometimes new features mean that something MUST change.  You should update to a new major release only after considering the benefits of the new features versus any configuration changes that are needed.  You will NOT be automatically updated from one major release to another - we leave that decision to you.
 
