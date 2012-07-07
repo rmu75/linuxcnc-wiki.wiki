@@ -84,5 +84,5 @@ This avoids a race condition were axis.0 is not yet available for commands that 
 
 
 
-[BACK](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Using_A_Joypad_To_Move_Your_CNC_Machine)
+[BACK](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Using_A_Joypad_To_Move_Your_CNC_Machine)
 
