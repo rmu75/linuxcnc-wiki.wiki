@@ -35,6 +35,6 @@ The question has come up several times on the EMC IRC about a method where the S
 	b) Initial homing velocity should be set low to verify servo braking speed.
 	c) 'HOME_IGNORE_LIMITS' may not be needed except to keep EMC happy.
 
-Update: Cradek & Alex_Joni pointed out that with the machine hardware config as the new [Index Only](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?IndexOnlyHoming) homing method which is in head/trunk and will be part of the EMC2 v2.2 release should work just fine. This method requires the operator to manual jog the machine axis to line up witness lines for each axis prior to executing the home command. Once homing is started the machine will move in the direction defined until the first index pulse is detected. Total motion to home is less than 1 full revolution of the encoder.
+Update: Cradek & Alex_Joni pointed out that with the machine hardware config as the new [Index Only](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?IndexOnlyHoming) homing method which is in head/trunk and will be part of the EMC2 v2.2 release should work just fine. This method requires the operator to manual jog the machine axis to line up witness lines for each axis prior to executing the home command. Once homing is started the machine will move in the direction defined until the first index pulse is detected. Total motion to home is less than 1 full revolution of the encoder.
 
 I intend to add a list of which machines used this servoamp/controller.
