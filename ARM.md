@@ -1,9 +1,9 @@
 # How to Start with ARM Development
 jjf 2011-02-28<br>
 
-:find AVR page here [http://wiki.linuxcnc.org/emcinfo.pl?AVR](http://wiki.linuxcnc.org/emcinfo.pl?AVR)
-:http://wiki.linuxcnc.org/emcinfo.pl?AVR-Net-IO
-:FPGA: [http://wiki.linuxcnc.org/emcinfo.pl?FPGA](http://wiki.linuxcnc.org/emcinfo.pl?FPGA)
+:find AVR page here [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?AVR](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?AVR)
+:http://wiki.linuxcnc.org/cgi-bin/wiki.pl?AVR-Net-IO
+:FPGA: [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?FPGA](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?FPGA)
 
 ## ARM Micros and Boards
 
