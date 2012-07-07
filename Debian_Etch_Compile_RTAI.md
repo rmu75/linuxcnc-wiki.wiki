@@ -394,7 +394,7 @@ cd /usr/realtime/testsuite/kern/switches/; ./run
 exit
 </pre></div></td></table></html>
 <br>
-If you have a problem with test results, see [RTAI Latency Test](http:/cgi-bin/emcinfo.pl?TroubleShooting#RTAI_Latency_test)
+If you have a problem with test results, see [RTAI Latency Test](http:/cgi-bin/wiki.pl?TroubleShooting#RTAI_Latency_test)
 <br><br>
 If you only want to run EMC2, your RTAI system is ready now. You don't need to read the following steps.<br>
 You can continue from [Debian Etch Compile LinuxCNC](Debian_Etch_Compile_LinuxCNC.html)
