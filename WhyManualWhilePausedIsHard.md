@@ -67,7 +67,7 @@ explain what the motion queue is and why we have it.  Now lets
 think about implementing "pause/jog/run".
 
 Steve has put his thoughts into the wiki page at
-[http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?ManualWhilePaused](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?ManualWhilePaused)
+[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?ManualWhilePaused](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?ManualWhilePaused)
 He says "EMC need only remember the axis positions it stopped
 at and on resume should always do a combined move back to that
 position."
