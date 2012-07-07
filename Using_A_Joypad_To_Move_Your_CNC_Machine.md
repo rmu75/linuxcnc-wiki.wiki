@@ -1,7 +1,7 @@
 ## hal_joystick has been depreciated from EMC 2.4
 
 Note that the joystick component is now deprecated and replaced by "input" and that that halui now has analog jog inputs. 
-A much simpler way to use a joypad is described here: [http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Simple_Remote_Pendant](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Simple_Remote_Pendant)
+A much simpler way to use a joypad is described here: [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Simple_Remote_Pendant](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Simple_Remote_Pendant)
 
 Using the component [hal_joystick](http://www.linuxcnc.org/docs/html/man/man1/hal_joystick.1.html) it is possible to move your CNC machine with a joystick or joypad. I used a joypad because it has four axes while standard joysticks would have only two.
 
@@ -19,7 +19,7 @@ I've used a joypad like this, made in China, bought about $5 on ebay
 it has four analog axes, 12 buttons and the possibility to switch from analog to digital output. With analog you will be able to move your machine proportionally to the little joysticks movements, while the digital input is like an on-off command. With the digital output you can also use the pad on the left. I'm pretty sure that better results in terms of sensibility and precision could be obtained with a higher quality joypad.
 
 In order to work with the hal file I'm going to describe, the joypad axes *must* have the 0 at the center, so give float positive values on one side and negative on the other.<br>
-[Here](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?HereIsHowToCheck) is how to check if your joypad outputs the right values.
+[Here](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?HereIsHowToCheck) is how to check if your joypad outputs the right values.
 
 If everything was right, let's understand how it works.
 
@@ -31,7 +31,7 @@ The scheme below shows the hal configuration for X axis:
 
                            ![joypad.jpg]({{ site.baseurl }}/images/joypad.jpg)
 
-Of course writing a new hal component that converts directly the float input from joypad axis to an integer counter output is possible (and easy), but this requires more knowledge, while the method described here only requires components that are already provided with EMC2. Also using that method it is easy to update the system from joypad to a jogwheel. If you are interested in how to write the new hal component described, [here](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?HowToWriteNewHalComponent) you will find instructions. 
+Of course writing a new hal component that converts directly the float input from joypad axis to an integer counter output is possible (and easy), but this requires more knowledge, while the method described here only requires components that are already provided with EMC2. Also using that method it is easy to update the system from joypad to a jogwheel. If you are interested in how to write the new hal component described, [here](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?HowToWriteNewHalComponent) you will find instructions. 
 
 Now we will examine the hal file needed to do that. If you're still not familiar with HAL, I suggest you to read the [Hal Manual](http://www.linuxcnc.org/docs/HAL_User_Manual.pdf) that has very helpful tutorials in it that allow you to understand very well how HAL works.
 
@@ -101,7 +101,7 @@ Now you could use this hal file to jog. Just save it for example with the name p
 <b>BUTTONS</b>
 
 Now we are going to attach some functions to the joypad buttons. We will see two examples, in the first we will use two buttons to set the jog scale parameter; pressing the first button will set it to 0.1, pressing the second will set it to 0.01. 
-In the second example we will use only one button to toggle flood on and off. To do that we will use [Halui](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Halui). Halui provides a lot of HAL pins to command some EMC2 functions. To use Halui you've to add the line <b>HALUI = halui</b> just after the line <b>[HAL]</b> in your .ini configuration file.
+In the second example we will use only one button to toggle flood on and off. To do that we will use [Halui](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Halui). Halui provides a lot of HAL pins to command some EMC2 functions. To use Halui you've to add the line <b>HALUI = halui</b> just after the line <b>[HAL]</b> in your .ini configuration file.
 
 <b>Jog-Scale buttons</b>
 
