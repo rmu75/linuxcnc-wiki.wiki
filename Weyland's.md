@@ -59,7 +59,7 @@ I really don't think it could have been any easier.<br>
 do was click an icon, but c'mon... how lazy d'ya wanna be...?)<br>
 
 I went to the BDI install page at <br>
-[http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?BDI-4_Install<br>](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?BDI-4_Install<br>)
+[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?BDI-4_Install<br>](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?BDI-4_Install<br>)
 and followed the instructions, with the exception of <br>
 changing which version of EMC I was actually upgrading to.<br>
 (John sent me a specific version to get)
@@ -99,7 +99,7 @@ me (and which branch) to upgrade my BDI-4.20 installation to EMC2.<br>
 These are those steps.<br>
 
 Use the exact procedure and steps given in this page - <br>
-[http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?BDI-4_Install<br>](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?BDI-4_Install<br>)
+[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?BDI-4_Install<br>](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?BDI-4_Install<br>)
 until you get to the part where it says - <br>
 
 "The build environment is now ready for the EMC source code.<br>
