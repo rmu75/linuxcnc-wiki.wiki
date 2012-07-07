@@ -28,7 +28,7 @@ Click "Mark All Upgrades"
 
 Click "Apply"
 
-'''Once you have done the upgrade, you will need to update any custom configurations by following these instructions: [UPDATING](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?UPDATING#Changes_between_2_0_x_and_2_1_x)'''
+'''Once you have done the upgrade, you will need to update any custom configurations by following these instructions: [UPDATING](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UPDATING#Changes_between_2_0_x_and_2_1_x)'''
 
 
 [Git users can get this release by checking out the RELEASE_2_1_7 tag]
