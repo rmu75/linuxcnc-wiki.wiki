@@ -24,7 +24,7 @@ Then follow the instructions on [Installing EMC2](http://linuxcnc.org/index.php?
 The instructions above give you a standard, released version of EMC2, which is what most users have.  It is the version with the best support from manuals, the mailing list, and the IRC channel.
 
 <b>If you want to compile additional components for EMC2, you can stop reading this page now!</b>
-You do not have to recompile emc2 just to add components.  For instructions on adding components, read [How to compile and install a component](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?ContributedComponents#How_to_compile_and_install_a_component).
+You do not have to recompile emc2 just to add components.  For instructions on adding components, read [How to compile and install a component](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?ContributedComponents#How_to_compile_and_install_a_component).
 
 The instructions above give you a standard, released version of EMC2, which is what most users have.  It is the version with the best support from manuals, the mailing list, and the IRC channel.
 
@@ -330,4 +330,4 @@ You may need to apt-get remove --purge emc2 if you installed it "over" the exist
 
 One way to avoid this predicament is instead of "make install", to use the "checkinstall" program, which monitors the install process and creates a package for you that can easily be uninstalled. 
 
-[mother of the bride dresses](http://www.5hiva.com/mother-of-the-bride-dresses-mother-of-the-groom-dresses/)
+
