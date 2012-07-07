@@ -22,7 +22,7 @@ Currently [AXIS](http://linuxcnc.org/docs/html/gui_axis.html) only displays the 
 * Visualization of the surface using openGL will hopefully not be a problem, although some housekeeping will need to performed in order to avoid all details/triangles to be shown at each redraw
 
 ### # Document/understand the main dataflows and data structures used in EMC2
-I only use simulated EMC2 (as I don't need the realtime stuff myself) so the following is only applicable to this; however the main dataflows for non-simulated runs should be similar I guess. EMC2 is compiled in simulated mode by using the command-line argument <tt>--enable-simulator</tt> during the configure step as described in [Installing EMC from source](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Installing_EMC2#On_Ubuntu_6_06_or_8_04_from_source).
+I only use simulated EMC2 (as I don't need the realtime stuff myself) so the following is only applicable to this; however the main dataflows for non-simulated runs should be similar I guess. EMC2 is compiled in simulated mode by using the command-line argument <tt>--enable-simulator</tt> during the configure step as described in [Installing EMC from source](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Installing_EMC2#On_Ubuntu_6_06_or_8_04_from_source).
 ## # Todo
 In no particular order:
 
@@ -87,12 +87,12 @@ taskintf.cc
 Note that some of these are rather old, but they are still useful. Some of the file locations are not correct though; but using <tt>find</tt> on linux is easy...
 
 * [Short source code description](http://linuxcnc.org/handbook/part3/sourcefiles.html)
-* [Installing EMC from source](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Installing_EMC2#On_Ubuntu_6_06_or_8_04_from_source)
-* [EMC components](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?EMC_Components) Nice short description of main EMC components. 
-* [Stand-alone interpreter difficulties](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?StandAloneInterpreter)
-* [Exact stop trajectory controller notes](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Simple_Tp_Notes)
-* [Custom NML messages](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?CustomNMLMessage) Not really useful on it's own, but may be in the future when I know more about EMC
-* [Command chain](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?CommandChain)
+* [Installing EMC from source](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Installing_EMC2#On_Ubuntu_6_06_or_8_04_from_source)
+* [EMC components](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?EMC_Components) Nice short description of main EMC components. 
+* [Stand-alone interpreter difficulties](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?StandAloneInterpreter)
+* [Exact stop trajectory controller notes](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Simple_Tp_Notes)
+* [Custom NML messages](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?CustomNMLMessage) Not really useful on it's own, but may be in the future when I know more about EMC
+* [Command chain](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?CommandChain)
 * [Cubic interpolation](http://linuxcnc.org/handbook/part3/interpolation.html) Also describes overall processing wrt. to the interpolation
 * [Adding motion command](http://linuxcnc.org/handbook/part3/motion.html) Describes some of the dataflow
 * [EMC doxygen generated source](http://linuxcnc.org/handbook/fileref/emc/index.html)
@@ -114,4 +114,4 @@ I currently have a crude interface running for a homebuilt Hexapod. I would like
 Currently I have only made a few minor changes to the wiki; hopefully this will change in the future... :-)
 
 ## # Other links
-[Wiki help](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?BasicSteps)
+[Wiki help](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?BasicSteps)
