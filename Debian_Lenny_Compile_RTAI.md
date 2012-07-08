@@ -207,7 +207,7 @@ In conclusion, choose the most suitable processor family for your machine.<br>
 <br>
 <html><table border="0" bgcolor="#e3c3c3"><tr><td align="left"><div class=wikitext>
 <b>NOTE:</b> No need to disable <b>Module Versioning Support</b> for RTAI 3.7.1 but it's needed to 
-<a href="http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Debian_Lenny_Compile_RTAI#Regenerate_the_kernel_module_dependencies">regenerate the kernel module dependencies.</a>
+<a href="http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Debian_Lenny_Compile_RTAI#Regenerate_the_kernel_module_dependencies">regenerate the kernel module dependencies.</a>
 <br><br>
 You can prefer to disable <b>Module Versioning Support</b>, if you don't want to deal with the kernel module dependencies.<br>
 Loadable module support ---> Module versioning support ---> disabled
@@ -308,7 +308,7 @@ cd /usr/realtime/testsuite/kern/preempt/; time ./run
 cd /usr/realtime/testsuite/kern/switches/; ./run
 </pre></div></td></tr></table></html>
 <br>
-If you have a problem with test results, see [RTAI Latency Test](http:/cgi-bin/emcinfo.pl?TroubleShooting#RTAI_Latency_test)
+If you have a problem with test results, see [RTAI Latency Test](http:/cgi-bin/wiki.pl?TroubleShooting#RTAI_Latency_test)
 <br><br>
 Your RTAI system is ready now. You can continue from [Debian Lenny Compile LinuxCNC](Debian_Lenny_Compile_LinuxCNC.html)
 <br><br>
