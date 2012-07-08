@@ -37,7 +37,7 @@ records tracking better than other vendors.
 # M5i20 I/0
 
 '''Installing the M5i20.''' This was a little unfriendly. In part
-it required some digging on the [wiki](http://wiki.linuxcnc.org) for debugging using [lspci](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?NetMos),
+it required some digging on the [wiki](http://wiki.linuxcnc.org) for debugging using [lspci](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?NetMos),
 that was fine, but ultimately I discovered my bios simply didnt
 like having a lot of PCI cards loaded onto the motherboard. The
 first incarnation of the custom PCB actually plugged into a PCI
@@ -47,7 +47,7 @@ would have addressing problems! So eventually I cut the tabs from
 the custom PCB to the PCI and derived power from the M5i20 over
 the IDC cable. That cured the mother board addressing issues. To
 get to the "hey honey I got my computer to talk to this expensive
-card" moment, I used the [Halvcp Test Panel](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?M5i20_Halvcp_Test_Panel) created by Anders Wallin and an oscilloscope
+card" moment, I used the [Halvcp Test Panel](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?M5i20_Halvcp_Test_Panel) created by Anders Wallin and an oscilloscope
 connected to M5I20 pins.
 
 '''Running the M5i20 from hal.''' 
@@ -205,7 +205,7 @@ and the appropriate bit settings are sent to the laser.
 # Related links
 
 [EMC2 documentation](http://linuxcnc.org/docs/2.2/html/index.html)<BR>
-[Halvcp Test Panel](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?M5i20_Halvcp_Test_Panel)<BR>
+[Halvcp Test Panel](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?M5i20_Halvcp_Test_Panel)<BR>
 [Mesanet's M5i20 Page](http://www.mesanet.com/motioncardinfo.html)<BR>
 [Coherent G100 Laser](http://www.coherent.com/Lasers/index.cfm?fuseaction=show.page&ID=334&loc=790)<BR>
 [My laser site.](http://nilno.com/)<BR>
