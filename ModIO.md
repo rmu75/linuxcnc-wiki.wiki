@@ -61,7 +61,7 @@ halrun -I h_modio_config.hal  #(plus settings if needed)
 :find-libdir
 :find-modinc
 
-:Available from the vfs11_vfd directory in (someone's) GIT here, [http://git.mah.priv.at/gitweb/vfs11-vfd.git/tree/master](http://git.mah.priv.at/gitweb/vfs11-vfd.git/tree/master) . I used a PC with Ubnuntu 8.04, EMC2 2.4.6, emc-dev installed, and the configuration from EMC2 from source, [http://wiki.linuxcnc.org/emcinfo.pl?Installing_EMC2#On_Ubuntu_10_04_or_8_04_from_source](http://wiki.linuxcnc.org/emcinfo.pl?Installing_EMC2#On_Ubuntu_10_04_or_8_04_from_source) . I have no idea if the drivers will compile and install with any other configuration -- time will tell.
+:Available from the vfs11_vfd directory in (someone's) GIT here, [http://git.mah.priv.at/gitweb/vfs11-vfd.git/tree/master](http://git.mah.priv.at/gitweb/vfs11-vfd.git/tree/master) . I used a PC with Ubnuntu 8.04, EMC2 2.4.6, emc-dev installed, and the configuration from EMC2 from source, [http://wiki.linuxcnc.org/wiki.pl?Installing_EMC2#On_Ubuntu_10_04_or_8_04_from_source](http://wiki.linuxcnc.org/wiki.pl?Installing_EMC2#On_Ubuntu_10_04_or_8_04_from_source) . I have no idea if the drivers will compile and install with any other configuration -- time will tell.
 
 
 (Draft 2011/03/05 Kirk Wallace)
