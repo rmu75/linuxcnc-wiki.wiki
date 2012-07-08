@@ -3,7 +3,7 @@
 I use the following for reference:
 
 * [Not Your Father's kernel-package](http://www.golden-gryphon.com/blog/manoj/blog/2009/04/07/Not_your_father__39__s_kernel-package/)
-* [Linuxcnc.org: Debian Lenny Compile RTAI](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?back=Debian+Lenny+Compile+RTAI)
+* [Linuxcnc.org: Debian Lenny Compile RTAI](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?back=Debian+Lenny+Compile+RTAI)
 * [Debian Wiki: How To Rebuild An Official Debian Kernel Package](http://wiki.debian.org/HowToRebuildAnOfficialDebianKernelPackage)
 * [Debian Kernel Handbook](http://kernel-handbook.alioth.debian.org/)
 
