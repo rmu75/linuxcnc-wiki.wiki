@@ -57,3 +57,27 @@ Double clicking this will bring up a calculator entry dialog<br>
 While the calculator is showing the entry spinbox is ignored and the calculator display will be used<br>
 If you close the calculator with the accept button the shown display will be copied to the entry spinbutton<br>
 Closing with the cancel button will set the entry spin button with the original value<br>
+### # Error status
+At the top left<br>
+This displays the last error linuxcnc or Gscreen detected<br>
+User messages can be display here<br>
+These will not be cleared unless the clear button is pressed<br>
+The clear button only clears the last message, any previous messages will show<br>
+### # Tool Info
+On the top to the right<br>
+This displays the current active tool number and the active user coordinate system<br>
+### # Axis selection buttons
+Allows selection of individual axis for setting of origin,jogging etc<br>
+Some actions allow multiple axis to be selected some don't eg. zeroing the origin does jogging does not,br>
+### # Vertical action buttons
+On the right side<br>
+In general these don't change much but allow actions dependent on other selections<br>
+### # Horizontal action buttons
+These change a lot depending on mode and selection buttons<br>
+### Graphics window
+The graphics window can be double clicked to hide/show the DRO/axis selection buttons<br>
+The mouse and buttons can be used to pan/rotate the view<br>
+When the DRO/axis selection buttons are hidden the grahics screen's DRO is shown on the left<br>
+The offsets can also be shown by selecting that option in the preference screen<br>
+Different views and clean up of the plot can be selected by pressing the graphics selection button on the right near the bottom<br>
+ 
