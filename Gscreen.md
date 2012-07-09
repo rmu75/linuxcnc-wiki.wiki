@@ -24,7 +24,7 @@ supports embeded windows such as webcams<br>
 has two user message systems that can be accessed from HAL pins the error status line on top and a dialog system.<br>
 
 ![gscreen3.png]({{ site.baseurl }}/images/gscreen3.png)
-## # Operation
+## # Layout
 ### # Estop
 In the top right you will see the Estop button with two LEDs.<br>
 Press once to get out of Estop, again to turn the machine on, and again to Estop /Machine off<br>
@@ -77,7 +77,15 @@ These change a lot depending on mode and selection buttons<br>
 ### Graphics window
 The graphics window can be double clicked to hide/show the DRO/axis selection buttons<br>
 The mouse and buttons can be used to pan/rotate the view<br>
-When the DRO/axis selection buttons are hidden the grahics screen's DRO is shown on the left<br>
+When the DRO/axis selection buttons are hidden the graphics screen's DRO is shown on the left<br>
 The offsets can also be shown by selecting that option in the preference screen<br>
 Different views and clean up of the plot can be selected by pressing the graphics selection button on the right near the bottom<br>
- 
+### DRO
+Beside the Axis selection buttons<br>
+This displays the absolute / relative and distance to go values for each axis<br>
+You can select which one is displayed in large text be pressing the toggle readout button<br>
+The color of the text can be selected in the preference screen<br>
+Absolute is the machine coordinates<br>
+Relative is the current user coordinate system position<br>
+DTG is the distance between where the axis is now and where it has been asked to go to <br>
+
