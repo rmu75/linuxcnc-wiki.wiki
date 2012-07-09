@@ -32,10 +32,28 @@ Press once to get out of Estop, again to turn the machine on, and again to Estop
 On the bottom right is the mode button<br>
 This switches between Startup, Manual, MDI and Auto mode.<br>
 Each one has different button options that will show up.<br>
-### # Menu
+### # Menu Level
 The Menu button is right close to the bottom<br>
 Double clicking this will switch the Main screen from the running, preference and debugging screens<br>
 at this time you can also switch between these tabs at the upper left (you can see the tabs showing)<br> 
 when in auto mode single clicking this will switch the center tab window between any available tabs<br>
 Any optionally loaded tab programs will be shown here<br>
-
+### # Overrides
+This button is on the right near the bottom<br>
+pressing this changes the horizontal action buttons along the bottom for selecting an override to change<br>
+Use the vertical action buttons to change the settings<br>
+The + and - buttons will raise/lower the rate by 5%<br>
+the zero button will zero the rate<br>
+The set button will set the rate to the closes whole percent of the entry spinbox<br>
+click the override button again to return to the main screen<br>
+### # Graphics
+This brings up the graphic screen options on the bottom action buttons<br>
+This at the moment does not use the vertical action buttons nor allows panning or rotation<br>
+You can do that with the mouse though<br>
+### # Entry spinbox
+This is on the top right<br>
+Used for setting Axis origin and overrides<br>
+Double clicking this will bring up a calculator entry dialog<br>
+While the calculator is showing the entry spinbox is ignored and the calculator display will be used<br>
+If you close the calculator with the accept button the shown display will be copied to the entry spinbutton<br>
+Closing with the cancel button will set the entry spin button with the original value<br>
