@@ -74,13 +74,13 @@ On the right side<br>
 In general these don't change much but allow actions dependent on other selections<br>
 ### # Horizontal action buttons
 These change a lot depending on mode and selection buttons<br>
-### Graphics window
+### # Graphics window
 The graphics window can be double clicked to hide/show the DRO/axis selection buttons<br>
 The mouse and buttons can be used to pan/rotate the view<br>
 When the DRO/axis selection buttons are hidden the graphics screen's DRO is shown on the left<br>
 The offsets can also be shown by selecting that option in the preference screen<br>
 Different views and clean up of the plot can be selected by pressing the graphics selection button on the right near the bottom<br>
-### DRO
+### # DRO
 Beside the Axis selection buttons<br>
 This displays the absolute / relative and distance to go values for each axis<br>
 You can select which one is displayed in large text be pressing the toggle readout button<br>
