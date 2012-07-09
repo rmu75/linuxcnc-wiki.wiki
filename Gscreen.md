@@ -72,6 +72,7 @@ Some actions allow multiple axis to be selected some don't eg. zeroing the origi
 ### # Vertical action buttons
 On the right side<br>
 In general these don't change much but allow actions dependent on other selections<br>
+there are buttons to zero and set-to-entry's-number 
 ### # Horizontal action buttons
 These change a lot depending on mode and selection buttons<br>
 ### # Graphics window
