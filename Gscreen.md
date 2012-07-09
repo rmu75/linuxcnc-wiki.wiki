@@ -25,3 +25,17 @@ has two user message systems that can be accessed from HAL pins the error status
 
 ![gscreen3.png]({{ site.baseurl }}/images/gscreen3.png)
 ## # Operation
+### # Estop
+In the top right you will see the Estop button with two LEDs.<br>
+Press once to get out of Estop, again to turn the machine on, and again to Estop /Machine off<br>
+### # Mode
+On the bottom right is the mode button<br>
+This switches between Startup, Manual, MDI and Auto mode.<br>
+Each one has different button options that will show up.<br>
+### # Menu
+The Menu button is right close to the bottom<br>
+Double clicking this will switch the Main screen from the running, preference and debugging screens<br>
+at this time you can also switch between these tabs at the upper left (you can see the tabs showing)<br> 
+when in auto mode single clicking this will switch the center tab window between any available tabs<br>
+Any optionally loaded tab programs will be shown here<br>
+
