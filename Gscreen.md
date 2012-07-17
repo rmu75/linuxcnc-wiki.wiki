@@ -94,12 +94,13 @@ In this mode You can:<br>
 -Home the machine<br>
 -set or zero the origin<br>
 -Toggle the DRO to show absolute, relative or distance-to-go<br>
+<br>
 At anytime you can:<br>
-estop or start the machine<br>
-adjust the overrides<br>
-adjust the view of the graphics plot>br>
-move to a different menu screen<br>
-change to the next mode<br>
+-estop or start the machine<br>
+-adjust the overrides<br>
+-adjust the view of the graphics plot>br>
+-move to a different menu screen<br>
+-change to the next mode<br>
 ## # Manual Mode
 
 ## # MDI Mode
