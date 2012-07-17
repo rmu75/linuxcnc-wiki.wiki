@@ -89,4 +89,10 @@ The color of the text can be selected in the preference screen<br>
 Absolute is the machine coordinates<br>
 Relative is the current user coordinate system position<br>
 DTG is the distance between where the axis is now and where it has been asked to go to <br>
+## # Startup Mode
 
+## # Manual Mode
+
+## # MDI Mode
+
+## # Auto Mode
