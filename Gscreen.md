@@ -97,11 +97,21 @@ In this mode You can:<br>
 <br>
 At anytime you can:<br>
 -estop or start the machine<br>
+-bring up the calculator<br>
 -adjust the overrides<br>
 -adjust the view of the graphics plot>br>
 -move to a different menu screen<br>
 -change to the next mode<br>
 ## # Manual Mode
+In this mode you can:<br>
+-Toggle the DRO readout<br>
+-select jog mode.<br>
+In jog mode you can jog individual axis with the on screen buttons at the current jog rate<br>
+or you can move directly to a position by inputing a number and pressing the 'move to' button<br>
+There are HAL pins related to jogging that can be used to select a MPG/axis for jogging.<br>
+if not in jogging mode you can zero or set axis origins or start the spindle turning<br>
+
+-turn the coolants on and off<br>
 
 ## # MDI Mode
 
