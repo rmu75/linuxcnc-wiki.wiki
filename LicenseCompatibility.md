@@ -10,6 +10,7 @@ This page is intended to summarize which software licenses are compatible, or in
 ||LGPLv3+||?||?|| ? ||
 ||BSD||?||?|| ? ||
 ||MIT||?||?|| ? ||
+||Apache 2.0||?||?|| ? ||
 
 Please add license types and comments as appropriate.
 
