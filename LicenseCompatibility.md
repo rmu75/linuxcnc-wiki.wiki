@@ -1,18 +1,15 @@
-This page is intended to clarify which software licenses are compatible, or incompatible with LinuxCNC.
+This page is intended to summarize which software licenses are compatible, or incompatible with LinuxCNC, who has said so, and why. It is intended as an aid to developers to judge whether a given software package can be included freely in LinuxCNC, or under which conditions.
 
+## LinuxCNC is compatible with software licensed as:
 
-
-## LinuxCNC and other software
-
-||'''License'''||'''compatible with LinuxCNC'''||''   why  '''||''reference'''||
+||'''License'''||'''compatible with LinuxCNC'''||'''justification'''||'''reference'''||
 ||GPLv3||no||??|| link to irc message, archived mail etc ||
+||Mozilla||?||?|| ? ||
+||LGPL||?||?|| ? ||
+||BSD||?||?|| ? ||
+||MIT||?||?|| ? ||
 
-<html><!-- coment in here -
-;||Entry for row 2, Column A||Entry for row 2, Column B||Entry for row 2, Column C||
-:||||Spanning entry|| Entry for row 3, Column C ||
-;||||||More spanning||
--></html>
-
+Please add license types and comments as appropriate.
 
 ## Notes
 
