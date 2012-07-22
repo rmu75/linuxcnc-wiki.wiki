@@ -6,6 +6,7 @@ This page is intended to summarize which software licenses are compatible, or in
 ||GPLv3||no||??|| link to irc message, archived mail etc ||
 ||Mozilla||?||?|| ? ||
 ||LGPL||?||?|| ? ||
+||LGPL 2.1 license (static linking permitted)||?||?|| ? ||
 ||BSD||?||?|| ? ||
 ||MIT||?||?|| ? ||
 
