@@ -7,6 +7,7 @@ This page is intended to summarize which software licenses are compatible, or in
 ||Mozilla||?||?|| ? ||
 ||LGPL||?||?|| ? ||
 ||LGPL 2.1 license (static linking permitted)||?||?|| ? ||
+||LGPLv3+||?||?|| ? ||
 ||BSD||?||?|| ? ||
 ||MIT||?||?|| ? ||
 
