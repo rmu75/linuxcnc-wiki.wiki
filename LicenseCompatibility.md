@@ -1,5 +1,7 @@
 This page is intended to clarify which software licenses are compatible, or incompatible with LinuxCNC.
 
+
+
 ## LinuxCNC and other software
 
 ||'''License'''||'''compatible with LinuxCNC'''||''   why  '''||''reference'''||
@@ -10,3 +12,8 @@ This page is intended to clarify which software licenses are compatible, or inco
 :||||Spanning entry|| Entry for row 3, Column C ||
 ;||||||More spanning||
 -></html>
+
+
+## Notes
+
+I have no idea what the page [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?License](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?License) is for, and what it applies to. Maybe someone can clarify.
