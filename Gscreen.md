@@ -30,7 +30,7 @@ In the top right you will see the Estop button with two LEDs.<br>
 Press once to get out of Estop, again to turn the machine on, and again to Estop /Machine off<br>
 ### # Mode
 On the bottom right is the mode button<br>
-This switches between Startup, Manual, MDI and Auto mode.<br>
+This switches between Manual, MDI and Auto mode.<br>
 Each one has different button options that will show up.<br>
 ### # Menu Level
 The Menu button is right close to the bottom<br>
@@ -48,13 +48,11 @@ The set button will set the rate to the closes whole percent of the entry spinbo
 click the override button again to return to the main screen<br>
 ### # Graphics
 This brings up the graphic screen options on the bottom action buttons<br>
-This at the moment does not use the vertical action buttons nor allows panning or rotation<br>
-You can do that with the mouse though<br>
 ### # Entry spinbox
 This is on the top right<br>
 Used for setting Axis origin and overrides<br>
 Double clicking this will bring up a calculator entry dialog<br>
-While the calculator is showing the entry spinbox is ignored and the calculator display will be used<br>
+While the calculator is showing, the entry spinbox is ignored and the calculator display will be used<br>
 If you close the calculator with the accept button the shown display will be copied to the entry spinbutton<br>
 Closing with the cancel button will set the entry spin button with the original value<br>
 ### # Error status
@@ -63,6 +61,7 @@ This displays the last error linuxcnc or Gscreen detected<br>
 User messages can be display here<br>
 These will not be cleared unless the clear button is pressed<br>
 The clear button only clears the last message, any previous messages will show<br>
+error messages will also be displayed with desktop notification bubble<br>
 ### # Tool Info
 On the top to the right<br>
 This displays the current active tool number and the active user coordinate system<br>
@@ -89,21 +88,10 @@ The color of the text can be selected in the preference screen<br>
 Absolute is the machine coordinates<br>
 Relative is the current user coordinate system position<br>
 DTG is the distance between where the axis is now and where it has been asked to go to <br>
-## # Startup Mode
+## # Manual Mode
 In this mode You can:<br>
 -Home the machine<br>
 -set or zero the origin<br>
--Toggle the DRO to show absolute, relative or distance-to-go<br>
-<br>
-At anytime you can:<br>
--estop or start the machine<br>
--bring up the calculator<br>
--adjust the overrides<br>
--adjust the view of the graphics plot>br>
--move to a different menu screen<br>
--change to the next mode<br>
-## # Manual Mode
-In this mode you can:<br>
 -Toggle the DRO readout<br>
 -select jog mode.<br>
 In jog mode you can jog individual axis with the on screen buttons at the current jog rate<br>
@@ -112,7 +100,13 @@ There are HAL pins related to jogging that can be used to select a MPG/axis for 
 if not in jogging mode you can zero or set axis origins or start the spindle turning<br>
 
 -turn the coolants on and off<br>
-
+At anytime you can:<br>
+-estop or start the machine<br>
+-bring up the calculator<br>
+-adjust the overrides<br>
+-adjust the view of the graphics plot>br>
+-move to a different menu screen<br>
+-change to the next mode<br>
 ## # MDI Mode
 
 ## # Auto Mode
