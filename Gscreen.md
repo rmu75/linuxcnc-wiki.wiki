@@ -24,7 +24,7 @@ supports embeded windows such as webcams<br>
 has two user message systems that can be accessed from HAL pins the error status line on top and a dialog system.<br>
 
 ![gscreen3.png]({{ site.baseurl }}/images/gscreen3.png)
-## # Layout
+## # Manual Mode Layout
 ### # Estop
 In the top right you will see the Estop button with two LEDs.<br>
 Press once to get out of Estop, again to turn the machine on, and again to Estop /Machine off<br>
@@ -89,8 +89,10 @@ Absolute is the machine coordinates<br>
 Relative is the current user coordinate system position<br>
 DTG is the distance between where the axis is now and where it has been asked to go to <br>
 
+## # Preference menu Page
 ![gscreen_pref.png]({{ site.baseurl }}/images/gscreen_pref.png)
 
+## # Debug menu page
 ![gscreen_debug.png]({{ site.baseurl }}/images/gscreen_debug.png)
 
 ## # Manual Mode
