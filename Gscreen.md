@@ -109,7 +109,7 @@ At anytime you can:<br>
 -estop or start the machine<br>
 -bring up the calculator<br>
 -adjust the overrides<br>
--adjust the view of the graphics plot>br>
+-adjust the view of the graphics plot<br>
 -move to a different menu screen<br>
 -change to the next mode<br>
 ## # MDI Mode
