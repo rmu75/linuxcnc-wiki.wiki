@@ -106,9 +106,14 @@ In this mode You can:<br>
 -Toggle the DRO readout<br>
 -select jog mode.<br>
 In jog mode you can jog individual axis with the on screen buttons at the current jog rate<br>
-or you can move directly to a position by inputing a number and pressing the 'move to' button<br>
+or you can move directly to a position by inputting a number and pressing the 'move to' button<br>
+You can start the spindle turning by selecting the fwd or revs buttons (starts at 100 RPM)<br>
+If you select the spindle button then pressing the + or - button will change the speed +- 100 RPM<br>
+pressing the zero button (or deselecting the direction button) will stop the spindle <br>
+pressing the set at button will set the RPM at the current entry number<br>
 There are HAL pins related to jogging that can be used to select a MPG/axis for jogging.<br>
-if not in jogging mode you can zero or set axis origins or start the spindle turning<br>
+If not in jogging mode you can zero or set axis origins <br>
+set the overrides invcluding jog increments / continuous speed<br>
 
 -turn the coolants on and off<br>
 At anytime you can:<br>
