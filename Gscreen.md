@@ -92,8 +92,12 @@ DTG is the distance between where the axis is now and where it has been asked to
 ## # Preference menu Page
 ![gscreen_pref.png]({{ site.baseurl }}/images/gscreen_pref.png)
 
+The preference page records your choices in a hidden file on your home folder (.gscreen_preferences)
+
 ## # Debug menu page
 ![gscreen_debug.png]({{ site.baseurl }}/images/gscreen_debug.png)
+
+The debug page allows one to issue terminal commands (such as halcmd commands), launch HAL meter and other debugging / investigative tools.
 
 ## # Manual Mode
 In this mode You can:<br>
