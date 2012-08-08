@@ -313,6 +313,11 @@ Since performance is not an issue while stepping the interpreter, it could just 
 * * an interpreter for a new language need only define the operation preconditions and taint sets, which are static descriptors
 * changing the handling of a parameter due to different execution semantics can be achieved by only changing the static descriptor of that parameter
 
+### Note added 8-8-2012
+
+It just occurred to me that in the algorithm outline above, I implicitly assumed a strict separation of parse and execute phases for a block; during parse one would determine precondition and taint sets, sync if required, only then execute the block.
+
+This assumed separation in the current rs274ngc code doesnt exist, in particular wrt expressions: expressions and assignments are evaluated at parse time. This implies that either syncing must happen on the fly during reference to stale parameters during expression evaluation, or expression handling is separated into a parse tree generation during read() and parse tree evaluation during execute().
 
 
 
