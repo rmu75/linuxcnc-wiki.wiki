@@ -256,7 +256,10 @@ and really simple):
 * active modes/gcodes may add to the precondition of a block; in one point in the code only, namely after parse, and before execute
 * the current mask needs to be set on sync, and adapted after each block
 * access to parameters needs to go through 'getters/setters' instead of directly accessing float values; the getter determines whether a sync is needed and returns only thereafter
-* ANY SYNC OPERATION HAPPENS ONLY IN A STATE 'getter', and as such is in principle language-independent
+* ANY SYNC OPERATION HAPPENS ONLY IN A STATE 'getter', and as such is in principle language-independent.
+* * Assuming the state 'getter' can block until sync complete, the interpreter has no need to know what a sync() is. It can be coded in a completely linear fashion.
+* * This would suggest that state management would be done with a task of its own, interacting with the world model as needed. 
+* * The preview instance of the interpreter has no need to sync with the world model, and as such call the state getter with a parameter indicating 'no sync needed'.
 
 ### Memory requirements
 
