@@ -179,8 +179,11 @@ postconditions with respect to state references at parse time:
 * taint set:: the set of state categories tainted after the block has been executed.
 
 Then we have a 'current cache condition' which describes which state
-categories are currently in sync. At program start, there's an initial
-sync, so we have 
+categories are currently in sync. At program start or interpreter initialization, the 'current cache condition is set to 'all state references invalid:
+     
+        valid = {}
+
+This will cause an initial sync, so post-sync we have 
 
        valid = {'byprobe','bytoolchange', 'currentpoint'}. 
 
