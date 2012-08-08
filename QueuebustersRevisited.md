@@ -268,6 +268,7 @@ set size:  given that all features including save/restore are recorded here an u
 * the current-cache-validity descriptor: a set
 * per parameter: a set; Note named parameters already have an attribute mask; numbered params dont.
 * per M/G-code: two sets: the precondition, and the taint set. probably best held in interp_array.cc .
+* per remapped code: as for M/G-code. An ini parameter on the REMAP= line.
 * per block: the union of preconditions and taint sets of all codes in the block.
 
 ### Processing requirements
