@@ -7,6 +7,6 @@ where K- gives the distance moved in XYZ for each revolution of the spindle.  Th
 
 The [sim/lathe](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;f=configs/sim/lathe.ini;hb=HEAD) sample configuration has an emulated spindle encoder, and the example program [threading.ngc](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;f=nc_files/threading.ngc;hb=HEAD) shows G33 usage.  
 
-Online documentation for G76 (canned threading cycle): [http://www.linuxcnc.org/docview/2.2/html/gcode_main.html#G76](http://www.linuxcnc.org/docview/2.2/html/gcode_main.html#G76)
+Online documentation for G76 (canned threading cycle): [http://www.linuxcnc.org/docs/html/gcode/gcode.html#sec:G76-Threading-Canned](http://www.linuxcnc.org/docs/html/gcode/gcode.html#sec:G76-Threading-Canned)
 
-Online documentation for G33 (spindle synchronized motion): [http://www.linuxcnc.org/docview/2.2/html/gcode_main.html#sec:G33,-G33.1:-Spindle-Synchronized](http://www.linuxcnc.org/docview/2.2/html/gcode_main.html#sec:G33,-G33.1:-Spindle-Synchronized)
+Online documentation for G33 (spindle synchronized motion): [http://www.linuxcnc.org/docs/html/gcode/gcode.html#sec:G33-Spindle-Sync](http://www.linuxcnc.org/docs/html/gcode/gcode.html#sec:G33-Spindle-Sync)
