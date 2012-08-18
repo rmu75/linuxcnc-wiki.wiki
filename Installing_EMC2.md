@@ -2,21 +2,25 @@
 <toc>
 ----
 
+<b>NOTE TO THE READER - With the release of <nowiki>LinuxCNC</nowiki> V2.5 this page has been superseded by [Installing_LinuxCNC](Installing_LinuxCNC.html). The contents have been preserved to provide information of historical interest regarding the installation of prior versions known as EMC2. !!!PLEASE do not edit this page to reflect <nowiki>LinuxCNC</nowiki> Install procedures!!!</b>
+
 ## # Precompiled EMC2 for Ubuntu
+
+ 
 ### # Installing from the EMC2 Ubuntu Live CD
 If you do not already have a Linux system, then you can install Ubuntu Linux and EMC2 at the same time.  Just download the [EMC2 Live CD](http://linuxcnc.org/index.php?option=com_content&task=view&id=21&Itemid=4&lang=en).  If you use this method, you don't need to read the rest of this page; just start [Using EMC2](Using_EMC2.html). You can also use the CD to [Install to [CompactFlash](Install_to_CompactFlash.html).](CompactFlash](Install_to_CompactFlash.html)..html)
 
 ### # On Ubuntu 10.04 using precompiled EMC2 packages
 If you have already installed Ubuntu 10.04 "Lucid Lynx", you can install emc2 without reinstalling your whole system.  Simply download and run the installation scripts:
 
-    '''http://linuxcnc.org/install-scripts/lucid/linuxcnc-install.sh'''
+    '''http://linuxcnc.org/lucid/emc2-install.sh'''
 
 Then follow the instructions on [Installing EMC2](http://linuxcnc.org/index.php?option=com_content&task=view&id=21&Itemid=4&lang=en).  If you use this method, you don't need to read the rest of this page; just start [Using EMC2](Using_EMC2.html).
 
 ### # On Ubuntu 8.04 using precompiled EMC2 packages
 If you have already installed Ubuntu 8.04 "Hardy Heron", you can install emc2 without reinstalling your whole system.  Simply download and run the installation script:
 
-    '''http://linuxcnc.org/install-scripts/hardy/linuxcnc-install.sh'''
+    '''http://linuxcnc.org/hardy/emc2-install.sh'''
 
 Then follow the instructions on [Installing EMC2](http://linuxcnc.org/index.php?option=com_content&task=view&id=21&Itemid=4&lang=en).  If you use this method, you don't need to read the rest of this page; just start [Using EMC2](Using_EMC2.html).
 
