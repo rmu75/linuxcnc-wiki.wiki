@@ -3,7 +3,7 @@ This page describes how to upgrade from <nowiki>LinuxCNC</nowiki> 2.4.x to <nowi
 
 ## Getting <nowiki>LinuxCNC</nowiki> 2.5
 
-As of version 2.5.0, the name of the project has changed from EMC2 to <nowiki><b>LinuxCNC</b></nowiki>.  All programs with "emc" in the name have been changed to "linuxcnc" instead.  All documentation has been updated.
+As of version 2.5.0, the name of the project has changed from EMC2 to <nowiki>LinuxCNC</nowiki>.  All programs with "emc" in the name have been changed to "linuxcnc" instead.  All documentation has been updated.
 
 Additionally, the name of the debian package containing the software has changed.  Unfortunately this breaks automatic upgrades.  To upgrade from emc2 2.4.X to linuxcnc 2.5.X, do the following:
 
