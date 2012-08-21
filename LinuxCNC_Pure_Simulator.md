@@ -1,4 +1,4 @@
-## Installing a precompiled binary package
+## Installing a precompiled simulator package
 The simulator mode is useful for playing with gcode onscreen and exploring/developing user-space software, but not for measuring jitter or driving actual machinery.
 
 In the following instructions, remember that releases of <nowiki>LinuxCNC</nowiki> prior to version 2.5 were called EMC2.
@@ -43,9 +43,10 @@ Note: if wget is not already installed, "sudo apt-get install wget"
   sudo dpkg -i emc2-sim*.deb
   sudo apt-get -f install
 
-Once this is done, just run "linucnc" if you installed <nowiki>LinuxCNC</nowiki> 2.5 or "emc" if you installed EMC2 2.4.  You've got to pick a "sim" configuration from the Configuration Selector, otherwise HAL whines about a missing library in "probe_parport: dlopen".
-
 These instructions install version 2.5.1 or 2.4.7. Versions 2.5.0 and version 2.4.6 is also available, just make the appropriate change in version number in the basename of the appropriate deb file. Version 2.4.5 has a spurious dependency on fglrx.
+
+<b>When the install is done</b>, just run "linucnc" if you installed <nowiki>LinuxCNC</nowiki> 2.5 or "emc" if you installed EMC2 2.4.  You've got to pick a "sim" configuration from the Configuration Selector, otherwise HAL whines about a missing library in "probe_parport: dlopen".
+
 
 ### Ubuntu 8.04 (Hardy Heron)
 
