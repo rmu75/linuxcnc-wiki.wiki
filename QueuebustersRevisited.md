@@ -25,7 +25,7 @@ Standing back a bit we see:
 * there is distributed state in the system (interpreter/machine/user interface/what have you)
 * references to state in one component need to take into account the fact that either:
 * * state may have changed (eg any HAL pin value)
-* * a desired property of some state does not yet hold (e.g., probe result)
+* * a desired property of some state does not yet hold (e.g., probe operation not yet finished, hence probe position still invalid)
 
 So this is really a cache consistency problem. 
 A cache always brings a tradeoff between consistency and performance. 
