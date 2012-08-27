@@ -239,7 +239,7 @@ Step by step instructions, from bare metal to working system; compiling a custom
 ### # Installing supplementary packages for gladevcp
 These are needed for running gladevcp applications when not installing from a precompiled package:
 
-    $ sudo apt-get install python-gnome2 python-glade2 python-numpy python-numpy python-imaging python-xlib python-gtkglext1 python-configobj python-gtksourceview2 
+    $ sudo apt-get install python-gnome2 python-glade2 python-numpy python-imaging python-xlib python-gtkglext1 python-configobj python-gtksourceview2 
 
 ### # Making sure all package requirements have been resolved
 You can check the build dependencies of the source tree against your running debian system.
