@@ -8,7 +8,7 @@ To assure this, follow the recipe below.
 
 Note - there might still be build failures for different architectures
 than your CPU. For instance, amd64 builds are notorious for requiring
-stricter type casting than x86 builds. But the recipe below should
+stricter typing than x86 builds, e.g. on printf-style arguments. But the recipe below should
 assure at least the build for your CPU architecure succeeds; the
 buildbot logs will then hint what the problem with other architectures
 could be.
