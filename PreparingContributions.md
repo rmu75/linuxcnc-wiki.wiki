@@ -50,7 +50,7 @@ After the build completes, run the regression tests:
 This should complete without errors.
 
 NB: if <nowiki>LinuxCNC</nowiki> is already running, some of the tests (HAL, RTAPI)
-might fail. Close <nowiki>LinuxCNC</nowiki>, and then run the tests.
+will fail. Dont panic - close <nowiki>LinuxCNC</nowiki>, wait a few seconds. and then re-run the tests.
 
 
 ### Building the Debian package
