@@ -13,7 +13,7 @@ assure at least the build for your CPU architecure succeeds; the
 buildbot logs will then hint what the problem with other architectures
 could be.
 
-### Preparing a contribution to LinuxCNC
+### Preparing a contribution to <nowiki>LinuxCNC</nowiki>
 
 After testing your changes and checking them into git, please assure the following steps work:
 
@@ -49,8 +49,8 @@ After the build completes, run the regression tests:
 
 This should complete without errors.
 
-NB: if LinuxCNC is already running, some of the tests (HAL, RTAPI)
-might fail. Close LinuxCNC, and then run the tests.
+NB: if <nowiki>LinuxCNC</nowiki> is already running, some of the tests (HAL, RTAPI)
+might fail. Close <nowiki>LinuxCNC</nowiki>, and then run the tests.
 
 
 ### Building the Debian package
