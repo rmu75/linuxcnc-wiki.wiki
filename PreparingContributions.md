@@ -18,8 +18,7 @@ could be.
 After testing your changes and checking them into git, please assure the following steps work:
 
 First, clean the build tree so your test build does not accidentially
-  rely files which were not checked into git and hence will not be present
-  when pushing the change - first test like so:
+rely on files which were not checked into git and hence will not be present when pushing the change - first test like so:
 
     $ cd emc2-dev
 
