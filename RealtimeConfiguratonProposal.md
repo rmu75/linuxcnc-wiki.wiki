@@ -1,7 +1,7 @@
 # Adapting LinuxCNC configure to multiple realtime environments
 
 The current configuration options for LinuxCNC regarding 'real time
-environments are:
+environments' are:
 
 * --enable-simulator: - userland threads, HAL components are .so  shared objects, 
 * --with-realtime=..rtai..: RTAI - kernel threads, HAL components are .ko kernel modules
@@ -42,8 +42,7 @@ arise during merge, also with the consequence of an even more incoherent set of 
 
 ## Therefore, I propose to change the configuration namespace as follows:
 
---with-realtime will be deprecated in its current form, and replaced
-  by:
+--with-realtime will be deprecated in its current form, and replaced by:
 
 --with-threads= one of:
 
