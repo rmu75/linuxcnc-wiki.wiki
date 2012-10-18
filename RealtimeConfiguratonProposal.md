@@ -12,6 +12,7 @@ I believe the underlying assumptions at the time were:
 * a realtime enviroment uses kernel modules
 * a system with userland threads and .so shared objects is not suited for real applications, just a 'simulator'
 * consequently the simulator has no hardware drivers, since it is, well, a simulator and hence useless for real work.
+* a simulator does not do any hardware I/O, so there is no need for setuid root programs (ioperm(2))
 
 Several options for realtime Linux have appeared since, which are:
 
@@ -32,8 +33,7 @@ Also, given reasonable latency of one of the user RT process schemes, it becomes
 It should be obvious that these new options cannot be consistently
 adressed with the current configuration assumptions. Realtime does not
 imply kernel threads exclusively anymore, and User process mode does
-not imply 'useless so no drivers' please. Also, I am unsure what help
-the concept of a 'realtime signature' will provide. 
+not imply 'useless so no drivers' please.  Also, user RT modules will do I/O, hence rtapi_app needs to be setuid root in this case. 
 
 As work progresses on different branches in parallel, configuration
 problems will likely be solved ad-hoc (ad-hack?) and conflicts  will
@@ -101,6 +101,8 @@ For RTAPI, it is a bit unclear whether the old assumption will suffice to cover 
     to determine which mode is being compiled, RTAPI for realtime
     and ULAPI for non-realtime.
 
+
+A 'sudo make setuid' step after build will be required except if the configuration does not a) insert kernel modules b) does not do any direct IO for which elevated permissions are required. 
 
 ---
 
