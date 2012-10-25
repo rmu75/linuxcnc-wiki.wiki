@@ -48,9 +48,9 @@ arise during merge, also with the consequence of an even more incoherent set of 
 
 * posix will be implied by the current '--enable-simulator' option, meaning: simulator rtapi_app, no RT hardening, user mode .so modules
 
-* rt-preempt as above, but hardened rtapi_app.
+* rt-preempt-user as above, but hardened rtapi_app.
 
-* rt-preempt-kthreads: this would imply: an rt-preempt kernel,  kthreads for RTAPI execution, and .ko modules.
+* rt-preempt-kernel: this would imply: an rt-preempt kernel,  kthreads for RTAPI execution, and .ko modules.
 
 * xenomai-user: as posix, but using xenomai user RT process hardening (rouhgly as used in the miniemc2 project: [http://code.google.com/p/miniemc2/)](http://code.google.com/p/miniemc2/))
 
@@ -58,58 +58,39 @@ arise during merge, also with the consequence of an even more incoherent set of 
 
 * rtai: as before
 
-These options will result in the following config.h defines, shell and
-makefile variables:
+Build system: there are two styles, 'kbuild' (kernel modules) and 'user-dso' (userland shared objects). The thread style implies a build system: posix, xenomai-user, rt-preempt-user imply 'user-dso', the others imply 'kbuild'.
 
-'SIM' will be removed as it doesnt make sense any more, and replaced
-by a combination of:
+Building hardware drivers can be controlled with --enable-drivers. It is default 'yes' except for --with-threads=posix. Some hardware drivers will build as kernel modules only, some as user shared objects, some may build as both; in that case the Submakefile needs to test for BUILD_SYS having the proper value.
 
-    RTAPI_THREADS = one of :
-	      RTAI_KERNEL 
-	      XENOMAI_KERNEL 
-	      XENOMAI_USER 
-	      RT_PREEMPT_USER 
-	      RT_PREEMPT_KTHREADS
-	      POSIX
+The cpp symbols 'SIM', 'SIMULATOR', and 'RTAPI_SIM' have been removed as they do not make sense any more. A simulator configuration is '--with-threads=posix'.
 
-    MODULE_TYPE = one of:	
-	    KERNEL_MODULE
-	    USER_DSO
+The shell/Makefile variables are:
 
-hence, the currently relevant configurations will define:
-
-SIM:    RTAPI_THREADS=POSIX and MODULE_TYPE=USER_DSO
-
-RTAI:   RTAPI_THREADS=RTAI_KERNEL  and MODULE_TYPE=KERNEL_MODULE
-
-For HAL, the RTAPI and ULAPI defines remain in their current form, and mean:
-
-from hal.h (no change expected):
-HAL uses the RTAPI/ULAPI interface.  If RTAPI is #defined, (done
-    by the makefile) hal_lib.c would generate a kernel module hal_lib.o
-    that is insmoded and provides the functions for all kernel module
-    based components.  The same source file compiled with the ULAPI
-    #define would make a user space hal_lib.o that is staticlly linked
-    to user space code to make user space executables.
-
-For RTAPI, it is a bit unclear whether the old assumption will suffice to cover all of the above cases; if not, one of the abovementioned defines should be used to resolve the issue:
-
-..'rtapi.h', defines the RTAPI for both realtime and
-    non-realtime code.  This is a change from Rev 2, where the non-
-    realtime (user space) API was defined in ulapi.h and used
-    different function names.  The symbols RTAPI and ULAPI are used
-    to determine which mode is being compiled, RTAPI for realtime
-    and ULAPI for non-realtime.
+THREADS= one of: posix, rt-preempt-user,rt-preempt-kernel, xenomai-user, xenomai-kernel, rtai
+BUILD_DRIVERS=yes or no
+BUILD_SYSTEM=kbuild or user-dso
 
 
-A 'sudo make setuid' step after build will be required except if the configuration does not a) insert kernel modules b) does not do any direct IO for which elevated permissions are required. 
+THREADS is reflected in config.h as one of the following defined:
+RTAPI_POSIX
+RTAPI_RT_PREEMPT_USER
+RTAPI_RT_PREEMPT_KERNEL
+RTAPI_XENOMAI_USER
+RTAPI_XENOMAI_KERNEL
+RTAPI_RTAI
 
----
+BUILD_DRIVERS is conditionally defined in config.h too.
 
-I look forward to comments. 
+BUILD_SYSTEM is reflected in config.h as either
+BUILD_SYSTEM_KBUILD or
+BUILD_SYSTEM_USER_DSO defined.
 
-Barring better proposals forthcoming, I will work with
-the folks working on the rt-preempt and xenomai integration branches to implement this scheme.
+
+Make setuid:
+
+this has been adapted to take care of the case 'threads=posix and drivers enabled', which requires rtapi_app to be setuid root.
+
+
 
 Michael Haberler
 
