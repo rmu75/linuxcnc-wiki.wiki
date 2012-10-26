@@ -1,7 +1,6 @@
 LinuxCNC Project Roles and Responsibilities
 
-This wiki page lists the project roles and responsibilities 
-
+This wiki page lists the major pieces of project infrastructure and "official" roles, and the people who have volunteered to have the responsibility for them.  Anything not listed here is done by rough consensus on the mailing lists and IRC. 
 
 || '''Name''' || '''Point of Contact''' ||
 || project point of contact || Chris Radek ||
