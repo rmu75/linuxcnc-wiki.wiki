@@ -12,7 +12,12 @@ Hostmot2 7i64 driver
 Digital inputs change from 
     hm2_5i23.0.7i64.0.0.digin.00.in and hm2_5i23.0.7i64.0.0.digin.00.in-not 
 to
-    hm2_5i23.0.7i64.0.0.digin-00 and hm2_5i23.0.7i64.0.0.digin-00-not
+    hm2_5i23.0.7i64.0.0.input-00 and hm2_5i23.0.7i64.0.0.input-00-not
+Digital outputs change from 
+    hm2_5i23.0.7i64.0.0.digout.00.out and hm2_5i23.0.7i64.0.0.digout.00.invert
+to 
+hm2_5i23.0.7i64.0.0.output-00 and hm2_5i23.0.7i64.0.0.output-00-invert
+
 Hostmot2 8i20 driver 
     hm2_5i23.0.8i20.0.0.amp-enable
 pin deleted. 
@@ -43,4 +48,3 @@ Fault/Status registers are now individual pins.
 The under volt and no-enable pins appear as both status and fault, this is because different firmware versions treat the situations differently. 
 Typically in RevB boards both lack of enable and low bus voltage stop the card, whereas in the RevD boards the only stop the output and the board recovers when the condition is removed. 
 Either board version may run either firmware version, however. 
-
