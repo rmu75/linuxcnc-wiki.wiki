@@ -21,6 +21,7 @@ hm2_5i23.0.7i64.0.0.output-00 and hm2_5i23.0.7i64.0.0.output-00-invert
 Hostmot2 8i20 driver 
     hm2_5i23.0.8i20.0.0.amp-enable
 pin deleted. 
+
 Fault/Status registers are now individual pins. 
     hm2_5i25.0.8i20.0.1.fault.U-current / hm2_5i25.0.8i20.0.1.fault.U-current-not
     hm2_5i25.0.8i20.0.1.fault.V-current / hm2_5i25.0.8i20.0.1.fault.V-current-not
