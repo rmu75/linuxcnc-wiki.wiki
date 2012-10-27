@@ -40,11 +40,13 @@ problems will likely be solved ad-hoc (ad-hack?) and conflicts  will
 arise during merge, also with the consequence of an even more incoherent set of options.
 
 
-## Therefore, I propose to change the configuration namespace as follows:
+## The configuration options have been changed as
+
+(for now, this only applies to [http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/integration-configuration-dev](http://git.mah.priv.at/gitweb/emc2-dev.git/shortlog/refs/heads/integration-configuration-dev) as it is not merged yet):
 
 --with-realtime will be deprecated in its current form, and replaced by:
 
---with-threads= one of:
+--with-threads=<arg>, arg being one of:
 
 * posix will be implied by the current '--enable-simulator' option, meaning: simulator rtapi_app, no RT hardening, user mode .so modules
 
@@ -98,6 +100,9 @@ BUILD_SYSTEM_KBUILD or
 
 BUILD_SYSTEM_USER_DSO defined.
 
+## hal_parport
+
+The experimental usermode parport driver from master: src/hal/simdrivers has been integrated into the main hal_parport.c/.h code using conditionals from above.
 
 ## Make setuid:
 
