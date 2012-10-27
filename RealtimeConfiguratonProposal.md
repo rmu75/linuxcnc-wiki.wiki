@@ -62,31 +62,44 @@ Build system: there are two styles, 'kbuild' (kernel modules) and 'user-dso' (us
 
 Building hardware drivers can be controlled with --enable-drivers. It is default 'yes' except for --with-threads=posix. Some hardware drivers will build as kernel modules only, some as user shared objects, some may build as both; in that case the Submakefile needs to test for BUILD_SYS having the proper value.
 
-The cpp symbols 'SIM', 'SIMULATOR', and 'RTAPI_SIM' have been removed as they do not make sense any more. A simulator configuration is '--with-threads=posix'.
+The cpp symbols 'SIM', 'SIMULATOR', and 'RTAPI_SIM' have been removed as they do not make sense any more. A simulator configuration is '--with-threads=posix', which is now implied by --enable-simulator.
 
 The shell/Makefile variables are:
 
 THREADS= one of: posix, rt-preempt-user,rt-preempt-kernel, xenomai-user, xenomai-kernel, rtai
+
 BUILD_DRIVERS=yes or no
+
 BUILD_SYSTEM=kbuild or user-dso
 
 
 THREADS is reflected in config.h as one of the following defined:
+
 RTAPI_POSIX
+
 RTAPI_RT_PREEMPT_USER
+
 RTAPI_RT_PREEMPT_KERNEL
+
 RTAPI_XENOMAI_USER
+
 RTAPI_XENOMAI_KERNEL
+
 RTAPI_RTAI
+
+
 
 BUILD_DRIVERS is conditionally defined in config.h too.
 
+
 BUILD_SYSTEM is reflected in config.h as either
+
 BUILD_SYSTEM_KBUILD or
+
 BUILD_SYSTEM_USER_DSO defined.
 
 
-Make setuid:
+## Make setuid:
 
 this has been adapted to take care of the case 'threads=posix and drivers enabled', which requires rtapi_app to be setuid root.
 
