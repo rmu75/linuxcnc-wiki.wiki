@@ -12,3 +12,4 @@ This wiki page lists the major pieces of project infrastructure and "official" r
 || linuxcnc.org backups (web site & forum) || Chris Radek ||
 || buildbot admin || Seb Kuzminsky ||
 || mailing list admin (Source Forge) || ?? ||
+|| bug tracker admin (Source Forge) || ?? ||
