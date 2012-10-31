@@ -31,6 +31,14 @@ or [http://yoyo.ghost.pl/fb/?subPage=na_tapecie&tag=mGcodeGenerator](http://yoyo
 
 ## # download
 
+* *ver 0.2.05
+:- code clean up
+:- set G00, G01 and z axis new limits
+:- holders without midle dril
+:- edges join fill now remove dublets in vectors
+:- pockets surface mill now go closer to final edge (http://www.yoyo.ghost.pl/fb/?&id=1930&tag=mGcodeGenerator&subPage=detale)
+:http://yoyo.ghost.pl/down/mGcodeGenerator_0.2.05.py.zip
+
 * *ver 0.2.03
 : - multipass header move reduce
 : - save it - different behaviors
