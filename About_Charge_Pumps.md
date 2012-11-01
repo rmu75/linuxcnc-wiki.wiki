@@ -102,7 +102,7 @@ The PMDX-121, PMDX-122, PMDX-131, and PMDX-132 utilize an analog charge pump lik
 The PMDX-125 and PMDX-126 (and probably any future products) utilize a micro-controller to count a minimum number of valid charge pump cycles before activation and to force deactivation after a fixed time interval without a charge pump cycle.
 ----
 ## CNC4PC
-CNC4PC has a stand alone detector (<a href="http://www.cnc4pc.com/Store/osc/product_info.php?products_id=51">C4) along with detectors on many of their breakout boards. They are specified to work with Mach's 12.5kHz pump. The detector is microcontroller based and uses a 15ms period to count pulses.  Specified valid input frequencies are 3 kHz - 15.5 kHz.
+CNC4PC has a stand alone detector (<a href="http://www.cnc4pc.com/Store/osc/product_info.php?products_id=51">C4</a>) along with detectors on many of their breakout boards. They are specified to work with Mach's 12.5kHz pump. The detector is microcontroller based and uses a 15ms period to count pulses.  Specified valid input frequencies are 3 kHz - 15.5 kHz.
 ----
 ## AVR Method
 I have made up a breadboard with an ATtiny2313 with software that times the interval between charge pump rising edges. The interval value is then compared to a parameter value. Any interval over the parameter is considered CP_GOOD. The reaction time to a fault condition can be less than 1ms, depending on the fault sensing algorithm. This could be very flexible. The following C file is just a first attempt. The serial connection is for getting a status display, but will move to a means for a user interface. The LEDs will will move to being a status display for normal use when the serial port is not connected.
