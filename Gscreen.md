@@ -160,7 +160,7 @@ EMBED_TAB_NAME = Embedded 1<br>
 EMBED_TAB_LOCATION = vcp_box<br>
 EMBED_TAB_COMMAND = gladevcp -x {XID} -t Redmond vcp_box.glade<br>
 <br>
-EMBED_TAB_NAME = Embedded 2<br.
+EMBED_TAB_NAME = Embedded 2<br>
 EMBED_TAB_LOCATION = notebook_mode<br>
 EMBED_TAB_COMMAND = gladevcp -x {XID} -t Redmond gladevcp-test.ui<br>
 <br>
