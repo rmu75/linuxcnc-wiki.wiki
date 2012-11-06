@@ -31,6 +31,13 @@ or [http://yoyo.ghost.pl/fb/?subPage=na_tapecie&tag=mGcodeGenerator](http://yoyo
 
 ## # download
 
+* *ver 0.2.08.1
+:- more speed !
+:- new group "after import tools"
+:- edges > join > fill - fix remove duplications :)
+:- edges > join > fill - try to split separated objects
+:http://yoyo.ghost.pl/down/mGcodeGenerator_0.2.08.1.py.zip
+
 * *ver 0.2.05
 :- code clean up
 :- set G00, G01 and z axis new limits
