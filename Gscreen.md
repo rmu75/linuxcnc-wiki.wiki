@@ -4,7 +4,7 @@ The mandate for it's development is a more natural screen for machinists and rel
 I'm open to suggestions and code patches - send them to the linuxcnc dev maillist or post on the forum<br>
  
 <toc><br><br>
-![gscreen2.png]({{ site.baseurl }}/images/gscreen2.png)
+![gscreen-main.png]({{ site.baseurl }}/images/gscreen-main.png)
 
 ## # Programming Features
 programmed in python - powerful and easy to read language<br>
@@ -102,6 +102,8 @@ most are self explanatory though hiding the pointer put you in touchscreen mode 
 The debug page allows one to issue terminal commands (such as halcmd commands), launch HAL meter and other debugging / investigative tools.
 
 ## # Tool Editor
+![gscreen-tooledit.png]({{ site.baseurl }}/images/gscreen-tooledit.png)
+
 This allows you to make changes to the tool file.<br>
 Pressing the style button toggles between lathe specific info and all info.<br>
 to edit a line, press the select check box of the tool you wish to edit.<br>
