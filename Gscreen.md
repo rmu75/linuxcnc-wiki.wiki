@@ -134,8 +134,8 @@ At anytime you can:<br>
 -move to a different menu screen<br>
 -move to a different mode (MDI or Auto) as long as you have finished homing<br>
 
-== # MDI Mode ==>
-run mdi command by typing them in the MDI text entry and pressing the check box<br
+## # MDI Mode
+-run mdi command by typing them in the MDI text entry and pressing the checkmark<br>
 
 ## # Auto Mode
 For running CNC g code programs<br>
@@ -151,3 +151,51 @@ Vertical buttons:<br>
 -By pressing the edit button the Gcode display enlarges and one can edit it. You have to save the changes for linuxcnc to register the changes<br>
 -Overrides, graphic views and menu level can be adjusted at anytime.<br>
  
+## # Embedded Programs
+You can embed programs into gscreen just like AXIS and TOUCHY<br>
+The syntax is slightly different and you can embed in notebooks tabs as well as hbox and vboxs<br>
+<br>
+
+EMBED_TAB_NAME = Embedded 1<br>
+EMBED_TAB_LOCATION = vcp_box<br>
+EMBED_TAB_COMMAND = gladevcp -x {XID} -t Redmond vcp_box.glade<br>
+<br>
+EMBED_TAB_NAME = Embedded 2<br.
+EMBED_TAB_LOCATION = notebook_mode<br>
+EMBED_TAB_COMMAND = gladevcp -x {XID} -t Redmond gladevcp-test.ui<br>
+<br>
+TAB_NAME is the label if yousing a notebook tab<br>
+TAB_LOCATION is the widget name in the glade file<br>
+COMMAND works the same as the other screens<br>
+<br.
+There is a sample INI file in sim/gscreen<br>
+ 
+## # user message dialogs
+Gscreen can build simple HAL pin controlled dialog messages<br>
+You can have the message display as a separate dialog box or just in the status bar or both<br>
+Ok dialogs require the user to acknowledge them<br>
+This will set a HAL pin to relay the acknowledgement<br>
+status messages will display in the status bar when the HAL pin is set true<br>
+<br>
+MESSAGE_BOLDTEXT = NONE<br>
+MESSAGE_TEXT = This is a statusbar test<br>
+MESSAGE_TYPE = status<br>
+MESSAGE_PINNAME = statustest<br>
+<br>
+MESSAGE_BOLDTEXT = NONE<br>
+MESSAGE_TEXT = This is an ok dialog test<br>
+MESSAGE_TYPE = okdialog<br>
+MESSAGE_PINNAME = okdialogtest<br>
+<br>
+## # two monitor support
+
+## # Customisation options
+
+* Local Glade files
+if present, local glade files in the config folder will be loaded instead of the stock glade files<br>
+they must be named gscreen.glade and or gscreen2.glade<br>
+
+* handler files
+If present a handler file names gscreen_handler.py will be loaded and registered<br>
+only one file is allowed<br>
+please see the gladevcp write-up about handler files<br>
