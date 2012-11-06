@@ -36,7 +36,6 @@ or [http://yoyo.ghost.pl/fb/?subPage=na_tapecie&tag=mGcodeGenerator](http://yoyo
 :- new group "after import tools"
 :- edges > join > fill - fix remove duplications :)
 :- edges > join > fill - try to split separated objects
-:- create diagram explaining what is what in 3d bake [http://www.yoyo.ghost.pl/down/mgcodegenerator_3dbake.jpg](http://www.yoyo.ghost.pl/down/mgcodegenerator_3dbake.jpg)
 :http://yoyo.ghost.pl/down/mGcodeGenerator_0.2.08.1.py.zip
 
 * *ver 0.2.05
