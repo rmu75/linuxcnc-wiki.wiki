@@ -36,6 +36,7 @@ or [http://yoyo.ghost.pl/fb/?subPage=na_tapecie&tag=mGcodeGenerator](http://yoyo
 :- new group "after import tools"
 :- edges > join > fill - fix remove duplications :)
 :- edges > join > fill - try to split separated objects
+:- create diagram explaining what is what in 3d bake [http://www.yoyo.ghost.pl/down/mgcodegenerator_3dbake.jpg](http://www.yoyo.ghost.pl/down/mgcodegenerator_3dbake.jpg)
 :http://yoyo.ghost.pl/down/mGcodeGenerator_0.2.08.1.py.zip
 
 * *ver 0.2.05
@@ -189,6 +190,7 @@ it is perfect to generate some sign/s, letters
 * * subdetect - it is value for sub detection / pubpixels. higher the slower but more accurate.
 * * sub pass - at a sub detect the path to be generated
 
+3D bake - diagram explaining what is what [http://www.yoyo.ghost.pl/down/mgcodegenerator_3dbake.jpg](http://www.yoyo.ghost.pl/down/mgcodegenerator_3dbake.jpg)
 
 work example, dxf file download from web, import to blender, adds some mods, make nice render and generate gcode
 :http://yoyo.ghost.pl/fb/?subPage=na_tapecie&tag=mGcodeGenerator%su31%20test
