@@ -67,7 +67,7 @@ On the top to the right<br>
 This displays the current active tool number and the active user coordinate system<br>
 ### # Axis selection buttons
 Allows selection of individual axis for setting of origin,jogging etc<br>
-Some actions allow multiple axis to be selected some don't eg. zeroing the origin does jogging does not,br>
+Some actions allow multiple axis to be selected some don't eg. zeroing the origin does jogging does not,<br>
 ### # Vertical action buttons
 On the right side<br>
 In general these don't change much but allow actions dependent on other selections<br>
@@ -76,7 +76,7 @@ there are buttons to zero and set-to-entry's-number
 These change a lot depending on mode and selection buttons<br>
 ### # Graphics window
 The graphics window can be double clicked to hide/show the DRO/axis selection buttons<br>
-The mouse and buttons can be used to pan/rotate the view<br>
+The mouse, touchscreen and/or buttons can be used to pan/rotate the view<br>
 When the DRO/axis selection buttons are hidden the graphics screen's DRO is shown on the left<br>
 The offsets can also be shown by selecting that option in the preference screen<br>
 Different views and clean up of the plot can be selected by pressing the graphics selection button on the right near the bottom<br>
@@ -92,12 +92,21 @@ DTG is the distance between where the axis is now and where it has been asked to
 ## # Preference menu Page
 ![gscreen_pref.png]({{ site.baseurl }}/images/gscreen_pref.png)
 
-The preference page records your choices in a hidden file on your home folder (.gscreen_preferences)
+The preference page records your choices in a hidden file on your home folder (.gscreen_preferences)<br>
+most are self explanatory though hiding the pointer put you in touchscreen mode - which changes some behaviour<br> 
+
 
 ## # Debug menu page
 ![gscreen_debug.png]({{ site.baseurl }}/images/gscreen_debug.png)
 
 The debug page allows one to issue terminal commands (such as halcmd commands), launch HAL meter and other debugging / investigative tools.
+
+## # Tool Editor
+This allows you to make changes to the tool file.<br>
+Pressing the style button toggles between lathe specific info and all info.<br>
+to edit a line, press the select check box of the tool you wish to edit.<br>
+Press the apply button to save the changes, if the apply button is desensitized then linuxcnc cannot register the changes at that moment<br>
+Reload will force tooledit to check for changes in the toolfile that may have come from running a gcode file.<br>
 
 ## # Manual Mode
 In this mode You can:<br>
@@ -109,20 +118,34 @@ In jog mode you can jog individual axis with the on screen buttons at the curren
 or you can move directly to a position by inputting a number and pressing the 'move to' button<br>
 You can start the spindle turning by selecting the fwd or revs buttons (starts at 100 RPM)<br>
 If you select the spindle button then pressing the + or - button will change the speed +- 100 RPM<br>
-pressing the zero button (or deselecting the direction button) will stop the spindle <br>
+pressing the red stop button (or deselecting the direction button) will stop the spindle <br>
 pressing the set at button will set the RPM at the current entry number<br>
 There are HAL pins related to jogging that can be used to select a MPG/axis for jogging.<br>
-If not in jogging mode you can zero or set axis origins <br>
-set the overrides invcluding jog increments / continuous speed<br>
-
+set the overrides including jog increments / continuous speed<br>
 -turn the coolants on and off<br>
+
 At anytime you can:<br>
 -estop or start the machine<br>
--bring up the calculator<br>
+-bring up the calculator (double click the spinbutton in the upper right)<br>
 -adjust the overrides<br>
 -adjust the view of the graphics plot<br>
 -move to a different menu screen<br>
--change to the next mode<br>
-## # MDI Mode
+-move to a different mode (MDI or Auto) as long as you have finished homing<br>
+
+== # MDI Mode ==>
+run mdi command by typing them in the MDI text entry and pressing the check box<br
 
 ## # Auto Mode
+For running CNC g code programs<br>
+Horizontal buttons:<br>
+-you can load a new file by clicking the file folder. filter programs can be loaded too<br>
+-you can set/unset optional block and optional stop<br>
+-if you have edited the gcode you can save or save-as the changes (in fact you must save the changes to register them)<br>
+-You can reload the graphics plot<br>
+-by pressing the next tab you will cycle through the tab_box tabs<br>
+Vertical buttons:<br>
+-you can stop, start, pause and single-step the program.<br>
+-The full graphics button toggles hiding the DRO and gcode display panels (which enlarges the graphics panel)<br>
+-By pressing the edit button the Gcode display enlarges and one can edit it. You have to save the changes for linuxcnc to register the changes<br>
+-Overrides, graphic views and menu level can be adjusted at anytime.<br>
+ 
