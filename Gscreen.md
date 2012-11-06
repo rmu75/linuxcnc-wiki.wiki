@@ -171,6 +171,7 @@ COMMAND works the same as the other screens<br>
 There is a sample INI file in sim/gscreen<br>
  
 ## # user message dialogs
+![gscreen-message.png]({{ site.baseurl }}/images/gscreen-message.png)
 Gscreen can build simple HAL pin controlled dialog messages<br>
 You can have the message display as a separate dialog box or just in the status bar or both<br>
 Ok dialogs require the user to acknowledge them<br>
