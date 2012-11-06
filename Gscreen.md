@@ -4,7 +4,7 @@ The mandate for it's development is a more natural screen for machinists and rel
 I'm open to suggestions and code patches - send them to the linuxcnc dev maillist or post on the forum<br>
  
 <toc><br><br>
-![gscreen-main.png]({{ site.baseurl }}/images/gscreen-main.png)
+![gscreen_main_2.png]({{ site.baseurl }}/images/gscreen_main_2.png)
 
 ## # Programming Features
 programmed in python - powerful and easy to read language<br>
