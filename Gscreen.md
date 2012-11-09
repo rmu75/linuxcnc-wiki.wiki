@@ -200,6 +200,7 @@ they must be named gscreen.glade and or gscreen2.glade<br><br>
 Note when making changes it is far easier to add widgets then subtract widgets and still have the screen work properly<br>
 making objects 'not visible' is one way to change the display without getting errors - this won't always work some widgets will be set visible again<br>
 Changing the names of gscreens regular widgets is probably not gonna work well either - but moving a widget while keeping the name is usually workable<br>
+![custom_gscreen.png]({{ site.baseurl }}/images/custom_gscreen.png)
 
 * handler files
 If present a handler file names gscreen_handler.py will be loaded and registered<br>
