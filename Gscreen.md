@@ -192,7 +192,7 @@ MESSAGE_PINNAME = okdialogtest<br>
 By building glade file for the second screen (gscreen2.glade), there are options to move it to the second monitor<br>
 if using a touch screen you must limit the touch screen to it's monitor - search the web for touchscreen calibration<br>
 
-## # Customisation options
+## # Customization options
 
 * Local Glade files
 if present, local glade files in the config folder will be loaded instead of the stock glade files<br>
