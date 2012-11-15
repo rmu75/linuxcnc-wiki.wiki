@@ -23,7 +23,14 @@ Add well defined API, so other 'outside' languages can support access themselves
 ### # Some simple logic in HAL
 Having a component that could decide on a action based on the pass/fail of loading another could be useful<br>
 For example if a USB joystick is present then HAL loads the pins for it otherwise it skips them<br>
- 
+
+### # Allow multiple instances of all RT modules
+Currently, only one instance of motion and kinematics modules may be loaded in a linuxcnc session.<br>
+For machines with multiple "tool points", such as multiturret lathes or multihead pick and place<br>
+machines, this would make the difference between one PC for a machine and multiple PC's for a single<br>
+machine.  The hostmot2 module and Mesa hardware permits plenty of axes, but we are currently limited<br>
+to six axes controlling a single tool point by allowing only a single instance of motion and kins.<br>
+
 ## # GUI / User Interface
 ### # Widget Toolkits
 Drop Tkinter, migrate to GTK3, consider QT4<br>
