@@ -43,11 +43,13 @@ Separate 'cut down' versions for ladder logic and CNC mode for simple 3 or 4 mot
 
 Might consider rolling in some of the interface type support like Makerbot community has started using.  (limited display with few buttons and jog wheel type support when driving device locally or from USB card. -- In some ways I like the idea of one to several 'projects' or 'parts' files on a USB card for common or 'cut on demand' parts.
 
-### # Network Appliance Mode
-Have a 'directory' where a part could be downloaded over a network interface, and a 'perform action' file could be downloaded to the same place.  This would put 'parts' in a queue to be made.  One 'perform action' file per part to be made.
+Having a few 'reference designs for embedded controllers' would be great for setting standard of one or two ways to implement appliance mode on small (cheap) devices.
+
+### # Network Appliance
+Have a 'directory' where a part could be downloaded over a network interface, and a 'perform action' file could be downloaded to the same place.  This would put 'parts' in a queue to be made.  One 'perform action' file per part to be made.  Having a few 'reference designs for networked controllers' would be great for setting standard of one or two ways to implement appliance mode on small (cheap) devices.
 
 ### # Parts Packing
-Allow for automatic parts making optimization, either in a pre-processing mode or with separate OSS utility (that I am not aware of currently), where kerf size, grain direction, etc, could be automated to get higher yield out of materials.  I am thinking mainly of cutting with router/spindle or metal cutting torch or water jet type applications.
+Allow for automatic parts making optimization, either in a pre-processing mode or with separate OSS utility (that I am not aware of currently), where kerf size, grain direction, etc, could be automated to get higher yield out of materials.  I am thinking mainly of cutting with router/spindle or metal cutting torch or laser cutting or water jet type applications.
 
 ### # Multi-Tool heads
 Having a router or spindle with other 'heads' on the same 'head' is used by some, but they each need to be used independently like separate tools.  I could see on 'device' having a router, a drill (think of shelf holes), and a engraving head or other marking device all on the same Y carriage.  each would have a separate but attached origin.  Once set up they might be dealt with as different 'bits' on the same 'head', but the separate origin issues might need to be addressed in HAL and elsewhere.
