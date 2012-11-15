@@ -10,7 +10,7 @@ Please add your 2 cents worth here. - feel free to add another heading if requir
 ### # Evaluate for stability and usability
 Ubuntu seem to moving away from a desktop that is usable for serious work.<br>
 Others such as Mint have the right philosophy about usability yet are still modern and updated regularly <br>
-What is it that is important to use?,br>
+What is it that is important to use?<br>
 
 ## # Programming Languages
 ### # Consider limiting languages
