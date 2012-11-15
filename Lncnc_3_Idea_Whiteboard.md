@@ -44,6 +44,9 @@ Drop Tkinter, migrate to GTK3, consider QT4<br>
 Not all machines have spindles. It would be nice if the spindle had acceleration and velocity limits specified in the INI file, like other axes.<br>
 Is it possible to have the spindle control as a module then you could have special modules for gear changes and hand-off hooks to the C axis.<br>
 
+### # Joints vs axes go mainstream.
+Version 3 would be the right place to merge joints_axes branch with master. I just am not sure, how mature that branch is, but, considering that Yishin's company based their modifications of LinuxCNC (implemented s-curve velocity profile and other things) on this branch, it seems to be ready.<br>
+
 ## # Other
 ### # Appliance Mode
 Separate 'cut down' versions for ladder logic and CNC mode for simple 3 or 4 motor 3 axis machines.  The [RepRap/Makerbot](RepRap/Makerbot.html) communities have done this for some FDM (Filament Deposited Material) application uses.  These would be focused on 'small' implementations (like on Arduino Mega, [RaspberryPi](RaspberryPi.html) or similar without having a 'support computer' attached or with USB only type of attachment.  Yes, some of this is being done as separate projects, but rolling them into the mix as supported optional versions (hopefully supported with compile time flags, etc) could help proliferation of LinuxCNC as the backbone CNC support.
@@ -59,4 +62,5 @@ Have a 'directory' where a part could be downloaded over a network interface, an
 Allow for automatic parts making optimization, either in a pre-processing mode or with separate OSS utility (that I am not aware of currently), where kerf size, grain direction, etc, could be automated to get higher yield out of materials.  I am thinking mainly of cutting with router/spindle or metal cutting torch or laser cutting or water jet type applications.
 
 ### # Multi-Tool heads
-Having a router or spindle with other 'heads' on the same 'head' is used by some, but they each need to be used independently like separate tools.  I could see on 'device' having a router, a drill (think of shelf holes), and a engraving head or other marking device all on the same Y carriage.  each would have a separate but attached origin.  Once set up they might be dealt with as different 'bits' on the same 'head', but the separate origin issues might need to be addressed in HAL and elsewhere.
+Having a router or spindle with other 'heads' on the same 'head' is used by some, but they each need to be used independently like separate tools.  I could see on 'device' having a router, a drill (think of shelf holes), and a engraving head or other marking device all on the same Y carriage.  each would have a separate but attached origin.  Once set up they might be dealt with as different 'bits' on the same 'head', but the separate origin issues might need to be addressed in HAL and elsewhere.<br><br>
+Regarding multiple tool heads - do we have support for multiple separate tool change mechanisms?
