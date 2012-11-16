@@ -3,6 +3,8 @@ From time to time I think of an idea that I think is important to discuss/plan f
 It's much easier to plan the infrastructure for a feature in the future if it's written down for reference,<br>
 It's my thought this could be a reference for discussion else where.<br>
 Please add your 2 cents worth here. - feel free to add another heading if required<br>
+If you want know how to add information to this page, follow some [BasicSteps.](BasicSteps..html)
+
 
 <toc><br><br>
 
