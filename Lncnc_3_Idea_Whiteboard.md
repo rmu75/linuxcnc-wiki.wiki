@@ -14,6 +14,10 @@ Ubuntu seem to moving away from a desktop that is usable for serious work.<br>
 Others such as Mint have the right philosophy about usability yet are still modern and updated regularly <br>
 What is it that is important to use?<br>
 
+### # Core LinuxCNC running headless
+
+Allow the core LinuxCNC functions (HAL, interpreter, trajectory planner, etc.) to run headless on a server install of the desired flavor of Linux. <br>
+
 ## # Programming Languages
 ### # Consider limiting languages
 Do we need more the C C++ and Python? <br>
@@ -36,6 +40,10 @@ to six axes controlling a single tool point by allowing only a single instance o
 ## # GUI / User Interface
 ### # Widget Toolkits
 Drop Tkinter, migrate to GTK3, consider QT4<br>
+
+### # Remote Multi-platform GUI
+
+Remote network based GUI targeting platforms including various flavors of Linux (DEBs, RPMs, Android), Windows and iOS. <br>
 
 ## # Trajectory Planner
 
