@@ -3,6 +3,7 @@ From time to time I think of an idea that I think is important to discuss/plan f
 It's much easier to plan the infrastructure for a feature in the future if it's written down for reference,<br>
 It's my thought this could be a reference for discussion else where.<br>
 Please add your 2 cents worth here. - feel free to add another heading if required<br>
+Adding you name at the end could help a developer to follow up with questions, but is not necessary.<br>
 If you want know how to add information to this page, follow some [BasicSteps.](BasicSteps..html)
 
 
@@ -12,7 +13,7 @@ If you want know how to add information to this page, follow some [BasicSteps.](
 ### # Evaluate for stability and usability
 Ubuntu seem to moving away from a desktop that is usable for serious work.<br>
 Others such as Mint have the right philosophy about usability yet are still modern and updated regularly <br>
-What is it that is important to use?<br>
+What is it that is important to use? -CMorley<br>
 
 ### # Core LinuxCNC running headless
 
@@ -21,14 +22,15 @@ Allow the core LinuxCNC functions (HAL, interpreter, trajectory planner, etc.) t
 ## # Programming Languages
 ### # Consider limiting languages
 Do we need more the C C++ and Python? <br>
-Should we go with PYObject right away?<br>
+Should we go with PYObject right away? -CMorley<br>
+
 ### # Well Defined API
 Add well defined API, so other 'outside' languages can support access themselves, and core LinuxCNC can support a more limited set to keep development overhead down.
 
 ## # HAL
 ### # Some simple logic in HAL
 Having a component that could decide on a action based on the pass/fail of loading another could be useful<br>
-For example if a USB joystick is present then HAL loads the pins for it otherwise it skips them<br>
+For example if a USB joystick is present then HAL loads the pins for it otherwise it skips them - CMorley<br>
 
 ### # Allow multiple instances of all RT modules
 Currently, only one instance of motion and kinematics modules may be loaded in a linuxcnc session.<br>
@@ -39,22 +41,28 @@ to six axes controlling a single tool point by allowing only a single instance o
 
 ## # GUI / User Interface
 ### # Widget Toolkits
-Drop Tkinter, migrate to GTK3, consider QT4<br>
+Drop Tkinter, migrate to GTK3, consider QT4 -CMorley<br>
 
 ### # Remote Multi-platform GUI
 
 Remote network based GUI targeting platforms including various flavors of Linux (DEBs, RPMs, Android), Windows and iOS. <br>
 
 ## # Trajectory Planner
-
-Option to remove the stop at end of next line limit and read ahead more lines.   Make it be able to stop by the end of the last line read, or the end of the cut (next G0).  Maybe allow the end user to choose the number of lines read ahead to tune performance for their system.
+### # n line Look-ahead
+Option to remove the stop at end of next line limit and read ahead more lines.   Make it be able to stop by the end of the last line read, or the end of the cut (next G0).  Maybe allow the end user to choose the number of lines read ahead to tune performance for their system.<br>
+=== # Control consideration for special machines ==
+A common machine that has problems with this is laser control. using spindle or a regular axis seems to be sub optimal<br>
+What about EDM machines that need the control to back off and re-enter on the same line<br>
+some sort of 'feed to start point' incorporated with run-from-line would be useful for restarting torches and plasma-CMorley<br>   
 
 ## # Interpreter
+modularised so one could load a conversational interpreter or stand alone or whatever-CMorley<br>
 
 ## # Configuration
 ### # Have the spindle be considered a special axis and optional.
 Not all machines have spindles. It would be nice if the spindle had acceleration and velocity limits specified in the INI file, like other axes.<br>
-Is it possible to have the spindle control as a module then you could have special modules for gear changes and hand-off hooks to the C axis.<br>
+A minimum and maximum RPM limit set in the INI that the planner honours would be useful for VFD's with minimum speed requirements.<br>  
+Is it possible to have the spindle control as a module then you could have special modules for gear changes and hand-off hooks to the C axis. -CMorley<br>
 
 ### # Joints vs axes go mainstream.
 Version 3 would be the right place to merge joints_axes branch with master. I just am not sure, how mature that branch is, but, considering that Yishin's company based their modifications of LinuxCNC (implemented s-curve velocity profile and other things) on this branch, it seems to be ready.<br>
