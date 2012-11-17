@@ -58,6 +58,9 @@ some sort of 'feed to start point' incorporated with run-from-line would be usef
 ## # Interpreter
 === # loadable interpreter ==
 modularised so one could load a conversational interpreter or stand alone or whatever-CMorley<br>
+### # Mirrored axis for lathe
+I have an Okuma lathe with a front and rear turret. It originally had a mirror function for the back turret.<br>
+it reversed the axis direction controls, reversed the spindle direction controls and had a different tool offset reference <br> 
 
 ## # Configuration
 ### # Have the spindle be considered a special axis and optional.
