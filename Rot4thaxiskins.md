@@ -2,7 +2,7 @@ A cartesian machine with an additional rotatory axis.
 
 This section is a summary about how to set up the kinematics with working tool length compensation. In the following picture, you can see this type of machine and all used joints, coordinate systems and points mentioned in the source code of the kinematics module.
 
-uploads:rot4thaxiskins.jpg]
+uploads:rot4thaxiskins.jpg
 
 In the picture the arrow of the joints indicates the direction where the number on the ruler on the machine increases. So if you command to drive in positive direction, the machine moves in reality in opposite direction of the arrow for joint 1, 2 and 3. Note that in the source code the joint numbers start from zero!
 
