@@ -47,6 +47,8 @@ Remote network based GUI targeting platforms including various flavors of Linux 
 
 ## # Trajectory Planner
 
+Option to remove the stop at end of next line limit and read ahead more lines.   Make it be able to stop by the end of the last line read, or the end of the cut (next G0).  Maybe allow the end user to choose the number of lines read ahead to tune performance for their system.
+
 ## # Interpreter
 
 ## # Configuration
