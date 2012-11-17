@@ -56,6 +56,7 @@ What about EDM machines that need the control to back off and re-enter on the sa
 some sort of 'feed to start point' incorporated with run-from-line would be useful for restarting torches and plasma-CMorley<br>   
 
 ## # Interpreter
+=== # loadable interpreter ==
 modularised so one could load a conversational interpreter or stand alone or whatever-CMorley<br>
 
 ## # Configuration
