@@ -69,7 +69,7 @@ A minimum and maximum RPM limit set in the INI that the planner honours would be
 Is it possible to have the spindle control as a module then you could have special modules for gear changes and hand-off hooks to the C axis. -CMorley<br>
 
 ### # Joints vs axes go mainstream.
-Version 3 would be the right place to merge joints_axes branch with master. I just am not sure, how mature that branch is, but, considering that Yishin's company based their modifications of LinuxCNC (implemented s-curve velocity profile and other things) on this branch, it seems to be ready.<br>
+Version 3 would be the right place to merge joints_axes branch with master. I just am not sure, how mature that branch is, but, considering that Yishin's company based their modifications of LinuxCNC (implemented s-curve velocity profile and other things) on this branch, it seems to be ready. -Viesturs<br>
 
 ## # Other
 ### # Appliance Mode
@@ -87,8 +87,9 @@ Allow for automatic parts making optimization, either in a pre-processing mode o
 
 ### # Multi-Tool heads
 Having a router or spindle with other 'heads' on the same 'head' is used by some, but they each need to be used independently like separate tools.  I could see on 'device' having a router, a drill (think of shelf holes), and a engraving head or other marking device all on the same Y carriage.  each would have a separate but attached origin.  Once set up they might be dealt with as different 'bits' on the same 'head', but the separate origin issues might need to be addressed in HAL and elsewhere.<br><br>
-Regarding multiple tool heads - do we have support for multiple separate tool change mechanisms?
+Regarding multiple tool heads - do we have support for multiple separate tool change mechanisms? -Viesturs
 
 ### # Wizards
 There are many wizards for gcode and such but not under one umbrella no standard API nor many in the repository.<br>
-GWIZ was started but has bit rotted a bit but what a great idea CMorley<br>
+GWIZ was started but has bit rotted a bit but what a great idea CMorley<br><br>
+Isn't NGCGUI the place, where some/most of them have been gathered? -Viesturs
