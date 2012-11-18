@@ -204,7 +204,7 @@ Changing the names of gscreens regular widgets is probably not gonna work well e
 You can now tell Gscreen to just load the glade file and not connect it's internal signals to it - This allows gscreen to load any GTK build saved glade file<br>
 This means you can display a completely custom screen<br>
 
-![custom_gscreen.png]({{ site.baseurl }}/images/custom_gscreen.png)
+![gscreen_custom1.png]({{ site.baseurl }}/images/gscreen_custom1.png)
 
 * handler files
 If present a handler file names gscreen_handler.py will be loaded and registered<br>
