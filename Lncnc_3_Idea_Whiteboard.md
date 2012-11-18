@@ -103,3 +103,6 @@ Isn't NGCGUI the place, where some/most of them have been gathered? -Viesturs
 ### # Cutting simulation
 Cutting simulation where a virtual workpiece is cut using G-code. This requires the tooltable to contain sufficient information on the geometry of the tool (only diameter is now stored?). The existing interpreter can be used. An OpenGL viewport with sufficient speed for rendering vertex-buffer-objects or a similar data-structure is required. For ease of use the GUI should be made similar to AXIS.
 This should require only a simulator build of linuxcnc, not real-time.
+
+### # Wiki software/markup
+The de-facto wiki standard is what wikipedia uses, [MediaWiki.](MediaWiki..html) Use that.
