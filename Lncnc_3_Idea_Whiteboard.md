@@ -5,9 +5,10 @@ It's my thought this could be a reference for discussion else where.<br>
 Please add your 2 cents worth here. - feel free to add another heading if required<br>
 Adding you name at the end could help a developer to follow up with questions, but is not necessary.<br>
 If you want know how to add information to this page, follow some [BasicSteps.](BasicSteps..html)
-<br>
+<br><br>
 Here are some older ideas pages for inspiration: 
 [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?DevelopmentIdeaList#Interpreter](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?DevelopmentIdeaList#Interpreter)
+[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?EmcFeatures](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?EmcFeatures)
 
 <toc><br><br>
 
