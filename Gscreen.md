@@ -211,3 +211,4 @@ If present a handler file names gscreen_handler.py will be loaded and registered
 only one file is allowed<br>
 There is a sample config called gscreen-gaxis<br>
 please see the gladevcp write-up about handler files<br>
+upload: gscreen-gaxis.png
