@@ -193,6 +193,7 @@ By building glade file for the second screen (gscreen2.glade), there are options
 if using a touch screen you must limit the touch screen to it's monitor - search the web for touchscreen calibration<br>
 
 ## # Customization options
+![gscreen_custom1.png]({{ site.baseurl }}/images/gscreen_custom1.png)
 This is rapidly evolving...:<br>
 
 * Local Glade files
@@ -204,11 +205,9 @@ Changing the names of gscreens regular widgets is probably not gonna work well e
 You can now tell Gscreen to just load the glade file and not connect it's internal signals to it - This allows gscreen to load any GTK build saved glade file<br>
 This means you can display a completely custom screen<br>
 
-![gscreen_custom1.png]({{ site.baseurl }}/images/gscreen_custom1.png)
-
 * handler files
 If present a handler file names gscreen_handler.py will be loaded and registered<br>
 only one file is allowed<br>
 There is a sample config called gscreen-gaxis<br>
-please see the gladevcp write-up about handler files<br>
+please see the gladevcp write-up about handler files<br><br>
 ![gscreen-gaxis1.png]({{ site.baseurl }}/images/gscreen-gaxis1.png)
