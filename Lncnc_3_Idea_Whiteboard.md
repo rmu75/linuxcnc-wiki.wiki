@@ -31,7 +31,10 @@ Add well defined API, so other 'outside' languages can support access themselves
 ### # Some simple logic in HAL
 Having a component that could decide on a action based on the pass/fail of loading another could be useful<br>
 For example if a USB joystick is present then HAL loads the pins for it otherwise it skips them - CMorley<br>
-
+### # Interlock control pin
+At the moment we have motion-feed-hold which can be made to work in most circumstances, but it can be masked.<br>
+We need a non-mask-able feed hold as well.<br>
+Also an interlock pin(s) that would actually cause an error massage without estop/machine-off would be useful too. eg 'Can't start spindle when chuck open' CMorley<br>
 ### # Allow multiple instances of all RT modules
 Currently, only one instance of motion and kinematics modules may be loaded in a linuxcnc session.<br>
 For machines with multiple "tool points", such as multiturret lathes or multihead pick and place<br>
