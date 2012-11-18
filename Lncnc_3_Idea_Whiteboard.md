@@ -38,6 +38,10 @@ For machines with multiple "tool points", such as multiturret lathes or multihea
 machines, this would make the difference between one PC for a machine and multiple PC's for a single<br>
 machine.  The hostmot2 module and Mesa hardware permits plenty of axes, but we are currently limited<br>
 to six axes controlling a single tool point by allowing only a single instance of motion and kins.<br>
+### # HAL netlist visualizer/editor
+A tool that allows viewing HAL netlists and/or editing the graphically.
+The HAL-file(s) provide the required netlist, but an additional help for visualizing the netlist could
+be included as comments in the HAL file.
 
 ## # GUI / User Interface
 ### # Widget Toolkits
