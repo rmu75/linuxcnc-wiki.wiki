@@ -102,7 +102,8 @@ Regarding multiple tool heads - do we have support for multiple separate tool ch
 There are many wizards for gcode and such but not under one umbrella no standard API nor many in the repository.<br>
 GWIZ was started but has bit rotted a bit but what a great idea CMorley<br><br>
 Isn't NGCGUI the place, where some/most of them have been gathered? -Viesturs
-
+GWIZ was a frame work for incorporating gcode-making-programs into one screen. - The key word being framework<br>
+  
 ### # Cutting simulation
 Cutting simulation where a virtual workpiece is cut using G-code. This requires the tooltable to contain sufficient information on the geometry of the tool (only diameter is now stored?). The existing interpreter can be used. An OpenGL viewport with sufficient speed for rendering vertex-buffer-objects or a similar data-structure is required. For ease of use the GUI should be made similar to AXIS.
 This should require only a simulator build of linuxcnc, not real-time.
