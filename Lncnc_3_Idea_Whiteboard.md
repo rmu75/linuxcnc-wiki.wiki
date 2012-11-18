@@ -89,6 +89,8 @@ Have a 'directory' where a part could be downloaded over a network interface, an
 ### # Parts Packing
 Allow for automatic parts making optimization, either in a pre-processing mode or with separate OSS utility (that I am not aware of currently), where kerf size, grain direction, etc, could be automated to get higher yield out of materials.  I am thinking mainly of cutting with router/spindle or metal cutting torch or laser cutting or water jet type applications.
 
+Awallin comment: I believe this is called "Nesting" in the literature. There may be an opportunity to use [OpenVoronoi](OpenVoronoi.html) for this but I have not had time to look at it yet.
+
 ### # Multi-Tool heads
 Having a router or spindle with other 'heads' on the same 'head' is used by some, but they each need to be used independently like separate tools.  I could see on 'device' having a router, a drill (think of shelf holes), and a engraving head or other marking device all on the same Y carriage.  each would have a separate but attached origin.  Once set up they might be dealt with as different 'bits' on the same 'head', but the separate origin issues might need to be addressed in HAL and elsewhere.<br><br>
 Regarding multiple tool heads - do we have support for multiple separate tool change mechanisms? -Viesturs
