@@ -28,7 +28,7 @@ Decouple HAL from Linuxcnc so it can be used as a general purpose control system
 
 ### # Repackage Linuxcnc
 
-Repackage Linuxcnc into smaller individually installable packages, some of which already exists. Individual packages might include:
+Repackage Linuxcnc into smaller individually installable packages, some of which already exist. Individual packages might include:
 
 * HAL
 * CNC Control
