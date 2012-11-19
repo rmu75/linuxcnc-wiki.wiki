@@ -35,6 +35,10 @@ Repackage Linuxcnc into smaller individually installable packages, some of which
 * Device Drivers
 * Classic Ladder
 * User Interfaces
+* Example configurations
+* Example NC Files
+
+Ideally a meta-package would then enable installing of the desired individual packages.
  
 ## # Programming Languages
 ### # Consider limiting languages
