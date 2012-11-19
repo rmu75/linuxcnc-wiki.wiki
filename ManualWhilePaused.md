@@ -22,6 +22,9 @@ This shouldn't be hard to realize. Of course if you do something out of program 
     after that XY can move simultaneous to saved position from step 2
     after that Z axis goes to the saved position from step 2
     and voila - safe restart.
+
+It's been prototyped:
+[http://www.youtube.com/watch?v=2wabcOH9YAA](http://www.youtube.com/watch?v=2wabcOH9YAA)
 ---
 ## Why This Is Hard
 See: [WhyManualWhilePausedIsHard](WhyManualWhilePausedIsHard.html)
