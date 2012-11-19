@@ -22,6 +22,20 @@ What is it that is important to use? -CMorley<br>
 
 Allow the core LinuxCNC functions (HAL, interpreter, trajectory planner, etc.) to run headless on a server install of the desired flavor of Linux. <br>
 
+### # Allow HAL to run stand-alone
+
+Decouple HAL from Linuxcnc so it can be used as a general purpose control system.
+
+### # Repackage Linuxcnc
+
+Repackage Linuxcnc into smaller individually installable packages, some of which already exists. Individual packages might include:
+
+* HAL
+* CNC Control
+* Device Drivers
+* Classic Ladder
+* User Interfaces
+ 
 ## # Programming Languages
 ### # Consider limiting languages
 Do we need more the C C++ and Python? <br>
