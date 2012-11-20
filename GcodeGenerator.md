@@ -207,32 +207,37 @@ a few words about how to use it
 
 ## # screenshots
 
-* *3d object to gcode:
-![blender2ngc.jpg]({{ site.baseurl }}/images/blender2ngc.jpg)
+* * 2d beak examples
+[http://www.yoyo.ghost.pl/fb/script_mybusybox.php?ext=jpg&w=800&mkMini=./upload/1257719243_su31_test3.jpg](http://www.yoyo.ghost.pl/fb/script_mybusybox.php?ext=jpg&w=800&mkMini=./upload/1257719243_su31_test3.jpg)
+[http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1257719157_su31_test2.jpg](http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1257719157_su31_test2.jpg)
 
-* *3d cam subpass 
-![09543209472307.jpg]({{ site.baseurl }}/images/09543209472307.jpg)
+* * 2.5d beak examples 
+[http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1260632601_sany0007_.jpg](http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1260632601_sany0007_.jpg)
 
-* *3d cam work in action 0.1.40 algarithm ( tool size )
-upload:script_mybusybox.php_tux.jpeg
+* * 3d beak examples
+[http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1258062206_2009-11-12%2022.40.19.jpg](http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1258062206_2009-11-12%2022.40.19.jpg)
+[http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1258060939_mGcodeGenerator_to_3dcam.jpg](http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1258060939_mGcodeGenerator_to_3dcam.jpg)
+[http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1284720328_3dcam_edge_tune.jpg](http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1284720328_3dcam_edge_tune.jpg)
 
-* *dxf to blender to gcode:
-![dxf_blender_gcode.jpg]({{ site.baseurl }}/images/dxf_blender_gcode.jpg)
+* * tools and futures :)
 
-* * 2d / 2.5D multi pass
-![m_g_codeGenerator_multipass.jpg]({{ site.baseurl }}/images/m_g_codeGenerator_multipass.jpg)
+* pockets
+[http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1351687142_pocket_fix.jpg](http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1351687142_pocket_fix.jpg)
 
-* * 2d / 2.5D holders
-![holders_with_tc.jpg]({{ site.baseurl }}/images/holders_with_tc.jpg)
+* holders
+[http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1264506447_mGcodeGenerator_adwentowe_trzymatka2.jpg](http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1264506447_mGcodeGenerator_adwentowe_trzymatka2.jpg)
 
-* * 2d / 2.5D work order :)
-![m_g_code_g_enerator_1_70_work_Path_Order2.jpg]({{ site.baseurl }}/images/m_g_code_g_enerator_1_70_work_Path_Order2.jpg)
+* tool compensation
+[http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1261217281_mGcodeGenerator_2dcam_toolOffset2.jpg](http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1261217281_mGcodeGenerator_2dcam_toolOffset2.jpg)
+[http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1258047399_tool_size.jpg](http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1258047399_tool_size.jpg)
 
-* *2d cam work in action
-![cam2d_mini.jpg]({{ site.baseurl }}/images/cam2d_mini.jpg)
+* multipass
+[http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1269520624_multipass.jpg](http://www.yoyo.ghost.pl/fb/script_mybusybox.php?&ext=jpg&w=800&mkMini=./upload/1269520624_multipass.jpg)
 
-* *2d cam tool shape compensation
-![2dcam_toolCommpensation2.jpg]({{ site.baseurl }}/images/2dcam_toolCommpensation2.jpg)
+* more more and more 
+:http://www.yoyo.ghost.pl/fb/?subPage=na_tapecie&tag=mgcodegenerator#p:72;c:24&s=mgcodegenerator
+:http://www.yoyo.ghost.pl/fb/?subPage=na_tapecie&tag=mgcodegenerator#p:216;c:24&s=cnc
+
 
 ## # video & video tutorials
 
