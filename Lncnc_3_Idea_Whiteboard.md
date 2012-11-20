@@ -90,6 +90,12 @@ modularised so one could load a conversational interpreter or stand alone or wha
 I have an Okuma lathe with a front and rear turret. It originally had a mirror function for the back turret.<br>
 it reversed the axis direction controls, reversed the spindle direction controls and had a different tool offset reference <br> 
 
+### # Support for Swiss Lathes.
+Support for programming independent movement of axis (or joints).-VNR
+
+### # Support for multitturret / multispindle Lathes.
+Support for programming independent "set of axis".-VNR
+
 ## # Configuration
 ### # Have the spindle be considered a special axis and optional.
 Not all machines have spindles. It would be nice if the spindle had acceleration and velocity limits specified in the INI file, like other axes.<br>
@@ -98,6 +104,13 @@ Is it possible to have the spindle control as a module then you could have speci
 
 ### # Joints vs axes go mainstream.
 Version 3 would be the right place to merge joints_axes branch with master. I just am not sure, how mature that branch is, but, considering that Yishin's company based their modifications of LinuxCNC (implemented s-curve velocity profile and other things) on this branch, it seems to be ready. -Viesturs<br>
+
+### # INI config file: support for inline comments.
+Support for: VARIABLE = value #valid comment<br>
+Actually is (example from INI config manual):<br>
+    INCORRECT = value  # and a comment
+    # Correct Comment
+    CORRECT = value
 
 ## # Other
 ### # Appliance Mode
@@ -134,3 +147,4 @@ Allow even a realtime machine to run the program on screen without the machine m
 
 ### # Wiki software/markup
 The de-facto wiki standard is what wikipedia uses, [MediaWiki.](MediaWiki..html) Use that.
+
