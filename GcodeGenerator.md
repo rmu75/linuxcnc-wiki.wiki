@@ -35,6 +35,7 @@ or [http://yoyo.ghost.pl/fb/?subPage=na_tapecie&tag=mGcodeGenerator](http://yoyo
 :- more speed
 :- handler for two deep recursion
 :- 3d beaks tweaks look at new screenshots [http://www.yoyo.ghost.pl/fb/?subPage=na_tapecie#p:24;c:24&s=3d%20bake%20improvment](http://www.yoyo.ghost.pl/fb/?subPage=na_tapecie#p:24;c:24&s=3d%20bake%20improvment)
+:http://yoyo.ghost.pl/down/mGcodeGenerator_0.2.09.py.zip
 
 * *ver 0.2.08.1
 :- more speed !
