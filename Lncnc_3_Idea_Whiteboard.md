@@ -89,7 +89,9 @@ modularised so one could load a conversational interpreter or stand alone or wha
 ### # Mirrored axis for lathe
 I have an Okuma lathe with a front and rear turret. It originally had a mirror function for the back turret.<br>
 it reversed the axis direction controls, reversed the spindle direction controls and had a different tool offset reference <br> 
-
+### # Better Error Message System
+It would be nice for the GUI to be able to erase error messages when the are fixed rather then asking the operator to clear them CMorley<br>
+Messages about being on limits for example should cleared when the machine is off the limits<br>
 ### # Support for Swiss Lathes.
 Support for programming independent movement of axis (or joints).-VNR
 
