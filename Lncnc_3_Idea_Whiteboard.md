@@ -64,8 +64,11 @@ machine.  The hostmot2 module and Mesa hardware permits plenty of axes, but we a
 to six axes controlling a single tool point by allowing only a single instance of motion and kins.<br>
 ### # HAL netlist visualizer/editor
 A tool that allows viewing HAL netlists and/or editing the graphically.
+
 The HAL-file(s) provide the required netlist, but an additional help for visualizing the netlist could
 be included as comments in the HAL file.
+
+See work by Kent A. Reed [https://sites.google.com/site/manisbutareed/visualizing-emc2-configurations](https://sites.google.com/site/manisbutareed/visualizing-emc2-configurations)
 
 ## # GUI / User Interface
 ### # Widget Toolkits
