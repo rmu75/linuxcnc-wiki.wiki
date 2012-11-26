@@ -64,13 +64,13 @@ machine.  The hostmot2 module and Mesa hardware permits plenty of axes, but we a
 to six axes controlling a single tool point by allowing only a single instance of motion and kins.<br>
 ### # HAL netlist visualizer/editor
 A tool that allows viewing HAL netlists and/or editing the graphically.
-### # HAL support for shared/common resources (I/O Bus)
-It would be great if HAL could gracefully support handling of shared resources when communicating with low-level chips (I2C, SPI, serial, etc).  Especially with I2C and SPI, there is usually a chunk of common hardware shared between more than one component, which makes it difficult to support more than one device in the current HAL.
 
 The HAL-file(s) provide the required netlist, but an additional help for visualizing the netlist could
 be included as comments in the HAL file.
 
 See work by Kent A. Reed [https://sites.google.com/site/manisbutareed/visualizing-emc2-configurations](https://sites.google.com/site/manisbutareed/visualizing-emc2-configurations)
+### # HAL support for shared/common resources (I/O Bus)
+It would be great if HAL could gracefully support handling of shared resources when communicating with low-level chips (I2C, SPI, serial, etc).  Especially with I2C and SPI, there is usually a chunk of common hardware shared between more than one component, which makes it difficult to support more than one device in the current HAL.
 
 ## # GUI / User Interface
 ### # Widget Toolkits
