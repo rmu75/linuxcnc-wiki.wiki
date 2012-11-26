@@ -171,7 +171,8 @@ COMMAND works the same as the other screens<br>
 There is a sample INI file in sim/gscreen<br>
  
 ## # user message dialogs
-![gscreen-message.png]({{ site.baseurl }}/images/gscreen-message.png)
+![gscreen-message1.png]({{ site.baseurl }}/images/gscreen-message1.png)
+<br>
 Gscreen can build simple HAL pin controlled dialog messages<br>
 You can have the message display as a separate dialog box or just in the status bar or both<br>
 Ok dialogs require the user to acknowledge them<br>
@@ -187,6 +188,11 @@ MESSAGE_BOLDTEXT = NONE<br>
 MESSAGE_TEXT = This is an ok dialog test<br>
 MESSAGE_TYPE = okdialog<br>
 MESSAGE_PINNAME = okdialogtest<br>
+<br>
+MESSAGE_BOLDTEXT = NONE<br>
+MESSAGE_TEXT = This is an yes/no dialog test<br>
+MESSAGE_TYPE = yesnodialog<br>
+MESSAGE_PINNAME = yesnodialogtest<br>
 <br>
 ## # two monitor support
 By building glade file for the second screen (gscreen2.glade), there are options to move it to the second monitor<br>
