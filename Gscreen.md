@@ -152,7 +152,7 @@ Vertical buttons:<br>
 -Overrides, graphic views and menu level can be adjusted at anytime.<br>
  
 ## # Embedded Programs
-![gscreen-embedded1.png]({{ site.baseurl }}/images/gscreen-embedded1.png)
+![gscreen-embeded1.png]({{ site.baseurl }}/images/gscreen-embeded1.png)
 You can embed programs into gscreen just like AXIS and TOUCHY<br>
 The syntax is slightly different and you can embed in notebooks tabs as well as hbox and vboxs<br>
 <br>
