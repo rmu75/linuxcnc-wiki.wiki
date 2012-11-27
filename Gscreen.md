@@ -153,6 +153,7 @@ Vertical buttons:<br>
  
 ## # Embedded Programs
 ![gscreen-embeded2.png]({{ site.baseurl }}/images/gscreen-embeded2.png)
+<br>
 You can embed programs into gscreen just like AXIS and TOUCHY<br>
 The syntax is slightly different and you can embed in notebooks tabs as well as hbox and vboxs<br>
 <br>
