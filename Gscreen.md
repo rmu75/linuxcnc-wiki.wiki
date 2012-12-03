@@ -263,11 +263,11 @@ There is a switch to set set the base name -c name or if you name them gscreen.g
 Note when making changes it is far easier to add widgets then subtract widgets and still have the screen work properly<br>
 making objects 'not visible' is one way to change the display without getting errors - this won't always work some widgets will be set visible again<br>
 Changing the names of gscreens regular widgets is probably not gonna work well either - but moving a widget while keeping the name is usually workable<br>
-You can now tell Gscreen to just load the glade file and not connect it's internal signals to it - This allows gscreen to load any GTK build saved glade file<br>
+You can now tell Gscreen to just load the glade file and not connect it's internal signals to it - This allows gscreen to load any GTK builder saved glade file<br>
 This means you can display a completely custom screen<br>
 
 * handler files
-If present a handler file names gscreen_handler.py will be loaded and registered<br>
+If present a handler file named gscreen_handler.py (or skinname_handler.py if using the switch) will be loaded and registered<br>
 only one file is allowed<br>
 There is a sample config called gscreen-gaxis<br>
 please see the gladevcp write-up about handler files<br><br>
