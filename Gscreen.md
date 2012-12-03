@@ -217,13 +217,13 @@ If either of the skinnname glade file are missing the standard files will be use
 Gscreen exports a few HAL pins:<br>
 
 This pins are self explanatory - other then they can be unselected in Gscreen:<br>
-gscreen.flood-coolant.out<br>
-gscreen.mist-coolant.out<br>
+<b>gscreen.flood-coolant.out</b><br>
+<b>gscreen.mist-coolant.out</b><br>
 These can be selected in Gscreens preference file<br>
 Together this allows 4 coolant options<br>
 This was a request from my main tester if you were wondering why<br>
-gscreen.aux-coolant-m7.out<br>
-gscreen.aux-coolant-m8.out<br>
+<b>gscreen.aux-coolant-m7.out</b><br>
+<b>gscreen.aux-coolant-m8.out</b><br>
 
 Ignore these:<br>
 gscreen.button_h1_0<br>
@@ -232,25 +232,25 @@ gscreen.button_h1_0-not<br>
 Jog enable for each axis - will be true in jogging mode and in jogging mode<br>
 Jog enable will be true when in jogging mode<br>
 jog increment is the current jog increment selected in Gscreen - useful for MPG jogging<br>
-gscreen.jog-enable-x.out<br>
-gscreen.jog-enable-y.out<br>
-gscreen.jog-enable-z.out<br>
-gscreen.jog-enable.out<br>
-gscreen.jog-increment.out<br>
+<b>gscreen.jog-enable-x.out</b><br>
+<b>gscreen.jog-enable-y.out</b><br>
+<b>gscreen.jog-enable-z.out</b><br>
+<b>gscreen.jog-enable.out</b><br>
+<b>gscreen.jog-increment.out</b><br>
 
 Ignore this pin:<br>
 gscreen.s_display<br>
 This is from the second screen sample spindle readout -float<br>
-gscreen.s_display2<br>
+<b>gscreen.s_display2</b><br>
 Connect to this to have the spindle at speed LED light up -bit<br> 
-gscreen.spindle-at-speed <== spindle-at-speed<br>
+<b>gscreen.spindle-at-speed</b><br>
 This is the pin to connect to for the spindle speed bar display -float<br>
-gscreen.spindle-readout.in<br>
+<b>gscreen.spindle-readout.in</b><br>
 
 These are for using the manual-toolchange message dialog:<br>
-gscreen.change-tool<br>
-gscreen.tool-changed <br>
-gscreen.tool-number <br>
+<b>gscreen.change-tool</b><br>
+<b>gscreen.tool-changed </b><br>
+<b>gscreen.tool-number </b><br>
 
 ## # Customization options
 ![gscreen_custom1.png]({{ site.baseurl }}/images/gscreen_custom1.png)
