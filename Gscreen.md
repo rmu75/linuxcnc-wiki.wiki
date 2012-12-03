@@ -253,12 +253,13 @@ These are for using the manual-toolchange message dialog:<br>
 <b>gscreen.tool-number </b><br>
 
 ## # Customization options
-![gscreen_custom1.png]({{ site.baseurl }}/images/gscreen_custom1.png)
+![gscreen_custom1.png]({{ site.baseurl }}/images/gscreen_custom1.png)<br>
 This is rapidly evolving...:<br>
+One thing to remember is if you use a custom screen option YOU are responsible for fixing it (if required) when updating linuxcnc.<br>
 
 * Local Glade files
 if present, local glade files in the config folder will be loaded instead of the stock glade files<br>
-They must be named gscreen.glade and or gscreen2.glade - well that's not true any more there is a switch to set set the base name -c name <br><br>
+There is a switch to set set the base name -c name or if you name them gscreen.glade you don't need the switch <br><br>
 Note when making changes it is far easier to add widgets then subtract widgets and still have the screen work properly<br>
 making objects 'not visible' is one way to change the display without getting errors - this won't always work some widgets will be set visible again<br>
 Changing the names of gscreens regular widgets is probably not gonna work well either - but moving a widget while keeping the name is usually workable<br>
