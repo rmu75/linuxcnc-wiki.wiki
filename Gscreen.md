@@ -200,6 +200,58 @@ MESSAGE_PINNAME = yesnodialogtest<br>
 By building glade file for the second screen (gscreen2.glade), there are options to move it to the second monitor<br>
 if using a touch screen you must limit the touch screen to it's monitor - search the web for touchscreen calibration<br>
 
+## # Installation
+
+Here we will cover the basics of using Gscreen in linuxcnc.<br>
+
+* INI file
+In the [DISPLAY] section add :<br>
+DISPLAY = gscreen<br>
+There are options -c skinname and -d<br>
+-c skinname tells Gscreen to search for a custom GLADE screen file and custom handler file with the name skinname.<br>
+The files searched for would be skinname.glade, skinname2.glade, and skinname_hander.py<br>
+If either of the skinnname glade file are missing the standard files will be used.<br>
+-d  tells Gscreen to print extra debug messages to the terminal.<br>
+
+* HAL Pins
+Gscreen exports a few HAL pins:<br>
+
+This pins are self explanatory - other then they can be unselected in Gscreen:<br>
+gscreen.flood-coolant.out<br>
+gscreen.mist-coolant.out<br>
+These can be selected in Gscreens preference file<br>
+Together this allows 4 coolant options<br>
+This was a request from my main tester if you were wondering why<br>
+gscreen.aux-coolant-m7.out<br>
+gscreen.aux-coolant-m8.out<br>
+
+Ignore these:<br>
+gscreen.button_h1_0<br>
+gscreen.button_h1_0-not<br>
+
+Jog enable for each axis - will be true in jogging mode and in jogging mode<br>
+Jog enable will be true when in jogging mode<br>
+jog increment is the current jog increment selected in Gscreen - useful for MPG jogging<br>
+gscreen.jog-enable-x.out<br>
+gscreen.jog-enable-y.out<br>
+gscreen.jog-enable-z.out<br>
+gscreen.jog-enable.out<br>
+gscreen.jog-increment.out<br>
+
+Ignore this pin:<br>
+gscreen.s_display<br>
+This is from the second screen sample spindle readout -float<br>
+gscreen.s_display2<br>
+Connect to this to have the spindle at speed LED light up -bit<br> 
+gscreen.spindle-at-speed <== spindle-at-speed<br>
+This is the pin to connect to for the spindle speed bar display -float<br>
+gscreen.spindle-readout.in<br>
+
+These are for using the manual-toolchange message dialog:<br>
+gscreen.change-tool<br>
+gscreen.tool-changed <br>
+gscreen.tool-number <br>
+
 ## # Customization options
 ![gscreen_custom1.png]({{ site.baseurl }}/images/gscreen_custom1.png)
 This is rapidly evolving...:<br>
