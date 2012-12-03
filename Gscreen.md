@@ -251,6 +251,10 @@ These are for using the manual-toolchange message dialog:<br>
 <b>gscreen.change-tool</b><br>
 <b>gscreen.tool-changed </b><br>
 <b>gscreen.tool-number </b><br>
+<br>
+There will be more pins if you use other options such as user messages, or custom screens with extra gladevcp widgets<br>
+If you use embedded gladevcp panels their pinname will be different.<br>
+When first started Gscreen prints it"s available HAL pins on it's debug page.<br>
 
 ## # Customization options
 ![gscreen_custom1.png]({{ site.baseurl }}/images/gscreen_custom1.png)<br>
