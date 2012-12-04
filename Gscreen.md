@@ -218,7 +218,7 @@ Here we will cover the basics of using Gscreen in linuxcnc.<br>
 
 * ** LATHE
 
-* ** TOOLE_DITOR
+* ** TOOL_EDITOR
 
 * * [TRAJ]
 
