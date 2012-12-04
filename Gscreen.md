@@ -305,3 +305,5 @@ only one file is allowed<br>
 There is a sample config called gscreen-gaxis<br>
 please see the gladevcp write-up about handler files<br><br>
 ![gscreen-gaxis1.png]({{ site.baseurl }}/images/gscreen-gaxis1.png)
+![gaxis_handler1.png]({{ site.baseurl }}/images/gaxis_handler1.png)
+![gaxis_handler2.png]({{ site.baseurl }}/images/gaxis_handler2.png)
