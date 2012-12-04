@@ -238,6 +238,10 @@ Here we will cover the basics of using Gscreen in linuxcnc.<br>
 
 * ** TOOL_TABLE
 
+* * [HAL]
+
+* ** POSTGUI =
+
 * HAL Pins
 Gscreen exports a few HAL pins:<br>
 
