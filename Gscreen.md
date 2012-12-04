@@ -216,7 +216,7 @@ Here we will cover the basics of using Gscreen in linuxcnc.<br>
 
 * ** MAX_FEED_OVERRIDE
 
-* ** LATHE = TRUE
+* ** LATHE
 
 * ** TOOLE_DITOR
 
