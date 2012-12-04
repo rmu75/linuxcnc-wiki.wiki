@@ -243,7 +243,9 @@ Here we will cover the basics of using Gscreen in linuxcnc.<br>
 * ** POSTGUI =
 
 * HAL Pins
-Gscreen exports a few HAL pins:<br>
+Gscreen usually exports a these HAL pins:<br>
+If you are using a custom screen or handler file thes pins may be present but not functional, may not be present at all or other pins will be present.<br>
+The manual tool change pins will always be available<br>
 
 This pins are self explanatory - other then they can be unselected in Gscreen:<br>
 <b>gscreen.flood-coolant.out</b><br>
@@ -258,8 +260,8 @@ Ignore these:<br>
 gscreen.button_h1_0<br>
 gscreen.button_h1_0-not<br>
 
-Jog enable for each axis - will be true in jogging mode and in jogging mode<br>
-Jog enable will be true when in jogging mode<br>
+Jog enable for each axis - will be true when both jogging mode and the axis button has be selected<br>
+Jog enable will be true when in manual and jogging mode<br>
 jog increment is the current jog increment selected in Gscreen - useful for MPG jogging<br>
 <b>gscreen.jog-enable-x.out</b><br>
 <b>gscreen.jog-enable-y.out</b><br>
