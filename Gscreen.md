@@ -311,7 +311,14 @@ Here is gaxis and it's handler file:<br>
 <br>
 There are special functions Gscreen checks the handler file for.<br>
 
-* <b>initialize_widgets(self):</b><br> You can use this to set up any widgets and or call Gscreen's widget initialization function by adding 'self.gscreen.initialize_widgets' or add 'pass' so no widgets are initialized. 
+* <b>initialize_widgets(self):</b><br> You can use this to set up any widgets and or call Gscreen's widget initialization function by adding 'self.gscreen.initialize_widgets' or add 'pass' so no widgets are initialized.
+
 * <b>initialize_pins(self):</b><br>Same idea for this - it initializes HAL pins
-* <b>periodic(self)</b><br>This is called every 50 milliseconds - use it to update your widgets/HAL pins. you can call Gscreen regular periodic afterwards too or just add pass to not update anything
-* <b>connect_signals(self):</b><br>Same idea again. If you are using a completely different screen the default Gscreen you must add this or gscreen will try to connect signals to widgets that are not there. Gscreen's function is called with self.gscreen.install_signals() 
+
+* <b>periodic(self)</b><br>This is called every 50 milliseconds - use it to update your widgets/HAL pins. you can call Gscreen regular periodic afterwards too, self.gscreen.update_position() or just add pass to not update anything.
+
+* <b>connect_signals(self):</b><br>Same idea again. If you are using a completely different screen the default Gscreen you must add this or gscreen will try to connect signals to widgets that are not there. Gscreen's function is called with self.gscreen.install_signals()
+
+* <b>on_tool_change(self,widget)</b><br> You can use this to override the manual tool change dialog -this is called when 'gscreen.tool-change' changes state.
+
+* <b>dialog_return(self,widget,displaytype,pinname):</b><br> use this to override any user message or manual tool change dialog. Called when the dialog is closed
