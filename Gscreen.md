@@ -304,6 +304,7 @@ If present a handler file named gscreen_handler.py (or skinname_handler.py if us
 only one file is allowed<br>
 There is a sample config called gscreen-gaxis<br>
 please see the gladevcp write-up about handler files<br><br>
+Here is gaxis and it's handler file:<br>
 ![gscreen-gaxis1.png]({{ site.baseurl }}/images/gscreen-gaxis1.png)
 ![gaxis_handler1.png]({{ site.baseurl }}/images/gaxis_handler1.png)
 ![gaxis_handler2.png]({{ site.baseurl }}/images/gaxis_handler2.png)
