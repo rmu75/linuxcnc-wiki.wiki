@@ -205,13 +205,38 @@ if using a touch screen you must limit the touch screen to it's monitor - search
 Here we will cover the basics of using Gscreen in linuxcnc.<br>
 
 * INI file
-In the [DISPLAY] section add :<br>
-DISPLAY = gscreen<br>
-There are options -c skinname and -d<br>
--c skinname tells Gscreen to search for a custom GLADE screen file and custom handler file with the name skinname.<br>
-The files searched for would be skinname.glade, skinname2.glade, and skinname_hander.py<br>
-If either of the skinnname glade file are missing the standard files will be used.<br>
--d  tells Gscreen to print extra debug messages to the terminal.<br>
+* * [DISPLAY] section
+* ** DISPLAY = gscreen<br>There are options -c skinname and -d<br>-c skinname tells Gscreen to search for a custom GLADE screen file and custom handler file with the name skinname.<br>The files searched for would be skinname.glade, skinname2.glade, and skinname_hander.py<br>If either of the skinnname glade file are missing the standard files will be used.<br>-d  tells Gscreen to print extra debug messages to the terminal.<br>
+
+* ** INCREMENTS
+
+* ** MAX_SPINDLE_OVERRIDE
+
+* ** MIN_SPINDLE_OVERRIDE
+
+* ** MAX_FEED_OVERRIDE
+
+* ** LATHE = TRUE
+
+* ** TOOLE_DITOR
+
+* * [TRAJ]
+
+* ** COORDINATES
+
+* ** MAX_LINEAR_VELOCITY
+
+* ** MAX_VELOCITY
+
+* ** LINEAR_UNITS
+
+* ** AXIS_0
+
+* ** GEOMETRY
+
+* * [EMCIO]
+
+* ** TOOL_TABLE
 
 * HAL Pins
 Gscreen exports a few HAL pins:<br>
