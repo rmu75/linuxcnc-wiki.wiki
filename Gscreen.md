@@ -313,5 +313,5 @@ There are special functions Gscreen checks the handler file for.<br>
 
 * <b>initialize_widgets(self):</b><br> You can use this to set up any widgets and or call Gscreen's widget initialization function by adding 'self.gscreen.initialize_widgets' or add 'pass' so no widgets are initialized. 
 * <b>initialize_pins(self):</b><br>Same idea for this - it initializes HAL pins
-* <b>periodic(self)</b><br><br> This is called every 50 milliseconds - use it to update your widgets/HAL pins. you can call Gscreen regular periodic afterwards too or just add pass to not update anything
+* <b>periodic(self)</b><br>This is called every 50 milliseconds - use it to update your widgets/HAL pins. you can call Gscreen regular periodic afterwards too or just add pass to not update anything
 * <b>connect_signals(self):</b><br>Same idea again. If you are using a completely different screen the default Gscreen you must add this or gscreen will try to connect signals to widgets that are not there. Gscreen's function is called with self.gscreen.install_signals() 
