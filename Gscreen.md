@@ -326,5 +326,5 @@ There are special functions Gscreen checks the handler file for.<br>
 * <b>dialog_return(self,widget,displaytype,pinname):</b><br> use this to override any user message or manual tool change dialog. Called when the dialog is closed
 
 <b>Here is another screen : it's GTK widgets placed on top of a image file:</b><br>
-The axes DROs in this pic are actual numbers from a running linuxcnc<br>
+The axes DROs in this pic are actual numbers from a running linuxcnc<br><br>
 ![gscreen-mapped2.png]({{ site.baseurl }}/images/gscreen-mapped2.png)
