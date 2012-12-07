@@ -324,3 +324,6 @@ There are special functions Gscreen checks the handler file for.<br>
 * <b>on_tool_change(self,widget)</b><br> You can use this to override the manual tool change dialog -this is called when 'gscreen.tool-change' changes state.
 
 * <b>dialog_return(self,widget,displaytype,pinname):</b><br> use this to override any user message or manual tool change dialog. Called when the dialog is closed
+
+<b>Here is another screen : it's GTK widgets placed on top of a image file:</b>
+![gscreen-mapped2.png]({{ site.baseurl }}/images/gscreen-mapped2.png)
