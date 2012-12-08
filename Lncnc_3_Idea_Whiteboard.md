@@ -72,6 +72,11 @@ See work by Kent A. Reed [https://sites.google.com/site/manisbutareed/visualizin
 ### # HAL support for shared/common resources (I/O Bus)
 It would be great if HAL could gracefully support handling of shared resources when communicating with low-level chips (I2C, SPI, serial, etc).  Especially with I2C and SPI, there is usually a chunk of common hardware shared between more than one component, which makes it difficult to support more than one device in the current HAL.
 
+### # support absolute / distance coded encoders for homing
+This requires changes to motion module too - I have Heidenhain encoders that give distance coded indexes that could be used to home by moving a small distance anywhere.
+Since motion only resets the reference point to zero rather then to an arbitrary absolute position I can't use it even if the encoder module understood how.
+Some commercial machines have absolute encoders, it's not clear to me how to use them as linuxcnc expects homing.
+
 ## # GUI / User Interface
 ### # Widget Toolkits
 Drop Tkinter, migrate to GTK3, consider QT4 -CMorley<br>
