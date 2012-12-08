@@ -155,3 +155,5 @@ Allow even a realtime machine to run the program on screen without the machine m
 ### # Wiki software/markup
 The de-facto wiki standard is what wikipedia uses, [MediaWiki.](MediaWiki..html) Use that.
 
+### # Build system
+Raw makefiles should be a thing of the past. There are many alternatives but I would look at cmake or maybe a python-based alternative to make.
