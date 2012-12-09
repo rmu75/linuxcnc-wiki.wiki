@@ -153,9 +153,10 @@ GWIZ was a frame work for incorporating gcode-making-programs into one screen. -
 ### # Cutting simulation
 Cutting simulation where a virtual workpiece is cut using G-code. This requires the tooltable to contain sufficient information on the geometry of the tool (only diameter is now stored?). The existing interpreter can be used. An OpenGL viewport with sufficient speed for rendering vertex-buffer-objects or a similar data-structure is required. For ease of use the GUI should be made similar to AXIS.
 This should require only a simulator build of linuxcnc, not real-time.
+If This was a gladeVCP widget then it could be embedded into any operator screen. CMorley
 
 ### # Dry-Run Simulation
-Allow even a realtime machine to run the program on screen without the machine moving, to help verify a program. amybe with selectable running speeds <br>
+Allow even a realtime machine to run the program on screen without the machine moving, to help verify a program. maybe with selectable running speeds CMorley<br>
 
 ### # Wiki software/markup
 The de-facto wiki standard is what wikipedia uses, [MediaWiki.](MediaWiki..html) Use that.
@@ -165,4 +166,4 @@ Raw makefiles should be a thing of the past. There are many alternatives but I w
 
 ### # Tool Management Hooks
 Commercial machines can keep track of number of parts per tool, total feed time on tool and set limits on motor load while using a tool.
-If the first two are kept track in the tool table operator could take note and reset it when the tool is indexed etc.
+If the first two are kept track in the tool table operator could take note and reset it when the tool is indexed etc. CMorley
