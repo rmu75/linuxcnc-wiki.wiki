@@ -162,3 +162,7 @@ The de-facto wiki standard is what wikipedia uses, [MediaWiki.](MediaWiki..html)
 
 ### # Build system
 Raw makefiles should be a thing of the past. There are many alternatives but I would look at cmake or maybe a python-based alternative to make.
+
+### # Tool Management Hooks
+Commercial machines can keep track of number of parts per tool, total feed time on tool and set limits on motor load while using a tool.
+If the first two are kept track in the tool table operator could take note and reset it when the tool is indexed etc.
