@@ -321,7 +321,7 @@ Gscreen's default initialization call now actually calls many separate functions
 * <b>periodic(self)</b><br>This is called every 50 milliseconds - use it to update your widgets/HAL pins. you can call Gscreen regular periodic afterwards too, self.gscreen.update_position() or just add pass to not update anything.<br>
 Gscreen's default initialization call now actually calls many separate functions. If you wish to incorporate some of those widgets then just call those functions directly.
 
-* <b>connect_signals(self,handlers):</b><br>Same idea again. If you are using a completely different screen the default Gscreen you must add this or gscreen will try to connect signals to widgets that are not there. Gscreen's function is called with self.gscreen.connect_signals(handlers)
+* <b>connect_signals(self,handlers):</b><br>Same idea again. If you are using a completely different screen the default Gscreen you must add this or gscreen will try to connect signals to widgets that are not there. Gscreen's default function is called with self.gscreen.connect_signals(handlers) If you wish to just add extra signals to your screen but still want the default ones call this first then add more signals. If you signals are simple (no user data passed) then you can also use the GLADE signal selection in the GLADE editor.
 
 * <b>on_tool_change(self,widget)</b><br> You can use this to override the manual tool change dialog -this is called when 'gscreen.tool-change' changes state.
 
