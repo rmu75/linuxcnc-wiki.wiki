@@ -90,6 +90,10 @@ Drop Tkinter, migrate to GTK3, consider QT4 -CMorley<br>
 
 Remote network based GUI targeting platforms including various flavors of Linux (DEBs, RPMs, Android), Windows and iOS. <br>
 
+### # One HALUI type program that all GUIs talk to
+If the GUIs messaged to a HALUI type program and vice versa then the HAL interface for each GUI would be much more common.
+Right now each GUI makes it's own HAL pins which makes switching GUI difficult and having networked GUI's more challenging CMorley
+
 ## # Trajectory Planner
 ### # n line Look-ahead
 Option to remove the stop at end of next line limit and read ahead more lines.   Make it be able to stop by the end of the last line read, or the end of the cut (next G0).  Maybe allow the end user to choose the number of lines read ahead to tune performance for their system.<br>
