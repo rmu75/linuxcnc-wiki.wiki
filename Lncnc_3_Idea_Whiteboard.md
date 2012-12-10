@@ -39,7 +39,12 @@ Repackage Linuxcnc into smaller individually installable packages, some of which
 * Example NC Files
 
 Ideally a meta-package would then enable installing of the desired individual packages.
- 
+
+
+## # Development
+We badly need up-to-date code overview and visual flow chart.
+A rough table of contents of the source code folders would be extra helpful too. CMorley
+
 ## # Programming Languages
 ### # Consider limiting languages
 Do we need more the C C++ and Python? <br>
