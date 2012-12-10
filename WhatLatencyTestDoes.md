@@ -25,12 +25,12 @@ As an aside, the latency-test scripts may seem even more mysterious than one mig
 
 ## Invoking Latency-Test
 
-The following is taken from the latency-script (note that the second "us" is "mu s" in the script but I haven't managed to get it right in this snippet):
+The following is taken from the latency-script:
 
 
      Usage: latency-test [base-period [servo-period]]
      Default: latency-test 25us 1ms
-     Times May be specified with suffix "s", "ms", "us", "us", or "ns"
+     Times May be specified with suffix "s", "ms", "us", "µs", or "ns"
      Times without a suffix and less than 1000 are taken to be in us;
      other times without a suffix are taken to be in ns
 
