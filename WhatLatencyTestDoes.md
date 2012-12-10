@@ -13,15 +13,15 @@ In a default <nowiki>LinuxCNC</nowiki> installation, latency-test is found in th
 
 When invoked, it creates a temporary directory /tmp/tmp.<something> and makes it the current directory. Then it parses the remainder of the command line for user-defined periods, if any, with which to overrode the defaults. Based on the results, it determines how many threads and with what periods to invoke. Then, it 
 
-* creates a file named lat.hal which will configure one of two instances of the <nowiki>LinuxCNC</nowiki> timedelta component to do the actual timing and interconnect it/them with an instance of PyVCP with a custom panel to display the progress of the test. 
+* creates a file named lat.hal which will configure one or two instances of the <nowiki>LinuxCNC</nowiki> timedelta component to do the actual timing, add the instance(s) in a real-time thread and interconnect the instance(s) to an instance of PyVCP with a custom panel to display the progress of the test. 
 * creates a file named lat.xml which defines this custom panel.
 * creates yet another file named latexit.sh which is a shell script to record the maximum latency to the file ~/.latency upon exit from latency-test. 
 
-All three files mentioned are created in the temporary directory and exist only for the duration of the test. Finally, latency-test issues the command "halrun lat.hal" <whew>.
+All three files mentioned are created in the temporary directory and exist only for the duration of the test. Finally, latency-test issues the command "<tt>halrun lat.hal</tt>" <whew>.
 
-Each time it starts, a timedelta component gets the time through the <nowiki>LinuxCNC</nowiki> system-call <tt>rtapi_get_time()</tt> and computes various quantities from it, including the time difference and the deviations. Refer to the man page, the HAL manual, or better yet the source code for details.
+Each time a timedelta component instance starts, it gets the time through the <nowiki>LinuxCNC</nowiki> system-call <tt>rtapi_get_time()</tt> and computes various quantities from it, including the time difference and the deviations. Refer to the man page, the HAL manual, or better yet the source code for details.
 
-As an aside, the latency-test scripts may seem even more mysterious than one might expect because it contains two similar but not identical sections to generate the .xml and .hal files for the two cases of running one thread and running two threads. By default a two-thread test case is run. The single-thread test case is run only if the period entered for the fast/base thread is 0 or equal to the period of the slow/servo thread. In this case the sole thread will be reported in the PyVCP panel as the servo thread.
+As an aside, the latency-test scripts may seem even more mysterious than one might expect because it contains two similar but not identical sections to create the .xml and .hal files for the two cases of running one thread and running two threads. By default, files for a two-thread test case are created. Files for the single-thread test case are created only if the period entered for the fast/base thread is 0 or equal to the period of the slow/servo thread. In this case the sole thread will be reported in the PyVCP panel as the servo thread.
 
 ## Invoking Latency-Test
 
