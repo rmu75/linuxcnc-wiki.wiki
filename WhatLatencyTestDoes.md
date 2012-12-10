@@ -38,4 +38,4 @@ The following is taken from the latency-script:
      is written to the file ~/.latency
 
 
-
+This page was originally created by Kent Reed (aka cncdreamer) on 20121209.
