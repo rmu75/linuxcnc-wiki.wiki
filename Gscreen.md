@@ -206,7 +206,7 @@ Here we will cover the basics of using Gscreen in linuxcnc.<br>
 
 * INI file
 * * [DISPLAY] section
-* ** DISPLAY = gscreen<br>There are options -c skinname and -d<br>-c skinname tells Gscreen to search for a custom GLADE screen file and custom handler file with the name skinname.<br>The files searched for would be skinname.glade, skinname2.glade, and skinname_hander.py<br>If either of the skinnname glade file are missing the standard files will be used.<br>-d  tells Gscreen to print extra debug messages to the terminal.<br>
+* ** DISPLAY = gscreen<br>There are options -c skinname and -d<br>-c skinname tells Gscreen to search for a custom GLADE screen file and custom handler file with the name skinname. ( skinname can be anyname )<br>The files searched for would be skinname.glade, skinname2.glade, and skinname_hander.py<br>If either of the skinnname glade file are missing the standard files will be used.<br>-d  tells Gscreen to print extra debug messages to the terminal.<br>
 
 * ** INCREMENTS
 
