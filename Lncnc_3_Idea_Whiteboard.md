@@ -176,3 +176,8 @@ Raw makefiles should be a thing of the past. There are many alternatives but I w
 ### # Tool Management Hooks
 Commercial machines can keep track of number of parts per tool, total feed time on tool and set limits on motor load while using a tool.
 If the first two are kept track in the tool table operator could take note and reset it when the tool is indexed etc. CMorley
+
+### # Doxygen documentation
+Doxygen is a tool that builds HTML documentation from the source-code and specially formatted comments in the code.
+
+Some source-files of linuxcnc already seem to have doxygen-style comments.
