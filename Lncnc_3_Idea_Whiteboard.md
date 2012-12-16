@@ -42,8 +42,13 @@ Ideally a meta-package would then enable installing of the desired individual pa
 
 
 ## # Development
+### # Code Overview
 We badly need up-to-date code overview and visual flow chart.
 A rough table of contents of the source code folders would be extra helpful too. CMorley
+
+### # A plan
+A rough plan of where we would like to go, and what our underlying vision is, would help us move forward with focus<br>
+
 
 ## # Programming Languages
 ### # Consider limiting languages
