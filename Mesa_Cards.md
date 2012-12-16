@@ -1,23 +1,20 @@
-Under construction:<br>
-OEM website: [http://www.mesanet.com/](http://www.mesanet.com/) <br>
-Dealers in Europe: [http://www.retrofit-plus.at](http://www.retrofit-plus.at) or [http://www.duzi.cz/shop_cnc/index.php?main_page=index&language=cz<br>](http://www.duzi.cz/shop_cnc/index.php?main_page=index&language=cz<br>)
+<toc> 
 
-<toc> <br><br>
+## # Introduction
 
-:: The [Anything I/O](http://www.mesanet.com/) boards are FPGA-based, and can run with different firmwares.  Two drivers are supported by EMC2.
-:: The older Hostmot-4 firmware /driver is most mature, but only works with the 5i20 and is no longer actively developed. 
-:: The newer [HostMot2](HostMot2.html) driver works with all the [Anything I/O](http://www.mesanet.com/) boards.  [HostMot2](HostMot2.html) is available in many different firmware configurations in EMC2.
+The [MESA Anything I/O](http://www.mesanet.com/) boards are FPGA-based, and can run with different firmwares. <br>
+Two drivers are supported by LinuxCNC. The older Hostmot-4 firmware /driver is most mature, but only works <br>
+with the 5i20 and is no longer actively developed. The newer [HostMot2](HostMot2.html) driver works with all the [Anything I/O](http://www.mesanet.com/) boards.<br>
+[HostMot2](HostMot2.html) is available in many different firmware configurations in LinuxCNC.
 
-:: [24 posn snap-on terminal strips for Mesa's products](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail?name=281-1062-ND)
-::  it is a 24 posn connector from Weidmuller mfctr # 1620440000
-::  same from Arrow for $12.38 but out o stock as of 2007 09 14 [http://app.arrownac.com](http://app.arrownac.com)
+* OEM website: [http://www.mesanet.com/](http://www.mesanet.com/) <br>
+* Dealers in Europe: [http://www.retrofit-plus.at](http://www.retrofit-plus.at) or [http://www.duzi.cz/shop_cnc/index.php?main_page=index&language=cz<br>](http://www.duzi.cz/shop_cnc/index.php?main_page=index&language=cz<br>)
 
-:: [DIY Optoisolator cards for the M5i20](http://www.anderswallin.net/2006/08/optoisolator-cards-for-mesa-5i20-servocard/)
-:: Commercial breakout boards: [brk2x25](http://www.winfordeng.com/products/brk2x25.php) [d-500013](http://www.daqstuff.com/50_pin_breakout_500013.htm)
 
 ## # LinuxCNC Supported FPGA-cards
 
-Many of the MESA FPGA-cards use 50-pin connector that has 24 I/O pins, 24 GND-pins, and Power (GND+VCC). As an example cards with three of these connectors have 3x24 I/O pins while the new 3x20 has six connectors for 6x24 I/O pins.
+Many of the MESA FPGA-cards use 50-pin connector that has 24 I/O pins, 24 GND-pins, and Power (GND+VCC). <br>
+As an example cards with three of these connectors have 3x24 I/O pins while the new 3x20 has six connectors for 6x24 I/O pins.
 
 A bigger FPGA allows more complicated firmwares.
 
@@ -154,8 +151,13 @@ that pattern of pins is what the quad card needs.
 on the sv12 all the connectors have the same pattern so all three connectors could use the quad card
 </pre>
 
-## # GUI for testing
+## # Links
 
 * [pyVCP test panel for HOSTMOT-4 config](http://www.anderswallin.net/2007/09/pyvcp-m5i20-hostmot-4-test-panel/)
 *  Mesa [m5i20 Halvcp test panel](m5i20_Halvcp_test_panel.html)
-* In the development version of EMC2 pncconf can be used for testing of hostmot2 driven boards<br>
+* In the development version of LinuxCNC pncconf can be used for testing of hostmot2 driven boards<br>
+* [24 posn snap-on terminal strips for Mesa's products](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail?name=281-1062-ND)
+* * it is a 24 posn connector from Weidmuller mfctr # 1620440000
+* * same from Arrow for $12.38 but out o stock as of 2007 09 14 [http://app.arrownac.com](http://app.arrownac.com)
+* [DIY Optoisolator cards for the M5i20](http://www.anderswallin.net/2006/08/optoisolator-cards-for-mesa-5i20-servocard/)
+* Commercial breakout boards: [brk2x25](http://www.winfordeng.com/products/brk2x25.php) [d-500013](http://www.daqstuff.com/50_pin_breakout_500013.htm)
