@@ -168,6 +168,7 @@ GWIZ was a frame work for incorporating gcode-making-programs into one screen. -
 Cutting simulation where a virtual workpiece is cut using G-code. This requires the tooltable to contain sufficient information on the geometry of the tool (only diameter is now stored?). The existing interpreter can be used. An OpenGL viewport with sufficient speed for rendering vertex-buffer-objects or a similar data-structure is required. For ease of use the GUI should be made similar to AXIS.
 This should require only a simulator build of linuxcnc, not real-time.
 If This was a gladeVCP widget then it could be embedded into any operator screen. CMorley
+check out openscam: [http://openscam.com/](http://openscam.com/)
 
 ### # Dry-Run Simulation
 Allow even a realtime machine to run the program on screen without the machine moving, to help verify a program. maybe with selectable running speeds CMorley<br>
