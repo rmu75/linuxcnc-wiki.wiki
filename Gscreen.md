@@ -313,8 +313,7 @@ Here is gaxis and it's handler file:<br>
 <br>
 There are special functions Gscreen checks the handler file for.<br>
 
-* <b>initialize_widgets(self):</b><br> You can use this to set up any widgets and or call Gscreen's widget initialization function by adding 'self.gscreen.initialize_widgets' or add 'pass' so no widgets are initialized.<br>
-Gscreen's default initialization call now actually calls many separate functions. If you wish to incorporate some of those widgets then just call those functions directly. 
+* <b>initialize_widgets(self):</b><br> You can use this to set up any widgets and or call Gscreen's widget initialization function by adding 'self.gscreen.initialize_widgets' or add 'pass' so no widgets are initialized.<br>Gscreen's default initialization call now actually calls many separate functions. If you wish to incorporate some of those widgets then just call those functions directly. 
 
 * <b>initialize_pins(self):</b><br>Same idea for this - it initializes HAL pins
 
