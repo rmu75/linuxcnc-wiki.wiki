@@ -13,11 +13,18 @@ Otherwise I'm explaining the joke :/
 heres the joke 
 ## screenshots of components in Blender
 this oughtta kinda work like a slideshow  sorta
+<br>
 ![01typical-stepgen-axis03.png]({{ site.baseurl }}/images/01typical-stepgen-axis03.png)
+<br>
 ![02addedOffsetComp02.png]({{ site.baseurl }}/images/02addedOffsetComp02.png)
+<br>
 ![03added-gv2offset02.png]({{ site.baseurl }}/images/03added-gv2offset02.png)
-![04howItsUsed.png]({{ site.baseurl }}/images/04howItsUsed.png)
-![05eagleEDMwndoComparator.png]({{ site.baseurl }}/images/05eagleEDMwndoComparator.png)
+<br>
+![04.png]({{ site.baseurl }}/images/04.png)
+<br>
+![05.png]({{ site.baseurl }}/images/05.png)
+<br>
 ![06gv2offset4.png]({{ site.baseurl }}/images/06gv2offset4.png)
+<br>
 ## photos of the machine, well the upload link sends me back to main wiki page, while pngs upload fine !? must not like jpgs
 ## movies of system in use , hmmm ogg not liked either well, save whats done for now :p
