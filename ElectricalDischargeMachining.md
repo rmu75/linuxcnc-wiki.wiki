@@ -1,4 +1,9 @@
 # Electrical Discharge Machining aka EDM
+
+28dec2012 <br>
+[BlenderHalEDM](BlenderHalEDM.html)
+<br> some notes on using Blender as a gui to layout hal network diagrams
+
 ## Description
 
 A non-traditional thermal machining discipline.
@@ -100,6 +105,7 @@ This is not gcode, just a stream of positions from an external program.
 Peter Gruendeman is working on a machine tool and generator. 
 
 Tomp will try some tests with STG hardware.
+
 
 * *<pre>
 2006 03 02  John Kasunich wrote about thoughts he's had on realtime dynamic feedrate.
