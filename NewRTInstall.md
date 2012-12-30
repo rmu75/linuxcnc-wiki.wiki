@@ -76,13 +76,11 @@ If it doesnt, you likely started the wrong kernel from grub.
 
 ### Installing LinuxCNC
 
-In case you are running on a pristine Ubuntu 10.04LTS or 12.04 install which hasnt seen any LinuxCNC installation or build of LinuxCNC from a git repository, the following steps are needed:
+In case you are running on a pristine Ubuntu 10.04LTS or 12.04 install which hasnt seen any use of git, first install the git tools and a helper to pull in dependencies:
 
-Install git tools:
+    $  sudo apt-get install git-core git-gui dpkg-dev
 
-    $  sudo apt-get install git-core git-gui
-
-Install the development branch from Michael's git repository:
+Now, fetch the development branch from Michael's git repository:
 
     $ git clone git://git.mah.priv.at/emc2-dev.git linuxcnc-rtos
 
@@ -102,38 +100,63 @@ Decide which one you want, and check it out - we assume rtos-integration-preview
     $ git branch --track rtos-integration-preview3 origin/rtos-integration-preview3
     $ git checkout rtos-integration-preview3
 
-Install the build dependencies:
+Install the build dependencies - this will pull in all packages required to compile linuxcnc:
 
-This installs the xenomai system on top of which a recently available version of LinuxCNC can be built. There are probably many ways to now obtain the tools/dependencies that are required. I used the following:
 
-    sudo apt-get install synaptic
-    sudo apt-get install git
-    Now using synaptic, install the following packages (I found these are required for a minimal linuxcnc build):
-    build-essential
-    autoconf
-    libpth-dev
-    libglib2.0-dev
-    libgtk2.0-dev
-    tcl-dev
-    tk-dev
-    bwidget
-    libreadline-dev
-    python-tk
-    python-dev
-    libgl1-mesa-dev
-    libglu1-mesa-dev
-    libxmu-dev
-    Get Michael's version of LinuxCNC that can be compiled for Xenomai:
-    git clone git://git.mah.priv.at/emc2-dev emc2-dev
-    cd emc2-dev
-    git branch --track rtos origin/rtos-integration-preview1
-    git checkout rtos
-    Configure and build for Xenomai:
-    cd src
-    ./configure --with-threads=xenomai-user --enable-run-in-place
-    make
-    sudo make setuid
-    Test:
-    . ./scripts/rip-environment
-    latency-test
+    $ cd debian
+    $ ./configure sim
+    $ cd ..
+    $ dpkg-checkbuilddeps
+
+This will show a list of packages missing (if any); install those with
+
+    $ sudo apt-get install ....list of missing packages...
+
+Once this is complete, we now configure and build linuxcnc:
+
+    $ cd src
+    $ sh autogen.sh
+    $ ./configure 
+    $  make
+    $ sudo make setuid
+
+To run all packaged unit tests:
+
+    $  . ./scripts/rip-environment
+    $ runtests       # this should complete without errors
+
+To get an idea of the latency behaviour:
+
+    $ latency-test
+
+Before running any parallel-port based configuration, make sure the 'lp' kernel module is not loaded. Verify it isnt:
+
+    $ lsmod | grep lp
+
+If the lp module shows up, remove it:
+ 
+    $ sudo rmmod lp
+
+To prevent 'lp' being loaded on next reboot, comment out the line listing 'lp' in the file /etc/modules.
+
+
+You should now be able to run any existing linuxcnc configuration as usual, pending driver support - see below:
+
+## Status of hardware driver support
+
+The Mesanet drivers have been adapted; while in theory all of them should work fine, only the following are positively known to work at this point in time:
+
+* 5i20
+* 5i25 with 7i76
+* 3x20
+* 7i43 on a parport.
+
+The hal_parport driver should run as expected.
+
+Other drivers are of unknown status; the ISA-based cards are supposed to work, or get working with minimal changes; please try and report back.
+
+
+
+
+
 
