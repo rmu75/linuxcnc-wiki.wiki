@@ -140,7 +140,15 @@ If the lp module shows up, remove it:
 To prevent 'lp' being loaded on next reboot, comment out the line listing 'lp' in the file /etc/modules.
 
 
-You should now be able to run any existing linuxcnc configuration as usual, pending driver support - see below:
+You should now be able to run any existing linuxcnc configuration as usual, pending driver support - see below.
+
+If you get any permission errors reported during startup (or runtests), the following should help - you need to add the linuxcnc user to the xenomai and kmem groups:
+
+    $ sudo adduser <yourlogin> xenomai
+    $ sudo adduser <yourlogin> kmem
+
+Please log out and log in to effect the change.
+
 
 ## Status of hardware driver support
 
