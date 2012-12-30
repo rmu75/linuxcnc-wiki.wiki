@@ -67,4 +67,43 @@ The output should look like so:
 [    3.518369] Xenomai: starting RTDM services.
 </pre>
 
+If it doesnt, you likely started the wrong kernel from grub. 
+
+
+### Installing LinuxCNC
+
+In case you are running on a Ubuntu 10.04
+
+This installs the xenomai system on top of which a recently available version of LinuxCNC can be built. There are probably many ways to now obtain the tools/dependencies that are required. I used the following:
+
+    sudo apt-get install synaptic
+    sudo apt-get install git
+    Now using synaptic, install the following packages (I found these are required for a minimal linuxcnc build):
+    build-essential
+    autoconf
+    libpth-dev
+    libglib2.0-dev
+    libgtk2.0-dev
+    tcl-dev
+    tk-dev
+    bwidget
+    libreadline-dev
+    python-tk
+    python-dev
+    libgl1-mesa-dev
+    libglu1-mesa-dev
+    libxmu-dev
+    Get Michael's version of LinuxCNC that can be compiled for Xenomai:
+    git clone git://git.mah.priv.at/emc2-dev emc2-dev
+    cd emc2-dev
+    git branch --track rtos origin/rtos-integration-preview1
+    git checkout rtos
+    Configure and build for Xenomai:
+    cd src
+    ./configure --with-threads=xenomai-user --enable-run-in-place
+    make
+    sudo make setuid
+    Test:
+    . ./scripts/rip-environment
+    latency-test
 
