@@ -1,0 +1,70 @@
+# Installing the 'new Realtime Operating system' development branch
+
+LinuxCNC can now be run under the Xenomai and RT_PREEMPT kernels as well as RTAI. This work however has not been integrated and packaged yet, so some assembly is required. This wiki page is meant as a temporary guideline until the code is merged and installation can proceed through  normal package installation.
+
+## Platforms
+
+As of now, the following platforms are supported:
+
+* PC i386 and X86_64 - RT_PREEMPT and Xenomai
+* ARM - Raspberry Pi - Xenomai
+* ARM - Beaglebone - Xenomai - see here: [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?BeagleboneDevsetup](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?BeagleboneDevsetup)
+
+For the ARM platform, there's one choice only; as for PC/X86 platforms the rule of thumb is: Xenomai will give better real time performance, and RT_PREEMPT will be easier to be upgrade downstream. If you use a soft stepper configuration, I'd suggest trying with Xenomai first.
+
+## Required steps
+
+* installing the realtime operating system, and assure it boots/runs ok
+* installing support package(s)
+* fetching and building LinuxCNC from current git repository
+
+## Installing on PC/X86 platforms
+
+I assume the machine is running either Ubuntu 10.04 LTS or Ubuntu Precise (12.04). Steps for other distros should be very similar.
+
+This post might be useful: [http://www.anderswallin.net/2012/12/linuxcnc-on-ubuntu-12-04lts/](http://www.anderswallin.net/2012/12/linuxcnc-on-ubuntu-12-04lts/) - note some package names have been update since.
+
+### fetch and install the required packages
+
+Fetch the Xenomai 3.2.21 operating system and support packages:
+
+    $ cd /tmp
+    $ wget [http://static.mah.priv.at/public/xenomai-debs/linux-headers-3.2.21-xenomai+_0.2_i386.deb](http://static.mah.priv.at/public/xenomai-debs/linux-headers-3.2.21-xenomai+_0.2_i386.deb)
+    $ wget [http://static.mah.priv.at/public/xenomai-debs/linux-image-3.2.21-xenomai+_0.2_i386.deb](http://static.mah.priv.at/public/xenomai-debs/linux-image-3.2.21-xenomai+_0.2_i386.deb)
+    $ wget [http://static.mah.priv.at/public/xenomai-debs/libxenomai1_2.6.1_i386.deb](http://static.mah.priv.at/public/xenomai-debs/libxenomai1_2.6.1_i386.deb)
+    $ wget [http://static.mah.priv.at/public/xenomai-debs/libxenomai-dev_2.6.1_i386.deb](http://static.mah.priv.at/public/xenomai-debs/libxenomai-dev_2.6.1_i386.deb)
+    $ wget [http://static.mah.priv.at/public/xenomai-debs/xenomai-runtime_2.6.1_i386.deb](http://static.mah.priv.at/public/xenomai-debs/xenomai-runtime_2.6.1_i386.deb)
+
+Install them:
+    $ sudo dpkg -i *.deb
+
+Excecute this command to rebuild the initrd image - in theory this should happen automatically during the previous step, in practice the 10.04 dpkg command forgets to do it:
+
+    $  sudo update-initramfs -c -k 3.2.21-xenomai+
+
+make sure it will show up as a GRUB-entry when booting:
+
+    $ sudo update-grub
+
+Now reboot - the Xenomai-3.2.1 kernel should now show up in the grub menu.
+
+### a basic Xenomai health check
+
+login, and run this command to verify the Xenomai kernel is running:
+
+    $ dmesg |grep Xenomai
+
+The output should look like so:
+<pre>
+[    2.826169] I-pipe: head domain Xenomai registered.
+[    2.912094] Xenomai: hal/i386 started.
+[    3.184246] Xenomai: scheduling class idle registered.
+[    3.241571] Xenomai: scheduling class rt registered.
+[    3.290277] Xenomai: real-time nucleus v2.6.1 (Light Years Away) loaded.
+[    3.317241] Xenomai: debug mode enabled.
+[    3.414937] Xenomai: starting native API services.
+[    3.458010] Xenomai: starting POSIX services.
+[    3.518369] Xenomai: starting RTDM services.
+</pre>
+
+
