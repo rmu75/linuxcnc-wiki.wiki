@@ -10,7 +10,9 @@ As of now, the following platforms are supported:
 * ARM - Raspberry Pi - Xenomai
 * ARM - Beaglebone - Xenomai - see here: [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?BeagleboneDevsetup](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?BeagleboneDevsetup)
 
-For the ARM platform, there's one choice only; as for PC/X86 platforms the rule of thumb is: Xenomai will give better real time performance, and RT_PREEMPT will be easier to be upgrade downstream. If you use a soft stepper configuration, I'd suggest trying with Xenomai first.
+For the ARM platform, there's one choice only.
+
+As for PC/X86 platforms the rule of thumb is: Xenomai will give better real time performance, and RT_PREEMPT will be easier to be upgrade downstream. If you use a soft stepper configuration, I'd suggest trying with Xenomai first.
 
 ## Required steps
 
@@ -20,7 +22,9 @@ For the ARM platform, there's one choice only; as for PC/X86 platforms the rule 
 
 ## Installing on PC/X86 platforms
 
-I assume the machine is running either Ubuntu 10.04 LTS or Ubuntu Precise (12.04). Steps for other distros should be very similar.
+I assume the machine is running either Ubuntu 10.04 LTS or Ubuntu Precise (12.04) fresh install which did not have LinuxCNC installed or built on it before; if you are using an install which already has been used to compile LinuxCNC before, most of the prerequisite packages are likely installed already; see under 'Installing LinuxCNC' below.
+
+Steps for other distros should be very similar.
 
 This post might be useful: [http://www.anderswallin.net/2012/12/linuxcnc-on-ubuntu-12-04lts/](http://www.anderswallin.net/2012/12/linuxcnc-on-ubuntu-12-04lts/) - note some package names have been update since.
 
@@ -52,7 +56,7 @@ Now reboot - the Xenomai-3.2.1 kernel should now show up in the grub menu.
 
 login, and run this command to verify the Xenomai kernel is running:
 
-    $ dmesg |grep Xenomai
+    $ dmesg | grep Xenomai
 
 The output should look like so:
 <pre>
@@ -72,7 +76,33 @@ If it doesnt, you likely started the wrong kernel from grub.
 
 ### Installing LinuxCNC
 
-In case you are running on a Ubuntu 10.04
+In case you are running on a pristine Ubuntu 10.04LTS or 12.04 install which hasnt seen any LinuxCNC installation or build of LinuxCNC from a git repository, the following steps are needed:
+
+Install git tools:
+
+    $  sudo apt-get install git-core git-gui
+
+Install the development branch from Michael's git repository:
+
+    $ git clone git://git.mah.priv.at/emc2-dev.git linuxcnc-rtos
+
+This puts the project in the directory 'linuxcnc-rtos'. To put the local copy of the project in a different location, just change the last argument of the 'git clone' command. You should only have to do this once.
+
+The commands below generally assume you have now changed to the directory created by the git clone command, so cd into it:
+
+  $ cd linuxcnc-rtos
+
+By default, you will get files from "master", which is not what we want - there are two possible branches to choose from:
+
+    rtos-integration-preview3  - this is based on v2.5_branch
+    rtos-integration-preview3-merged-into-master  - this should track current master functionality very closely.
+
+Decide which one you want, and check it out - we assume rtos-integration-preview3 for this example:
+
+    $ git branch --track rtos-integration-preview3 origin/rtos-integration-preview3
+    $ git checkout rtos-integration-preview3
+
+Install the build dependencies:
 
 This installs the xenomai system on top of which a recently available version of LinuxCNC can be built. There are probably many ways to now obtain the tools/dependencies that are required. I used the following:
 
