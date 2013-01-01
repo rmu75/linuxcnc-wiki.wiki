@@ -122,6 +122,10 @@ Support for programming independent movement of axis (or joints).-VNR
 ### # Support for multitturret / multispindle Lathes.
 Support for programming independent "set of axis".-VNR
 
+### # Allow tool changes in manual mode
+Right now the machine must be homed and a MDI command must be sent to index the tool.<br>
+Some machines (lathes) can tool chaange anywhere so this is an annoying restriction.<br>
+
 ## # Configuration
 ### # Have the spindle be considered a special axis and optional.
 Not all machines have spindles. It would be nice if the spindle had acceleration and velocity limits specified in the INI file, like other axes.<br>
