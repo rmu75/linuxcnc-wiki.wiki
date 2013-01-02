@@ -35,10 +35,18 @@ upload:stepper.var
 <br>
 upload:stepper_xyza.hal
 <br>
-
+upload:stepper_xyzc.hal
+<br>
+<pre>
 i'm not sure [IchGuchLive](IchGuchLive.html) wanted his Venus.ngc public, i think the rest is ok (or redundant )
 
 the trick is in specifying the GEOMETRY and AXIS statements
-i do not understand  why/how the supplied file 'stepper_xyza.hal' is left out
-i know its not meant for an xyzC iplementation but all the 4th axis nets are missing
+the standard supplied file 'stepper_xyza.hal' >was< left out, just a simplification while [IchGuchLive](IchGuchLive.html) prooved the idea.
+I've included a new 'stpgen_xyzc.hal and it is asked for by the new ravenrockCXYZ.ini
+and
+required a new core_sim9.hal ( or some other mods left up to gurus )
+it now opens and jogs and seems a complete 4 axis suite TBD :)
 
+i have to dload each and try it fresh (lest i've got some edits not seen in the wiki list )
+
+</pre>
