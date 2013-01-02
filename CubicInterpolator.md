@@ -8,7 +8,7 @@ The code is here:
 
 There's a reference in the code to a unpublished paper by Curtis Wilson, Delta Tau systems which cannot easily be found. Curtis was so nice to mail me this paper and concise version thereof.
 
-Due to wiki upload limits, the PDF scans are stored here:
+Due to wiki upload size limits, the PDF scans are stored here:
 
 [http://static.mah.priv.at/public/Contour_Point_Spacing.pdf](http://static.mah.priv.at/public/Contour_Point_Spacing.pdf)
 
