@@ -2,7 +2,7 @@
 
 motion has a cubic interpolator where points off the trajectory planner are interpolated along a cubic spline.
 
-The code is here:
+The interpolator code is here:
 
 [http://git.linuxcnc.org/gitweb?p=linuxcnc.git;a=blob;f=src/emc/kinematics/cubic.c;h=fe5798bf19cd52c56330a7cab216c2b473569979;hb=534777ba7e9346f2aa5affc33e01fcc8405a76ed](http://git.linuxcnc.org/gitweb?p=linuxcnc.git;a=blob;f=src/emc/kinematics/cubic.c;h=fe5798bf19cd52c56330a7cab216c2b473569979;hb=534777ba7e9346f2aa5affc33e01fcc8405a76ed)
 
