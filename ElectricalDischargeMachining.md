@@ -1,9 +1,5 @@
 # Electrical Discharge Machining aka EDM
 
-28dec2012 <br>
-[BlenderHalEDM](BlenderHalEDM.html)
-<br> some notes on using Blender as a gui to layout hal network diagrams
-
 ## Description
 
 A non-traditional thermal machining discipline.
