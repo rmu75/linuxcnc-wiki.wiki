@@ -2,7 +2,7 @@
 
 Michael Haberler's new branch supports the Xenomai Realtime kernel.  Information on installing it can be found here: [NewRTInstall](NewRTInstall.html).
 
-## Building a Debian/Ubuntu kernel package with Xenomai patches
+## Building a Debian or Ubuntu kernel package with Xenomai patches
 
 There are a few ways to do this.
 
@@ -18,6 +18,6 @@ This is ideal for a kernel package maintainer who wants to provide sustained, up
 
 The recipe to get started is here:  [XenomaiKernelPackageFromUbuntuGit](XenomaiKernelPackageFromUbuntuGit.html)
 
-## Building a Debian/Ubuntu Xenomai userland tools package
+## Building a Debian or Ubuntu Xenomai userland tools package
 
 The recipe is here:  [XenomaiUserlandPackage](XenomaiUserlandPackage.html)
