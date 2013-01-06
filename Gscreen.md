@@ -269,6 +269,11 @@ jog increment is the current jog increment selected in Gscreen - useful for MPG 
 <b>gscreen.jog-enable.out</b><br>
 <b>gscreen.jog-increment.out</b><br>
 
+These are for selecting an mpg counter to update the override rates - see halui<br>
+<b>gscreen.f-override-enable-out</b><br>
+<b>gscreen.s-override-enable-out</b><br>
+<b>gscreen.mv-override-enable-out</b><br>
+
 Ignore this pin:<br>
 gscreen.s_display<br>
 This is from the second screen sample spindle readout -float<br>
