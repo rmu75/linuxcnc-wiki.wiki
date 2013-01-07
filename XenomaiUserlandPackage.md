@@ -31,6 +31,12 @@ These may not be enough; git-buildpackage will print a list if more are needed.
     # git build prereqs
     sudo apt-get install git-core git-buildpackage
 
+### download patch
+
+This patch fixes a problem with the build.  It will be sent upstream and hopefully integrated.
+
+Download it into the current directory:  upload:xenomai-2.6.2-rules_copy_kernel_patches.patch
+
 ## Build xenomai
 
     # clone repo, check out tagged version into new branch
