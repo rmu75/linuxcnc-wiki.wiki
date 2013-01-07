@@ -49,7 +49,7 @@ The ipipe patch will be taken from here, installed from the <tt>xenomai</tt> pac
 
 ## Build the xenomai-patched kernel
 
-The rest should be cut and paste, at least until bit rot set in.
+The rest should be cut and paste, at least until bit rot sets in.
 
     # Download and unpack kernel tarball
     wget [http://www.kernel.org/pub/linux/kernel/v3.x/linux-$KVERSION.tar.bz2](http://www.kernel.org/pub/linux/kernel/v3.x/linux-$KVERSION.tar.bz2)
@@ -65,7 +65,8 @@ The rest should be cut and paste, at least until bit rot set in.
     wget [https://raw.github.com/zultron/kernel-tools/master/configs/config-xenomai-$CPU_ARCH](https://raw.github.com/zultron/kernel-tools/master/configs/config-xenomai-$CPU_ARCH)
     cat  config-quantal-$KVERSION-$CPU_ARCH config-xenomai-$CPU_ARCH > .config
 
-    # Clean up .config
+    # Clean up .config.  This may issue some warnings, but if it prompts for any unset variables,
+    # bit rot has begun to set in.
     make oldconfig
 
     # Build the kernel packages with the kernel_image and 
