@@ -14,12 +14,14 @@ Tutorials for two ways of doing this:
 
 ### From vanilla kernel tarball
 
-This is a good way to build a quick, one-off kernel package.
+This is a quick way to build a one-off kernel package.
 
 The recipe is here:  [XenomaiKernelPackageFromTarball](XenomaiKernelPackageFromTarball.html)
 
 ### From the Ubuntu kernel git repository
 
-This is ideal for a kernel package maintainer who wants to provide sustained, updated kernel packages.
+This is suitable for a kernel package maintainer who wants to provide sustained, updated kernel packages.
+
+The workflow for tracking the upstream Ubuntu kernel tree isn't worked out yet, but this will build a proper kernel package with a new <tt>xenomai</tt> "flavour".
 
 The recipe to get started is here:  [XenomaiKernelPackageFromUbuntuGit](XenomaiKernelPackageFromUbuntuGit.html)
