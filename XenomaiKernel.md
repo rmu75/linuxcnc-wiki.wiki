@@ -10,7 +10,7 @@ The recipe is here:  [XenomaiUserlandPackage](XenomaiUserlandPackage.html)
 
 ## Building a Debian or Ubuntu kernel package with Xenomai patches
 
-There are a few ways to do this.
+Tutorials for two ways of doing this:
 
 ### From vanilla kernel tarball
 
