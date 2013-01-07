@@ -49,14 +49,16 @@ The ipipe patch will be taken from here, installed from the <tt>xenomai</tt> pac
 
 ## Build the xenomai-patched kernel
 
+The rest should be cut and paste, at least until bit rot set in.
+
     # Download and unpack kernel tarball
     wget [http://www.kernel.org/pub/linux/kernel/v3.x/linux-$KVERSION.tar.bz2](http://www.kernel.org/pub/linux/kernel/v3.x/linux-$KVERSION.tar.bz2)
     tar -jxf linux-$KVERSION.tar.bz2 && cd linux-$KVERSION
 
     # Apply the xenomai ipipe patch
-    gzip -cd \
-    /usr/src/kernel-patches/diffs/xenomai/ipipe-core-$IPIPE_VERSION.patch.gz | \
-    patch -p1
+    gzip -cd <nowiki>\</nowiki>
+     /usr/src/kernel-patches/diffs/xenomai/ipipe-core-$IPIPE_VERSION.patch.gz | <nowiki>\</nowiki>
+     patch -p1
 
     # Copy the kernel config
     wget [https://raw.github.com/zultron/kernel-tools/master/configs/config-quantal-$KVERSION-$CPU_ARCH](https://raw.github.com/zultron/kernel-tools/master/configs/config-quantal-$KVERSION-$CPU_ARCH)
@@ -69,9 +71,9 @@ The ipipe patch will be taken from here, installed from the <tt>xenomai</tt> pac
     # Build the kernel packages with the kernel_image and 
     # kernel_headers build targets
     make-kpkg clean
-    CONCURRENCY_LEVEL=`getconf _NPROCESSORS_ONLN` fakeroot \
-    make-kpkg --initrd --append-to-version=-xenomai-$XENO_VERSION \
-    --revision 1.0 kernel_image kernel_headers
+    CONCURRENCY_LEVEL=`getconf _NPROCESSORS_ONLN` fakeroot <nowiki>\</nowiki>
+     make-kpkg --initrd --append-to-version=-xenomai-$XENO_VERSION <nowiki>\</nowiki>
+     --revision 1.0 kernel_image kernel_headers
 
 Other targets that may be used with make-kpkg:
 
