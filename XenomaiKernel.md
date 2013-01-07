@@ -4,6 +4,8 @@ Michael Haberler's new branch supports the Xenomai Realtime kernel.  Information
 
 ## Building a Debian or Ubuntu Xenomai userland tools package
 
+This is prerequisite to building the kernel itself.
+
 The recipe is here:  [XenomaiUserlandPackage](XenomaiUserlandPackage.html)
 
 ## Building a Debian or Ubuntu kernel package with Xenomai patches
