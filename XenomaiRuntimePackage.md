@@ -62,6 +62,7 @@ This list may be incomplete; git-buildpackage will print a list if more are need
     git-buildpackage <nowiki>\</nowiki>
      --git-debian-branch=v$XENO_VERSION-deb <nowiki>\</nowiki>
      --git-export-dir=.. <nowiki>\</nowiki>
+     --git-ignore-new <nowiki>\</nowiki>
      $MASTER_OPTS <nowiki>\</nowiki>
      -uc -us
 
