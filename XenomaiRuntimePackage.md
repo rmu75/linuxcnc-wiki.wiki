@@ -20,7 +20,7 @@ Adjust the following values according to your needs.
     # ** Building from master, so bump minor version and add 'pre'
     XENO_VERSION=2.6.3pre
 
-    # If building from master, set these variables:
+    # If building from master, set this variable:
     MASTER_OPTS="--git-upstream-branch=master --git-upstream-tree=branch"
 
     # Your name and email for the commit
@@ -46,16 +46,9 @@ This list may be incomplete; git-buildpackage will print a list if more are need
     test -z "$MASTER_OPTS" && BRANCH=v$XENO_VERSION || BRANCH=master
     git checkout -b v$XENO_VERSION-deb $BRANCH
 
-    # update changelog
+    # update changelog and commit changes
     DEBEMAIL="$EMAIL" DEBFULLNAME="$FULLNAME" <nowiki>\</nowiki>
      debchange -v $XENO_VERSION Build v$XENO_VERSION
-
-    # remove the 'configure' script; this shouldn't be in git,
-    # and git-buildpackage chokes when it removes configure and
-    # there are resulting uncommitted changes in the repo
-    git rm configure
-
-    # commit changes
     git commit -am "Build deb packages for v$XENO_VERSION" --author="$FULLNAME <$EMAIL>"
 
     # build the package
