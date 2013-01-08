@@ -2,7 +2,7 @@
 
 Michael Haberler's new branch supports the Xenomai Realtime kernel.  Information on installing it can be found here: [NewRTInstall](NewRTInstall.html).
 
-## Building a Debian or Ubuntu Xenomai userland tools package
+## Building a Debian or Ubuntu Xenomai runtime tools package
 
 This is prerequisite to building the kernel itself.
 
