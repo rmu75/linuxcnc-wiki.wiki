@@ -54,12 +54,11 @@ Download it into the current directory:  upload:xenomai-2.6.2-rules_copy_kernel_
     git rm configure
 
     # commit changes
-    git add -A
-    git commit -m $XENO_VERSION --author="$FULLNAME <$EMAIL>"
+    git commit -am $XENO_VERSION --author="$FULLNAME <$EMAIL>"
 
     # fix copying of kernel patches in debian/rules and commit
     git apply -p1 < ../xenomai-2.6.2-rules_copy_kernel_patches.patch
-    git commit -m "debian/rules:  fix kernel patch copying" <nowiki>\</nowiki>
+    git commit -am "debian/rules:  fix kernel patch copying" <nowiki>\</nowiki>
      --author="$FULLNAME <$EMAIL>"
 
     # build the package
