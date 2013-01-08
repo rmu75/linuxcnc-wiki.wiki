@@ -6,7 +6,7 @@ The Xenomai runtime package is needed by the Xenomai threads versions of LinuxCN
 
 This recipe was developed on Ubuntu Precise, amd64 arch, but will probably work for other versions of Debian-like distros and other arches.
 
-It assumes you want to build a specific release.  Building from the head of the master branch will need some tweaks to the below procedure.
+This builds either the master branch or a release.  As of this writing, debian package building is broken in v2.6.2, but fixed in master.
 
 ## Prerequisites
 
@@ -14,9 +14,14 @@ It assumes you want to build a specific release.  Building from the head of the 
 
 Adjust the following values according to your needs. 
 
-    # Which xenomai release to use.  Stable version here:
+    # Version of xenomai release to use.  Stable versions listed here:
     # [http://download.gna.org/xenomai/stable/](http://download.gna.org/xenomai/stable/)
-    XENO_VERSION=2.6.2
+    #XENO_VERSION=2.6.2  # broken, so...
+    # ** Building from master, so bump minor version and add 'pre'
+    XENO_VERSION=2.6.3pre
+
+    # If building from master, set these variables:
+    MASTER_OPTS="--git-upstream-branch=master --git-upstream-tree=branch"
 
     # Your name and email for the commit
     FULLNAME="John Doe"
@@ -24,29 +29,26 @@ Adjust the following values according to your needs.
 
 ### install prerequisite packages
 
-These may not be enough; git-buildpackage will print a list if more are needed.
+This list may be incomplete; git-buildpackage will print a list if more are needed.
 
     # package build prereqs
     sudo apt-get install devscripts debhelper dh-kpatches findutils
     # git build prereqs
     sudo apt-get install git-core git-buildpackage
 
-### download patch
-
-This patch fixes a problem with the build.  It will be sent upstream and hopefully integrated.
-
-Download it into the current directory:  upload:xenomai-2.6.2-rules_copy_kernel_patches.patch
-
 ## Build xenomai
 
-    # clone repo, check out tagged version into new branch
+    # clone repo
     git clone git://git.xenomai.org/xenomai-2.6.git
     cd xenomai-2.6
-    git checkout -b v$XENO_VERSION-deb v$XENO_VERSION
+
+    # check out tagged version or master into new branch
+    test -z "$MASTER_OPTS" && BRANCH=v$XENO_VERSION || BRANCH=master
+    git checkout -b v$XENO_VERSION-deb $BRANCH
 
     # update changelog
     DEBEMAIL="$EMAIL" DEBFULLNAME="$FULLNAME" <nowiki>\</nowiki>
-     debchange -v $XENO_VERSION Release $XENO_VERSION
+     debchange -v $XENO_VERSION Build v$XENO_VERSION
 
     # remove the 'configure' script; this shouldn't be in git,
     # and git-buildpackage chokes when it removes configure and
@@ -54,17 +56,13 @@ Download it into the current directory:  upload:xenomai-2.6.2-rules_copy_kernel_
     git rm configure
 
     # commit changes
-    git commit -am $XENO_VERSION --author="$FULLNAME <$EMAIL>"
-
-    # fix copying of kernel patches in debian/rules and commit
-    git apply -p1 < ../xenomai-2.6.2-rules_copy_kernel_patches.patch
-    git commit -am "debian/rules:  fix kernel patch copying" <nowiki>\</nowiki>
-     --author="$FULLNAME <$EMAIL>"
+    git commit -am "Build deb packages for v$XENO_VERSION" --author="$FULLNAME <$EMAIL>"
 
     # build the package
     git-buildpackage <nowiki>\</nowiki>
      --git-debian-branch=v$XENO_VERSION-deb <nowiki>\</nowiki>
      --git-export-dir=.. <nowiki>\</nowiki>
+     $MASTER_OPTS <nowiki>\</nowiki>
      -uc -us
 
     # install resulting packages
