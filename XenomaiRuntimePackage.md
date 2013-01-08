@@ -20,6 +20,9 @@ Adjust the following values according to your needs.
     # ** Building from master, so bump minor version and add 'pre'
     XENO_VERSION=2.6.3pre
 
+    # Xenomai package release; this should be bumped with each new release
+    PKG_RELEASE=1
+
     # If building from master, set this variable:
     MASTER_OPTS="--git-upstream-branch=master --git-upstream-tree=branch"
 
@@ -48,7 +51,7 @@ This list may be incomplete; git-buildpackage will print a list if more are need
 
     # update changelog and commit changes
     DEBEMAIL="$EMAIL" DEBFULLNAME="$FULLNAME" <nowiki>\</nowiki>
-     debchange -v $XENO_VERSION Build v$XENO_VERSION
+     debchange -v $XENO_VERSION-$PKG_RELEASE Build v$XENO_VERSION
     git commit -am "Build deb packages for v$XENO_VERSION" --author="$FULLNAME <$EMAIL>"
 
     # build the package
