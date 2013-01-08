@@ -57,6 +57,12 @@
 * *Author: John W. Peterson
 * *URL: [http://www.saccade.com/writing/graphics/RE-PARAM.PDF](http://www.saccade.com/writing/graphics/RE-PARAM.PDF)
 * *Comments: May provide a way to represent spline curves that will allow for integration into emc2's current trajectory planner
+* "How Close Do You Have to Specify Points In a Contouring Application?"
+* *Author: Curtis Wilson, Delta Tau Systems
+* *URL: [http://static.mah.priv.at/public/Contour_Point_Spacing.pdf](http://static.mah.priv.at/public/Contour_Point_Spacing.pdf)
+* "Precision Contouring Error Analysis"
+* *Author: Curtis Wilson, Delta Tau Systems
+* *URL:  [http://static.mah.priv.at/public/ASPE_Contouring_Paper.pdf](http://static.mah.priv.at/public/ASPE_Contouring_Paper.pdf) 
 ## Journals
 
 * ''If you have access to www.inspire.net or ebscohost, look there for more.''
