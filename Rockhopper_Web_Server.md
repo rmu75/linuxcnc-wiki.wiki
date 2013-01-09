@@ -57,7 +57,7 @@ Lists some low-level commands that can be sent to the running system.  Parameter
 Installation:
 
 Download source from github.  Run:
-    git clone git://github.com/MachineryScience/Rockhopper.git
+<pre>git clone git://github.com/MachineryScience/Rockhopper.git</pre>
 
 
 The Rockhopper directory can be placed anywhere on your system that you have permissions to access.
