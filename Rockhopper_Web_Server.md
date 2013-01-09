@@ -20,7 +20,35 @@ The browser interface provides several tabs, each exposing different capabilitie
 
 ### Tab: Configure
 
+This page allows you to view and edit the .ini file used to load the system.  The table is editable, and changes can be saved.  The editor will preserve the position of comments in the original ini file, but the sections will be reordered alphabetically when a change is saved.
+
 :![Rockhopper1.png]({{ site.baseurl }}/images/Rockhopper1.png)
+
+### Tab: HAL Setup
+
+This page allows editing of the HAL files referenced in the INI file.  
+
+:![Rockhopper2.png]({{ site.baseurl }}/images/Rockhopper2.png)
+
+### Tab: HAL Graph
+
+Diagrams the HAL Graph for visualization.  The LinuxCNC system must be up and running for this to work, as the running system is queried for, using halcmd, to get the signals, pins and modules that are active.  
+
+Note that this graph works well for smaller HAL configurations, but for large configurations the graph can become messy and difficult to read.  The graphviz program is used to do auto-layout.
+
+:![Rockhopper3.png]({{ site.baseurl }}/images/Rockhopper3.png)
+
+### Tab: Status
+
+Shows the live status information.  As the state of the system changes, the entries in the table will update automatically.
+
+:![Rockhopper4.png]({{ site.baseurl }}/images/Rockhopper4.png)
+
+### Tab: Commands
+
+Lists some low-level commands that can be sent to the running system.  Parameters, if any, are comma separated.
+
+:![Rockhopper5.png]({{ site.baseurl }}/images/Rockhopper5.png)
 
 
 ## Installation
