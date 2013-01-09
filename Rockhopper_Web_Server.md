@@ -1,6 +1,8 @@
 # Rockhopper Web Server for LinuxCNC
 
-The LinuxCNC [WebSocket](WebSocket.html) Server is a lightweight web server customized to provide information and (diagnostic) control of a running LinuxCNC system.  It taps into the python interface to LinuxCNC, so the information and control is at a fairly low level.  The intent is to provide access to some basic configuration and system parameters for diagnostic use, and for use by a program running remotely to control the system.
+## Background
+
+The LinuxCNC [WebSocket](WebSocket.html) Server is a lightweight web server customized to provide information and (diagnostic) control of a running LinuxCNC system.  It taps into the python interface to LinuxCNC, so the information and control is at a fairly low level.  The intent is to provide access to some basic configuration and system parameters for diagnostic use, and for use by a program running remotely to control the system.  
 
 The server is based on the Tornado open source web server framework.  Tornado is written in Python, and the LinuxCNC Web Socket Server is also written using the Python programming language.
 
@@ -8,8 +10,10 @@ The interface to the LinuxCNC system uses the Python API for LinuxCNC.  Document
 
 The server also uses the halcmd program, a part of LinuxCNC which can access and configure the HAL layer of LinuxCNC.
 
-To communicate with the LinuxCNC [WebSocket](WebSocket.html) Server, a client application opens a [WebSocket](WebSocket.html) with the server, and sends text commands.  All commands result in an immediate reply, such as the result of executing the command or some status information. Some commands will also send further replies, such as notifying the client when a watched status variable has changed.
+To communicate with the LinuxCNC [WebSocket](WebSocket.html) Server, a client application opens a [WebSocket](WebSocket.html) with the server, and sends text commands.  All commands result in an immediate reply, such as the result of executing the command or some status information. Some commands will also send further replies, such as notifying the client when a watched status variable has changed.  Using this [WebSocket](WebSocket.html) based interface, a remote program can query status, send commands, and otherwise control the running LinuxCNC machine controller.  All commands and replies are formatted using JSON (JavaScript Object Notation).  This is a text based, human readable format which is widely supported in many programming platforms.
 
-Using this [WebSocket](WebSocket.html) based interface, a remote program can query status, send commands, and otherwise control the running LinuxCNC machine controller.
+A set of traditional web pages are also provided for browswer based access to the LinuxCNC system.  These pages will only render properly on a browser that supports websockets.  It has been tested with [FireFox](FireFox.html) and Chrome.  It will not work with Internet Explorer.
 
-All commands and replies are formatted using JSON (JavaScript Object Notation).  This is a text based, human readable format which is widely supported in many programming platforms.
+## Screen Shots
+
+
