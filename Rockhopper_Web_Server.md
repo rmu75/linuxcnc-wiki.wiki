@@ -78,17 +78,20 @@ pygraphviz:
 Running:
 
 To launch the webserver:
-
-    cd Rockhopper
-    python ./LinuxCNCWebSktSvr.py <full path to your .ini file>
+<pre>
+cd Rockhopper
+python ./LinuxCNCWebSktSvr.py <full path to your .ini file>
+</pre>
 
 Example:
-
+<pre>
     python [LinuxCNCWebSktSvr.py](LinuxCNCWebSktSvr.py.html) /home/linuxcnc-user/linuxcnc/configs/sim/axis/axis.ini 
-
+</pre>
 
 To access the webpage:
 
 Only tested in [FireFox](FireFox.html) and Chrome.  Will DEFINITELY NOT WORK with Internet Explorer. Point your browser at: 
-:http://your-linuxcnc-computer-ip:8000/
+<pre>
+    [http://your-linuxcnc-computer-ip:8000/](http://your-linuxcnc-computer-ip:8000/)
+</pre>
 
