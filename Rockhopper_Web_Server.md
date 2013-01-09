@@ -2,7 +2,7 @@
 
 ## Background
 
-The LinuxCNC [WebSocket](WebSocket.html) Server, developed by Machinery Scinece, LLC, is a lightweight web server customized to provide information and (diagnostic) control of a running LinuxCNC system.  It taps into the python interface to LinuxCNC, so the information and control is at a fairly low level.  The intent is to provide access to some basic configuration and system parameters for diagnostic use, and for use by a program running remotely to control the system.  
+The LinuxCNC [WebSocket](WebSocket.html) Server, developed by Machinery Science, LLC, is a lightweight web server customized to provide information and (diagnostic) control of a running LinuxCNC system.  It taps into the python interface to LinuxCNC, so the information and control is at a fairly low level.  The intent is to provide access to some basic configuration and system parameters for diagnostic use, and for use by a program running remotely to control the system.  
 
 The server is based on the Tornado open source web server framework.  Tornado is written in Python, and the LinuxCNC Web Socket Server is also written using the Python programming language.
 
