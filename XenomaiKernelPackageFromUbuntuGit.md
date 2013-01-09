@@ -53,6 +53,16 @@ The needed configuration is already in the author's git tree, so after cloning t
     # Build binary packages into the parent directory
     skipabi=true skipmodule=true fakeroot debian/rules binary-xenomai
 
+    # Build platform-independent packages, if desired
+    fakeroot debian/rules binary-indep
+
+## Install kernel packages
+
+The kernel packages are built into the parent directory.
+
+    cd ..
+    dpkg -i *.deb
+
 ## Updating the kernel configuration files
 
 The kernel configuration is in <tt>debian.master/config</tt>.
