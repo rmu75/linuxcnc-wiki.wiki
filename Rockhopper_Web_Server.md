@@ -20,7 +20,47 @@ The browser interface provides several tabs, each exposing different capabilitie
 
 ### Tab: Configure
 
-![Rockhopper1.png]({{ site.baseurl }}/images/Rockhopper1.png)
+:![Rockhopper1.png]({{ site.baseurl }}/images/Rockhopper1.png)
 
 
+## Installation
+
+
+Installation:
+
+Download source from github.  Run:
+    git clone git://github.com/MachineryScience/Rockhopper.git
+
+
+The Rockhopper directory can be placed anywhere on your system that you have permissions to access.
+
+The following dependencies are needed to be installed separately:
+
+tornado web server: 
+
+* Download from [http://www.tornadoweb.org/](http://www.tornadoweb.org/)
+* Follow instructions in file to install tornado libraries	
+
+graphviz: 
+    sudo apt-get install graphviz
+
+pygraphviz:
+    sudu apt-get install pygraphviz
+
+Running:
+
+To launch the webserver:
+
+    cd Rockhopper
+    python ./LinuxCNCWebSktSvr.py <full path to your .ini file>
+
+Example:
+
+    python [LinuxCNCWebSktSvr.py](LinuxCNCWebSktSvr.py.html) /home/linuxcnc-user/linuxcnc/configs/sim/axis/axis.ini 
+
+
+To access the webpage:
+
+Only tested in [FireFox](FireFox.html) and Chrome.  Will DEFINITELY NOT WORK with Internet Explorer. Point your browser at: 
+:http://your-linuxcnc-computer-ip:8000/
 
