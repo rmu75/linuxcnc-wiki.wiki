@@ -20,7 +20,7 @@ You should have already built and installed the xenomai tools package as describ
 
 ### Install development packages
 
-The following may not be enough; if something is missing, git-buildpackage will print a list.
+The following may not be enough; please edit if something is missing.
 
     # Package build prereqs:
     sudo apt-get install devscripts debhelper dh-kpatches findutils build-essential
@@ -28,6 +28,7 @@ The following may not be enough; if something is missing, git-buildpackage will 
     # Kernel build prereqs:
     sudo apt-get install kernel-package libncurses-dev fakeroot zlib1g-dev
     sudo apt-get install crash kexec-tools makedumpfile kernel-wedge
+    sudo apt-get install flex bison
 
     # Git build prereqs
     sudo apt-get install git-core git-buildpackage
