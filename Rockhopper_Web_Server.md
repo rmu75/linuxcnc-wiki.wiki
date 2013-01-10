@@ -73,7 +73,7 @@ graphviz:
     sudo apt-get install graphviz
 
 pygraphviz:
-    sudu apt-get install pygraphviz
+    sudo apt-get install python-pygraphviz
 
 Running:
 
