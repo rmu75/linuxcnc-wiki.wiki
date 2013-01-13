@@ -35,17 +35,38 @@ The following may not be enough; please edit if something is missing.
 
 ### Clone the Ubuntu kernel repository
 
-The needed configuration is already in the author's git tree, so after cloning the ubuntu kernel repo, pull from that repo, hosted on github.  It contains all the xenomai flavour configuration and the kernel source is currently patched for kernel v3.5.3 with Xenomai v2.6.2.  It will be apparent from the history what changes have been made.  The main changes of interest are in the <tt>debian*</tt> directories; changes outside those directories are from the xenomai patch.
+The needed configuration is already in the author's git tree, so after cloning the ubuntu kernel repo, pull from that repo, hosted on github.  It contains all the xenomai flavour configuration.  It will be apparent from the history what changes have been made.  The main changes of interest are in the <tt>debian*</tt> directories; changes outside those directories are from the xenomai patch.
 
     # Clone the ubuntu kernel repo
     # This will take a long time, with over 2 million objects
     git clone git://kernel.ubuntu.com/ubuntu/ubuntu-precise.git
 
     # Pull the flavour configuration from the zultron repo
+    # This branch is where to make changes, esp. config changes
     git remote add -f zultron git@github.com:zultron/kernel-xenomai-deb-pkg-precise.git
     git checkout -b 3.5.3-xeno zultron/3.5.3-xeno
 
-## Build the kernel the first time
+## Build the kernel
+
+This is the main piece of the workflow.  Check out a new branch for the build.  Apply the Xenomai patch and run updateconfigs.  These are checked into git.  Then build the packages.
+
+If the packages fail, check out the 3.5.3-xeno branch and wipe out the build branch.  Make fixes and commit.  Then check out a new build branch and repeat.
+
+For released packages, name the build branch according to the package release and don't remove it for posterity.
+
+    # Check out a new branch for the compile
+    # This will mess up the configuration files and kernel source
+    git checkout -b 3.5.3-xeno-amd64
+
+    # Patch the kernel with the Xenomai patch and commit changes
+    gzip -cd /usr/src/kernel-patches/diffs/xenomai/ipipe-core-3.5.3-x86-2.patch.gz | \
+     patch -p1
+    git add -A && git commit -m 'Commit diffs from Xenomai patch'
+
+    # Update configurations and commit changes
+    # This must be done AFTER the previous step, or the Xenomai options will be lost
+    debian/rules updateconfigs
+    git commit -am 'Commit results of updateconfigs'
 
     # Clean the build tree and update the debian/ directory
     fakeroot debian/rules clean
@@ -62,22 +83,6 @@ The kernel packages are built into the parent directory.
 
     cd ..
     dpkg -i *.deb
-
-## Updating the kernel configuration files
-
-The kernel configuration is in <tt>debian.master/config</tt>.
-
-The package scripts cleverly split up the kernel configuration files into common and specific configurations.  The Xenomai configuration is in <tt>debian.master/config/amd64/config.flavour.xenomai<tt> and <tt>debian.master/config/i386/config.flavour.xenomai<tt>.  After modifying this file, update the files:
-
-  debian/rules updateconfigs
-
-## Patching and building a new kernel version
-
-This is new territory.
-
-One thing to note is the naming scheme for kernel version tags.  The upstream kernel version x.y.z will be tagged as x.y.0-z.m.  (The resulting kernel package will be <tt>linux-image-x.y.0-z.m[-flavour]_arch.deb</tt>, where  <tt>z.m</tt> is the "ABI", and <tt>m</tt> is a number starting from 0 and incrementing by one with each release.)  To find the git tag for e.g. kernel version 3.5.3 that the latest Xenomai patch applies to, use:
-
-  git tag -l | grep 3.5.0-3
 
 ## Links
 
