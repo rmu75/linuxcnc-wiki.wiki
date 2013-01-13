@@ -92,6 +92,17 @@ To access the webpage:
 
 Only tested in [FireFox](FireFox.html) and Chrome.  Will DEFINITELY NOT WORK with Internet Explorer. Point your browser at: 
 <pre>
-    [http://your-linuxcnc-computer-ip:8000/](http://your-linuxcnc-computer-ip:8000/)
+    [https://your-linuxcnc-computer-ip:8000/](https://your-linuxcnc-computer-ip:8000/)
 </pre>
+
+When prompted for a username and password, the username is:
+<pre>
+default
+</pre>
+and the password is also:
+<pre>
+default
+</pre>
+
+Usernames and passwords can be added with the [AddUser.py](AddUser.py.html) script, and removed by editing the users.ini file in the Rockhopper directory.
 
