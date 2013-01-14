@@ -56,14 +56,7 @@ In 6.06 use:
 :update-mime-database /usr/local/mime
 :exit
 
-In 8.04 use: 
+In 8.04, 10.04, 12.04 use:
 
-:sudo su
-:update-mime-database /usr/share/mime
-:exit
-
-In 10.04 use:
-
-sudo update-mime-database /usr/share/mime
-(this should also work on 8.04)
+:sudo update-mime-database /usr/share/mime
 
