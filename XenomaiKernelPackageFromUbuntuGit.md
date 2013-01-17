@@ -63,13 +63,13 @@ For released packages, name the build branch according to the package release an
      patch -p1
     git add -A && git commit -m 'Commit diffs from Xenomai patch'
 
+    # Clean the build tree and update the debian/ directory
+    fakeroot debian/rules clean
+
     # Update configurations and commit changes
     # This must be done AFTER the previous step, or the Xenomai options will be lost
     debian/rules updateconfigs
     git commit -am 'Commit results of updateconfigs'
-
-    # Clean the build tree and update the debian/ directory
-    fakeroot debian/rules clean
 
     # Build binary packages into the parent directory
     skipabi=true skipmodule=true fakeroot debian/rules binary-xenomai
