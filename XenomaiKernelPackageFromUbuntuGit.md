@@ -67,7 +67,7 @@ For released packages, name the build branch according to the package release an
     fakeroot debian/rules clean
 
     # Update configurations and commit changes
-    # This must be done AFTER the previous step, or the Xenomai options will be lost
+    # This must be done AFTER the patch step, or the Xenomai options will be lost
     debian/rules updateconfigs
     git commit -am 'Commit results of updateconfigs'
 
