@@ -106,6 +106,9 @@ Option to remove the stop at end of next line limit and read ahead more lines.  
 A common machine that has problems with this is laser control. using spindle or a regular axis seems to be sub optimal<br>
 What about EDM machines that need the control to back off and re-enter on the same line<br>
 some sort of 'feed to start point' incorporated with run-from-line would be useful for restarting torches and plasma-CMorley<br>   
+### # Separate Rapid Override control
+Right now we have max-velocity override - which is a non-standard override.<br>
+Max-velocity limits rapid _and_ feed moves. We should be able to limit rapid moves and leave feed alone. -CMorley<br>
 
 ## # Interpreter
 === # loadable interpreter ==
