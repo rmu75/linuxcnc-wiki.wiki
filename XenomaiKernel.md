@@ -6,6 +6,8 @@ Michael Haberler's new branch supports the Xenomai Realtime kernel.  Information
 
 * Xenomai wiki for building deb packages
 * * [http://www.xenomai.org/index.php/Building_Debian_packages](http://www.xenomai.org/index.php/Building_Debian_packages)
+* Xenomai stable downloads
+* * [http://download.gna.org/xenomai/stable/](http://download.gna.org/xenomai/stable/)
 * Xenomai git webpage
 * * [http://git.xenomai.org/](http://git.xenomai.org/)
 * Xenomai mailing list
