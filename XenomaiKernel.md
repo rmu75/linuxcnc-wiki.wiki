@@ -31,9 +31,13 @@ On Debian or Ubuntu:
 
   sudo xeno-regression-test -l "/usr/lib/xenomai/testsuite/dohell -m /tmp 100" -t 2
 
-On <nowiki>RedHat-like distros</nowiki>:
+On <nowiki>RedHat-like distros</nowiki>, 64-bit:
 
   sudo xeno-regression-test -l "/usr/lib64/xenomai/dohell -m /tmp 100" -t 2
+
+On <nowiki>RedHat-like distros</nowiki>, 32-bit:
+
+  sudo xeno-regression-test -l "/usr/lib/xenomai/dohell -m /tmp 100" -t 2
 
 If a test fails, please make a bug report to the Xenomai mailing list:  [http://www.xenomai.org/mailman/listinfo/xenomai](http://www.xenomai.org/mailman/listinfo/xenomai)  Be sure to put the output of the regression test (incl. command line), kernel config (<tt>/boot/config-*</tt>) and output of <tt>dmesg</tt> on e.g. pastebin and provide links to them in your bug report.
 
