@@ -79,7 +79,7 @@ The rest should be cut and paste, at least until bit rot sets in.
 
 Other targets that may be used with <tt>make-kpkg</tt>:
 
-* <tt>buildpackage</tt>:  build all packages
+* <tt>buildpackage  --uc --us</tt>:  build all packages (don't sign with gpg)
 * <tt>kernel_source</tt>:  build source package
 
 Other arguments for <tt>make-kpkg</tt>:
