@@ -40,7 +40,7 @@ The ipipe patch will be taken from here, installed from the <tt>xenomai</tt> pac
     UBUNTU_RELEASE=precise
 
     # The CPU arch; either amd64 or i386
-    CPU_ARCH=i386
+    DEB_ARCH=i386
 
     # Version of installed xenomai package; try
     # dpkg -l linux-patch-xenomai
@@ -50,6 +50,9 @@ The ipipe patch will be taken from here, installed from the <tt>xenomai</tt> pac
 ## Build the xenomai-patched kernel
 
 The rest should be cut and paste, at least until bit rot sets in.
+
+    # The arch that Debian calls amd64, everyone else calls x86_64
+    test $DEB_ARCH = amd64 && CPU_ARCH=x86_64 || CPU_ARCH=$DEB_ARCH
 
     # Download and unpack kernel tarball
     wget [http://www.kernel.org/pub/linux/kernel/v3.x/linux-$KVERSION.tar.bz2](http://www.kernel.org/pub/linux/kernel/v3.x/linux-$KVERSION.tar.bz2)
@@ -61,13 +64,13 @@ The rest should be cut and paste, at least until bit rot sets in.
      patch -p1
 
     # Copy the kernel config
-    wget [https://raw.github.com/zultron/kernel-tools/master/configs/config-quantal-$KVERSION-$CPU_ARCH](https://raw.github.com/zultron/kernel-tools/master/configs/config-quantal-$KVERSION-$CPU_ARCH)
-    wget [https://raw.github.com/zultron/kernel-tools/master/configs/config-xenomai-$CPU_ARCH](https://raw.github.com/zultron/kernel-tools/master/configs/config-xenomai-$CPU_ARCH)
-    cat  config-quantal-$KVERSION-$CPU_ARCH config-xenomai-$CPU_ARCH > .config
+    wget [https://raw.github.com/zultron/kernel-tools/master/configs/config-$UBUNTU_RELEASE-$KVERSION-$CPU_ARCH](https://raw.github.com/zultron/kernel-tools/master/configs/config-$UBUNTU_RELEASE-$KVERSION-$CPU_ARCH)
+    wget [https://raw.github.com/zultron/kernel-tools/master/configs/config-$KVERSION-xenomai-$CPU_ARCH](https://raw.github.com/zultron/kernel-tools/master/configs/config-$KVERSION-xenomai-$CPU_ARCH)
+    cat  config-$UBUNTU_RELEASE-$KVERSION-$CPU_ARCH config-$KVERSION-xenomai-$CPU_ARCH > .config
 
     # Clean up .config.  This may issue some warnings, but if it prompts for any unset variables,
     # bit rot has begun to set in.
-    make oldconfig
+    make ARCH=$CPU_ARCH oldconfig
 
     # Build the kernel packages with the kernel_image and 
     # kernel_headers build targets
@@ -76,10 +79,16 @@ The rest should be cut and paste, at least until bit rot sets in.
      make-kpkg --initrd --append-to-version=-xenomai-$XENO_VERSION <nowiki>\</nowiki>
      --revision 1.0 kernel_image kernel_headers
 
-Other targets that may be used with make-kpkg:
+Other targets that may be used with <tt>make-kpkg</tt>:
 
 * <tt>buildpackage</tt>:  build all packages
 * <tt>kernel_source</tt>:  build source package
+
+Other arguments for <tt>make-kpkg</tt>:
+
+* <tt>--arch foo --cross_compile -</tt>:  set arch when cross-compiling; replace <tt>foo</tt> with one of <tt>i386</tt> or <tt>amd64</tt> (untested)
+
+
 
 ## Install
 
