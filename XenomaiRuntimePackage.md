@@ -35,8 +35,6 @@ This list may be incomplete; git-buildpackage will print a list if more are need
 
     # package build prereqs
     sudo apt-get install devscripts debhelper dh-kpatches findutils
-    # git build prereqs
-    sudo apt-get install git-core git-buildpackage
 
 ## Build xenomai
 
