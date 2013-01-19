@@ -1,12 +1,8 @@
-# Building a Xenomai Runtime Package
+# Building a Xenomai Runtime Package From Tarball
 
-This howto describes building the <tt>xenomai-runtime</tt> package from git.
-
-The Xenomai runtime package is needed by the Xenomai threads versions of LinuxCNC (<tt>xenomai-kernel</tt> and <tt>xenomai-user</tt>).  See this page for more info:  [XenomaiKernel](XenomaiKernel.html)
+The Xenomai runtime package is needed to build and run the Xenomai kernel, in turn needed by the Xenoma threads versions of LinuxCNC (<tt>xenomai-kernel</tt> and <tt>xenomai-user</tt>).  See this page for more info:  [XenomaiKernel](XenomaiKernel.html)
 
 This recipe was developed on Ubuntu Precise, amd64 arch, but will probably work for other versions of Debian-like distros and other arches.
-
-This builds either the master branch or a release.  As of this writing, debian package building is broken in v2.6.2, but fixed in master.
 
 ## Prerequisites
 
@@ -25,6 +21,13 @@ Adjust the following values according to your needs.
     # Your name and email for the changelog
     FULLNAME="John Doe"
     EMAIL="jdoe@example.com"
+
+### Xenomai 2.6.2 is currently broken
+
+There are fixes in the master branch.  To build a tarball:
+
+    git clone git://git.xenomai.org/xenomai-2.6.git && cd xenomai-2.6.git
+    git archive --prefix=xenomai-$XENO_VERSION/ master | bzip2 >  ../xenomai-$XENO_VERSION.tar.bz2
 
 ### install prerequisite packages
 
