@@ -16,17 +16,13 @@ Adjust the following values according to your needs.
 
     # Version of xenomai release to use.  Stable versions listed here:
     # [http://download.gna.org/xenomai/stable/](http://download.gna.org/xenomai/stable/)
-    #XENO_VERSION=2.6.2  # broken, so...
-    # ** Building from master, so bump minor version and add 'pre'
-    XENO_VERSION=2.6.3pre
+    XENO_VERSION=2.6.2.1
 
-    # Xenomai package release; this should be bumped with each new release
-    PKG_RELEASE=1
+    # Xenomai package release; this should be bumped with each new package release,
+    # and reset with each new upstream Xenomai version
+    PKG_RELEASE=1.0
 
-    # If building from master, set this variable:
-    MASTER_OPTS="--git-upstream-branch=master --git-upstream-tree=branch"
-
-    # Your name and email for the commit
+    # Your name and email for the changelog
     FULLNAME="John Doe"
     EMAIL="jdoe@example.com"
 
@@ -41,26 +37,15 @@ This list may be incomplete; git-buildpackage will print a list if more are need
 
 ## Build xenomai
 
-    # clone repo
-    git clone git://git.xenomai.org/xenomai-2.6.git
-    cd xenomai-2.6
+    # unpack the archive
+    tar xjf xenomai-$XENO_VERSION.tar.bz2 && cd xenomai-$XENO_VERSION
 
-    # check out tagged version or master into new branch
-    test -z "$MASTER_OPTS" && BRANCH=v$XENO_VERSION || BRANCH=master
-    git checkout -b v$XENO_VERSION-deb $BRANCH
-
-    # update changelog and commit changes
+    # update changelog
     DEBEMAIL="$EMAIL" DEBFULLNAME="$FULLNAME" <nowiki>\</nowiki>
-     debchange -v $XENO_VERSION-$PKG_RELEASE Build v$XENO_VERSION
-    git commit -am "Build deb packages for v$XENO_VERSION" --author="$FULLNAME <$EMAIL>"
+    debchange -v $XENO_VERSION-$PKG_RELEASE Build v$XENO_VERSION
 
     # build the package
-    git-buildpackage <nowiki>\</nowiki>
-     --git-debian-branch=v$XENO_VERSION-deb <nowiki>\</nowiki>
-     --git-export-dir=.. <nowiki>\</nowiki>
-     --git-ignore-new <nowiki>\</nowiki>
-     $MASTER_OPTS <nowiki>\</nowiki>
-     -uc -us
+    dpkg-buildpackage -uc -us
 
     # install resulting packages
     cd ..
