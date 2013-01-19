@@ -6,8 +6,6 @@ This recipe was developed on Ubuntu Precise, but may work for other versions of 
 
 The most difficult part of building kernel packages is finding a working kernel config.  This recipe uses stock kernel configs from the Ubuntu kernel package, and adds a minimal and well-documented set of changes to configure the Xenomai system.  The intent is to leverage the expertise of the Ubuntu and Debian folks, whose kernels run on an enormous variety of hardware, while keeping the Xenomai-specific changes separate and documented to simplify updates.  The kernel configs can be found in the author's github repo:  [https://github.com/zultron/kernel-tools](https://github.com/zultron/kernel-tools)
 
-<b>Disclaimer:</b>  This author (John Morris/'zultron') is not even a Debian user.  This procedure most certainly has flaws.
-
 ## Prerequisites
 
 You should have already built and installed the xenomai tools package as described here:  [XenomaiUserlandPackage](XenomaiUserlandPackage.html)
