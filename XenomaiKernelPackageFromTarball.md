@@ -21,7 +21,7 @@ The following may not be enough; if something is missing, <tt>git-buildpackage</
     sudo apt-get install kernel-package libncurses-dev fakeroot zlib1g-dev
     sudo apt-get install crash kexec-tools makedumpfile kernel-wedge
 
-## Set variables needed for the build
+## Set build variables
 
 Adjust the following values according to your needs.
 
