@@ -2,6 +2,17 @@
 
 Michael Haberler's new branch supports the Xenomai Realtime kernel.  Information on installing it can be found here: [NewRTInstall](NewRTInstall.html).
 
+## Links
+
+* Xenomai wiki for building deb packages
+* * [http://www.xenomai.org/index.php/Building_Debian_packages#from_a_tar.bz2_archive](http://www.xenomai.org/index.php/Building_Debian_packages#from_a_tar.bz2_archive)
+* Xenomai git webpage
+* * [http://git.xenomai.org/](http://git.xenomai.org/)
+* Xenomai mailing list
+* * [http://www.xenomai.org/mailman/listinfo/xenomai](http://www.xenomai.org/mailman/listinfo/xenomai)
+* Linux kernels
+* * ftp://ftp.kernel.org/pub/linux/kernel/v3.x/linux-3.5.7.tar.bz2
+
 ## Building a Debian or Ubuntu Xenomai runtime tools package
 
 The [XenomaiRuntimePackage](XenomaiRuntimePackage.html) recipe is prerequisite to building the kernel itself.
