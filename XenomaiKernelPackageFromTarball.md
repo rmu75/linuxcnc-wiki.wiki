@@ -34,6 +34,10 @@ The ipipe patch will be taken from here, installed from the <tt>xenomai</tt> pac
     KVERSION=3.5.7
     IPIPE_VERSION=3.5.7-x86-1
 
+    # Kernel package release; this should be bumped with each new package release,
+    # and reset with each new upstream kernel version
+    KERNEL_PKG_RELEASE=0.1
+
     # The Ubuntu release for the kernel package
     UBUNTU_RELEASE=precise
 
@@ -75,7 +79,7 @@ The rest should be cut and paste, at least until bit rot sets in.
     make-kpkg clean
     CONCURRENCY_LEVEL=`getconf _NPROCESSORS_ONLN` fakeroot <nowiki>\</nowiki>
      make-kpkg --initrd --append-to-version=-xenomai-$XENO_VERSION <nowiki>\</nowiki>
-     --revision 1.0 kernel_image kernel_headers
+     --revision $KERNEL_PKG_RELEASE kernel_image kernel_headers
 
 Other targets that may be used with <tt>make-kpkg</tt>:
 
