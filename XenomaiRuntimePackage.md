@@ -20,7 +20,7 @@ Adjust the following values according to your needs.
 
     # Your name and email for the changelog
     FULLNAME="John Doe"
-    EMAIL="jdoe@example.com"
+    EMAIL="john@example.com"
 
 ### Xenomai 2.6.2 is currently broken
 
