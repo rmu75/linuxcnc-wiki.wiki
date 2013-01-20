@@ -25,14 +25,14 @@ The following may not be enough; if something is missing, <tt>git-buildpackage</
 
 Adjust the following values according to your needs.
 
-These defaults specify this kernel tarball as a starting point: <tt>http://www.kernel.org/pub/linux/kernel/v3.x/linux-3.5.3.tar.bz2</tt>
+These defaults specify this kernel tarball as a starting point: <tt>http://www.kernel.org/pub/linux/kernel/v3.x/linux-3.5.7.tar.bz2</tt>
 
-The ipipe patch will be taken from here, installed from the <tt>xenomai</tt> package: <tt>/usr/src/kernel-patches/diffs/xenomai/ipipe-core-3.5.3-x86-2.patch.gz</tt>
+The ipipe patch will be taken from here, installed from the <tt>xenomai</tt> package: <tt>/usr/src/kernel-patches/diffs/xenomai/ipipe-core-3.5.7-x86-1.patch.gz</tt>
 
     # Ubuntu kernel package version to use; must match the ipipe-core
     # patch's kernel version; see /usr/src/kernel-patches/diffs/xenomai
-    KVERSION=3.5.3
-    IPIPE_VERSION=3.5.3-x86-2
+    KVERSION=3.5.7
+    IPIPE_VERSION=3.5.7-x86-1
 
     # The Ubuntu release for the kernel package
     UBUNTU_RELEASE=precise
@@ -42,7 +42,7 @@ The ipipe patch will be taken from here, installed from the <tt>xenomai</tt> pac
 
     # Version of installed xenomai package; try
     # dpkg -l linux-patch-xenomai
-    XENO_VERSION=2.6.2
+    XENO_VERSION=2.6.2.1
 
 
 ## Build the xenomai-patched kernel
