@@ -16,7 +16,7 @@ Adjust the following values according to your needs.
 
     # Xenomai package release; this should be bumped with each new package release,
     # and reset with each new upstream Xenomai version
-    PKG_RELEASE=1.0
+    XENO_PKG_RELEASE=0.1
 
     # Your name and email for the changelog
     FULLNAME="John Doe"
@@ -43,7 +43,7 @@ This list may be incomplete; git-buildpackage will print a list if more are need
 
     # update changelog
     DEBEMAIL="$EMAIL" DEBFULLNAME="$FULLNAME" <nowiki>\</nowiki>
-    debchange -v $XENO_VERSION-$PKG_RELEASE Build v$XENO_VERSION
+    debchange -v $XENO_VERSION-$XENO_PKG_RELEASE Build v$XENO_VERSION
 
     # build the package
     dpkg-buildpackage -uc -us
