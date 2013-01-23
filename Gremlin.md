@@ -131,8 +131,25 @@ class GLCanon(Translated, [ArcsToSegmentsMixin):](ArcsToSegmentsMixin):.html)
             glEnd()
 ...
 </pre></td></tr></table></html>
+Study of how tool orientation 9 is drawn
+<html><table border=1><tr><td>
+<pre>
+...
+        if orientation == 9:
+            glBegin(GL_TRIANGLE_FAN)
+            for i in range(37):  # 10 degree increments in 360
+                t = i * math.pi / 18  # angle in Radians
+                glVertex3f(radius * math.cos(t), 0.0, radius * math.sin(t))
+            glEnd()
+...
+</pre></td></tr></table></html>
+This image shows a circle using the same GL_TRIANGLE_FAN method except at 30 degree increments.<br>
+![to9_fan-1.png]({{ site.baseurl }}/images/to9_fan-1.png) <br>
+This sheds light on the other tool orientations which prompts a proper fix.
+
 ### # The soft limit and grid borders are reversed on the X axis
 I haven't a clue yet.
+
 ### # The part X axis extent bar is reversed
 Fixed by Rogge
 
