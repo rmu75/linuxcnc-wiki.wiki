@@ -29,9 +29,7 @@ John Morris has put up a temporary Ubuntu package repository containing Xenomai 
 
     # Add the repository to /etc/apt/sources.list
     echo "deb [http://distro.zultron.com/zultron/cadcam/debian](http://distro.zultron.com/zultron/cadcam/debian) precise main" >> /etc/apt/sources.list
-    # Optionally, add the sources repository
-    echo "deb-src [http://distro.zultron.com/zultron/cadcam/debian](http://distro.zultron.com/zultron/cadcam/debian) precise main" >> /etc/apt/sources.list
-    # Install the package containing the signing keys
+    # Install the package containing the signing keys; answer 'y' to install despite missing keys
     apt-get install zultron-keyring
     # Install the xenomai tools
     apt-get install xenomai-runtime
