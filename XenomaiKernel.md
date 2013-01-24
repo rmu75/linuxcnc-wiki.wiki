@@ -23,6 +23,21 @@ The [XenomaiRuntimePackage](XenomaiRuntimePackage.html) recipe is prerequisite t
 
 The [XenomaiKernelPackageFromTarball](XenomaiKernelPackageFromTarball.html) recipe is a quick way to build a one-off kernel package.
 
+## Experimental Ubuntu Xenomai kernel package repository
+
+John Morris has put up a temporary Ubuntu package repository containing Xenomai packages.  Here is how to enable it and install the packages; these must be run as superuser:
+
+    # Add the repository to /etc/apt/sources.list
+    echo "deb [http://distro.zultron.com/zultron/cadcam/debian](http://distro.zultron.com/zultron/cadcam/debian) precise main" >> /etc/apt/sources.list
+    # Optionally, add the sources repository
+    echo "deb-src [http://distro.zultron.com/zultron/cadcam/debian](http://distro.zultron.com/zultron/cadcam/debian) precise main" >> /etc/apt/sources.list
+    # Install the package containing the signing keys
+    apt-get install zultron-keyring
+    # Install the xenomai tools
+    apt-get install xenomai-runtime
+    # Install the xenomai-patched kernel
+    apt-get install linux-image-3.5.7-xenomai-2.6.2.1
+
 ## Running Xenomai regression tests
 
 To be sure your Xenomai kernel is behaving as expected, run the regression tests whenever you install a new kernel or new hardware.  All tests, with the exception of <tt>clocktest -C 42 -T 30</tt>, should always pass.  The test script will stop upon failure of any test.
