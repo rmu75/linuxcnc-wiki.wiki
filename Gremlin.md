@@ -145,7 +145,42 @@ Study of how tool orientation 9 is drawn
 </pre></td></tr></table></html>
 This image shows a circle using the same GL_TRIANGLE_FAN method except at 30 degree increments.<br>
 ![to9_fan-1.png]({{ site.baseurl }}/images/to9_fan-1.png) <br>
-This sheds light on the other tool orientations which prompts a proper fix.
+This sheds light on the other tool orientations which prompts a proper fix.<br>
+The fix was easier than I thought. I copied the existing orientation map and swapped settings for 2 and 3, 6 and 8, and 1 and 4. Easy peasy.
+### glcanon.py
+<html><table border=1><tr><td>
+<pre>
+...
+    def lathetool(self, current_tool):
+
+        if self.is_rear_tool_post_lathe:
+            lathe_shapes = [
+                None,                           # 0
+                (-1,-1), (-1,1), (1,1), (1,-1), # 1..4
+                (0,-1), (-1,0), (0,1), (1,0),   # 5..8
+                (0,0)                           # 9
+            ]
+        else:
+            lathe_shapes = [
+                None,                           # 0
+                (1,-1), (1,1), (-1,1), (-1,-1), # 1..4
+                (0,-1), (1,0), (0,1), (-1,0),   # 5..8
+                (0,0)                           # 9
+            ]
+...
+        if orientation == 9:
+            glBegin(GL_TRIANGLE_FAN)
+            for i in range(37):  # 10 degree increments in 360
+                t = i * math.pi / 18  # angle in Radians
+                glVertex3f(radius * math.cos(t), 0.0, radius * math.sin(t))
+            glEnd()
+        else:
+#            dx, dy = self.lathe_shapes[orientation]
+            dx, dy = lathe_shapes[orientation] 
+            min_angle = min(backangle, frontangle) * math.pi / 180
+            max_angle = max(backangle, frontangle) * math.pi / 180
+...
+</pre></td></tr></table></html>
 
 ### # The soft limit and grid borders are reversed on the X axis
 I haven't a clue yet.
