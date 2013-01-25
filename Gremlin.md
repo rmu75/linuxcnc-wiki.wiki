@@ -11,7 +11,7 @@ Some features are needed for the development of a user interface for a lathe usi
 The solution so far is to check the .ini file GEOMETRY tag for "-XY". The the code path parallels the code for LATHE=1:
 
 ### gremlin.py
-<html><table border=1><tr><td>
+<html><table border=1  bgcolor="#ccddff"><tr><td>
 <pre>
 ...
 class Gremlin(gtk.gtkgl.widget.DrawingArea, glnav.GlNavBase,
@@ -19,15 +19,15 @@ class Gremlin(gtk.gtkgl.widget.DrawingArea, glnav.GlNavBase,
 ...
         temp = inifile.find("DISPLAY", "LATHE")
         self.lathe_option = bool(temp == "1" or temp == "True" or temp == "true" )
-        temp2 = inifile.find("DISPLAY", "GEOMETRY")
-        self.is_rear_tp_lathe = bool(temp2 == "-XZ")
+        <span style=background-color:#ffff88>temp2 = inifile.find("DISPLAY", "GEOMETRY")</span>
+        <span style=background-color:#ffff88>self.is_rear_tp_lathe = bool(temp2 == "-XZ")</span>
 ...
     def is_lathe(self): return self.lathe_option
-    def is_rear_tool_post_lathe(self): return self.is_rear_tp_lathe
+    <span style=background-color:#ffff88>def is_rear_tool_post_lathe(self): return self.is_rear_tp_lathe</span>
 </pre></td></tr></table></html>
 
 ### glcanon.py
-<html><table border=1><tr><td>
+<html><table border=1 bgcolor="#ccddff"><tr><td>
 <pre>
 ...
 class GLCanon(Translated, [ArcsToSegmentsMixin):](ArcsToSegmentsMixin):.html)
@@ -64,75 +64,53 @@ class GLCanon(Translated, [ArcsToSegmentsMixin):](ArcsToSegmentsMixin):.html)
         if view != x:
             glPushMatrix()
             if self.is_lathe():
-                if self.is_rear_tool_post_lathe(): 
-                    glTranslatef(-1.3, 0, 0)
-                    glRotatef(-90, 0, 0, 1)
-                    glRotatef(90, 0, 1, 0)
-                else:
-                    glTranslatef(1.3, -0.1, 0)
-                    glTranslatef(0, 0, -0.1)
-                    glRotatef(-90, 0, 1, 0)
-                    glRotatef(90, 1, 0, 0)
-                    glTranslatef(0.1, 0, 0)
+                <span style=background-color:#ffff88>if self.is_rear_tool_post_lathe():</span>
+                    <span style=background-color:#ffff88>glTranslatef(-1.3, 0, 0)</span>
+                    <span style=background-color:#ffff88>glRotatef(-90, 0, 0, 1)</span>
+                    <span style=background-color:#ffff88>glRotatef(90, 0, 1, 0)</span>
+                <span style=background-color:#ffff88>else:</span>
+                    <span style=background-color:#ffff88>glTranslatef(1.3, -0.1, 0)</span>
+                    <span style=background-color:#ffff88>glTranslatef(0, 0, -0.1)</span>
+                    <span style=background-color:#ffff88>glRotatef(-90, 0, 1, 0)</span>
+                    <span style=background-color:#ffff88>glRotatef(90, 1, 0, 0)</span>
+                    <span style=background-color:#ffff88>glTranslatef(0.1, 0, 0)</span>
 ...
 </pre></td></tr></table></html>
 ### # The Gremlin X axis origin arrow needs to point up instead of down
 ### glcanon.py
-<html><table border=1><tr><td>
+<html><table border=1 bgcolor="#ccddff"><tr><td>
 <pre>
 ...
         glColor3f(*self.colors['axis_x'])
         glBegin(GL_LINES)
-        if self.is_rear_tool_post_lathe():
-            glVertex3f(-1.0,0.0,0.0)  # Draws line up
-        else:
-            glVertex3f(1.0,0.0,0.0)  # Draws line down
-        glVertex3f(0.0,0.0,0.0)
+        <span style=background-color:#ffff88>if self.is_rear_tool_post_lathe():</span>
+            <span style=background-color:#ffff88>glVertex3f(-1.0,0.0,0.0)  # Draws line up</span>
+        <span style=background-color:#ffff88>else:</span>
+            <span style=background-color:#ffff88>glVertex3f(1.0,0.0,0.0)  # Draws line down</span>
+        <span style=background-color:#ffff88>glVertex3f(0.0,0.0,0.0)</span>
         glEnd()
 
         if view != x:
             glPushMatrix()
             if self.is_lathe():
-                if self.is_rear_tool_post_lathe(): 
-                    glTranslatef(-1.3, 0, 0)  # Draws an X above the line
-                    glRotatef(-90, 0, 0, 1)
-                    glRotatef(90, 0, 1, 0)  # Rotates it to face the viewer
-                else:
-                    glTranslatef(1.3, -0.1, 0)
-                    glTranslatef(0, 0, -0.1)
-                    glRotatef(-90, 0, 1, 0)
-                    glRotatef(90, 1, 0, 0)
-                    glTranslatef(0.1, 0, 0)
+                <span style=background-color:#ffff88>if self.is_rear_tool_post_lathe():</span>
+                    <span style=background-color:#ffff88>glTranslatef(-1.3, 0, 0)  # Draws an X above the line</span>
+                    <span style=background-color:#ffff88>glRotatef(-90, 0, 0, 1)</span>
+                    <span style=background-color:#ffff88>glRotatef(90, 0, 1, 0)  # Rotates it to face the viewer</span>
+                <span style=background-color:#ffff88>else:</span>
+                    <span style=background-color:#ffff88>glTranslatef(1.3, -0.1, 0)</span>
+                    <span style=background-color:#ffff88>glTranslatef(0, 0, -0.1)</span>
+                    <span style=background-color:#ffff88>glRotatef(-90, 0, 1, 0)</span>
+                    <span style=background-color:#ffff88>glRotatef(90, 1, 0, 0)</span>
+                    <span style=background-color:#ffff88>glTranslatef(0.1, 0, 0)</span>
 ...
 </pre></td></tr></table></html>
 
 ### # The tool tip image is on the wrong side of the tool's control point
 ### glcanon.py
-<html><table border=1><tr><td>
-<pre>
-...
-            glBegin(GL_TRIANGLE_FAN)
-            glVertex3f(
-                radius * dx + radius * math.sin(circleminangle) + sz * sinmin,
-                0,
-                radius * dy + radius * math.cos(circleminangle) + sz * cosmin)
-            for i in range(37):
-                #t = circleminangle + i * (circlemaxangle - circleminangle)/36.
-                t = circleminangle + i * (circlemaxangle - circleminangle)/36.
-                if self.is_rear_tool_post_lathe():
-                    glVertex3f(-1 * radius*dx + radius * math.sin(t), 0.0, radius*dy + radius * math.cos(t))
-                else:
-                    glVertex3f(radius*dx + radius * math.sin(t), 0.0, radius*dy + radius * math.cos(t))
-            glVertex3f(
-                radius * dx + radius * math.sin(circlemaxangle) + sz * sinmax,
-                0,
-                radius * dy + radius * math.cos(circlemaxangle) + sz * cosmax)
 
-            glEnd()
-...
-</pre></td></tr></table></html>
 Study of how tool orientation 9 is drawn
-<html><table border=1><tr><td>
+<html><table border=1 bgcolor="#ccddff"><tr><td>
 <pre>
 ...
         if orientation == 9:
@@ -148,25 +126,25 @@ This image shows a circle using the same GL_TRIANGLE_FAN method except at 30 deg
 This sheds light on the other tool orientations which prompts a proper fix.<br>
 The fix was easier than I thought. I copied the existing orientation map and swapped settings for 2 and 3, 6 and 8, and 1 and 4. Easy peasy.
 ### glcanon.py
-<html><table border=1><tr><td>
+<html><table border=1 bgcolor="#ccddff"><tr><td>
 <pre>
 ...
     def lathetool(self, current_tool):
 
-        if self.is_rear_tool_post_lathe:
-            lathe_shapes = [
-                None,                           # 0
-                (-1,-1), (-1,1), (1,1), (1,-1), # 1..4
-                (0,-1), (-1,0), (0,1), (1,0),   # 5..8
-                (0,0)                           # 9
-            ]
-        else:
-            lathe_shapes = [
-                None,                           # 0
-                (1,-1), (1,1), (-1,1), (-1,-1), # 1..4
-                (0,-1), (1,0), (0,1), (-1,0),   # 5..8
-                (0,0)                           # 9
-            ]
+        <span style=background-color:#ffff88>if self.is_rear_tool_post_lathe:</span>
+            <span style=background-color:#ffff88>lathe_shapes = [</span>
+                <span style=background-color:#ffff88>None,                           # 0</span>
+                <span style=background-color:#ffff88>(-1,-1), (-1,1), (1,1), (1,-1), # 1..4</span>
+                <span style=background-color:#ffff88>(0,-1), (-1,0), (0,1), (1,0),   # 5..8</span>
+                <span style=background-color:#ffff88>(0,0)                           # 9</span>
+            <span style=background-color:#ffff88>]</span>
+        <span style=background-color:#ffff88>else:</span>
+            <span style=background-color:#ffff88>lathe_shapes = [</span>
+                <span style=background-color:#ffff88>None,                           # 0</span>
+                <span style=background-color:#ffff88>(1,-1), (1,1), (-1,1), (-1,-1), # 1..4</span>
+                <span style=background-color:#ffff88>(0,-1), (1,0), (0,1), (-1,0),   # 5..8</span>
+                <span style=background-color:#ffff88>(0,0)                           # 9</span>
+            <span style=background-color:#ffff88>]</span>
 ...
         if orientation == 9:
             glBegin(GL_TRIANGLE_FAN)
@@ -176,14 +154,66 @@ The fix was easier than I thought. I copied the existing orientation map and swa
             glEnd()
         else:
 #            dx, dy = self.lathe_shapes[orientation]
-            dx, dy = lathe_shapes[orientation] 
+            <span style=background-color:#ffff88>dx, dy = lathe_shapes[orientation]</span>
             min_angle = min(backangle, frontangle) * math.pi / 180
             max_angle = max(backangle, frontangle) * math.pi / 180
 ...
 </pre></td></tr></table></html>
 
 ### # The soft limit and grid borders are reversed on the X axis
-I haven't a clue yet.
+fix for limits<br>
+### glcanon.py
+<html><table border=1 bgcolor="#ccddff"><tr><td>
+<pre>
+...
+    def redraw(self):
+        s = self.stat
+        s.poll()
+
+        machine_limit_min, machine_limit_max = self.soft_limits()
+...
+        if self.get_show_limits():
+            glLineWidth(1)
+            glColor3f(1.0,0.0,0.0)
+            glLineStipple(1, 0x1111)
+            glEnable(GL_LINE_STIPPLE)
+            glBegin(GL_LINES)
+
+            <span style=background-color:#ffff88>if self.is_rear_tool_post_lathe():</span>
+                <span style=background-color:#ffff88>x_dir = -1</span>
+            <span style=background-color:#ffff88>else:</span>
+                <span style=background-color:#ffff88>x_dir = 1</span>
+            # Draw 3d box at soft limits for X, Y, and Z axes
+            glVertex3f(<span style=background-color:#ffff88>x_dir *</span> machine_limit_min[0], machine_limit_min[1], machine_limit_max[2])
+            glVertex3f(<span style=background-color:#ffff88>x_dir *</span> machine_limit_min[0], machine_limit_min[1], machine_limit_min[2])
+
+            glVertex3f(<span style=background-color:#ffff88>x_dir *</span> machine_limit_min[0], machine_limit_min[1], machine_limit_min[2])
+            glVertex3f(<span style=background-color:#ffff88>x_dir *</span> machine_limit_min[0], machine_limit_max[1], machine_limit_min[2])
+...
+</pre></td></tr></table></html>
+<br>
+fix for grid<br>
+### glcanon.py
+<html><table border=1 bgcolor="#ccddff"><tr><td>
+<pre>
+...
+    def draw_grid_lines(self, space, (ox, oy), (dx, dy), lim_min, lim_max,
+            inverse_permutation):
+        # draw a series of line segments of the form
+        #   dx(x-ox) + dy(y-oy) + k*space = 0
+        # for integers k that intersect the AABB [lim_min, lim_max]
+        lim_pts = [
+                (lim_min[0], lim_min[1]),
+...
+            <span style=background-color:#ffff88>if self.is_rear_tool_post_lathe():</span>
+                <span style=background-color:#ffff88>x_dir = -1</span>
+            <span style=background-color:#ffff88>else:</span>
+                <span style=background-color:#ffff88>x_dir = 1</span>
+
+            glVertex3f(*inverse_permutation((x0, <span style=background-color:#ffff88>x_dir *</span> y0, lim_min[2])))
+            glVertex3f(*inverse_permutation((x1, <span style=background-color:#ffff88>x_dir *</span> y1, lim_min[2])))
+...
+</pre></td></tr></table></html>
 
 ### # The part X axis extent bar is reversed
 Fixed by Rogge
