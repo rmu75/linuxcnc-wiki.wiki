@@ -11,7 +11,7 @@ Some features are needed for the development of a user interface for a lathe usi
 The solution so far is to check the .ini file GEOMETRY tag for "-XY". The the code path parallels the code for LATHE=1:
 
 ### gremlin.py
-<html><table border=1  bgcolor="#ccddff"><tr><td>
+<html><table style="border:1px solid black; background-color:#ccddff; padding:10px;"><tr><td>
 <pre>
 ...
 class Gremlin(gtk.gtkgl.widget.DrawingArea, glnav.GlNavBase,
@@ -27,7 +27,7 @@ class Gremlin(gtk.gtkgl.widget.DrawingArea, glnav.GlNavBase,
 </pre></td></tr></table></html>
 
 ### glcanon.py
-<html><table border=1 bgcolor="#ccddff"><tr><td>
+<html><table style="border:1px solid black; background-color:#ccddff; padding:10px;"><tr><td>
 <pre>
 ...
 class GLCanon(Translated, [ArcsToSegmentsMixin):](ArcsToSegmentsMixin):.html)
@@ -78,7 +78,7 @@ class GLCanon(Translated, [ArcsToSegmentsMixin):](ArcsToSegmentsMixin):.html)
 </pre></td></tr></table></html>
 ### # The Gremlin X axis origin arrow needs to point up instead of down
 ### glcanon.py
-<html><table border=1 bgcolor="#ccddff"><tr><td>
+<html><table style="border:1px solid black; background-color:#ccddff; padding:10px;"><tr><td>
 <pre>
 ...
         glColor3f(*self.colors['axis_x'])
@@ -110,7 +110,7 @@ class GLCanon(Translated, [ArcsToSegmentsMixin):](ArcsToSegmentsMixin):.html)
 ### glcanon.py
 
 Study of how tool orientation 9 is drawn
-<html><table border=1 bgcolor="#ccddff"><tr><td>
+<html><table style="border:1px solid black; background-color:#ccddff; padding:10px;"><tr><td>
 <pre>
 ...
         if orientation == 9:
@@ -126,7 +126,7 @@ This image shows a circle using the same GL_TRIANGLE_FAN method except at 30 deg
 This sheds light on the other tool orientations which prompts a proper fix.<br>
 The fix was easier than I thought. I copied the existing orientation map and swapped settings for 2 and 3, 6 and 8, and 1 and 4. Easy peasy.
 ### glcanon.py
-<html><table border=1 bgcolor="#ccddff"><tr><td>
+<html><table style="border:1px solid black; background-color:#ccddff; padding:10px;"><tr><td>
 <pre>
 ...
     def lathetool(self, current_tool):
@@ -163,7 +163,7 @@ The fix was easier than I thought. I copied the existing orientation map and swa
 ### # The soft limit and grid borders are reversed on the X axis
 fix for limits<br>
 ### glcanon.py
-<html><table border=1 bgcolor="#ccddff"><tr><td>
+<html><table style="border:1px solid black; background-color:#ccddff; padding:10px;"><tr><td>
 <pre>
 ...
     def redraw(self):
@@ -194,7 +194,7 @@ fix for limits<br>
 <br>
 fix for grid<br>
 ### glcanon.py
-<html><table border=1 bgcolor="#ccddff"><tr><td>
+<html><table style="border:1px solid black; background-color:#ccddff; padding:10px;"><tr><td>
 <pre>
 ...
     def draw_grid_lines(self, space, (ox, oy), (dx, dy), lim_min, lim_max,
