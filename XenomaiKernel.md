@@ -25,7 +25,9 @@ The [XenomaiKernelPackageFromTarball](XenomaiKernelPackageFromTarball.html) reci
 
 ## Experimental Ubuntu Xenomai kernel package repository
 
-John Morris has put up a temporary Ubuntu package repository containing Xenomai packages.  Here is how to enable it and install the packages; these must be run as superuser:
+John Morris has put up a temporary Ubuntu package repository containing Xenomai packages.  The package sources are in this github repo:  [https://github.com/zultron/kernel-rt-deb](https://github.com/zultron/kernel-rt-deb)
+
+Here is how to enable it and install the packages; these must be run as superuser:
 
     # Add the repository to /etc/apt/sources.list
     echo "deb [http://distro.zultron.com/zultron/cadcam/debian](http://distro.zultron.com/zultron/cadcam/debian) precise main" >> /etc/apt/sources.list
