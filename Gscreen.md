@@ -208,31 +208,35 @@ Here we will cover the basics of using Gscreen in linuxcnc.<br>
 * * [DISPLAY] section
 * ** DISPLAY = gscreen<br>There are options -c skinname and -d<br>-c skinname tells Gscreen to search for a custom GLADE screen file and custom handler file with the name skinname. ( skinname can be anyname )<br>The files searched for would be skinname.glade, skinname2.glade, and skinname_hander.py<br>If either of the skinnname glade file are missing the standard files will be used.<br>-d  tells Gscreen to print extra debug messages to the terminal.<br>
 
-* ** INCREMENTS
+* ** CYCLE_TIME = 100<br> The update time of Gscreen in milliseconds. Too low of a number uses too much CPU time making the screen laggy, too high makes it out of date.<br>50 is the minimum, there is no checked maximum. If this is missing 100 is the default<br>
 
-* ** MAX_SPINDLE_OVERRIDE
+* ** MAX_LINEAR_VELOCITY = 1.2<br>The maximuim velocity that the machine can be continuously JOGGED at<br>
 
-* ** MIN_SPINDLE_OVERRIDE
+* ** DEFAULT_LINEAR_VELOCITY = .25<br>T deafult spped the machine will be continuously JOGGED at<br>
 
-* ** MAX_FEED_OVERRIDE
+* ** INCREMENTS = 1 in, 0.1 in, 10 mil, 1 mil, 1mm, .1mm, 1/8000 in<br> list of incremental jogging rates - note metric and imperial are accepted<br>
 
-* ** LATHE
+* ** MAX_SPINDLE_OVERRIDE = 1.25<br>Represents percentage of maximum override  eg this is 125% of specified speed.<br>
+
+* ** MIN_SPINDLE_OVERRIDE =.75<br>Represents percentage of minimum override. eg this is 75% od specified speed<br>
+
+* ** MAX_FEED_OVERRIDE = 2.0<br>Represents percentage of maximum override  eg this is 200% of specified speed.<br>
+
+* ** LATHE = 1<br> Used to select if the display is used for a lathe. It is ok to have this missing, it's then assumed false.<br? 
 
 * ** TOOL_EDITOR
 
+* ** GEOMETRY = <br>Used by the gremlin plotter to select how the rotary axis will be displayed<br> 
+
 * * [TRAJ]
 
-* ** COORDINATES
+* ** COORDINATES= <br> List of axis that are to be displayed.<br>
 
-* ** MAX_LINEAR_VELOCITY
+* ** MAX_VELOCITY=<br>Maximum Velocity of the machine, used to calculate velocity override<br> 
 
-* ** MAX_VELOCITY
+* ** LINEAR_UNITS=<br>Used to set machine's native units<br>
 
-* ** LINEAR_UNITS
-
-* ** AXIS_0
-
-* ** GEOMETRY
+* ** ANGULAR_UNITS
 
 * * [EMCIO]
 
