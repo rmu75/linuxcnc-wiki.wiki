@@ -31,6 +31,8 @@ Here is how to enable it and install the packages; these must be run as superuse
 
     # Add the repository to /etc/apt/sources.list
     echo "deb [http://distro.zultron.com/zultron/cadcam/debian](http://distro.zultron.com/zultron/cadcam/debian) precise main" >> /etc/apt/sources.list
+    # update the package list
+    apt-get update
     # Install the package containing the signing keys; answer 'y' to install despite missing keys
     apt-get install zultron-keyring
     # Install the xenomai tools
