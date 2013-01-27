@@ -16,18 +16,11 @@ Adjust the following values according to your needs.
 
     # Xenomai package release; this should be bumped with each new package release,
     # and reset with each new upstream Xenomai version
-    XENO_PKG_RELEASE=0.1
+    XENO_PKG_RELEASE=0
 
     # Your name and email for the changelog
     FULLNAME="John Doe"
     EMAIL="john@example.com"
-
-### Xenomai 2.6.2 is currently broken
-
-There are fixes in the master branch.  To build a tarball:
-
-    git clone git://git.xenomai.org/xenomai-2.6.git && cd xenomai-2.6.git
-    git archive --prefix=xenomai-$XENO_VERSION/ master | bzip2 >  ../xenomai-$XENO_VERSION.tar.bz2
 
 ### install prerequisite packages
 
