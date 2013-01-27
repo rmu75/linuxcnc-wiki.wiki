@@ -54,7 +54,7 @@ The ipipe patch will be taken from here, installed from the <tt>xenomai</tt> pac
 The rest should be cut and paste, at least until bit rot sets in.
 
     # The arch that Debian calls amd64, everyone else calls x86_64
-    test $DEB_ARCH = amd64 && CPU_ARCH=x86_64 || CPU_ARCH=$DEB_ARCH
+    test $DEB_ARCH = amd64 && CPU_ARCH=x86_64 || CPU_ARCH=i686
 
     # Download and unpack kernel tarball
     wget [http://www.kernel.org/pub/linux/kernel/v3.x/linux-$KVERSION.tar.bz2](http://www.kernel.org/pub/linux/kernel/v3.x/linux-$KVERSION.tar.bz2)
