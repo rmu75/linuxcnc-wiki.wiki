@@ -27,7 +27,7 @@ Adjust the following values according to your needs.
 
 These defaults specify this kernel tarball as a starting point: <tt>http://www.kernel.org/pub/linux/kernel/v3.x/linux-3.5.7.tar.bz2</tt>
 
-The ipipe patch will be taken from here, installed from the <tt>xenomai</tt> package: <tt>/usr/src/kernel-patches/diffs/xenomai/ipipe-core-3.5.7-x86-1.patch.gz</tt>
+The ipipe patch will be taken from here, installed from the <tt>xenomai</tt> package: <tt>/usr/src/kernel-patches/diffs/xenomai/ipipe-core-3.5.7-x86-3.patch.gz</tt>
 
     # Ubuntu kernel package version to use; must match the ipipe-core
     # patch's kernel version; see /usr/src/kernel-patches/diffs/xenomai
