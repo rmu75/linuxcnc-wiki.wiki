@@ -66,9 +66,9 @@ The rest should be cut and paste, at least until bit rot sets in.
      patch -p1
 
     # Copy the kernel config
-    wget [https://raw.github.com/zultron/kernel-tools/master/configs/config-$UBUNTU_RELEASE-$KVERSION-$CPU_ARCH](https://raw.github.com/zultron/kernel-tools/master/configs/config-$UBUNTU_RELEASE-$KVERSION-$CPU_ARCH)
+    wget [https://raw.github.com/zultron/kernel-tools/master/configs/$UBUNTU_RELEASE-$KVERSION/config.$DEB_ARCH](https://raw.github.com/zultron/kernel-tools/master/configs/$UBUNTU_RELEASE-$KVERSION/config.$DEB_ARCH)
     wget [https://raw.github.com/zultron/kernel-tools/master/configs/config-$KVERSION-xenomai-$CPU_ARCH](https://raw.github.com/zultron/kernel-tools/master/configs/config-$KVERSION-xenomai-$CPU_ARCH)
-    cat  config-$UBUNTU_RELEASE-$KVERSION-$CPU_ARCH config-$KVERSION-xenomai-$CPU_ARCH > .config
+    cat  config.$DEB_ARCH config-$KVERSION-xenomai-$CPU_ARCH > .config
 
     # Clean up .config.  This may issue some warnings, but if it prompts for any unset variables,
     # bit rot has begun to set in.
