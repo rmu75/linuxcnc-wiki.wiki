@@ -32,11 +32,11 @@ The ipipe patch will be taken from here, installed from the <tt>xenomai</tt> pac
     # Ubuntu kernel package version to use; must match the ipipe-core
     # patch's kernel version; see /usr/src/kernel-patches/diffs/xenomai
     KVERSION=3.5.7
-    IPIPE_VERSION=3.5.7-x86-1
+    IPIPE_VERSION=3.5.7-x86-3
 
     # Kernel package release; this should be bumped with each new package release,
     # and reset with each new upstream kernel version
-    KERNEL_PKG_RELEASE=0.1
+    KERNEL_PKG_RELEASE=0
 
     # The Ubuntu release for the kernel package
     UBUNTU_RELEASE=precise
