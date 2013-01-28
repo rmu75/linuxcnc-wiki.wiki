@@ -35,8 +35,8 @@ Here is how to enable it and install the packages; these must be run as superuse
     apt-get update
     # Install the package containing the signing keys; answer 'y' to install despite missing keys
     apt-get install zultron-keyring
-    # Install the xenomai tools
-    apt-get install xenomai-runtime
+    # Install the xenomai run-time tools and headers (for building LCNC)
+    apt-get install xenomai-runtime libxenomai-dev
     # Install the xenomai-patched kernel
     apt-get install linux-image-3.5.7-xenomai-2.6.2.1
 
