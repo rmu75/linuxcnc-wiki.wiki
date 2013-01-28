@@ -46,6 +46,8 @@ Heavy load, using <tt>ltp</tt>:
 
 ### <nowiki>RedHat-like distros</nowiki>
 
+There is no <tt>ltp</tt> package for EL6, so only light load testing is available.
+
 64-bit:
 
   sudo xeno-regression-test -l "/usr/lib64/xenomai/dohell -m /tmp 100" -t 2
