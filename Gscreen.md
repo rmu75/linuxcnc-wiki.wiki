@@ -208,6 +208,8 @@ Here we will cover the basics of using Gscreen in linuxcnc.<br>
 * * [DISPLAY] section
 * ** DISPLAY = gscreen<br>There are options -c skinname and -d<br>-c skinname tells Gscreen to search for a custom GLADE screen file and custom handler file with the name skinname. ( skinname can be anyname )<br>The files searched for would be skinname.glade, skinname2.glade, and skinname_hander.py<br>If either of the skinnname glade file are missing the standard files will be used.<br>-d  tells Gscreen to print extra debug messages to the terminal.<br>
 
+* ** PREFERENCE_FILE_PATH = ~/.gscreen_preferences<br> Allows one to specify the path and name of the preference file to use, otherwise all gscreens use the default one showm. the . at the beginning makes it a hidden file.<br>
+
 * ** CYCLE_TIME = 100<br> The update time of Gscreen in milliseconds. Too low of a number uses too much CPU time making the screen laggy, too high makes it out of date.<br>50 is the minimum, there is no checked maximum. If this is missing 100 is the default<br>
 
 * ** MAX_LINEAR_VELOCITY = 1.2<br>The maximuim velocity that the machine can be continuously JOGGED at<br>
