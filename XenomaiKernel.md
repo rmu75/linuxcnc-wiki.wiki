@@ -31,18 +31,25 @@ John Morris has put up an experimental Ubuntu package repository containing Xeno
 
 To be sure your Xenomai kernel is behaving as expected, run the regression tests whenever you install a new kernel or new hardware.  All tests, with the exception of <tt>clocktest -C 42 -T 30</tt>, should always pass.  The test script will stop upon failure of any test.
 
-On Debian or Ubuntu:
+If a test fails, please make a bug report to the Xenomai mailing list:  [http://www.xenomai.org/mailman/listinfo/xenomai](http://www.xenomai.org/mailman/listinfo/xenomai)  Be sure to put the output of the regression test (incl. command line), kernel config (<tt>/boot/config-*</tt>) and output of <tt>dmesg</tt> on e.g. pastebin and provide links to them in your bug report.
+
+### Debian or Ubuntu
+
+Light load:
 
   sudo xeno-regression-test -l "/usr/lib/xenomai/testsuite/dohell -m /tmp 100" -t 2
 
-On <nowiki>RedHat-like distros</nowiki>, 64-bit:
+Heavy load, using <tt>ltp</tt>:
+
+  sudo apt-get install ltp
+  sudo xeno-regression-test -l "dohell -m /tmp -l /usr/lib/ltp/tools" -t 2
+
+### <nowiki>RedHat-like distros</nowiki>
+
+64-bit:
 
   sudo xeno-regression-test -l "/usr/lib64/xenomai/dohell -m /tmp 100" -t 2
 
-On <nowiki>RedHat-like distros</nowiki>, 32-bit:
+32-bit:
 
   sudo xeno-regression-test -l "/usr/lib/xenomai/dohell -m /tmp 100" -t 2
-
-If a test fails, please make a bug report to the Xenomai mailing list:  [http://www.xenomai.org/mailman/listinfo/xenomai](http://www.xenomai.org/mailman/listinfo/xenomai)  Be sure to put the output of the regression test (incl. command line), kernel config (<tt>/boot/config-*</tt>) and output of <tt>dmesg</tt> on e.g. pastebin and provide links to them in your bug report.
-
-If all tests run successfully, you can be fairly sure that Xenomai is running correctly.
