@@ -47,7 +47,7 @@ updates <i>ser_out</i> during the falling edge of latch and <i>clock</i> signals
 on the rising edge of <i>clock</i>.  When all the data has been read and written, a final <i>latch</i> pulse is given to
 expose the newly shifted values onto the shift register output pins.  
 
-The entire shifting sequence is repeated every millisecond.  There are two adjustable parameters to the
+The entire shifting sequence is repeated every millisecond, giving me a 1kHz sampling rate.  There are two adjustable parameters to the
 HAL component, <i>shift_period</i> and <i>update_period</i> that are used to adjust its timings.  The <i>shift_period</i>
 specifies the duration of the clock and latch pulses, in units of base-periods.  The default value is 3.
 The <i>update_period</i> specifies the time delay between shifting sequences, also in units of base-periods.
@@ -71,5 +71,11 @@ Then the 4 pins are networked to your parallel port or digital ip card:
    net lrio-data-latch lsrio16.0.latch => parport.0.pin-17-out
 
 After that, you are free to network your data to the in* and out* ports of the HAL component.  Don't forget that data going into the lsrio16.*.in* pins gets presented on the shift register output lines, and the data going into the shift register input lines gets presented on the lsrio16.*.out* pins.
+
+### Example
+![HAL%20Scope%20Fans.png]({{ site.baseurl }}/images/HAL%20Scope%20Fans.png)
+
+The figure above shows the output of 3 cooling fan tachometers being read through the shift register port expander and displayed on HAL Scope.  The pulses are easily resolved with a 1kHz sampling rate, and will be used to detect fan failure.  Other tasks are even less sensitive to latency, such as: Spindle On/Off control, button press detection, AC-Good signals, Overtemp Alarms, and Flood and Mist coolant control.
+
 
 -Kip Shaffer
