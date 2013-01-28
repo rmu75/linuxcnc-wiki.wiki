@@ -38,20 +38,20 @@ and vice-versa.
 upload:lsrio16_timing.gif
 
 The diagram above details the way in which the HAL component shifts the data serially.  The shift
-register places the most significant bit (MSB) onto <i>ser_in</i> on the rising edge of the latch pin.  On each
+register places the most significant bit (MSB) onto <i>ser_in</i> on the rising edge of the <i>latch</i> pin.  On each
 successive rising edge of the <i>clock</i> pin, the shift register places subsequent bits.  Data from <i>ser_in</i> is
 placed on the Out pins of the HAL component.
 
 Simultaneously, the HAL component reads the values of it's In pins and places the values on <i>ser_out</i>.  It
 updates <i>ser_out</i> during the falling edge of latch and <i>clock</i> signals.  The shift register reads these values
-on the rising edge of <i>clock</i>.  When all the data has been read and written, a final latch pulse is given to
+on the rising edge of <i>clock</i>.  When all the data has been read and written, a final <i>latch</i> pulse is given to
 expose the newly shifted values onto the shift register output pins.  
 
 The entire shifting sequence is repeated every millisecond.  There are two adjustable parameters to the
 HAL component, <i>shift_period</i> and <i>update_period</i> that are used to adjust its timings.  The <i>shift_period</i>
-specifies the duration of the clock and latch pulses, in units of servo-periods.  The default value is 3.
-The <i>update_period</i> specifies the time delay between shifting sequences, also in units of servo-periods.
-The default value is 300.
+specifies the duration of the clock and latch pulses, in units of base-periods.  The default value is 3.
+The <i>update_period</i> specifies the time delay between shifting sequences, also in units of base-periods.
+The default value is 300.  Your latency may be longer or shorter depending on what thread you use, and how frequently it runs.
 
 upload:lsrio16.comp
 
@@ -60,7 +60,7 @@ LinuxCNC comes with a component generator called comp.  Compilation and installa
    sudo comp --install lsrio16.comp
 
 ### Configuration
-The HAL component is loaded and attached to a thread in the normal way.  In your config file:
+The HAL component is loaded and attached to a thread in the normal way.  Base-thread was used in this instance, to get low latency.  In your config file:
   loadrt lsrio16 count=1
   addf lsrio16.0 base-thread
 
