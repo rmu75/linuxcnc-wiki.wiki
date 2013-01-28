@@ -35,6 +35,8 @@ flowing in or out of the component, not the circuit.  This may cause some confus
 that information going IN to the HAL component will present itself on the Output of a shift register,
 and vice-versa.
 
+upload:lsrio16_timing.gif
+
 The diagram above details the way in which the HAL component shifts the data serially.  The shift
 register places the most significant bit (MSB) onto <i>ser_in</i> on the rising edge of the latch pin.  On each
 successive rising edge of the <i>clock</i> pin, the shift register places subsequent bits.  Data from <i>ser_in</i> is
