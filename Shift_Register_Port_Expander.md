@@ -13,6 +13,8 @@ The circuit used in this application includes two SIPO and two PISO shift regist
 16 output and 16 input lines.  To control these will require 3 digital output and 1 digital input line.  We
 used 74LS595 chips as our SIPO shift registers and 74LS597 chips for PISO.
 
+upload:Latching%20Shift%20Register%20IO.gif
+
 The 74LS597 shift registers require an additional control line to load the data onto the shift registers.
 This additional line does not require an additional I/O pin from the computer, as it can be created by
 inverting the RCLK signal.
