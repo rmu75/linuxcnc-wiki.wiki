@@ -299,6 +299,7 @@ If you use embedded gladevcp panels their pinname will be different.<br>
 When first started Gscreen prints it"s available HAL pins on it's debug page.<br>
 
 ## # Customization options
+[Gscreen Customization](Gscreen_Customization.html)
 ![gscreen_custom1.png]({{ site.baseurl }}/images/gscreen_custom1.png)<br>
 This is rapidly evolving...:<br>
 One thing to remember is if you use a custom screen option YOU are responsible for fixing it (if required) when updating linuxcnc.<br>
