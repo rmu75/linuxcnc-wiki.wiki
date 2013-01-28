@@ -40,6 +40,8 @@ Here is how to enable it and install the packages; these must be run as superuse
     # Install the xenomai-patched kernel
     apt-get install linux-image-3.5.7-xenomai-2.6.2.1
 
+I'm creating a new page here with more info:  [XenomaiKernelPackages](XenomaiKernelPackages.html)
+
 ## Running Xenomai regression tests
 
 To be sure your Xenomai kernel is behaving as expected, run the regression tests whenever you install a new kernel or new hardware.  All tests, with the exception of <tt>clocktest -C 42 -T 30</tt>, should always pass.  The test script will stop upon failure of any test.
