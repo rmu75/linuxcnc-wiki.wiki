@@ -66,4 +66,4 @@ Then the 4 pins are networked to your parallel port or digital ip card:
    net lsrio-clock-output lsrio16.0.clk => parport.0.pin-16-out
    net lrio-data-latch lsrio16.0.latch => parport.0.pin-17-out
 
-After that, you are free to network your data to the in* and out* ports of the HAL component.  Don't forget that data from the lsrio16.*.in* pins gets presented on the shift register output lines, and the data coming in from the shift register input lines gets presented on the lsrio16.*.out* pins.
+After that, you are free to network your data to the in* and out* ports of the HAL component.  Don't forget that data going into the lsrio16.*.in* pins gets presented on the shift register output lines, and the data going into the shift register input lines gets presented on the lsrio16.*.out* pins.
