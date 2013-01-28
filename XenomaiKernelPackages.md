@@ -1,6 +1,6 @@
 # Xenomai Kernel Packages
 
-John Morris (zultron on IRC) has put up a temporary Ubuntu package repository containing Xenomai packages.  Here is more information.
+John Morris (zultron on freenode) has put up a temporary Ubuntu package repository containing Xenomai packages.  Here is more information.
 
 ## About
 
