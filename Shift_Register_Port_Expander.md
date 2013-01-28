@@ -47,6 +47,8 @@ specifies the duration of the clock and latch pulses, in units of servo-periods.
 The <i>update_period</i> specifies the time delay between shifting sequences, also in units of servo-periods.
 The default value is 300.
 
+upload:lsrio16.comp
+
 ### Compilation
 LinuxCNC comes with a component generator called comp.  Compilation and installation can be completed in one step:
    sudo comp --install lsrio16.comp
@@ -62,4 +64,4 @@ Then the 4 pins are networked to your parallel port or digital ip card:
    net lsrio-clock-output lsrio16.0.clk => parport.0.pin-16-out
    net lrio-data-latch lsrio16.0.latch => parport.0.pin-17-out
 
-After that, you are free to network your data to the in* and out* ports of the HAL component.
+After that, you are free to network your data to the in* and out* ports of the HAL component.  Don't forget that data from the lsrio16.*.in* pins gets presented on the shift register output lines, and the data coming in from the shift register input lines gets presented on the lsrio16.*.out* pins.
