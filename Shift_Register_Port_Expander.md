@@ -28,6 +28,8 @@ and timing pulses required to drive the circuitry.  If your circuit is attached 
 you would configure this HAL component's serial pins to the HAL pins of your printer port.  Likewise
 for a digital IO card.
 
+upload:lsrio16_schematic.gif
+
 One important note about the HAL component.  The terms 'in' and 'out' refer to the direction of data
 flowing in or out of the component, not the circuit.  This may cause some confusion.  But just know
 that information going IN to the HAL component will present itself on the Output of a shift register,
