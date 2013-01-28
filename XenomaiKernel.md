@@ -25,7 +25,7 @@ The [XenomaiKernelPackageFromTarball](XenomaiKernelPackageFromTarball.html) reci
 
 ## Experimental Ubuntu Xenomai kernel package repository
 
-John Morris has put up a temporary Ubuntu package repository containing Xenomai packages.  See [XenomaiKernelPackages](XenomaiKernelPackages.html) for more information.
+John Morris has put up an experimental Ubuntu package repository containing Xenomai packages.  See [XenomaiKernelPackages](XenomaiKernelPackages.html) for more information.
 
 ## Running Xenomai regression tests
 
