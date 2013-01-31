@@ -107,9 +107,8 @@ class GLCanon(Translated, [ArcsToSegmentsMixin):](ArcsToSegmentsMixin):.html)
 </pre></td></tr></table></html>
 
 ### # The tool tip image is on the wrong side of the tool's control point
-### glcanon.py
-
 Study of how tool orientation 9 is drawn
+### glcanon.py
 <html><table style="border:1px solid black; background-color:#ccddff; padding:10px;"><tr><td>
 <pre>
 ...
@@ -121,9 +120,11 @@ Study of how tool orientation 9 is drawn
             glEnd()
 ...
 </pre></td></tr></table></html>
+<br>
 This image shows a circle using the same GL_TRIANGLE_FAN method except at 30 degree increments.<br>
 ![to9_fan-1.png]({{ site.baseurl }}/images/to9_fan-1.png) <br>
 This sheds light on the other tool orientations which prompts a proper fix.<br>
+...<br>
 The fix was easier than I thought. I copied the existing orientation map and swapped settings for 2 and 3, 6 and 8, and 1 and 4. Easy peasy.
 ### glcanon.py
 <html><table style="border:1px solid black; background-color:#ccddff; padding:10px;"><tr><td>
@@ -218,5 +219,38 @@ fix for grid<br>
 ### # The part X axis extent bar is reversed
 Fixed by Rogge
 
+### # G5x application of X offset reversed
+### glcanon.py
+<html><table style="border:1px solid black; background-color:#ccddff; padding:10px;"><tr><td>
+<pre>
+...
+class [GlCanonDraw:](GlCanonDraw:.html)
+    colors = {
+        'traverse': (0.30, 0.50, 0.50),
+...
+    def redraw(self):
+        s = self.stat
+        s.poll()
+...
+        if self.get_show_live_plot() or self.get_show_program():
+
+            alist = self.dlist(('axes', self.get_view()), gen=self.draw_axes)
+            glPushMatrix()
+            if self.get_show_relative() and (s.g5x_offset[0] or s.g5x_offset[1] or s.g5x_offset[2] or
+                                             s.g92_offset[0] or s.g92_offset[1] or s.g92_offset[2] or
+                                             s.rotation_xy):
+                olist = self.dlist('draw_small_origin',
+                                        gen=self.draw_small_origin)
+                glCallList(olist)
+                g5x_offset = self.to_internal_units(s.g5x_offset)[:3]
+                <span style=background-color:#ffff88>if  self.is_rear_tool_post_lathe():</span>
+                    <span style=background-color:#ffff88>g5x_offset[0] *= -1</span>
+                g92_offset = self.to_internal_units(s.g92_offset)[:3]
+...
+</pre></td></tr></table></html>
+
+<br>
+Other features may need work, such as G92?
+<br>
 
 Created 2013/01/23, Kirk Wallace
