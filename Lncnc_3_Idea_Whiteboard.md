@@ -145,6 +145,11 @@ Actually is (example from INI config manual):<br>
     # Correct Comment
     CORRECT = value
 
+===# Sample Gcode that just works ===
+We need to have sample gcode that works on a sample config without having to set the user system origin<br>
+People go to try the software out and it errors out with no real idea why.<br>
+It would also help if the software told you the common reason why running the Gcode would exceed limits.<bt>
+
 ## # Other
 ### # Appliance Mode
 Separate 'cut down' versions for ladder logic and CNC mode for simple 3 or 4 motor 3 axis machines.  The [RepRap/Makerbot](RepRap/Makerbot.html) communities have done this for some FDM (Filament Deposited Material) application uses.  These would be focused on 'small' implementations (like on Arduino Mega, [RaspberryPi](RaspberryPi.html) or similar without having a 'support computer' attached or with USB only type of attachment.  Yes, some of this is being done as separate projects, but rolling them into the mix as supported optional versions (hopefully supported with compile time flags, etc) could help proliferation of LinuxCNC as the backbone CNC support.
