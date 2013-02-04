@@ -4,6 +4,14 @@ Gremlin is a backplot application that may be used with user interfaces.<br>
 
 For now, this will be a place for notes on particular issues with Gremlin. Hopefully, it will become a comprehensive reference that may be used to create a formal entry into the manual.
 
+## Soft Limit Box and Tool Offsets
+While using Gremlin, I had instances where the tool would travel across the soft limit lines. If the soft limit values in the .ini file are set to match the machine's firm limits (limit sensors) or hard limits (physical contact with housings or bumpers), the soft limits can provide a safer and more convenient means to deal with running to an end of travel. With the proper settings, the firm or hard limits should never be crossed. This seems to work physically, but not virtually on the display. Analyzing the problem seems to come down to how tool offsets are or are not handled. Here is an example.
+<html><table><tr>
+<td style="padding:10px;"><img src="http://wiki.linuxcnc.org/uploads/G49_TLO_Off.png"><br>Figure 1</td>
+<td style="padding:10px;"><img src="http://wiki.linuxcnc.org/uploads/G43_TLO_On.png"><br>Figure 2</td>
+</tr></table></html>
+Using gedit on the .var file, I changed all register values to 0.000000, except for #5220 = 1.000000. This makes all coordinate systems (G53, G54-9) referenced to machine zero. I edited the .tbl file to zero all offsets except T1 with an offset of X=-1 and Z=-3. My configuration is for a lathe sim, so other axes don't matter. Figure 1 shows the tool and soft limit location (red dotted line) with G49, tool offsets Off. Figure 2 shows G40, tool offsets On. No axis motion happens when switching between G49 and G43, or at least until a position change is called, so in figure 2 the tool should still within the soft limit. Whether to, or how to fix this is unresolved.
+
 ## Adding Rear Tool Lathe Features
 Some features are needed for the development of a user interface for a lathe using a tool post or changer located behind the spindle. Primarily, the X axis direction has been changed so that the X plus direction points away from the normal operator position. The issues that come from this are:
 
