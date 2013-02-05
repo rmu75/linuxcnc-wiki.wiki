@@ -30,7 +30,6 @@ To enable the package repo and install the packages, these must be run as superu
     # The r8169 driver is finicky when driving an r8168 NIC, and won't drive it at 1Gb in any case.
     # For some reason, the Xenomai patches break it entirely.
     # If you have an r8168 and networking problems, install the correct r8168 driver:
-
     sudo apt-get install kmod-r8168-modules-3.5.7-xenomai-2.6.2.1
     sudo update-initramfs -u -k 3.5.7-xenomai-2.6.2.1
 
