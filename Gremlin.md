@@ -12,6 +12,43 @@ While using Gremlin, I had instances where the tool would travel across the soft
 </tr></table></html>
 Using gedit on the configuration's .var file, I changed all register values to 0.000000, except for #5220 = 1.000000. This makes all coordinate systems (G53, G54-9) origins at machine zero. I edited the .tbl file to zero all offsets except T1 with an offset of X=-1 and Z=-3. My configuration is for a lathe sim, so other axes don't matter. The configuration's limits are set to [AXIS_0], MIN_LIMIT = -7.0, MAX_LIMIT = 3.0; [AXIS_2], MIN_LIMIT = -8.0, MAX_LIMIT = 2.0. Figure 1 shows the tool and soft limit location (red dotted line) with G49, tool offsets Off. Figure 2 shows G40, tool offsets On. No axis motion happens when switching between G49 and G43, or at least until a position change is called, so in figure 2 the tool should still be within the soft limit. Whether or how to fix this is unresolved.
 
+## glcanon.py
+<html><table style="border:1px solid black; background-color:#ccddff; padding:10px;"><tr><td>
+<pre>
+...
+    def redraw(self):
+        s = self.stat
+        s.poll()
+
+        machine_limit_min, machine_limit_max = self.soft_limits()
+...
+        if self.get_show_limits():
+            print '*** Tool Offsets =', self.stat.tool_offset
+            glLineWidth(1)
+            glColor3f(1.0,0.0,0.0)
+            glLineStipple(1, 0x1111)
+            glEnable(GL_LINE_STIPPLE)
+            glBegin(GL_LINES)
+
+            if self.is_rear_tool_post_lathe():
+                x_dir = -1
+            else:
+                x_dir = 1
+            # Draw 3d box at soft limits for X, Y, and Z axes
+            glVertex3f(x_dir * (machine_limit_min[0]<span style=background-color:#ffff88> - self.stat.tool_offset[0]</span>), machine_limit_min[1]<span style=background-color:#ffff88> - self.stat.tool_offset[1]</span>, machine_limit_max[2]<span style=background-color:#ffff88> - self.stat.tool_offset[2]</span>)
+            glVertex3f(x_dir * (machine_limit_min[0]<span style=background-color:#ffff88> - self.stat.tool_offset[0]</span>), machine_limit_min[1]<span style=background-color:#ffff88> - self.stat.tool_offset[1]</span>, machine_limit_min[2]<span style=background-color:#ffff88> - self.stat.tool_offset[2]</span>)
+
+            glVertex3f(x_dir * (machine_limit_min[0]<span style=background-color:#ffff88> - self.stat.tool_offset[0]</span>), machine_limit_min[1]<span style=background-color:#ffff88> - self.stat.tool_offset[1]</span>, machine_limit_min[2]<span style=background-color:#ffff88> - self.stat.tool_offset[2]</span>)
+            glVertex3f(x_dir * (machine_limit_min[0]<span style=background-color:#ffff88> - self.stat.tool_offset[0]</span>), machine_limit_max[1]<span style=background-color:#ffff88> - self.stat.tool_offset[1]</span>, machine_limit_min[2]<span style=background-color:#ffff88> - self.stat.tool_offset[2]</span>)
+...
+</pre></td></tr></table></html>
+<br>
+![G43_TLO_On-2.png]({{ site.baseurl }}/images/G43_TLO_On-2.png)
+<br>
+Getting closer.
+<br>
+The grid may be harder because draw_grid_lines_permuted calls draw_grid_lines and it looks like a fix to draw_lines will break draw_lines_permuted.
+
 ## Adding Rear Tool Lathe Features
 Some features are needed for the development of a user interface for a lathe using a tool post or changer located behind the spindle. Primarily, the X axis direction has been changed so that the X plus direction points away from the normal operator position. The issues that come from this are:
 
