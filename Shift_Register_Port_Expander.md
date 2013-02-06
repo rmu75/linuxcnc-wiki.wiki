@@ -11,13 +11,22 @@ Also, the simple shift registers described above would not be very safe to use. 
 ### The Hardware
 The circuit used in this application includes two SIPO and two PISO shift registers, giving us a total of
 16 output and 16 input lines.  To control these will require 3 digital output and 1 digital input line.  We
-used 74LS595 chips as our SIPO shift registers and 74LS597 chips for PISO.
+used 74LS595 chips as our SIPO shift registers and 74LS597 chips for PISO.  LS series chips are obsoltete.
+We recommend using a current set of chips, such as the 74HCT595 and 74HCT597 or equivalent.
 
 upload:Latching%20Shift%20Register%20IO.gif
 
 The 74LS597 shift registers require an additional control line to load the data onto the shift registers.
 This additional line does not require an additional I/O pin from the computer, as it can be created by
-inverting the RCLK signal.
+inverting the RCLK signal with an inverter, like the 7404.
+
+Pin names on the chips may be different than as shown.  On a current datasheet I see the following names:
+    STCP = Storage Register Clock, I referred to as 'Latch', formerly 'RCLK'
+    SHCP = Shift register clock, formerly 'SRClock'
+    DS = Serial data Input, formerly 'Ser'
+    PL = Parallel Load, formerly 'SRLoad'
+
+Other pins such as <i>Output Enable</i> and <i>Reset</i> should be tied high or low as appropriate.
 
 ### The Software
 The HAL component used to drive the circuitry is called 'LSRIO16' (Latching Shift Register I/O  16
