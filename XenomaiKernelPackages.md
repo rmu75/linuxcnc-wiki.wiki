@@ -40,7 +40,7 @@ Please run the regression tests as described in [XenomaiKernel](XenomaiKernel.ht
 
 ## # Latency spikes and SMI
 
-If you experience spikes of high latencies, the system may have an SMI-enabled chipset.  For more info, see [FixingSMIIssues](FixingSMIIssues.html) and [[README.SMI](http://cvs.gna.org/cvsweb/magma/base/arch/i386/calibration/README.SMI?rev=1.6;content-type=text%2Fplain;cvsroot=rtai)].
+If you experience spikes of high latencies, the system may have an SMI-enabled chipset.  For more info, see [FixingSMIIssues](FixingSMIIssues.html) and [README.SMI](http://cvs.gna.org/cvsweb/magma/base/arch/i386/calibration/README.SMI?rev=1.6;content-type=text%2Fplain;cvsroot=rtai).
 
 SMIs may be disabled on the system.  '''This may be dangerous!'''  See the warnings at [FixingSMIIssues#Turning_off_SMI_may_be_dangerous.](FixingSMIIssues#Turning_off_SMI_may_be_dangerous..html)  The PPA contains a utility <tt>smictrl</tt> that can manipulate the SMI register flags.  It is essentially straight from the Xenomai kernel code (same as RTAI code) and manipulates the register with <tt>libpci</tt>.
 
