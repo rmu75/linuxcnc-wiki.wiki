@@ -37,6 +37,22 @@ To enable the package repo and install the packages, these must be run as superu
 
 Please run the regression tests as described in [XenomaiKernel](XenomaiKernel.html) to ensure Xenomai is working correctly.  Please report both success and failure, with info about your hardware (especially 32/64 bit, CPU, number of CPUs and chipset) and a pastebin of the regression run to the mailing list.
 
+## Latency spikes and SMI
+
+If you experience spikes of high latencies, the system may have an SMI-enabled chipset.  For more info, see [FixingSMIIssues](FixingSMIIssues.html) and [[README.SMI](http://cvs.gna.org/cvsweb/magma/base/arch/i386/calibration/README.SMI?rev=1.6;content-type=text%2Fplain;cvsroot=rtai)].
+
+SMIs may be disabled on the system.  '''This may be dangerous!'''  See the warnings at [FixingSMIIssues#Turning_off_SMI_may_be_dangerous.](FixingSMIIssues#Turning_off_SMI_may_be_dangerous..html)  The PPA contains a utility <tt>smictrl</tt> that can manipulate the SMI register flags.  It is essentially straight from the Xenomai kernel code (same as RTAI code) and manipulates the register with <tt>libpci</tt>.
+
+    # install the smictrl package
+    sudo apt-get install smictrl
+    # check if chipset is SMI-enabled and which flags are set
+    # will return a hex number like 0000202b
+    smictrl
+    # turn off SMIs globally; outputs new and old values
+    smictrl -s 0
+
+On some machines, the BIOS locks down SMIs, and they may not be manipulated outside the BIOS.  There is not workaround for this.
+
 ## Remaining problems
 
 There are a few remaining problems to fix.  Package dependencies are still missing, and there are a few more things on the wish-list aimed at package maintainers (see the README file in the git repo or source packages).
