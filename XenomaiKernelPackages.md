@@ -3,7 +3,7 @@
 
 John Morris (zultron on freenode) has put up a temporary Ubuntu package repository containing Xenomai packages.  Here is more information.
 
-## About
+## # About
 
 The packages in this PPA are '''experimental''', ready for '''alpha testing ONLY!'''
 
@@ -12,7 +12,7 @@ The packages in this PPA are '''experimental''', ready for '''alpha testing ONLY
 * Xenomai version:  v2.6.2.1, released 2013/01/25
 * Kernel version:  v3.5.7 vanilla
 
-## Installing
+## # Installing
 
 To enable the package repo and install the packages, these must be run as superuser:
 
@@ -34,11 +34,11 @@ To enable the package repo and install the packages, these must be run as superu
     sudo apt-get install kmod-r8168-modules-3.5.7-xenomai-2.6.2.1
     sudo update-initramfs -u -k 3.5.7-xenomai-2.6.2.1
 
-## Testing
+## # Testing
 
 Please run the regression tests as described in [XenomaiKernel](XenomaiKernel.html) to ensure Xenomai is working correctly.  Please report both success and failure, with info about your hardware (especially 32/64 bit, CPU, number of CPUs and chipset) and a pastebin of the regression run to the mailing list.
 
-## Latency spikes and SMI
+## # Latency spikes and SMI
 
 If you experience spikes of high latencies, the system may have an SMI-enabled chipset.  For more info, see [FixingSMIIssues](FixingSMIIssues.html) and [[README.SMI](http://cvs.gna.org/cvsweb/magma/base/arch/i386/calibration/README.SMI?rev=1.6;content-type=text%2Fplain;cvsroot=rtai)].
 
@@ -54,17 +54,17 @@ SMIs may be disabled on the system.  '''This may be dangerous!'''  See the warni
 
 On some machines, the BIOS locks down SMIs, and they may not be manipulated outside the BIOS.  There is not workaround for this.
 
-## Remaining problems
+## # Remaining problems
 
 There are a few remaining problems to fix.  Package dependencies are still missing, and there are a few more things on the wish-list aimed at package maintainers (see the README file in the git repo or source packages).
 
-## Future availability
+## # Future availability
 
 John plans to continue maintaining the kernel .configs for Xenomai and to maintain packages for <nowiki>RedHat-like</nowiki> distros.  For <nowiki>Ubuntu/Debian</nowiki> users, he is hiring someone to fix remaining problems, to build packages for all current releases, and to update the packages for future releases of Xenomai.
 
 The Xenomai devs have expressed interest in hosting the <nowiki>RedHat</nowiki> packages on xenomai.org, and have begun packaging for Debian and Ubuntu.  Between John's efforts, official Xenomai support, and the transparency of the packaging approach (see next section), sustained availability of updated packages will be ensured.
 
-## Packaging approach
+## # Packaging approach
 
 The philosophy behind the kernel package is that it should be recreatable from scratch and easily upgradeable, so that there is never a situation where the <nowiki>LinuxCNC</nowiki> community is stuck on an old kernel.
 
