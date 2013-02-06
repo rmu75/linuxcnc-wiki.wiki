@@ -1,4 +1,5 @@
 # Xenomai Kernel Packages
+<toc>
 
 John Morris (zultron on freenode) has put up a temporary Ubuntu package repository containing Xenomai packages.  Here is more information.
 
