@@ -51,3 +51,7 @@ To reduce human error while testing, a script to gather system information and r
 * ** PS/2 mouse and graphics events increased jitter
 * ** USB mouse did not
 * xeno-regr-test:  short run; <9us latency
+
+## Packaging issues
+
+* Michael reports signing key breakage on squeeze
