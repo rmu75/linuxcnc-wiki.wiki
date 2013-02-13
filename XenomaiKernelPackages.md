@@ -1,16 +1,17 @@
 # Xenomai Kernel Packages
 <toc>
 
-John Morris (zultron on freenode) has put up a temporary Ubuntu package repository containing Xenomai packages.  Here is more information.
+John Morris (zultron on freenode) has put up package repositories containing Xenomai packages for Precise, Squeeze and Lucid.
 
 ## # About
 
 The packages in this PPA are '''experimental''', ready for '''alpha testing ONLY!'''
 
-* Distro:  Ubuntu Precise
+* Distros:  Ubuntu Precise and Lucid;  Debian Squeeze
 * Architectures:  i686 and amd64
 * Xenomai version:  v2.6.2.1, released 2013/01/25
 * Kernel version:  v3.5.7 vanilla
+* Variants:  an 'Ubuntuized' version is available if it becomes needed
 
 ## # Installing
 
@@ -63,7 +64,7 @@ There are a few remaining problems to fix.  Package dependencies are still missi
 
 ## # Future availability
 
-John plans to continue maintaining the kernel .configs for Xenomai and to maintain packages for <nowiki>RedHat-like</nowiki> distros.  For <nowiki>Ubuntu/Debian</nowiki> users, he is hiring someone to fix remaining problems, to build packages for all current releases, and to update the packages for future releases of Xenomai.
+John plans to continue maintaining the kernel .configs for Xenomai and to maintain packages for <nowiki>RedHat-like</nowiki> distros.  For <nowiki>Ubuntu/Debian</nowiki> users, he will support these packages for all current releases, and to update the packages for future releases of Xenomai, until someone else volunteers, hopefully soon.
 
 The Xenomai devs have expressed interest in hosting the <nowiki>RedHat</nowiki> packages on xenomai.org, and have begun packaging for Debian and Ubuntu.  Between John's efforts, official Xenomai support, and the transparency of the packaging approach (see next section), sustained availability of updated packages will be ensured.
 
