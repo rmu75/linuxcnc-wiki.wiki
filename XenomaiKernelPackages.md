@@ -16,9 +16,13 @@ The packages in this PPA are '''experimental''', ready for '''alpha testing ONLY
 
 To enable the package repo and install the packages, these must be run as superuser:
 
+    # Set CODENAME as appropriate for your environment
+    # should be one of 'precise', 'lucid', 'squeeze'; set manually if you get something different
+    CODENAME=$(lsb_release -cs); echo $CODENAME
     # Add the repository to /etc/apt/sources.list
-    echo "deb [http://distro.zultron.com/zultron/cadcam/debian](http://distro.zultron.com/zultron/cadcam/debian) precise main" >> /etc/apt/sources.list
-    echo "deb-src [http://distro.zultron.com/zultron/cadcam/debian](http://distro.zultron.com/zultron/cadcam/debian) precise main" >> /etc/apt/sources.list
+    # Below example is for precise; replace 'precise' with 'lucid' or 'squeeze' as needed
+    echo "deb [http://deb.machinekit.net/$CODENAME](http://deb.machinekit.net/$CODENAME) $CODENAME main" >> /etc/apt/sources.list
+    echo "deb-src [http://deb.machinekit.net/$CODENAME](http://deb.machinekit.net/$CODENAME) $CODENAME main" >> /etc/apt/sources.list
     # update the package list
     apt-get update
     # Install the package containing the signing keys; answer 'y' to install despite missing keys
