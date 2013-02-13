@@ -28,7 +28,7 @@ To reduce human error while testing, a script to gather system information and r
 * Reported by skunkworks and Schooner/ArcEye
 * Michael's description on Xeno mailing list [http://www.xenomai.org/pipermail/xenomai/2013-February/027675.html](http://www.xenomai.org/pipermail/xenomai/2013-February/027675.html)
 * * Henri Roosen's reply fixes skunkworks:  add <tt>idle=poll</tt> to the kernel command-line
-* * Also recomments using <tt>nohlt</tt>; Jan Kiszka says it will burn power
+* * Henri also uses <tt>nohlt</tt>; Jan Kiszka says that will burn power; <tt>idle=poll</tt> was sufficient for skunkworks
 
 
 ## Places to explore
