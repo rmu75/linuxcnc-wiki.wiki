@@ -1,8 +1,9 @@
 # Xenomai Kernel Testing
+<toc>
 
 Notes to keep the various machines and problems straight during first tests of the Xenomai kernel packages and the LinuxCNC Xenomai threads port
 
-## Testing script
+## # Testing script
 
 To reduce human error while testing, a script to gather system information and run tests is needed.
 
@@ -19,7 +20,7 @@ To reduce human error while testing, a script to gather system information and r
 
 * i-pipe tracer [http://xenomai.org/index.php/I-pipe:Tracer](http://xenomai.org/index.php/I-pipe:Tracer)
 
-## Issues
+## # Issues
 
 ### CPU hog
 
@@ -31,13 +32,13 @@ To reduce human error while testing, a script to gather system information and r
 * * Henri also uses <tt>nohlt</tt>; Jan Kiszka says that will burn power; <tt>idle=poll</tt> was sufficient for skunkworks
 
 
-## Places to explore
+## # Places to explore
 
 * UP kernel packages
 * Other deb-like distros:  squeeze, lucid, precise
 * non-PAE kernels are slow:  [http://www.xenomai.org/pipermail/xenomai/2013-February/027678.html](http://www.xenomai.org/pipermail/xenomai/2013-February/027678.html)
 
-## Machines
+## # Machines
 
 ### Schooner's P4 2.4GHz UP
 
@@ -52,6 +53,6 @@ To reduce human error while testing, a script to gather system information and r
 * ** USB mouse did not
 * xeno-regr-test:  short run; <9us latency
 
-## Packaging issues
+## # Packaging issues
 
 * Michael reports signing key breakage on squeeze
