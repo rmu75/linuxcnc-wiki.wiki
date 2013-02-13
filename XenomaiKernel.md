@@ -55,3 +55,7 @@ There is no <tt>ltp</tt> package for EL6, so only light load testing is availabl
 32-bit:
 
   sudo xeno-regression-test -l "/usr/lib/xenomai/dohell -m /tmp 100" -t 2
+
+## Testing notes
+
+A page for recording data about initial testing [XenomaiKernelTesting](XenomaiKernelTesting.html)
