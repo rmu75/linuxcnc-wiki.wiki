@@ -15,14 +15,27 @@ To reduce human error while testing, a script to gather system information and r
 
 * xeno-regression-test, LinuxCNC latency-test (text version), unit tests
 
+### Other tools
+
+* i-pipe tracer [http://xenomai.org/index.php/I-pipe:Tracer](http://xenomai.org/index.php/I-pipe:Tracer)
+
 ## Issues
 
-* CPU hog:  skunkworks and Schooner/ArcEye
+### CPU hog
+
+* Issue is with idle loop.  Keeping CPU at 100% prevents CPU from going into idle loop.
+* * Related to latency of transitions of the cpu's idle states
+* Reported by skunkworks and Schooner/ArcEye
+* Michael's description on Xeno mailing list [http://www.xenomai.org/pipermail/xenomai/2013-February/027675.html](http://www.xenomai.org/pipermail/xenomai/2013-February/027675.html)
+* * Henri Roosen's reply fixes skunkworks:  add <tt>idle=poll</tt> to the kernel command-line
+* * Also recomments using <tt>nohlt</tt>; Jan Kiszka says it will burn power
+
 
 ## Places to explore
 
 * UP kernel packages
 * Other deb-like distros:  squeeze, lucid, precise
+* non-PAE kernels are slow:  [http://www.xenomai.org/pipermail/xenomai/2013-February/027678.html](http://www.xenomai.org/pipermail/xenomai/2013-February/027678.html)
 
 ## Machines
 
