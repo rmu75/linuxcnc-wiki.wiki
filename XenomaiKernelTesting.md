@@ -9,7 +9,7 @@ To reduce human error while testing, a script to gather system information and r
 
 ### System information
 
-* dmesg, lspci -vv, /proc/cpuinfo, dmidecode -t 4, lsb_release -a, /proc/devices, lsusb, lsmod, free -m, report-hw
+* dmesg, lspci -vv, /proc/cpuinfo, dmidecode -t 4, lsb_release -a, /proc/devices, lsusb, lsmod, free -m, report-hw, /proc/cmdline
 * How to capture HID devices?
 
 ### Testing
