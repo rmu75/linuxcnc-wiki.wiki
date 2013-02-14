@@ -30,27 +30,7 @@ This post might be useful: [http://www.anderswallin.net/2012/12/linuxcnc-on-ubun
 
 ### fetch and install the required packages
 
-Fetch the Xenomai 3.2.21 operating system and support packages:
-
-    $ cd /tmp
-    $ wget [http://static.mah.priv.at/public/xenomai-debs/linux-headers-3.2.21-xenomai+_0.2_i386.deb](http://static.mah.priv.at/public/xenomai-debs/linux-headers-3.2.21-xenomai+_0.2_i386.deb)
-    $ wget [http://static.mah.priv.at/public/xenomai-debs/linux-image-3.2.21-xenomai+_0.2_i386.deb](http://static.mah.priv.at/public/xenomai-debs/linux-image-3.2.21-xenomai+_0.2_i386.deb)
-    $ wget [http://static.mah.priv.at/public/xenomai-debs/libxenomai1_2.6.1_i386.deb](http://static.mah.priv.at/public/xenomai-debs/libxenomai1_2.6.1_i386.deb)
-    $ wget [http://static.mah.priv.at/public/xenomai-debs/libxenomai-dev_2.6.1_i386.deb](http://static.mah.priv.at/public/xenomai-debs/libxenomai-dev_2.6.1_i386.deb)
-    $ wget [http://static.mah.priv.at/public/xenomai-debs/xenomai-runtime_2.6.1_i386.deb](http://static.mah.priv.at/public/xenomai-debs/xenomai-runtime_2.6.1_i386.deb)
-
-Install them:
-    $ sudo dpkg -i *.deb
-
-Excecute this command to rebuild the initrd image - in theory this should happen automatically during the previous step, in practice the 10.04 dpkg command forgets to do it:
-
-    $  sudo update-initramfs -c -k 3.2.21-xenomai+
-
-make sure it will show up as a GRUB-entry when booting:
-
-    $ sudo update-grub
-
-Now reboot - the Xenomai-3.2.1 kernel should now show up in the grub menu.
+The instructions for installing the Xenomai kernel are at [XenomaiKernelPackages](XenomaiKernelPackages.html) .
 
 ### a basic Xenomai health check
 
