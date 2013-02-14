@@ -32,15 +32,20 @@ To enable the package repo and install the packages, these must be run as superu
     # Install the xenomai-patched kernel
     apt-get install linux-image-3.5.7-xenomai-2.6.2.1
 
-    # The r8169 driver is finicky when driving an r8168 NIC, and won't drive it at 1Gb in any case.
-    # For some reason, the Xenomai patches break it entirely.
-    # If you have an r8168 and networking problems, install the correct r8168 driver:
+### [RealTek](RealTek.html) r8168 NIC chipset problems
+
+The r8169 driver is finicky when driving an r8168 NIC, and won't drive it at 1Gb in any case.  The Xenomai patches break it entirely.
+
+If you have an r8168 and networking problems (or want full 1Gb speed), install the correct r8168 driver.  The r8169 may be loaded in the initrd, in which case the r8168 cannot be automatically loaded, because the two drivers conflict.  To fix this problem, the initrd must be rebuilt to include the r8168.
+
     sudo apt-get install kmod-r8168-modules-3.5.7-xenomai-2.6.2.1
     sudo update-initramfs -u -k 3.5.7-xenomai-2.6.2.1
 
 ## # Testing
 
 Please run the regression tests as described in [XenomaiKernel](XenomaiKernel.html) to ensure Xenomai is working correctly.  Please report both success and failure, with info about your hardware (especially 32/64 bit, CPU, number of CPUs and chipset) and a pastebin of the regression run to the mailing list.
+
+Testers are encouraged to discuss in #linuxcnc-devel or #xenomai on freenode.  Feel free to direct questions to mhaberler or zultron in those channels.
 
 ## # Latency spikes
 
@@ -74,7 +79,9 @@ On some machines, the BIOS locks down SMIs, and they may not be manipulated outs
 
 ## # Remaining problems
 
-There are a few remaining problems to fix.  Package dependencies are still missing, and there are a few more things on the wish-list aimed at package maintainers (see the README file in the git repo or source packages).
+* Package dependencies are still missing
+* There are a few more things on the wish-list aimed at package maintainers (see the README file in the git repo or source packages)
+* Schooner/ArcEye still has a couple of motherboards with high latencies that have not yet been solved
 
 ## # Future availability
 
