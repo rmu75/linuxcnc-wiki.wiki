@@ -32,6 +32,17 @@ To enable the package repo and install the packages, <b>the following commands m
     # Install the xenomai-patched kernel
     apt-get install linux-image-3.5.7-xenomai-2.6.2.1
 
+<b>Before you reboot, please verify if you have a r8168 Ethernet controller</b>. 
+
+Run this command:
+  $ lspci | grep 8168
+
+If the output contains something like this:
+
+   01:00.0 Ethernet controller: Realtek Semiconductor Co., Ltd. RTL8111/8168B PCI Express Gigabit Ethernet controller (rev 06)
+
+then make sure you read through the next section, and install that driver <b>before your reboot</b>.
+
 ### <nowiki>RealTek</nowiki> r8168 NIC chipset problems
 
 The r8169 driver is finicky when driving an r8168 NIC, and won't drive it at 1Gb in any case.  The Xenomai patches break it entirely.
