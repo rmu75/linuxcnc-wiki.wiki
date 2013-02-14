@@ -5,7 +5,7 @@ John Morris (zultron on freenode) has put up package repositories containing Xen
 
 ## # About
 
-The packages in this PPA are '''experimental''', ready for '''alpha testing ONLY!'''
+The packages in this PPA are '''beta test quality'''.
 
 * Distros:  Ubuntu Precise and Lucid;  Debian Squeeze
 * Architectures:  i686 and amd64
