@@ -32,7 +32,7 @@ To enable the package repo and install the packages, these must be run as superu
     # Install the xenomai-patched kernel
     apt-get install linux-image-3.5.7-xenomai-2.6.2.1
 
-### [RealTek](RealTek.html) r8168 NIC chipset problems
+### <nowiki>RealTek</nowiki> r8168 NIC chipset problems
 
 The r8169 driver is finicky when driving an r8168 NIC, and won't drive it at 1Gb in any case.  The Xenomai patches break it entirely.
 
