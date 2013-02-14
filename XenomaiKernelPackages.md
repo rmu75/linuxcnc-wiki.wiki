@@ -81,17 +81,17 @@ On some machines, the BIOS locks down SMIs, and they may not be manipulated outs
 
 * Package dependencies are still missing
 * There are a few more things on the wish-list aimed at package maintainers (see the README file in the git repo or source packages)
-* Schooner/ArcEye still has a couple of motherboards with high latencies that have not yet been solved
+* Schooner/<nowiki>ArcEye</nowiki> still has a couple of motherboards with high latencies that have not yet been solved
 
 ## # Future availability
 
-John plans to continue maintaining the kernel .configs for Xenomai and to maintain packages for <nowiki>RedHat-like</nowiki> distros.  For <nowiki>Ubuntu/Debian</nowiki> users, he will support these packages for all current releases, and to update the packages for future releases of Xenomai, until someone else volunteers, hopefully soon.
+John plans to continue maintaining the kernel .configs for Xenomai and to maintain packages for <nowiki>RedHat-like</nowiki> distros.  For <nowiki>Ubuntu/Debian</nowiki> users, he will support these packages for all current releases, and to update the packages for future releases of Xenomai, until someone else volunteers.  Please volunteer!
 
-The Xenomai devs have expressed interest in hosting the <nowiki>RedHat</nowiki> packages on xenomai.org, and have begun packaging for Debian and Ubuntu.  Between John's efforts, official Xenomai support, and the transparency of the packaging approach (see next section), sustained availability of updated packages will be ensured.
+The Xenomai devs have expressed interest in hosting the <nowiki>RedHat</nowiki> packages on xenomai.org, and have begun packaging for Debian.  Between John's efforts, official Xenomai support, and the transparency of the packaging approach (see next section), sustained availability of updated packages will be ensured.
 
 ## # Packaging approach
 
-The philosophy behind the kernel package is that it should be recreatable from scratch and easily upgradeable, so that there is never a situation where the <nowiki>LinuxCNC</nowiki> community is stuck on an old kernel.
+The philosophy behind the kernel package is that it should be recreatable from scratch and easily upgradeable, so that there is never again a situation where the <nowiki>LinuxCNC</nowiki> community is stuck on an old kernel.
 
 All upstream sources are easily accessible and all changes are well-documented so that recreating the work from scratch is trivial.
 
@@ -129,4 +129,4 @@ The kernel package <tt>/debian</tt> files are modified to apply those patches at
 
 ### Xenomai packages
 
-The Xenomai packages are built from the release tarballs.  There are just a few changes that must be made when building:  <tt>debian/changelog</tt> must be updated, and the <tt>--enable-dlopen-skins</tt> and <tt>--enable-x86-tsc</tt> options must be added to <tt>CONFIG_OPTS</tt> in the <tt>debian/rules</tt> file.
+The Xenomai packages are built from the release tarballs.  There are just a few changes that must be made when building:  <tt>debian/changelog</tt> must be updated, and the <tt>--enable-dlopen-skins</tt> and <tt>--enable-x86-tsc</tt> options must be added to <tt>CONFIG_OPTS</tt> in the <tt>debian/rules</tt> file.  The <tt>debconf</tt> version dependency must be backed down to 7 to build for Lucid.
