@@ -15,7 +15,7 @@ The packages in this PPA are '''beta test quality'''.
 
 ## # Installing
 
-To enable the package repo and install the packages, these must be run as superuser:
+To enable the package repo and install the packages, <b>the following commands must be run as superuser</b>:
 
     # Set CODENAME as appropriate for your environment
     # should be one of 'precise', 'lucid', 'squeeze'; set manually if you get something different
