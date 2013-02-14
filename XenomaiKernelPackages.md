@@ -42,11 +42,25 @@ To enable the package repo and install the packages, these must be run as superu
 
 Please run the regression tests as described in [XenomaiKernel](XenomaiKernel.html) to ensure Xenomai is working correctly.  Please report both success and failure, with info about your hardware (especially 32/64 bit, CPU, number of CPUs and chipset) and a pastebin of the regression run to the mailing list.
 
-## # Latency spikes and SMI
+## # Latency spikes
 
-If you experience spikes of high latencies, the system may have an SMI-enabled chipset.  For more info, see [FixingSMIIssues](FixingSMIIssues.html) and [README.SMI](http://cvs.gna.org/cvsweb/magma/base/arch/i386/calibration/README.SMI?rev=1.6;content-type=text%2Fplain;cvsroot=rtai).
+If you experience spikes of high latencies, there are a couple of issues that should be looked at first.
 
-SMIs may be disabled on the system.  '''This may be dangerous!'''  See the warnings at [FixingSMIIssues#Turning_off_SMI_may_be_dangerous.](FixingSMIIssues#Turning_off_SMI_may_be_dangerous..html)  The PPA contains a utility <tt>smictrl</tt> that can manipulate the SMI register flags.  It is essentially straight from the Xenomai kernel code (same as RTAI code) and manipulates the register with <tt>libpci</tt>.
+### Idle state transitions
+
+Large latency spikes (>100uS) may be seen on some CPUs when transitioning between idle states.  To test for this problem, while running <tt>latency-test</tt>, run the following loop in a shell:
+
+  while true; do echo "nothing" > /dev/null ; done
+
+Reset the counters in <tt>latency-test</tt>.  If latencies stay low while the above loop runs, and then spike again after stopping the loop, the latencies are caused by idle state transitions.
+
+The problem may be fixed by adding one or both of <tt>nohlt</tt> and <tt>idle=poll</tt> to the kernel command line, either manually in the grub menu or automatically at each boot of the Xenomai kernel in the grub configuration.
+
+### SMI
+
+SMI problems can also cause latency spikes >100uS.  For more info, see [FixingSMIIssues](FixingSMIIssues.html) and [README.SMI](http://cvs.gna.org/cvsweb/magma/base/arch/i386/calibration/README.SMI?rev=1.6;content-type=text%2Fplain;cvsroot=rtai).
+
+SMIs may be disabled on the system.  '''This may be dangerous!'''  See the warnings at [FixingSMIIssues#Turning_off_SMI_may_be_dangerous.](FixingSMIIssues#Turning_off_SMI_may_be_dangerous..html)  The PPA packages the <tt>smictrl</tt> utility, from Xenomai developer Jan Kiszka, that can manipulate the SMI register flags.  It is essentially the same code as the Xenomai and RTAI SMI workaround code and manipulates the SMI register through <tt>libpci</tt>.
 
     # install the smictrl package
     sudo apt-get install smictrl
