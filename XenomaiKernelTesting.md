@@ -37,6 +37,7 @@ To reduce human error while testing, a script to gather system information and r
 * UP kernel packages
 * Other deb-like distros:  squeeze, lucid, precise
 * non-PAE kernels are slow:  [http://www.xenomai.org/pipermail/xenomai/2013-February/027678.html](http://www.xenomai.org/pipermail/xenomai/2013-February/027678.html)
+* Better control of CPU idle transitions [http://biosbits.org/](http://biosbits.org/)
 
 ## # Machines
 
