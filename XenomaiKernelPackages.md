@@ -41,7 +41,16 @@ If the output contains something like this:
 
    01:00.0 Ethernet controller: Realtek Semiconductor Co., Ltd. RTL8111/8168B PCI Express Gigabit Ethernet controller (rev 06)
 
-then make sure you read through the next section, and install that driver <b>before your reboot</b>.
+then make sure you read through the next section, and install that driver <b>before your reboot</b>. If you do not follow this, there is a chance that the new kernel will come up without a stable network connection. In this case:
+
+* reboot
+* get grub attention by holding a shift key during boot
+* select a previously installed kernel
+* follow the steps in the next section
+* then reboot again into the Xenomai kernel.
+
+The network connection should now work reliably.
+
 
 ### <nowiki>RealTek</nowiki> r8168 NIC chipset problems
 
