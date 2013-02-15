@@ -15,6 +15,8 @@ The packages in this PPA are '''beta test quality'''.
 
 ## # Installing
 
+<b>if you have previously installed from John's debian repository</b>,  make sure to remove any lines containing "distro.zultron.com" from /etc/apt/sources.list and any files under /etc/apt/sources.list.d !
+
 To enable the package repo and install the packages, <b>the following commands must be run as superuser</b>:
 
     # Set CODENAME as appropriate for your environment
