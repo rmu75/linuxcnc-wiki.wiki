@@ -119,6 +119,8 @@ it reversed the axis direction controls, reversed the spindle direction controls
 ### # Better Error Message System
 It would be nice for the GUI to be able to erase error messages when the are fixed rather then asking the operator to clear them CMorley<br>
 Messages about being on limits for example should cleared when the machine is off the limits<br>
+### # Better support for GUI updates, like update messages
+It would be nice if linuxcnc had a better system for updating GUI information, such as when to reload the plot, when to update offset display pages, when the user system changes etc<br> For instance right now if you offset the origin you must explicitly reload the HAL_gremlin graphics plot. That means if we ever have a different plotter it will be broken untill one updates the program to reload the new plotter. It would be much better if linuxcnc sent a 'update plot' message every time it moves the origin<br>  
 ### # Support for Swiss Lathes.
 Support for programming independent movement of axis (or joints).-VNR
 
