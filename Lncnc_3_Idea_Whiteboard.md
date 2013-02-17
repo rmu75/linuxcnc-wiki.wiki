@@ -120,7 +120,9 @@ it reversed the axis direction controls, reversed the spindle direction controls
 It would be nice for the GUI to be able to erase error messages when the are fixed rather then asking the operator to clear them CMorley<br>
 Messages about being on limits for example should cleared when the machine is off the limits<br>
 ### # Better support for GUI updates, like update messages
-It would be nice if linuxcnc had a better system for updating GUI information, such as when to reload the plot, when to update offset display pages, when the user system changes etc<br> For instance right now if you offset the origin you must explicitly reload the HAL_gremlin graphics plot. That means if we ever have a different plotter it will be broken untill one updates the program to reload the new plotter. It would be much better if linuxcnc sent a 'update plot' message every time it moves the origin<br>  
+It would be nice if linuxcnc had a better system for updating GUI information, such as when to reload the plot, when to update offset display pages, when the user system changes etc<br> For instance right now if you offset the origin you must explicitly reload the HAL_gremlin graphics plot. That means if we ever have a different plotter it will be broken until one updates the program to reload the new plotter. It would be much better if linuxcnc sent a 'update plot' message every time it moves the origin<br>Another one is the fact you must switch from MDI to manual to MDI again to get linuxcnc to re-synch  the var file.<br>
+### # Direct commands for common GUI adjustments
+Right now we issue MDI command to do such things as origin shift. Not only does that then require you to be in MDI mode and homed but gives unhelpful error messages such as 'you can't issue MDI command till homed', which the user is not going to really understand since they have no idea there is a hidden MDI command to do this.<br> 
 ### # Support for Swiss Lathes.
 Support for programming independent movement of axis (or joints).-VNR
 
