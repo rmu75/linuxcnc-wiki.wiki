@@ -92,7 +92,7 @@ To access the webpage:
 
 Only tested in [FireFox](FireFox.html) and Chrome.  Will DEFINITELY NOT WORK with Internet Explorer. Point your browser at: 
 <pre>
-    [https://your-linuxcnc-computer-ip:8000/](https://your-linuxcnc-computer-ip:8000/)
+    [http://your-linuxcnc-computer-ip:8000/](http://your-linuxcnc-computer-ip:8000/)
 </pre>
 
 When prompted for a username and password, the username is:
