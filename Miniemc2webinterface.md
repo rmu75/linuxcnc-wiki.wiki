@@ -1,3 +1,6 @@
+## Note:
+The web interface is now cleanly integrated with the latest source. Please see [https://github.com/kinsamanka/linuxcnc-mirror/tree/emcweb](https://github.com/kinsamanka/linuxcnc-mirror/tree/emcweb)
+
 # How to port the miniemc2 web interface
 These steps were tested to work on RPI and x86 builds of <nowiki>LinuxCNC</nowiki>. Note that this is just a hack, improvements are needed to make this web interface work properly.
 
