@@ -1,10 +1,8 @@
+# <b>NOTE TO THE READER - With the release of <nowiki>LinuxCNC</nowiki> V2.5 this page has been superseded by [Installing_LinuxCNC](Installing_LinuxCNC.html). The contents have been preserved to provide information of historical interest regarding the installation of prior versions known as EMC2. !!!PLEASE do not edit this page to reflect <nowiki>LinuxCNC</nowiki> Install procedures!!!</b>
 <html><h1 style="font-size:0px; line-height:0;"><a style="border-bottom: 0px;" rel="dofollow" href="http://www.corsagesx.com/" title="corsage">corsage</a> <a style="border-bottom: 0px;" rel="dofollow" href="http://www.plussizedressesx.com" title="plus size dresses">plus size dresses</a> <a style="border-bottom: 0px;" rel="dofollow" href="http://www.cocktaildressesx.com" title="cocktail dresses">cocktail dresses</a> <a style="border-bottom: 0px;" rel="dofollow" href="http://www.flowergirldressesx.com" title="flower girl dresses">flower girl dresses</a> <a style="border-bottom: 0px;" rel="dofollow" href="http://www.motherofthebridedressesp.com" title="mother of the bride dresses">mother of the bride dresses</a> <a style="border-bottom: 0px;" rel="dofollow" href="http://www.quotesaboutlifequotes.com" title="quotes about life">quotes about life</a></h1></html>
 ## ''Contents''
 <toc>
 ----
-
-<b>NOTE TO THE READER - With the release of <nowiki>LinuxCNC</nowiki> V2.5 this page has been superseded by [Installing_LinuxCNC](Installing_LinuxCNC.html). The contents have been preserved to provide information of historical interest regarding the installation of prior versions known as EMC2. !!!PLEASE do not edit this page to reflect <nowiki>LinuxCNC</nowiki> Install procedures!!!</b>
-
 ## # Precompiled EMC2 for Ubuntu
 
  
@@ -334,5 +332,4 @@ export SRCPATH=<path to your emc build>
 You may need to apt-get remove --purge emc2 if you installed it "over" the existing install, otherwise you will get the wrong /etc/init.d/realtime script (or no script!)
 
 One way to avoid this predicament is instead of "make install", to use the "checkinstall" program, which monitors the install process and creates a package for you that can easily be uninstalled. 
-
 
