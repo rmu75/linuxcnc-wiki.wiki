@@ -145,3 +145,6 @@ Unsolved Issues
 * I was unable to set breakpoints in hal components (e.g. ddt). This is probably because they are loaded dynamically. (?)
 * You will probably need to set breakpoints in advance i.e. before starting rtapi_app. Disabled breakpoints can possibly not enabled again. This is also the case at my other real time programs, the reason is still unknown.
 </pre>
+
+Add .comp as C source file type
+[CDT/User/FAQ - Eclipse](http://wiki.eclipse.org/CDT/User/FAQ#How_can_I_add_another_extension_to_CDT_so_that_files_other_than_c.2Fcpp.2Fcc.2Fh_files_are_recognized_as_source_files.3F_My_compiler_needs_the_file_extension_to_be_.22xyz.22.2C_and_when_I_open_xyz_files_there_is_no_syntax_highlighting.)
