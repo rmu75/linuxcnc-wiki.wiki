@@ -50,7 +50,7 @@ the araisrobo USB/FPGA hardware) can be run.
 <tt>
 :. ../scripts/rip-environment
 :cd ../configs/araisrobo
-:THE_SIMULATOR_IS_NOT_WORKING, 2013-03-07: #linuxcnc xyza-sim.ini
+:2013-03-07: THE_SIMULATOR_IS_NOT_WORKING # linuxcnc xyza-sim.ini
 </tt>
 
 
