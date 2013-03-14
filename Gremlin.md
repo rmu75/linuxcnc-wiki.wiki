@@ -4,6 +4,10 @@ Gremlin is a backplot application that may be used with user interfaces.<br>
 
 For now, this will be a place for notes on particular issues with Gremlin. Hopefully, it will become a comprehensive reference that may be used to create a formal entry into the manual.
 
+## hershey.py?
+<html><img style="float:right" src="http://wiki.linuxcnc.org/uploads/hershey_font.png"></html>
+It took me a while to find out why hershey.py has the hershey name. The answer may be here: [http://en.wikipedia.org/wiki/Hershey_font](http://en.wikipedia.org/wiki/Hershey_font) and [http://www.ghostscript.com/doc/current/Hershey.htm](http://www.ghostscript.com/doc/current/Hershey.htm) . hershey.py has on-board the font data for digits 0-9, -, ., and upper-case letters G, X, Y, Z, U, V, W for labeling axes and the reference frame (for example G54).</td>
+
 ## Soft Limit Box and Tool Offsets
 While using Gremlin, I had instances where the tool would travel across the soft limit lines. If the soft limit values in the .ini file are set to match the machine's firm limits (limit sensors) or hard limits (physical contact with housings or bumpers), the soft limits can provide a safer and more convenient means to deal with running to an end of travel. With the proper settings, the firm or hard limits should never be crossed. This seems to work physically, but not virtually on the display. Analyzing the problem seems to come down to how tool offsets are or are not handled. Here is an example.
 <html><table><tr>
