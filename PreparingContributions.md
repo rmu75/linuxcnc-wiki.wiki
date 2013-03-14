@@ -82,6 +82,10 @@ architecture - follow these steps:
     $ dpkg-checkbuilddeps 
     $ fakeroot debian/rules binary
 
+If you have a multicore CPU, you might replace the last line by
+
+    $ DEB_BUILD_OPTIONS=parallel=<number of cores> fakeroot debian/rules binary
+
 This will run for a while and produce in the directory above emc2-dev
 the following files (version numbers might vary):
 
