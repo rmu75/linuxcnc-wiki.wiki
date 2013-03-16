@@ -81,7 +81,7 @@ Large latency spikes (>100uS) may be seen on some CPUs when transitioning betwee
 
 Reset the counters in <tt>latency-test</tt>.  If latencies stay low while the above loop runs, and then spike again after stopping the loop, the latencies are caused by idle state transitions.
 
-The problem may be fixed by adding one or both of <tt>nohlt</tt> and <tt>idle=poll</tt> to the kernel command line, either manually in the grub menu or automatically at each boot of the Xenomai kernel in the grub configuration.
+The problem may be fixed by adding one or both of <tt>'''nohlt'''</tt> and <tt>'''idle=poll'''</tt> to the kernel command line, either manually in the grub menu or automatically at each boot of the Xenomai kernel in the grub configuration.
 
 ### SMI
 
