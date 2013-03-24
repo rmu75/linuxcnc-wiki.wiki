@@ -165,6 +165,8 @@ Make sure you read the help carefully because it will explain how to label layer
 And with these files the Inkscape makes nice G-code:
 [http://dp.jstenback.com/gcode/](http://dp.jstenback.com/gcode/)
 
+2013-03-23  This link is broken
+
 Only issue is that the result is in inch, but with small modification in the
 python script:
 
