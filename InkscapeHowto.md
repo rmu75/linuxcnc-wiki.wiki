@@ -15,6 +15,9 @@ In addition to the two extensions within Inkscape, it is also possible to use ex
 
 * From Ubuntu package manager, install Inkscape or just run in console 'sudo apt-get install inkscape'
 * Get the latest version of Gcode Tools (extensions.tar.gz) from [here](http://www.cnc-club.ru/forum/viewtopic.php?f=15&t=35&start=0) for English users, and [here](http://www.cnc-club.ru/forum/viewtopic.php?f=15&t=34) for Russian users.
+
+Note:  Version 1.7 is the latest stable version.  Most of the directions below are based on v1.2.  For current instructions see the link above.  
+
 * Unpack it
 * With root priviledges, copy the following files to your /usr/share/inkscape/extensions directory (for Windows it's \Program Files\Inkscape\share\extensions\). 
 * *gcode_tools.inx
@@ -39,9 +42,18 @@ Here's simple tutorial how to convert path to Gcode:
 * ** Repeat if necessary
 * Once all objects in the selection are paths do Extensions->Gcode tools
 * * Fill in some parameters
+* ** Add a tool with "Tool Library" (v1.7 tool information is stored in a text box on the active layer)
+             to edit the tool information, 
+                zoom to the tool details on screen
+                select the text box containing the parameter to edit
+                Then TEXT > TEXT and FONTS (or shift + control + T)
+                Select the Text Tab on the popup window
+                Edit the text
+                Select APPLY
+
 * ** Filename and dir (If selected directory contains 'header' or 'footer' file they will be used as header and footer for your Gcode)
 * ** Units
-* ** Select "Curve to Gcode"
+* ** Select "Curve to Gcode" {v1.2} or "Path to Gcode"
 * Press Apply
 
 You will get a new group that contains a kind of preview of generated Gcode (straight lines (G01) are painted in red, arcs (G02 and G03) are painted in blue and green).
