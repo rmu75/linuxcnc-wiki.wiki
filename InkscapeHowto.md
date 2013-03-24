@@ -62,6 +62,8 @@ Here are some illustrations.
 
 ![g83147_005.png]({{ site.baseurl }}/images/g83147_005.png)
 
+This image is out of date - see the links for a current version.
+
 This tutorial does not cover all functions of the extension, there are much more of them such:
 
 * Scaling and offsetting
