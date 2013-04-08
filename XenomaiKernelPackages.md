@@ -66,7 +66,7 @@ If you have an r8168 and networking problems (or want full 1Gb speed), install t
 
 ### <nowiki>USB hid multitouch screen problems</nowiki>
 
-David Armstrong contributed the following fix:
+David Armstrong contributed the following fix (unsure this has anything to do with Xenomai, this looks like a rather generic driver installation problem -mah):
 
     It can happen that your device is not managed by hid-multitouch but you'd think it should.
  
