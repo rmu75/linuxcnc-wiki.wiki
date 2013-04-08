@@ -63,6 +63,33 @@ If you have an r8168 and networking problems (or want full 1Gb speed), install t
     sudo apt-get install kmod-r8168-modules-3.5.7-xenomai-2.6.2.1
     sudo update-initramfs -u -k 3.5.7-xenomai-2.6.2.1
 
+
+### <nowiki>USB hid multitouch screen problems</nowiki>
+
+David Armstrong contributed the following fix:
+
+    It can happen that your device is not managed by hid-multitouch but you'd think it should.
+ 
+    It can be because your device is in the table of supported hardware and tests show that hid-multitouch is not loaded. Or it can be because you have a new device that is not known to work but you just want to try. You can try this:
+
+    if lsusb shows your usb device then note the vendor and product id should be similar to  
+
+    Bus 005 Device 002: ID 0408:3001 Quanta Computer, Inc. Optical Touch Screen 
+    the vendor id is in this case '0408' and the product id '3001'
+
+    download load_hid_multitouch.sh and put it in /etc/udev.
+    then.
+    chmod 744 /etc/udev/load_hid_multitouch.sh
+
+    place file 41-hid-multitouch.rules and put it in /etc/udev/rules.d.
+    then
+    chmod 644 /etc/udev/rules.d/41-hid-multitouch.rules
+
+    using the vendor id and product id from running lsusb ...
+    Edit /etc/udev/rules.d/41-hid-multitouch.rules (insert your idVendor and idProduct, do not forget to remove the stars '*')
+    reload udev rules or reboot 
+
+
 ## # Testing
 
 Please run the regression tests as described in [XenomaiKernel](XenomaiKernel.html) to ensure Xenomai is working correctly.  Please report both success and failure, with info about your hardware (especially 32/64 bit, CPU, number of CPUs and chipset) and a pastebin of the regression run to the mailing list.
