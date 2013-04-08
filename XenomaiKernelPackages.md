@@ -89,6 +89,10 @@ David Armstrong contributed the following fix:
     Edit /etc/udev/rules.d/41-hid-multitouch.rules (insert your idVendor and idProduct, do not forget to remove the stars '*')
     reload udev rules or reboot 
 
+Files contributed by David:  
+    upload:readme 
+    upload:41-hid-multitouch.rules
+    upload:load_hid_multitouch.sh
 
 ## # Testing
 
