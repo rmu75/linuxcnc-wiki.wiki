@@ -299,44 +299,11 @@ If you use embedded gladevcp panels their pinname will be different.<br>
 When first started Gscreen prints it"s available HAL pins on it's debug page.<br>
 
 ## # Customization options
-
-![gscreen_custom1.png]({{ site.baseurl }}/images/gscreen_custom1.png)<br>
 [Gscreen Customization](Gscreen_Customization.html)<br>
 This is rapidly evolving...:<br>
-One thing to remember is if you use a custom screen option YOU are responsible for fixing it (if required) when updating linuxcnc.<br>
+![gscreen_custom1.png]({{ site.baseurl }}/images/gscreen_custom1.png)<br>
 
-* Local Glade files
-if present, local glade files in the config folder will be loaded instead of the stock glade files<br>
-There is a switch to set set the base name -c name or if you name them gscreen.glade you don't need the switch <br><br>
-Note when making changes it is far easier to add widgets then subtract widgets and still have the screen work properly<br>
-making objects 'not visible' is one way to change the display without getting errors - this won't always work some widgets will be set visible again<br>
-Changing the names of gscreens regular widgets is probably not gonna work well either - but moving a widget while keeping the name is usually workable<br>
-You can now tell Gscreen to just load the glade file and not connect it's internal signals to it - This allows gscreen to load any GTK builder saved glade file<br>
-This means you can display a completely custom screen<br>
-
-* handler files
-If present a handler file named gscreen_handler.py (or skinname_handler.py if using the switch) will be loaded and registered<br>
-only one file is allowed<br>
-There is a sample config called gscreen-gaxis<br>
-please see the gladevcp write-up about handler files<br><br>
-Here is gaxis and it's handler file:<br>
 ![gscreen-gaxis1.png]({{ site.baseurl }}/images/gscreen-gaxis1.png)
-![gaxis_handler1.png]({{ site.baseurl }}/images/gaxis_handler1.png)
-![gaxis_handler2.png]({{ site.baseurl }}/images/gaxis_handler2.png)
-<br>
-There are special functions Gscreen checks the handler file for.<br>
-
-* <b>initialize_widgets(self):</b><br> You can use this to set up any widgets and or call Gscreen's widget initialization function by adding 'self.gscreen.initialize_widgets' or add 'pass' so no widgets are initialized.<br>Gscreen's default initialization call now actually calls many separate functions. If you wish to incorporate some of those widgets then just call those functions directly. 
-
-* <b>initialize_pins(self):</b><br>Same idea for this - it initializes HAL pins
-
-* <b>periodic(self)</b><br>This is called every 50 milliseconds - use it to update your widgets/HAL pins. you can call Gscreen regular periodic afterwards too, self.gscreen.update_position() or just add pass to not update anything.<br>Gscreen's default initialization call now actually calls many separate functions. If you wish to incorporate some of those widgets then just call those functions directly.
-
-* <b>connect_signals(self,handlers):</b><br>Same idea again. If you are using a completely different screen the default Gscreen you must add this or gscreen will try to connect signals to widgets that are not there. Gscreen's default function is called with self.gscreen.connect_signals(handlers) If you wish to just add extra signals to your screen but still want the default ones call this first then add more signals. If you signals are simple (no user data passed) then you can also use the GLADE signal selection in the GLADE editor.
-
-* <b>on_tool_change(self,widget)</b><br> You can use this to override the manual tool change dialog -this is called when 'gscreen.tool-change' changes state.
-
-* <b>dialog_return(self,widget,displaytype,pinname):</b><br> use this to override any user message or manual tool change dialog. Called when the dialog is closed
 
 <b>Here is another screen : it's GTK widgets placed on top of a image file:</b><br>
 The axes DROs in this pic are actual numbers from a running linuxcnc<br><br>
