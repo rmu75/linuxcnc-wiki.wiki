@@ -149,7 +149,7 @@ Actually is (example from INI config manual):<br>
     # Correct Comment
     CORRECT = value
 
-===# Sample Gcode that just works ===
+### # Sample Gcode that just works
 We need to have sample gcode that works on a sample config without having to set the user system origin<br>
 People go to try the software out and it errors out with no real idea why.<br>
 It would also help if the software told you the common reason why running the Gcode would exceed limits.<bt>
