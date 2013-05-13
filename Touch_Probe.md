@@ -26,7 +26,7 @@ Links to home built touch probes
 
 [http://www.vdwalle.com/Norte](http://www.vdwalle.com/Norte)
     browse to the touch probe index;download the drawings of our Probe and the Probe-on-Steroids.ngc
-
+    A video Clip can be found on: [http://youtu.be/RZGP7zNWq-I](http://youtu.be/RZGP7zNWq-I)
 <br>
 
 The original Renishaw probe patent (now expired): 
@@ -38,6 +38,5 @@ The original Renishaw probe patent (now expired):
 This is a simple alternative for the balls/rod arrangement of the Renishaw touch probe.:
 
 upload:probe.jpeg
-
 
 
