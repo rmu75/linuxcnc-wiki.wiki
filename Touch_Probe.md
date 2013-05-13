@@ -24,6 +24,9 @@ Links to home built touch probes
 
 [http://www.cnczone.com/forums/digitizing_laser_digitizing/22837-cheap_home_made_touch_probe.html](http://www.cnczone.com/forums/digitizing_laser_digitizing/22837-cheap_home_made_touch_probe.html)
 
+[http://www.vdwalle.com/norte](http://www.vdwalle.com/norte)
+    browse to the touch probe index;download the drawings of our Probe and the Probe-on-Steroids.ngc
+
 <br>
 
 The original Renishaw probe patent (now expired): 
