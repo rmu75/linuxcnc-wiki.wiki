@@ -44,6 +44,21 @@ Heavy load, using <tt>ltp</tt>:
   sudo apt-get install ltp
   sudo xeno-regression-test -l "dohell -m /tmp -l /usr/lib/ltp/tools" -t 2
 
+### Debian wheezy
+
+Wheezy seems not to stock <tt>ltp</tt>. To build and run from source:
+
+  wget -O /tmp/ltp-full-20130503.tar.xz  [http://sourceforge.net/projects/ltp/files/LTP%20Source/ltp-20130503/ltp-full-20130503.tar.xz/download](http://sourceforge.net/projects/ltp/files/LTP%20Source/ltp-20130503/ltp-full-20130503.tar.xz/download) 
+  tar Jxvf /tmp/ltp-full-20130503.tar.xz
+  cd ltp-full-20130503/
+  ./configure 
+  sudo make install
+
+which installs ltp in /opt/ltp ; then run like so:
+
+  cd /usr/xenomai/bin
+  sudo ./xeno-regression-test -l "dohell -m /tmp -l /opt/ltp/testcases/bin" -t 2
+
 ### <nowiki>RedHat-like distros</nowiki>
 
 There is no <tt>ltp</tt> package for EL6, so only light load testing is available.
