@@ -37,7 +37,7 @@ If a test fails, please make a bug report to the Xenomai mailing list:  [http://
 
 Light load:
 
-  sudo xeno-regression-test -l "/usr/lib/xenomai/testsuite/dohell -m /tmp 100" -t 2
+  sudo xeno-regression-test -l "/usr/lib/xenomai/dohell -m /tmp 100" -t 2
 
 Heavy load, using <tt>ltp</tt>:
 
