@@ -33,11 +33,13 @@ To be sure your Xenomai kernel is behaving as expected, run the regression tests
 
 If a test fails, please make a bug report to the Xenomai mailing list:  [http://www.xenomai.org/mailman/listinfo/xenomai](http://www.xenomai.org/mailman/listinfo/xenomai)  Be sure to put the output of the regression test (incl. command line), kernel config (<tt>/boot/config-*</tt>) and output of <tt>dmesg</tt> on e.g. pastebin and provide links to them in your bug report.
 
+Note:  In the following regression test commands, be sure the path to <tt>dohell</tt> is correct for your system.  For whatever reason, the path seems to vary, and it has been seen in <tt>/usr/lib/xenomai/dohell</tt>, <tt>/usr/lib64/xenomai/dohell</tt>, <tt>/usr/lib/xenomai/testsuite/dohell</tt>, and even <tt>/usr/xenomai/bin/dohell</tt>.
+
 ### Debian or Ubuntu
 
 Light load:
 
-  sudo xeno-regression-test -l "/usr/lib/xenomai/dohell -m /tmp 100" -t 2
+  sudo xeno-regression-test -l "/usr/lib/xenomai/testsuite/dohell -m /tmp 100" -t 2
 
 Heavy load, using <tt>ltp</tt>:
 
