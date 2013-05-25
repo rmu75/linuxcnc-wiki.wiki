@@ -33,7 +33,7 @@ To be sure your Xenomai kernel is behaving as expected, run the regression tests
 
 If a test fails, please make a bug report to the Xenomai mailing list:  [http://www.xenomai.org/mailman/listinfo/xenomai](http://www.xenomai.org/mailman/listinfo/xenomai)  Be sure to put the output of the regression test (incl. command line), kernel config (<tt>/boot/config-*</tt>) and output of <tt>dmesg</tt> on e.g. pastebin and provide links to them in your bug report.
 
-Note:  In the following regression test commands, be sure the path to <tt>dohell</tt> is correct for your system.  For whatever reason, the path seems to vary, and it has been seen in <tt>/usr/lib/xenomai/dohell</tt>, <tt>/usr/lib64/xenomai/dohell</tt>, <tt>/usr/lib/xenomai/testsuite/dohell</tt>, and even <tt>/usr/xenomai/bin/dohell</tt>.
+Note:  In the following regression test commands, be sure the path to <tt>dohell</tt> is correct for your system.  In the xenomai Debian packages available from [XenomaiKernelPackages](XenomaiKernelPackages.html) and Debian packages built directly from upstream sources, the path is <tt>/usr/lib/xenomai/testsuite/dohell</tt>.  The path may vary depending on the <tt>--with-testdir</tt> configure script option.  If none is given, the path will be <tt>/usr/bin/dohell</tt>.  <tt>dohell</tt> has been seen in <tt>/usr/lib/xenomai/dohell</tt> (mhaberler's beaglebone distribution), <tt>/usr/lib64/xenomai/dohell</tt> (zultron's RPM packages), and even <tt>/usr/xenomai/bin/dohell</tt>.
 
 ### Debian or Ubuntu
 
