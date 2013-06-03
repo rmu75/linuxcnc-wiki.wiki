@@ -102,7 +102,7 @@ Once this is complete, we now configure and build linuxcnc:
 
 To run all packaged unit tests:
 
-    $  . ./scripts/rip-environment
+    $ . ../scripts/rip-environment
     $ runtests       # this should complete without errors
 
 To get an idea of the latency behaviour:
