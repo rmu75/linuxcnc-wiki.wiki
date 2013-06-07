@@ -4,7 +4,7 @@ Please add any notes/corrections here, before they go into  wiki pages intended 
 
 Charles already found two issues:
 
-- the hal_gpiomap driver wasnt adapted to the new rtapi_bitops.h operations. This has been corrected.
+- the hal_gpiomap driver wasnt adapted to the new rtapi_bitops.h operations. This has been corrected, please pull from above branch.
 - the libmodbus-dev package in Wheezy and Precise is perfectly fine. It is lacking on Lucid, which is the only use case for the linuxcnc.org libmodbus-dev package.
 
 for those who accidentially already installed libmodbus from source, this removes the local edition:
