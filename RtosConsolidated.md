@@ -22,6 +22,11 @@ you might try with 'make OPTS=-O0' if you run out of patiences
 
 contrary to notes in [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?BeagleboneDevsetup,](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?BeagleboneDevsetup,) swapping to an NFS-mounted file seems to work fine with the 3.8.13-xenomai kernel
 
+
+----
+
+the open runtests issues should have been resolved - please report any failures.
+
 --------------
 
 below is the notes from my initial limited-distribution announcement:
