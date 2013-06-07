@@ -15,6 +15,11 @@ for those who accidentially already installed libmodbus from source, this remove
 so, on Ubuntu >= 12.04 and Debian sid onwards, this should do fine:  sudo apt-get install libmodbus-dev
 
 
+Note on beaglebone white:
+
+The compile with standard CC flags stresses the limits of the 256MB bbw considerably
+you might try with 'make OPTS=-O0' if you run out of patiences
+
 --------------
 
 below is the notes from my initial limited-distribution announcement:
