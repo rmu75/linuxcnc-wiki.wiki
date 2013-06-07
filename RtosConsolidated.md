@@ -25,7 +25,7 @@ contrary to notes in [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?BeagleboneDevsetu
 
 ----
 
-the open runtests issues should have been resolved - please report any failures.
+the open runtests issues mentioned below should have been resolved - please report any failures.
 
 --------------
 
@@ -62,14 +62,9 @@ Prerequisites:
 --------------
 packages:
 
-sudo apt-get install libboost-python-dev libboost-serialization-dev libboost-thread-dev libtool
+sudo apt-get install libboost-python-dev libboost-serialization-dev libboost-thread-dev libtool  libmodbus-dev
 
-
-the libmodbus3-dev package from the linuxcnc.org stream is needed - which is i386 and x86_64 only:
-
-    sudo apt-get install libmodbus3-dev
-
-for other architectures, build like so:
+In case the libmodbus-dev package is not available, build like so:
 
 git clone git://github.com/stephane/libmodbus
 cd libmodbus/
@@ -89,7 +84,7 @@ On the beaglebone you need active swapspace to compile - emcweb and taskmodule.c
 
 Please report any runtests failures, any platform. AFAICT RTAI, Xenomai 3.5.7 on i386 and x86_64 are clean. I havent tested on rt-preempt (any arch). I have tested on beaglebone 3.8.13xenomai with Ubuntu precise and Debian wheezy.
 
-There are in total three runtests failures altogether varying by platform and flavor:
+There are in total three runtests failures altogether varying by platform and flavor (late edit: this should be resolved by now, see above)
 
 - rtapi_printf on userland builds - irrelevant to userland functionality, I'll fix that eventually
 - mux - Andy's new mux comp, which is _very_ new and I rather pass the buck to Andy on this one
