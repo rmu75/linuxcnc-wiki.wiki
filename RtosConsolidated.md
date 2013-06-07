@@ -1,5 +1,7 @@
 This page is intended to collect built information for the consolidated RTOS branch [http://git.mah.priv.at/gitweb?p=emc2-dev.git;a=shortlog;h=refs/heads/rtos-master-v0](http://git.mah.priv.at/gitweb?p=emc2-dev.git;a=shortlog;h=refs/heads/rtos-master-v0) .
 
+Please add any notes/corrections here, before they go into  wiki pages intended for the general public/documentation proper.
+
 Charles already found two issues:
 
 - the hal_gpiomap driver wasnt adapted to the new rtapi_bitops.h operations. This has been corrected.
@@ -12,6 +14,8 @@ for those who accidentially already installed libmodbus from source, this remove
 
 so, on Ubuntu >= 12.04 and Debian sid onwards, this should do fine:  sudo apt-get install libmodbus-dev
 
+
+--------------
 
 below is the notes from my initial limited-distribution announcement:
 
