@@ -52,6 +52,7 @@ I've built and runtest'ed every single merge commit, so I dont think there any m
 
 I've run a few configs. I also got a PRU example to work provided the right device tree overlay is loaded, so it should not have broken anything fundamental. I havent tried building docs yet.
 
+<KARnote: On a freshly installed Ubuntu 12.04LTS virtual machine on an x86 host, I pulled from master at about 1500EDT on 20130607, checked out rtos-master-v0, configured for a simulator, and built both the LinuxCNC simulator and all the docs---PDF and HTML---without incident. Well, there was a complaint at the end that checklink was not found but this is a problem introduced upstream. />
 --
 
 At this point I would ask you to give it a try, and switch any development work to this branch. This will also be the base for merging the unified binary branch.
