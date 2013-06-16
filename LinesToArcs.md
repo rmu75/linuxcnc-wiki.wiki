@@ -27,19 +27,18 @@ Note that the output file size can be larger, bet the number of lines will never
 
 At the end of the new file, a summary is added.  For example,
 
-<tt>
-; filament used = 16140.7mm (110.3cm3)
-; GCode file processed by d:\3dprinting\g1tog23.py
-; Input Line Count = 561428
-; Output Line Count = 141307
-; Line reduction = 74%
-</tt>
+    ; filament used = 16140.7mm (110.3cm3)
+    ; GCode file processed by d:\3dprinting\g1tog23.py
+    ; Input Line Count = 561428
+    ; Output Line Count = 141307
+    ; Line reduction = 74%
 
 
 ## Files
-The files are attached...
 
 upload:author.py
+
 upload:g1tog23.py
+
 upload:g1tog23.bat
 
