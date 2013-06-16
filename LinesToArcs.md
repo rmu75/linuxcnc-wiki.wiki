@@ -25,7 +25,7 @@ g1tog23.py mygcode.ngc
 
 In my setup, I've added the script to the Slic3r, Print Settings, Output Options, Post-processing scripts list so the script is always run when Slic3r generates output.  I run slic3r under MS-Windows, so I launch g1tog23 via a batch file.
 
-Note that the output file size can be larger, but the number of lines will never increase.  This is because x/y/z/a is always output with all digits displayed.
+Note that the output file size can be larger, but the number of lines will never increase.  This is because x/y/z/a is always output with all digits displayed even if they don't change from line to line.
 
 At the end of the new file, a summary is added.  For example,
 
