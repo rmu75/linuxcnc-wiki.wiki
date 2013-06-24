@@ -8,7 +8,7 @@ This wiki page lists the major pieces of project infrastructure and "official" r
 || 2.4 Release Manager || Jeff Epler ||
 || git repo admin || Chris Radek ||
 || linuxcnc.org website admin || SWP, Alex Joni ||
-|| linuxcnc.org debian archive admin || Chris Radek ||
+|| linuxcnc.org debian archive admin || (latest release manager) ||
 || linuxcnc.org forum admin || Alex Joni, John Thornton ||
 || linuxcnc.org backups (web site & forum) || Chris Radek ||
 || buildbot admin || Seb Kuzminsky ||
