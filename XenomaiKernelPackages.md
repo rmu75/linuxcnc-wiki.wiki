@@ -138,7 +138,7 @@ On some machines, the BIOS locks down SMIs, and they may not be manipulated outs
 
 ## # Future availability
 
-John plans to continue maintaining the kernel .configs for Xenomai and to maintain packages for <nowiki>RedHat-like</nowiki> distros.  For <nowiki>Ubuntu/Debian</nowiki> users, he will support these packages for all current releases, and to update the packages for future releases of Xenomai, until someone else volunteers.  Please volunteer!
+John plans to continue maintaining the kernel .configs for Xenomai and to maintain packages for <nowiki>RedHat-like</nowiki> distros.  For <nowiki>Ubuntu/Debian</nowiki> users, he has written a Makefile and pbuilderrc to automatically build these packages; see [XenomaiAutobuild](XenomaiAutobuild.html).  Sebastian Kuzminsky plans to use these scripts to build packages for distribution from linuxcnc.org.  In the meantime, these packages will continue to be available from machinekit.net.
 
 The Xenomai devs have expressed interest in hosting the <nowiki>RedHat</nowiki> packages on xenomai.org, and have begun packaging for Debian.  Between John's efforts, official Xenomai support, and the transparency of the packaging approach (see next section), sustained availability of updated packages will be ensured.
 
