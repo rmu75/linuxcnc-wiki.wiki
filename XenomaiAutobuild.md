@@ -1,6 +1,6 @@
 # Xenomai kernel and runtime Debian package automatic build scripts
 
-John Morris (Zultron) has written a Makefile and pbuilderrc to automatically compile Xenomai kernel and runtime packages for several Debian/Ubuntu distros.  This page is about building those packages; for information about the packages themselves, see [XenomaiKernelPackages](XenomaiKernelPackages.html).
+John Morris (Zultron) has written a Makefile and pbuilderrc to automatically compile Xenomai kernel and runtime packages for several <nowiki>Debian/Ubuntu</nowiki> distros.  This page is about building those packages; for information about the packages themselves, see [XenomaiKernelPackages](XenomaiKernelPackages.html).
 
 With a single 'make' command, the scripts download/checkout all upstream sources and build Debian packages in a pbuilder chroot environment for precise+lucid+wheezy+squeeze and i386+amd64 arches.
 
