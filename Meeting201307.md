@@ -7,6 +7,6 @@ log of previous meeting is here: [http://meetlog.archivist.info/](http://meetlog
 Please add a link to pertinent info of your proposal, so others can research and understand what you are proposing.
 (eg. if you want to be release manager - how you would actually do the job)
 
-Agenda Items: 
+# Agenda Items:
 
 1.  Formalize adoption of semantic versioning (http://semver.org).  (imcmahon / ssi)
