@@ -13,3 +13,6 @@ Meta-agenda:
 * I propose that "suitable agreement" be ideally a unanimous decision, but that total unanimity is not always necessary. [cradek]
 * I propose that during the meeting, we use the channel topic to describe the state of the meeting, something like "PROPOSAL: [summary] [proposer]" and "VOTE: [summary]" [cradek]
 
+tjtr33 ( Tom Powderly)  i'd like to propose Michael Haberler's 'jog-while-paused'
+heres a description  [http://tinyurl.com/pgswvxc](http://tinyurl.com/pgswvxc)
+and an implementation [http://git.mah.priv.at/gitweb?p=emc2-dev.git;a=shortlog;h=refs/heads/jog-while-pause](http://git.mah.priv.at/gitweb?p=emc2-dev.git;a=shortlog;h=refs/heads/jog-while-pause)
