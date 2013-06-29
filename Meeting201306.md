@@ -4,6 +4,7 @@ Agenda Items:
 * officially vote Seb as the next release manager.[Chris M]
 * There was talk about disbanding the board - should we talk more about that? [Chris M]
 * I believe we need a chairperson for each meeting to help direct the flow of the meeting. Who determines the order of discussion? Who determines when it is time to move to the next item? Someone to LEAD, not to DIRECT. [lerman]
+* Set expectations for integration of RTOS + other bits currently living in mhaberler's git repo [zultron]
 
 Meta-agenda:
 
