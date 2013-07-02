@@ -4,6 +4,7 @@ This wiki page lists the major pieces of project infrastructure and "official" r
 
 || '''Name''' || '''Point of Contact''' ||
 || project point of contact || Chris Radek ||
+|| 2.6 Release Manager || Sebastian Kuzminsky ||
 || 2.5 Release Manager || Chris Radek ||
 || 2.4 Release Manager || Jeff Epler ||
 || git repo admin || Chris Radek ||
