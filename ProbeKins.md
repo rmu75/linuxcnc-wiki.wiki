@@ -196,3 +196,15 @@ Here's an example STL file containing two triangles:
     endsolid
 
 The normal vectors ('facet normal x y z') are ignored and can be left as zero values for the purpose of describing a correction mesh.
+
+## Big Fat Warning
+
+The above works 'in principle' BUT it needs serious testing, in particular:
+
+I have observed strange results (erratic Z correction values) with moves along mesh boundaries. I have not dug into it deeply enough, but my gut feeling is this could be a numerical accuracy issue where a point on a  boundary between triangles happens to match neither triangle and thus 'falls on the floor' (getting a zero Z correction value). I am open to suggestions how this can be detected and fixed.
+
+note this error can cause serious damage to a machine!
+
+
+
+
