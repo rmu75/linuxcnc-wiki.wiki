@@ -143,9 +143,9 @@ currently available.
 
 Proceed like so: Uninstall matplotlib from the package archive in case it was installed:
 
-$ sudo apt-get remove python-matplotlib
-$ sudo apt-get install easy_install
-$ sudo easy_install matplotlib
+    $ sudo apt-get remove python-matplotlib 
+    $ sudo apt-get install easy_install
+    $ sudo easy_install matplotlib
 
 ## Internals
 
