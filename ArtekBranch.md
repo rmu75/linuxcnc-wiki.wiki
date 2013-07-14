@@ -39,6 +39,7 @@ the araisrobo USB/FPGA hardware) can be run.
 * Pull and compile LinuxCNC from [https://github.com/araisrobo/linuxcnc.git](https://github.com/araisrobo/linuxcnc.git)
 <tt>
 :git clone [https://github.com/araisrobo/linuxcnc.git](https://github.com/araisrobo/linuxcnc.git)
+:git checkout feature/usb-rigid-tap # current development branch (2013-07-14)
 :cd linuxcnc/src
 :./autgen.sh
 :./configure --enable-simulator --enable-build-documentation=no
@@ -46,11 +47,11 @@ the araisrobo USB/FPGA hardware) can be run.
 </tt>
 
 
-## Run the simulator config supplied by [araisrobo](http://www.araisrobo.com/):
+## Run the rigid tapping config supplied by [araisrobo](http://www.araisrobo.com/):
 <tt>
 :. ../scripts/rip-environment
-:cd ../configs/araisrobo
-:2013-03-07: THE_SIMULATOR_IS_NOT_WORKING # linuxcnc xyza-sim.ini
+:cd ../configs/araisrobo/miller
+:linuxcnc miller.ini
 </tt>
 
 
