@@ -1,5 +1,5 @@
-## Lathe support on non-emc2 controls
-<html><h1><b> This page does NOT describe how emc2 works.  Instead, it describes how other controls work.  In some cases, emc2 may work similarly to the descriptions below.  In other cases, it will work entirely differently.</b></h1></html>
+## Lathe support on other controls
+<html><h1><b> This page does NOT describe how LinuxCNC works.  Instead, it describes how other controls work.  In some cases, LinuxCNC may work similarly to the descriptions below.  In other cases, it will work entirely differently.</b></h1></html>
 
 ## Contents
 <toc>
@@ -264,7 +264,7 @@ please
 Single pass lathe threading is limited in cutting ability and requires a rather large diameter bar in order to cut without serious deflection.  Most machine tool makers use canned cycles or macros in order to implement threading that cuts many times across the thread in order to produce the final threads.  Below are several examples of ways to achieve multi-pass threading
 
 
-### # This is fanuc style canned cycle
+### # This is a Fanuc style canned cycle
 
 * G76P(m)(r)(a) Q(d min) R(d);
 * G76X_ Z_ R(i) P(k) Q(dd) F(l);
@@ -473,7 +473,7 @@ Constant surface speed is an essential tool for the lathe programmer.  It is use
 To actually create the thread do these 4 steps after starting Synergy:
     1) Hit the Turn tab
  
-    2) Tools->Read: Read in an odthreading tool Tools->Read Tool ( this is a loop so after you read the first one you have to CANCEL twice to stop reading )
+    2) Tools->Read: Read in an OD threading tool Tools->Read Tool ( this is a loop so after you read the first one you have to CANCEL twice to stop reading )
  
     3) Macros->Threading: pick the tool, the thread type and the 0.25-20_AS file.
     Specify the start position in Z ( .1? ), End pos Z ( -1? ), it will ask Dia.
