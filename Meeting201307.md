@@ -14,3 +14,4 @@ Please add a link to pertinent info of your proposal, so others can research and
 
 1.  Formalize adoption of semantic versioning (http://semver.org).  (imcmahon / ssi)
 
+2.  Governance: Proposed that agenda items remain on the agenda until explicitly approved or rejected.  Tabled items automatically appear the next month.
