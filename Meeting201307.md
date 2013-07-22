@@ -13,3 +13,4 @@ Please add a link to pertinent info of your proposal, so others can research and
 # Agenda Items:
 
 1.  Formalize adoption of semantic versioning (http://semver.org).  (imcmahon / ssi)
+
