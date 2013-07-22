@@ -15,3 +15,5 @@ Please add a link to pertinent info of your proposal, so others can research and
 1.  Formalize adoption of semantic versioning (http://semver.org).  (imcmahon / ssi)
 
 2.  Governance: Proposed that agenda items remain on the agenda until explicitly approved or rejected.  Tabled items automatically appear the next month. (jmkasunich)
+
+3. Documents: Remove text from untranslated documents and leave a note about how to update the file when it is translated. Currently untranslated documents are not referenced in the PDF or HTML documents. All references point to the English files unless a translated file is present. Untranslated documents are not up to date and create extra work for anyone editing the documents. (jthornton)
