@@ -9,6 +9,7 @@ The most difficult part of building kernel packages is finding a working kernel 
 ## Prerequisites
 
 You should have already built and installed the xenomai tools package as described here:  [XenomaiUserlandPackage](XenomaiUserlandPackage.html)
+<KARnote: should this be a link to [XenomaiRuntimePackage](XenomaiRuntimePackage.html)? 20130727>
 
 ### Install development packages
 
