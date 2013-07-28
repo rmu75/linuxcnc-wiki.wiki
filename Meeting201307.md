@@ -4,6 +4,10 @@ Meeting on: IRC channel on freenode  linuxcnc-meet
 
 meeting log is here: [http://meetlog.archivist.info/meeting.php?id=201307](http://meetlog.archivist.info/meeting.php?id=201307)
 
+Moderator: Chris Radek
+
+Secretary: Seb Kuzminsky
+
   
 # Agenda Items:
 
