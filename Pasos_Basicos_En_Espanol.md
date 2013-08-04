@@ -27,7 +27,7 @@ Si por alguna razón tu prefieres NO usar el procedimiento anteriormente descrit
 
 [ejemplo de wiki name](ejemplo_de_wiki_name.html)
 
-Tu puedes crear sin embargo enlaces externos sin necesidad de que se mire todo el enlace, si no un titulo que elijas, debes poner el link que quieres que se muestre en la pagina que editas y el titulo que quieres que se muestre entre corchetes, Ejemplo: <nowiki>[Nuestro Enlace](http://www.linuxcnc.org) y se mostrara [Nuestro Enlace](http://www.linuxcnc.org) sera un enlace apropiado.
+Tu puedes crear sin embargo enlaces externos sin necesidad de que se mire todo el enlace, si no un titulo que elijas, debes poner el link que quieres que se muestre en la pagina que editas y el titulo que quieres que se muestre entre corchetes, Ejemplo: <nowiki>[Nuestro Enlace](http://www.linuxcnc.org)</nowiki> y se mostrara [Nuestro Enlace](http://www.linuxcnc.org) sera un enlace apropiado.
 
 Finalmente, si tu un poco nervioso de guardar tus primeras ediciones, tu puedes ver un espacio para que experimentes sobre [SandBox](SandBox.html) sin que temas dañar algo, este espacio es para que practiques y lo disfrutes.
 
