@@ -1,4 +1,4 @@
-==Pasos Basicos==
+## Pasos Básicos
 
 Iniciar sesión antes de editar páginas:
 
