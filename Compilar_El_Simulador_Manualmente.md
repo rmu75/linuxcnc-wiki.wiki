@@ -6,41 +6,39 @@ El modo simulador esta completo para que interprete el código G sobre la pantal
 
 ### nota acerca de Ubuntu 10.04
 
-The following build steps for Ubuntu 11.10 and 12.04 tambien trabajará para el ubuntu 10.04 con una principal diferencia.  Ubuntu 10.04 three packages must be installed to enable the ''git'' command set.
-
 Los siguientes pasos de compilación para el ubuntu 11.10 y el 12.04 con una principal diferencia. En Ubuntu 10.04 tres paquetes deben ser instalados para habilitar el conjunto de comandos del ''git''
 
 Desde la pagina [Installing_LinuxCNC](Installing_LinuxCNC.html),
 
   sudo apt-get install git-core gitk git-gui
 
-También, para Ubuntu 10.04 esto no es necesario para mover el tcl8.4 y tk8.4 packages before compilation.
+También, para Ubuntu 10.04 esto no es necesario para mover los paquetes tcl8.4 y tk8.4 antes de la compilación.
 
-### Build steps for Ubuntu 11.10 (Oneiric Ocelot) and 12.04 (Precise Pangolin)
+### Pasos básicos para Ubuntu 11.10 (Oneiric Ocelot) y 12.04 (Precise Pangolin)
 [http://youtu.be/PFdNbaBq760](http://youtu.be/PFdNbaBq760)
 
-There are no precompiled packages for 11.10. These steps will make a working simulator with a fresh Ubuntu 11.10 installation.
+Estos no son paquetes precompilados para 11.10, Estos pasos podrán hacer un trabajo de simulación con una instalación de Ubuntu reciente.
 
-Credit goes to Anders Wallin who made the first steps with the simulator and 11.10.
+El credito es para Anders Wallin que hizo los primeros pasos para que el simulador en 11.10
 
-### Preparation
-Install git.
+### Preparación
+Instalar el git.
     sudo apt-get install git
-Intall dpkg-dev.
+Instalar dpkg-dev.
     sudo apt-get install dpkg-dev
-Make a directory, for example git, in your favourite location.
+Hacer un directorio, por ejemplo 'git', en tu carpeta favorita.
     mkdir git
 Go into the git directory and get a copy of the <nowiki>LinuxCNC</nowiki> source.
     cd git
     git clone git://git.linuxcnc.org/git/linuxcnc.git linuxcnc
-### Dependencies
-Go to the debian folder and configure
+### Dependencias
+Valla al la carpeta de debían y configure
     cd linuxcnc/debian
     ./configure sim
-Go back to the linuxcnc folder and check dependencies
+Vuelva a la carpeta linuxcnc y revise las dependencias
     cd ..
     dpkg-checkbuilddeps
-Which will output something similar to:
+Mirara una linea similar a:
     ''dpkg-checkbuilddeps: Unmet dependencies: debhe...''
 Now the dependency check threw a number of missing artifacts, install them all with apt-get.
 
