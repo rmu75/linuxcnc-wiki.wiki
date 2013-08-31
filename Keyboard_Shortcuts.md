@@ -20,6 +20,7 @@
     Up, Down Arrow     jog Y axis
     Page Up, Down      jog Z axis
     Home    home selected axis
+    End     touch off selected axis
     <, >    decrement or increment axis speed
     c/C     select continuous jogging
     i/I     select incremental jog, and toggle through increments
