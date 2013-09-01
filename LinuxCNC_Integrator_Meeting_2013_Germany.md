@@ -1,6 +1,6 @@
 # LinuxCNC Integrator Meeting 2013 Europe -> Germany -> Stuttgart
 
-  * Date: 20.-21. Oktober 2013
+  * Date: 19.-20. Oktober 2013
   * Place:
    * Camflight, Löwentorstraße 68 / Bau VI, 70376 Stuttgart
      [http://staticmap.openstreetmap.de/staticmap.php?center=48.808046260297,9.1925549483521&zoom=16&size=400x200&markers=48.808343466204,9.1950225806327,ylw-pushpin,helpthewikidisplaythisas.gif](http://staticmap.openstreetmap.de/staticmap.php?center=48.808046260297,9.1925549483521&zoom=16&size=400x200&markers=48.808343466204,9.1950225806327,ylw-pushpin,helpthewikidisplaythisas.gif)
