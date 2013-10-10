@@ -8,7 +8,7 @@ I may have missed some ini changes, if something doesn't work let us know (on th
 
 ### Add KINS
 
-Add this section.  Change the JOINTS value to however many joints your machine has.
+Add this section.  Change the JOINTS value to however many joints your machine has, and change the KINEMATICS value to whatever kinematics your machine uses (use trivkins if you don't know).
 
     [KINS]
     JOINTS = 3
