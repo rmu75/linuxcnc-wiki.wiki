@@ -4,7 +4,9 @@ The joints_axes branches need some (fairly straightforward) changes your .ini fi
 
 I may have missed some ini changes, if something doesn't work let us know (on the mailing list) and i'll try to update these instructions.
 
-## Add KINS
+## ini file changes
+
+### Add KINS
 
 Add this section.  Change the JOINTS value to however many joints your machine has.
 
@@ -12,10 +14,21 @@ Add this section.  Change the JOINTS value to however many joints your machine h
     JOINTS = 3
     KINEMATICS = trivkins
 
-## Split the [AXIS_*] sections
+### Split the [AXIS_*] sections
 
-Split all the [AXIS_n] sections into [AXIS_X] and [JOINT_0], [AXIS_Y] and [JOINT_1], etc.
+Split all the <tt>[AXIS_n]</tt> sections into <tt>[AXIS_X]</tt> and <tt>[JOINT_0]</tt>, <tt>[AXIS_Y]</tt> and <tt>[JOINT_1]</tt>, etc.
 
-# The [AXIS_*] sections get the HOME variable.
-# The [JOINT_*] sections get all the other variables.
-# The MAX_VELOCITY and MAX_ACCELERATION variables should be duplicated in both [AXIS_*] and [JOINT_*].
+# The <tt>[AXIS_*]</tt> sections get the <tt>HOME</tt> variable.
+# The <tt>[JOINT_*]</tt> sections get all the other variables.
+# The <tt>MAX_VELOCITY</tt> and <tt>MAX_ACCELERATION</tt> variables should be duplicated in both <tt>[AXIS_*]</tt> and <tt>[JOINT_*]</tt>.
+
+
+## hal file changes
+
+### pin name changes
+
+Many of the <tt>axis.N.*</tt> pins have changed name to <tt>joint.N.*</tt>
+
+### track ini changes
+
+Since some ini file variables moved from the <tt>[AXIS_*]</tt> sections to the corresponding <tt>[JOINT_*]</tt> sections, any references to those variables in the hal file need to be changed to use the new name.
