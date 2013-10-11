@@ -16,11 +16,36 @@ Add this section.  Change the JOINTS value to however many joints your machine h
 
 ### Split the [AXIS_*] sections
 
-Split all the <tt>[AXIS_n]</tt> sections into <tt>[AXIS_X]</tt> and <tt>[JOINT_0]</tt>, <tt>[AXIS_Y]</tt> and <tt>[JOINT_1]</tt>, etc.
+Split all the <tt>[AXIS_n]</tt> sections into <tt>[AXIS_X]</tt> and <tt>[JOINT_0]</tt>, <tt>[AXIS_Y]</tt> and <tt>[JOINT_1]</tt>, etc.  Some variables belong in <tt>[AXIS_*]</tt>, some belong in <tt>[JOINT_*]</tt>, and some belong in both. 
 
-# The <tt>[AXIS_*]</tt> sections get the <tt>HOME</tt> variable.
-# The <tt>[JOINT_*]</tt> sections get all the other variables.
-# The <tt>MAX_VELOCITY</tt> and <tt>MAX_ACCELERATION</tt> variables should be duplicated in both <tt>[AXIS_*]</tt> and <tt>[JOINT_*]</tt>.
+# The <tt>[AXIS_*]</tt> sections get the following variables:
+## <tt>HOME</tt>
+## <tt>MIN_LIMIT</tt>
+## <tt>MAX_LIMIT</tt>
+## <tt>MAX_VELOCITY</tt>
+## <tt>MAX_ACCELERATION</tt>
+# The <tt>[JOINT_*]</tt> sections get the following variables:
+## <tt>TYPE</tt>
+## <tt>BACKLASH</tt>
+## <tt>MIN_LIMIT</tt>
+## <tt>MAX_LIMIT</tt>
+## <tt>FERROR</tt>
+## <tt>MIN_FERROR</tt>
+## <tt>HOME</tt>
+## <tt>HOME_OFFSET</tt>
+## <tt>HOME_SEARCH_VEL</tt>
+## <tt>HOME_LATCH_VEL</tt>
+## <tt>HOME_FINAL_VEL</tt>
+## <tt>HOME_IS_SHARED</tt>
+## <tt>HOME_USE_INDEX</tt>
+## <tt>HOME_IGNORE_LIMITS</tt>
+## <tt>HOME_SEQUENCE</tt>
+## <tt>VOLATILE_HOME</tt>
+## <tt>LOCKING_INDEXER</tt>
+## <tt>MAX_VELOCITY</tt>
+## <tt>MAX_ACCELERATION</tt>
+## <tt>COMP_FILE_TYPE</tt>
+## <tt>COMP_FILE</tt>
 
 
 ## hal file changes
