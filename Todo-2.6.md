@@ -1,6 +1,6 @@
 This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.  The list is not prioritized.
 
-# Finalize RTAI support
+# Finalize new RTAI support
 ## We will keep supporting RTAI on Hardy & Lucid, like we did for 2.5
 ## Add support for RTAI on Precise
 ### Document seb's build of the Shabby/memleak RTAI branch/fork for Linux 3.4
@@ -19,7 +19,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## this branch changes how debs are made (and named), figure out how to deal with that and teach the buildbot
 # new realtime kernels (RTAI, Xenomai, & RT-Preempt)
 ## figure out what kernels we want to ship
-### RTAI: Lucid & Precise, i386
+### RTAI: Lucid & Precise, i386, amd64?
 ### Xenomai: Lucid & Precise, i386, amd64, arm?
 ### RT-Preempt: Lucid & Precise, i386, amd64, arm?
 ## use zultron's kernel builder to build the kernels
@@ -32,6 +32,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## build images for the Beagle Bone Black?  Based on Charles Steinkuehler's <nowiki>MachineKit</nowiki> work probably
 # review & merge the joints_axes branch
 ## it'd be nice to build each commit, but it'd be a lot of work to get the branch into that good a shape
+## write tests of the functionality that's changed?  joint & axis pos, vel, acc limits, etc?
 ## look at yishin li's ja3 branch on github
 ## jogwheel is broken?
 ## cradek's gantry homing work?
@@ -82,7 +83,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## make a diagram for motion
 # asciidoc latex equations
 ## we currently hand-generate pngs and post-process the html files to to insert them, which is just embarrassing
-# add vfd-b driver from Yishin Li
+# add vfd-b driver from Yishin Li (seb_kuzminsky, in progress)
 ## describe ini variables in manpage
 ## are all those pins & params working?  .at-speed wasnt (fixed in vfd-b-2 branch)
 ## go through the Delta VFD-B manual and the driver, remove code that doesnt apply (from the vfs11 source)
@@ -99,6 +100,3 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## homing docs could be more clear about index
 # splash gcode in axis says it's scalable by #3, but it's not
 ##  The current version of ttt (4fae2ee48ff919a8819941f2e7afcbf632c691cd) supports #3, so just regenerate it
-
-
-More to come...
