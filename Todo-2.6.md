@@ -77,7 +77,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 # 7i90 driver (Kim Kirwan and seb_kuzminsky, in progress)
 ## clean up epp api with jepler's suggestions (indicate endian-ness in function names)
 ## add epp manpage
-## add a firmware flashing utility (based on Michal Geszkiewicz's mesaflash maybe?)
+## add debian packaging to Michal Geszkiewicz's mesaflash program, and put the deb in our deb archive
 # update our architecture docs & diagrams
 ## make a diagram for task
 ## make a diagram for motion
