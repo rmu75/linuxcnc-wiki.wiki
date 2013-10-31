@@ -13,12 +13,12 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ### make a new Ubuntu Precise i386 RTAI Live CD
 ### amd6 support?  [http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852](http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852)
 # '''review & merge new RTOS branch'''
-## license problems on some files [http://article.gmane.org/gmane.linux.distributions.emc.devel/11034](http://article.gmane.org/gmane.linux.distributions.emc.devel/11034)
 ## review all the commits again
 ## verify that parallel builds work (some of the buildslaves should use 'make -j2' probably)
 ## this branch does not build on hardy, so teach the buildbot not to build it on hardy
 ### add a file to the tree telling the buildbot what (distro, kernel) combinations to build on
 ## this branch changes how debs are made (and named), figure out how to deal with that and teach the buildbot
+## license problems on some files [http://article.gmane.org/gmane.linux.distributions.emc.devel/11034](http://article.gmane.org/gmane.linux.distributions.emc.devel/11034)
 # '''new realtime kernels (RTAI, Xenomai, & RT-Preempt)'''
 ## figure out what kernels we want to ship
 ### RTAI: Lucid & Precise, i386, amd64?
