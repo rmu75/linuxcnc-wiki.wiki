@@ -13,6 +13,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ### make a new Ubuntu Precise i386 RTAI Live CD
 ### amd6 support?  [http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852](http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852)
 # '''review & merge new RTOS branch'''
+## license problems on some files [http://article.gmane.org/gmane.linux.distributions.emc.devel/11034](http://article.gmane.org/gmane.linux.distributions.emc.devel/11034)
 ## review all the commits again
 ## verify that parallel builds work (some of the buildslaves should use 'make -j2' probably)
 ## this branch does not build on hardy, so teach the buildbot not to build it on hardy
@@ -102,3 +103,4 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 # splash gcode in axis says it's scalable by #3, but it's not
 ##  The current version of ttt (4fae2ee48ff919a8819941f2e7afcbf632c691cd) supports #3, so just regenerate it
 # Shut up linuxcnc startup warnings (http://article.gmane.org/gmane.linux.distributions.emc.user/47407)
+# missing licenses on some files in master, [http://thread.gmane.org/gmane.linux.distributions.emc.devel/11120](http://thread.gmane.org/gmane.linux.distributions.emc.devel/11120)
