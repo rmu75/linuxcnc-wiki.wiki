@@ -1,6 +1,6 @@
 This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.  The list is not prioritized.
 
-# Finalize new RTAI support
+# '''Finalize new RTAI support'''
 ## We will keep supporting RTAI on Hardy & Lucid, like we did for 2.5
 ## Add support for RTAI on Precise
 ### Document seb's build of the Shabby/memleak RTAI branch/fork for Linux 3.4
@@ -11,13 +11,13 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ### make a non-lapic, non-smp capable kernel for use on older hardware to make is less painful to drop hardy (memleak offered to produce the kernel config)
 ### As of 2013-10-30, building on precise-rtai-i386 produces many of this warning:  <tt>/usr/src/linux-headers-3.4.55-rtai-1/include/linux/types.h:13:2: warning: #warning "Attempt to use kernel headers from user space, see [http://kernelnewbies.org/KernelHeaders"](http://kernelnewbies.org/KernelHeaders") [-Wcpp]</tt>
 ### make a new Ubuntu Precise i386 RTAI Live CD
-# review & merge new RTOS branch
+# '''review & merge new RTOS branch'''
 ## review all the commits again
 ## verify that parallel builds work (some of the buildslaves should use 'make -j2' probably)
 ## this branch does not build on hardy, so teach the buildbot not to build it on hardy
 ### add a file to the tree telling the buildbot what (distro, kernel) combinations to build on
 ## this branch changes how debs are made (and named), figure out how to deal with that and teach the buildbot
-# new realtime kernels (RTAI, Xenomai, & RT-Preempt)
+# '''new realtime kernels (RTAI, Xenomai, & RT-Preempt)'''
 ## figure out what kernels we want to ship
 ### RTAI: Lucid & Precise, i386, amd64?
 ### Xenomai: Lucid & Precise, i386, amd64, arm?
@@ -30,7 +30,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ### Can we add freecad, pycam, ttt?  anything else?
 ### make a read-only(?) live usb stick image: [https://help.ubuntu.com/community/Installation/FromUSBStick](https://help.ubuntu.com/community/Installation/FromUSBStick)
 ## build images for the Beagle Bone Black?  Based on Charles Steinkuehler's <nowiki>MachineKit</nowiki> work probably
-# review & merge the joints_axes branch
+# '''review & merge the joints_axes branch'''
 ## it'd be nice to build each commit, but it'd be a lot of work to get the branch into that good a shape
 ## write tests of the functionality that's changed?  joint & axis pos, vel, acc limits, etc?
 ## look at yishin li's ja3 branch on github
@@ -46,7 +46,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## the buildbot puts its stuff in stage-docs on w.l.o, need to update the index page to make the pointers work right
 ## teach the docs builder to put official release docs in special places (like we do with debs)
 # jthornton's thcud component?
-# hm2 firmware
+# '''hm2 firmware'''
 ## update the git repo with new VHDL from Peter
 ## verify that the hm2 sample configs start with the current firmware packages from the buildbot (7i43 did not because of firmware files getting renamed, fixed in master in 2d12a18934c7a260b3ce28c8992b0e26e32cfc9b) 
 ## hostmot2-firmware-7i43-2 dir perms are 700, should be 755
@@ -77,7 +77,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 # 7i90 driver (Kim Kirwan and seb_kuzminsky, in progress)
 ## clean up epp api with jepler's suggestions (indicate endian-ness in function names)
 ## add epp manpage
-## add debian packaging to Michal Geszkiewicz's mesaflash program, and put the deb in our deb archive
+## test out Michal Geszkiewicz's mesaflash program, put the deb in our deb archive
 # update our architecture docs & diagrams
 ## make a diagram for task
 ## make a diagram for motion
@@ -88,10 +88,10 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## are all those pins & params working?  .at-speed wasnt (fixed in vfd-b-2 branch)
 ## go through the Delta VFD-B manual and the driver, remove code that doesnt apply (from the vfs11 source)
 ## verify that .motor-rpm out pin matches .speed-command in pin
-# clean up translation mess
+# '''clean up translation mess'''
 ## gettext + po4a?
 ## might save this one for after 2.6...
-# Triage SF bugs: [https://sourceforge.net/p/emc/bugs/?limit=250](https://sourceforge.net/p/emc/bugs/?limit=250)
+# '''Triage SF bugs: [https://sourceforge.net/p/emc/bugs/?limit=250'''](https://sourceforge.net/p/emc/bugs/?limit=250''')
 # Docs issues:
 ## docs/man/man1/linuxcnc.1 does not get built from docs/src/man/man1/linuxcnc.1.in
 ## both gcode/overview and gcode/machining_center define the parameter file format.  Unify/simplify.
