@@ -11,6 +11,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ### make a non-lapic, non-smp capable kernel for use on older hardware to make is less painful to drop hardy (memleak offered to produce the kernel config)
 ### As of 2013-10-30, building on precise-rtai-i386 produces many of this warning:  <tt>/usr/src/linux-headers-3.4.55-rtai-1/include/linux/types.h:13:2: warning: #warning "Attempt to use kernel headers from user space, see [http://kernelnewbies.org/KernelHeaders"](http://kernelnewbies.org/KernelHeaders") [-Wcpp]</tt>
 ### make a new Ubuntu Precise i386 RTAI Live CD
+### amd6 support?  [http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852](http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852)
 # '''review & merge new RTOS branch'''
 ## review all the commits again
 ## verify that parallel builds work (some of the buildslaves should use 'make -j2' probably)
