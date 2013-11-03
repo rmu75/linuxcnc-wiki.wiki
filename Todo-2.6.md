@@ -45,7 +45,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ### Running MDI via halui switches to Free mode.
 ## test jog speed - Tomaz T reports on emc-users 2013-10-10 or so that ja3 jogging speed is not controllable
 # finish integrating the buildbot docs build with the www.linuxcnc.org/docs
-## the buildbot puts its stuff in stage-docs on w.l.o, need to update the index page to make the pointers work right
+## (done) the buildbot puts its stuff in stage-docs on w.l.o, need to update the index page to make the pointers work right
 ## teach the docs builder to put official release docs in special places (like we do with debs)
 # jthornton's thcud component?
 # '''hm2 firmware'''
