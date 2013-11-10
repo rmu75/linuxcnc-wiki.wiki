@@ -38,10 +38,11 @@ the araisrobo USB/FPGA hardware) can be run.
 
 * Pull and compile LinuxCNC from [https://github.com/araisrobo/linuxcnc.git](https://github.com/araisrobo/linuxcnc.git)
 <tt>
-:git clone [https://github.com/araisrobo/linuxcnc.git](https://github.com/araisrobo/linuxcnc.git)
+:git clone [https://github.com/araisrobo/linuxcnc.git](https://github.com/araisrobo/linuxcnc.git) linuxcnc-araisrobo
+:cd linuxcnc-araisrobo
 :git checkout feature/usb-rigid-tap # current development branch (2013-07-14)
-:cd linuxcnc/src
-:./autgen.sh
+:cd src
+:./autogen.sh
 :./configure --enable-simulator --enable-build-documentation=no
 :make -j`getconf _NPROCESSORS_ONLN`
 </tt>
