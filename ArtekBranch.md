@@ -48,6 +48,14 @@ the araisrobo USB/FPGA hardware) can be run.
 </tt>
 
 
+## Run the axis_mm.ini with simulation mode :
+<tt>
+:. ../scripts/rip-environment
+:cd ../configs/sim/axis
+:linuxcnc axis_mm.ini
+</tt>
+
+
 ## Run the rigid tapping config supplied by [araisrobo](http://www.araisrobo.com/):
 <tt>
 :. ../scripts/rip-environment
