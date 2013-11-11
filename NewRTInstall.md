@@ -2,6 +2,11 @@
 
 LinuxCNC can now be run under the Xenomai and RT_PREEMPT kernels as well as RTAI. This work however has not been integrated and packaged yet, so some assembly is required. This wiki page is meant as a temporary guideline until the code is merged and installation can proceed through  normal package installation.
 
+
+# Please refer to this document: [http://static.mah.priv.at/public/UnifiedBuild.html](http://static.mah.priv.at/public/UnifiedBuild.html)
+
+All the text below is just for historical purposes.
+
 ## Platforms
 
 As of now, the following platforms are supported:
