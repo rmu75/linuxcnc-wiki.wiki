@@ -72,8 +72,8 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 # Curtis Dutton's Hitachi WJ200 driver
 # Huanyang VFD driver (modified modbus): [http://www.cnczone.com/forums/diy_cnc_router_table_machines/91847-huanyang_vfd_rs485_modbus-6.html](http://www.cnczone.com/forums/diy_cnc_router_table_machines/91847-huanyang_vfd_rs485_modbus-6.html)
 # Rockhopper web interface: [http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html](http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html)
-# update git docs (seb_kuzminsky, in progress)
-## move wiki content to git-managed docs, clean up
+# (done) update git docs (seb_kuzminsky, in progress)
+## (done) move wiki content to git-managed docs, clean up
 # update hm2 manpage (seb_kuzminsky, in progress)
 ## hostmot2 manpage could be clearer on what encoder.scale means
 ## hm2 docs on pwmgen are missing some kind of break between the per-instance pins and the module-wide pins.
