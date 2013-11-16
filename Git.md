@@ -1,3 +1,7 @@
+# '''This page has moved to: [http://linuxcnc.org/docs/2.5/html/code/Contributing-to-LinuxCNC.html'''](http://linuxcnc.org/docs/2.5/html/code/Contributing-to-LinuxCNC.html''')
+
+----
+
 On June 20, 2009, the LinuxCNC project began using [git](http://git-scm.com/) as its revision control system, replacing CVS.  [Read the announcement](http://mid.gmane.org/20090617175034.GA11337@unpythonic.net)
 
 This page collects instructions and guidelines for using git with LinuxCNC.  There
