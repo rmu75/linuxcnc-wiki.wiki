@@ -43,10 +43,10 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ### No incremental jogging in Teleop mode.
 ### Jogging the gantry in Free mode racks it, and there's no way that I could find to forbid it.
 ### Running MDI via halui switches to Free mode.
-## (done) test jog speed - Tomaz T reports on emc-users 2013-10-10 or so that ja3 jogging speed is not controllable
+## <strike>(done) test jog speed - Tomaz T reports on emc-users 2013-10-10 or so that ja3 jogging speed is not controllable</strike>
 ## patch up Stepconf and PNCconf to build config files in the new joints_axes way.
 # finish integrating the buildbot docs build with the www.linuxcnc.org/docs
-## (done) the buildbot puts its stuff in stage-docs on w.l.o, need to update the index page to make the pointers work right
+## <strike>(done) the buildbot puts its stuff in stage-docs on w.l.o, need to update the index page to make the pointers work right</strike>
 ## teach the docs builder to put official release docs in special places (like we do with debs)
 # jthornton's thcud component?
 # '''hm2 firmware'''
@@ -72,8 +72,8 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 # Curtis Dutton's Hitachi WJ200 driver
 # Huanyang VFD driver (modified modbus): [http://www.cnczone.com/forums/diy_cnc_router_table_machines/91847-huanyang_vfd_rs485_modbus-6.html](http://www.cnczone.com/forums/diy_cnc_router_table_machines/91847-huanyang_vfd_rs485_modbus-6.html)
 # Rockhopper web interface: [http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html](http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html)
-# (done) update git docs (seb_kuzminsky, in progress)
-## (done) move wiki content to git-managed docs, clean up
+# <strike>(done) update git docs (seb_kuzminsky, in progress)</strike>
+## <strike>(done) move wiki content to git-managed docs, clean up</strike>
 # update hm2 manpage (seb_kuzminsky, in progress)
 ## hostmot2 manpage could be clearer on what encoder.scale means
 ## hm2 docs on pwmgen are missing some kind of break between the per-instance pins and the module-wide pins.
@@ -86,11 +86,11 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## make a diagram for motion
 # asciidoc latex equations
 ## we currently hand-generate pngs and post-process the html files to to insert them, which is just embarrassing
-# (done) add vfd-b driver from Yishin Li (seb_kuzminsky, in progress)
-## (done) describe ini variables in manpage
-## (done) are all those pins & params working?  .at-speed wasnt (fixed in vfd-b-2 branch)
-## (done) go through the Delta VFD-B manual and the driver, remove code that doesnt apply (from the vfs11 source)
-## (done) verify that .motor-rpm out pin matches .speed-command in pin
+# <strike>(done) add vfd-b driver from Yishin Li (seb_kuzminsky, in progress)</strike>
+## <strike>(done) describe ini variables in manpage</strike>
+## <strike>(done) are all those pins & params working?  .at-speed wasnt (fixed in vfd-b-2 branch)</strike>
+## <strike>(done) go through the Delta VFD-B manual and the driver, remove code that doesnt apply (from the vfs11 source)</strike>
+## <strike>(done) verify that .motor-rpm out pin matches .speed-command in pin</strike>
 # '''clean up translation mess'''
 ## gettext + po4a?
 ## might save this one for after 2.6...
