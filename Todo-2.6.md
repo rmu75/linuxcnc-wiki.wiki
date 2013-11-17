@@ -85,11 +85,11 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## make a diagram for motion
 # asciidoc latex equations
 ## we currently hand-generate pngs and post-process the html files to to insert them, which is just embarrassing
-# add vfd-b driver from Yishin Li (seb_kuzminsky, in progress)
-## describe ini variables in manpage
-## are all those pins & params working?  .at-speed wasnt (fixed in vfd-b-2 branch)
-## go through the Delta VFD-B manual and the driver, remove code that doesnt apply (from the vfs11 source)
-## verify that .motor-rpm out pin matches .speed-command in pin
+# (done) add vfd-b driver from Yishin Li (seb_kuzminsky, in progress)
+## (done) describe ini variables in manpage
+## (done) are all those pins & params working?  .at-speed wasnt (fixed in vfd-b-2 branch)
+## (done) go through the Delta VFD-B manual and the driver, remove code that doesnt apply (from the vfs11 source)
+## (done) verify that .motor-rpm out pin matches .speed-command in pin
 # '''clean up translation mess'''
 ## gettext + po4a?
 ## might save this one for after 2.6...
