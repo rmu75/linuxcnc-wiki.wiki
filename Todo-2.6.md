@@ -105,3 +105,5 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ##  The current version of ttt (4fae2ee48ff919a8819941f2e7afcbf632c691cd) supports #3, so just regenerate it
 # Shut up linuxcnc startup warnings (http://article.gmane.org/gmane.linux.distributions.emc.user/47407)
 # missing licenses on some files in master, [http://thread.gmane.org/gmane.linux.distributions.emc.devel/11120](http://thread.gmane.org/gmane.linux.distributions.emc.devel/11120)
+# remove freqgen?  The manpage says "freqgen may be eliminated at any time, and almost certainly will be eliminated for the version 2.2 release of EMC."
+
