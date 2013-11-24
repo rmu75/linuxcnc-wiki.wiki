@@ -98,7 +98,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 # Docs issues:
 ## docs/man/man1/linuxcnc.1 does not get built from docs/src/man/man1/linuxcnc.1.in
 ## both gcode/overview and gcode/machining_center define the parameter file format.  Unify/simplify.
-## some build errors in <strike>Spanish</strike> and French docs.
+## Done <strike> some build errors in Spanish and French docs.</strike>
 ## the ini config doc, Servo section, "INPUT_SCALE" and "ENCODER_SCALE" read strangely
 ## homing docs could be more clear about index
 # splash gcode in axis says it's scalable by #3, but it's not
