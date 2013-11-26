@@ -96,7 +96,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## might save this one for after 2.6...
 # '''Triage SF bugs: [https://sourceforge.net/p/emc/bugs/?limit=250'''](https://sourceforge.net/p/emc/bugs/?limit=250''')
 # Docs issues:
-## docs/man/man1/linuxcnc.1 does not get built from docs/src/man/man1/linuxcnc.1.in
+## done <strike>docs/man/man1/linuxcnc.1 does not get built from docs/src/man/man1/linuxcnc.1.in</strike>
 ## both gcode/overview and gcode/machining_center define the parameter file format.  Unify/simplify.
 ## Done <strike> some build errors in Spanish and French docs.</strike>
 ## the ini config doc, Servo section, "INPUT_SCALE" and "ENCODER_SCALE" read strangely
