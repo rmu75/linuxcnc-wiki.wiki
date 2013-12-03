@@ -14,7 +14,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ### amd6 support?  [http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852](http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852)
 # '''review & merge new RTOS branch'''
 ## review all the commits again
-## verify that parallel builds work (some of the buildslaves should use 'make -j2' probably)
+## (done, zultron says this works now) <strike>verify that parallel builds work</strike>
 ## this branch does not build on hardy, so teach the buildbot not to build it on hardy
 ### add a file to the tree telling the buildbot what (distro, kernel) combinations to build on
 ## this branch changes how debs are made (and named), figure out how to deal with that and teach the buildbot
