@@ -72,8 +72,8 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 # Curtis Dutton's Hitachi WJ200 driver
 # Huanyang VFD driver (modified modbus): [http://www.cnczone.com/forums/diy_cnc_router_table_machines/91847-huanyang_vfd_rs485_modbus-6.html](http://www.cnczone.com/forums/diy_cnc_router_table_machines/91847-huanyang_vfd_rs485_modbus-6.html)
 # Rockhopper web interface: [http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html](http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html)
-# <strike>(done) update git docs (seb_kuzminsky, in progress)</strike>
-## <strike>(done) move wiki content to git-managed docs, clean up</strike>
+# (done) <strike>update git docs (seb_kuzminsky, in progress)</strike>
+## (done) <strike>move wiki content to git-managed docs, clean up</strike>
 # update hm2 manpage (seb_kuzminsky, in progress)
 ## hostmot2 manpage could be clearer on what encoder.scale means
 ## hm2 docs on pwmgen are missing some kind of break between the per-instance pins and the module-wide pins.
@@ -86,7 +86,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## make a diagram for motion
 # asciidoc latex equations
 ## we currently hand-generate pngs and post-process the html files to to insert them, which is just embarrassing
-# <strike>(done) add vfd-b driver from Yishin Li (seb_kuzminsky, in progress)</strike>
+# (done) <strike>add vfd-b driver from Yishin Li (seb_kuzminsky, in progress)</strike>
 ## (done) <strike>describe ini variables in manpage</strike>
 ## (done) <strike>(done) are all those pins & params working?  .at-speed wasnt (fixed in vfd-b-2 branch)</strike>
 ## <strike>go through the Delta VFD-B manual and the driver, remove code that doesnt apply (from the vfs11 source)</strike>
@@ -98,7 +98,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 # Docs issues:
 ## (done) <strike>docs/man/man1/linuxcnc.1 does not get built from docs/src/man/man1/linuxcnc.1.in</strike>
 ## both gcode/overview and gcode/machining_center define the parameter file format.  Unify/simplify.
-## Done <strike> some build errors in Spanish and French docs.</strike>
+## (done) <strike> some build errors in Spanish and French docs.</strike>
 ## the ini config doc, Servo section, "INPUT_SCALE" and "ENCODER_SCALE" read strangely
 ## homing docs could be more clear about index
 # splash gcode in axis says it's scalable by #3, but it's not
