@@ -43,12 +43,12 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ### No incremental jogging in Teleop mode.
 ### Jogging the gantry in Free mode racks it, and there's no way that I could find to forbid it.
 ### Running MDI via halui switches to Free mode.
-## <strike>(done) test jog speed - Tomaz T reports on emc-users 2013-10-10 or so that ja3 jogging speed is not controllable</strike>
+## (done) <strike>test jog speed - Tomaz T reports on emc-users 2013-10-10 or so that ja3 jogging speed is not controllable</strike>
 ## patch up Stepconf and PNCconf to build config files in the new joints_axes way.
 # finish integrating the buildbot docs build with the www.linuxcnc.org/docs
-## <strike>(done) the buildbot puts its stuff in stage-docs on w.l.o, need to update the index page to make the pointers work right</strike>
+## (done) <strike>the buildbot puts its stuff in stage-docs on w.l.o, need to update the index page to make the pointers work right</strike>
 ## teach the docs builder to put official release docs in special places (like we do with debs)
-# done <strike>jthornton's thcud component?</strike>
+# (done) <strike>jthornton's thcud component?</strike>
 # '''hm2 firmware'''
 ## update the git repo with new VHDL from Peter
 ## verify that the hm2 sample configs start with the current firmware packages from the buildbot (7i43 did not because of firmware files getting renamed, fixed in master in 2d12a18934c7a260b3ce28c8992b0e26e32cfc9b) 
@@ -87,16 +87,16 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 # asciidoc latex equations
 ## we currently hand-generate pngs and post-process the html files to to insert them, which is just embarrassing
 # <strike>(done) add vfd-b driver from Yishin Li (seb_kuzminsky, in progress)</strike>
-## <strike>(done) describe ini variables in manpage</strike>
-## <strike>(done) are all those pins & params working?  .at-speed wasnt (fixed in vfd-b-2 branch)</strike>
-## <strike>(done) go through the Delta VFD-B manual and the driver, remove code that doesnt apply (from the vfs11 source)</strike>
-## <strike>(done) verify that .motor-rpm out pin matches .speed-command in pin</strike>
+## (done) <strike>describe ini variables in manpage</strike>
+## (done) <strike>(done) are all those pins & params working?  .at-speed wasnt (fixed in vfd-b-2 branch)</strike>
+## <strike>go through the Delta VFD-B manual and the driver, remove code that doesnt apply (from the vfs11 source)</strike>
+## (done) <strike>verify that .motor-rpm out pin matches .speed-command in pin</strike>
 # '''clean up translation mess'''
 ## gettext + po4a?
 ## might save this one for after 2.6...
 # '''Triage SF bugs: [https://sourceforge.net/p/emc/bugs/?limit=250'''](https://sourceforge.net/p/emc/bugs/?limit=250''')
 # Docs issues:
-## done <strike>docs/man/man1/linuxcnc.1 does not get built from docs/src/man/man1/linuxcnc.1.in</strike>
+## (done) <strike>docs/man/man1/linuxcnc.1 does not get built from docs/src/man/man1/linuxcnc.1.in</strike>
 ## both gcode/overview and gcode/machining_center define the parameter file format.  Unify/simplify.
 ## Done <strike> some build errors in Spanish and French docs.</strike>
 ## the ini config doc, Servo section, "INPUT_SCALE" and "ENCODER_SCALE" read strangely
