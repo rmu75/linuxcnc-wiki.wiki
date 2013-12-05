@@ -48,7 +48,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 # finish integrating the buildbot docs build with the www.linuxcnc.org/docs
 ## <strike>(done) the buildbot puts its stuff in stage-docs on w.l.o, need to update the index page to make the pointers work right</strike>
 ## teach the docs builder to put official release docs in special places (like we do with debs)
-# jthornton's thcud component?
+# done <strike>jthornton's thcud component?</strike>
 # '''hm2 firmware'''
 ## update the git repo with new VHDL from Peter
 ## verify that the hm2 sample configs start with the current firmware packages from the buildbot (7i43 did not because of firmware files getting renamed, fixed in master in 2d12a18934c7a260b3ce28c8992b0e26e32cfc9b) 
