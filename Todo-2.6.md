@@ -89,7 +89,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 # (done) <strike>add vfd-b driver from Yishin Li (seb_kuzminsky, in progress)</strike>
 ## (done) <strike>describe ini variables in manpage</strike>
 ## (done) <strike>(done) are all those pins & params working?  .at-speed wasnt (fixed in vfd-b-2 branch)</strike>
-## <strike>go through the Delta VFD-B manual and the driver, remove code that doesnt apply (from the vfs11 source)</strike>
+## (done) <strike>go through the Delta VFD-B manual and the driver, remove code that doesnt apply (from the vfs11 source)</strike>
 ## (done) <strike>verify that .motor-rpm out pin matches .speed-command in pin</strike>
 # '''clean up translation mess'''
 ## gettext + po4a?
