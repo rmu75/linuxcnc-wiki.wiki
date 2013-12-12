@@ -13,12 +13,20 @@ Consider using Mb2hal if:
 :You have more than one device to connect. Mb2hal is very efficient managing multiple devices, transactions and links. Currently i am monitoring two axis drivers using a Rs232 port, a VFD driver using another Rs232 port, and a remote I/O using TCP/IP. 
 :You want a protocol to connect your Arduino to HAL. Look the included sample configuration file, sketch and library for Arduino Modbus.
 ### How to install.
-So far, there is the source code in the master branch of LinuxCNC.
-
-1) Install the library libmodbus3 using "sudo apt-get install libmodbus3". Mb2hal is writen using this library, wich is not installed by default in LinuxCNC. <br>
-2) Get the LinuxCNC source code (see [Installing LinuxCNC](Installing_LinuxCNC.html), [Git](Git.html)). <br>
-3) Compile and install the source code. <br>
-4) Read the example config file, wich is also the help, how-to and manual of Mb2hal. The file mb2hal_HOWTO.ini is located in src/hal/user_comps/mb2hal/ of your base git clone directory.
+Introduction: so far (December 2013) mb2hal is not included in release 2.5.3, but it is in the source code of the master branch (version 2.6.0) <br>
+For this procedure i will assume you have installed version 2.5.3 from CD. We will update to version 2.6.0 using buildbot.<br>
+<br>
+1) Open and read [http://buildbot.linuxcnc.org/<br>](http://buildbot.linuxcnc.org/<br>)
+2) Choose in the table "Master branch (development)" and your installation, example: "Lucid (32-bit only), realtime"<br>
+3) Open a console: sudo gedit /etc/apt/sources.list.d/linuxcnc-buildbot.list<br>
+4) Paste the content of the selected box, example:<br>
+:deb     [http://buildbot.linuxcnc.org/](http://buildbot.linuxcnc.org/) lucid master-rt
+:deb-src [http://buildbot.linuxcnc.org/](http://buildbot.linuxcnc.org/) lucid master-rt
+5) sudo apt-get update<br>
+6) sudo apt-get install libmodbus5<br>
+7) sudo apt-get install linuxcnc (or "sudo apt-get install linuxcnc-sim")<br>
+8) Read the example config file, wich is also the help, how-to and manual of Mb2hal. <br>
+The file mb2hal_HOWTO.ini is located in [http://git.linuxcnc.org/gitweb?p=linuxcnc.git;a=blob_plain;f=src/hal/user_comps/mb2hal/mb2hal_HOWTO.ini;hb=HEAD](http://git.linuxcnc.org/gitweb?p=linuxcnc.git;a=blob_plain;f=src/hal/user_comps/mb2hal/mb2hal_HOWTO.ini;hb=HEAD)
 ### Example config file.
 
     #This .INI file is also the HELP, MANUAL and HOW-TO file for mb2hal.
@@ -246,9 +254,9 @@ HAL_TX_NAME=XDrive06 <br>
 MAX_UPDATE_RATE=0.0 <br>
 ### Author
 
-Victor Rocco, adapted from Les Newell's modbuscomms.c which is <br>
+Victor Rocco at [http://www.metalurgicavictor.com.ar](http://www.metalurgicavictor.com.ar) <br>
+Adapted from Les Newell's modbuscomms.c which is <br>
 Copyright (C) 2009-2012 Les Newell <les@sheetcam.com> <br>
-source code in [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?ContributedComponents](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?ContributedComponents) <br>
 Copyright (C) 2012 Victor Rocco <victor_rocco AT hotmail DOT com> <br>
 
-VNR 2012-11-24.
+VNR 2013-12-12.
