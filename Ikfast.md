@@ -147,7 +147,7 @@ Just change that one.
 ## Building
 
 ### Closed Form Solution
-If the ikfast code is closed form solution, just do a normal build.  (make from the src directory).
+If the ikfast code is closed form solution, just do a normal build.  (make from the src directory).  Be aware however, the generated ikfast solution can be megabytes in size and can 1) take a long time to generate, and 2) requires large amounts of RAM to compile (>2GB).
 
 ### Numerical Solution
 If the ikfast code is a numerical solution, the code needs to compile and link with the lapack linear algebra libraries.  
