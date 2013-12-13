@@ -11,3 +11,12 @@ The ikfast updates to linuxcnc can be found here, [https://github.com/ftkalcevic
 
 ## Building a robot model
 openrave supports multiple file formats to describe the robot, [http://www.openrave.org/docs/latest_stable/robots_overview/](http://www.openrave.org/docs/latest_stable/robots_overview/).  The openrave xml is a simple format that allows models to be generated quickly.  The COLLADA format allows you to generate more realistic looking robots.
+
+
+![ikfast1.png]({{ site.baseurl }}/images/ikfast1.png)
+Simple robot defined using openrave xml<br>
+![ikfast2.png]({{ site.baseurl }}/images/ikfast2.png)
+same simple robot, but defined using collada file<br>
+
+![ikfast3.png]({{ site.baseurl }}/images/ikfast3.png)
+Barret Wam 7DoF robot<br>
