@@ -10,12 +10,12 @@ The modified version adds a c code generator that works with linuxcnc.  Use the 
 The ikfast updates to linuxcnc can be found here, [https://github.com/ftkalcevic/LinuxCNC,](https://github.com/ftkalcevic/LinuxCNC,) in the "ikfast" branch.  There is a new src/emc/kinematics/ikfastkins.c module that uses the ikfast generated code.  There is also some example configurations in configs/ikfast-demo directory.
 
 ## Building a robot model
-openrave supports multiple file formats to describe the robot, [http://www.openrave.org/docs/latest_stable/robots_overview/](http://www.openrave.org/docs/latest_stable/robots_overview/).  The openrave xml is a simple format that allows models to be generated quickly.  The COLLADA format allows you to generate more realistic looking robots.
+openrave supports multiple file formats to describe the robot, [http://www.openrave.org/docs/latest_stable/robots_overview/](http://www.openrave.org/docs/latest_stable/robots_overview/).  Openrave xml is a simple format that allows models to be generated quickly.  The COLLADA format allows you to generate more realistic looking robots.
 
 ![ikfast1.png]({{ site.baseurl }}/images/ikfast1.png)
-<br>Simple robot defined using openrave xml<br>
+<br>Simple robot defined using openrave xml<br><br>
 ![ikfast2.png]({{ site.baseurl }}/images/ikfast2.png)
-<br>same simple robot, but defined using collada file<br>
+<br>The same simple robot, but defined using collada file<br><br>
 
 The robot model is used in all openrave computations, including the generation of the ikfast source.  Therefore it is important that it is created accurately.
 
@@ -65,9 +65,39 @@ lutions: 0.000000, no solutions: 0.001000, missing solution: 0.000000
 
 </pre>
 
-Specifying <tt>--numiktests</tt> runs a series of tests with the ik module to confirm it works correctly.  I suspect the output shown above is a bug, as the first test coordinate looks dodgey.  This is important because many ik solutions don't provide a very high success rate.  If this happens you'll need to look at changing the iktype, or possibly selecting different free joints.  
+Specifying <tt>--numiktests</tt> runs a series of tests with the ik module to confirm it works correctly.  I suspect the output shown above is a bug, as the first test coordinate looks dodgey.  Running the tests is important because many ik solutions don't provide a very high success rate.  If this happens you'll need to look at changing the iktype, or possibly selecting different free joints.  
 
 For more details on how to use openrave, visit the openrave website, www.openrave.org
+
+openrave.py can also do performance testing of the ik solution.  Specify the <tt>--perftiming=</tt> option.
+
+<pre>
+$> openrave.py --database inversekinematics --robot=../simple.robot.xml --ikty
+pe=Translation3D --freejoint=Wrist --freejoint=WristR --perftiming=1000
+
+... Lots of output ...
+
+openravepy.databases.inversekinematics: [RunFromParser,](RunFromParser,.html) running time mean: 0.000
+005s, median: 0.000005s, min: 0.000005s, max: 0.000015s
+</pre>
+
+Showing a mean of about 5us to calculate the ik.  This is good.  It means ikfast produced a fast closed form solution.
+
+Changing iktype to [TranslationZAxisAngle4D](TranslationZAxisAngle4D.html) gives....
+
+<pre>
+$> openrave.py --database inversekinematics --robot=../simple.robot.xml --ikty
+pe=TranslationZAxisAngle4D
+
+... Lots of output...
+
+openravepy.databases.inversekinematics: [RunFromParser,](RunFromParser,.html) running time mean: 0.0027
+76s, median: 0.002728s, min: 0.001594s, max: 0.005023s
+</pre>
+
+These are terrible times - a mean of 2.7ms and max of 5ms means we can't run with a 1kHz servo loop.  Slowing the servo loop down to 200Hz will produce poor motion.
+
+The slow times are because ikfast had to use a numerical inverse kinematics solver.  Numerical solvers are a slow iterative process.  This limitation is because of the geometry of the robot and the selection of joints.
 
 To generate the ikfast code for linuxcnc, just add the <tt>--outputlang=c</tt> option, eg...
 
