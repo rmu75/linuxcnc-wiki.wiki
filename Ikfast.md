@@ -213,17 +213,17 @@ net j6 axis.6.joint-pos-fb openravedisplay.joint6
 
 ## Samples
 
-There are some samples in the config/ikfast-demo directory.
+There are some samples in the <tt>config/ikfast-demo</tt> directory.
 
-Running <tt>robotarm.simple</tt> will show the robot above.  Edit the simple.robot.env.xml to change the model.  There are 2 ikfast files in src/emc/kinematics that work with this robot...
+Running <tt>robotarm.simple</tt> will show the robot above.  Edit <tt>simple.robot.env.xml</tt> to change the model.  There are 2 ikfast files in src/emc/kinematics that work with this robot...
 
-ikfast62.Translation3D.0_1_2_f3_4.inc - simple 3d translation
-ikfast62.TranslationZAxisAngle4D.0_1_2_3_f4.inc - slow numerical 4d solution
+<tt>ikfast62.Translation3D.0_1_2_f3_4.inc</tt> - simple 3d translation<br>
+<tt>ikfast62.TranslationZAxisAngle4D.0_1_2_3_f4.inc</tt> - slow numerical 4d solution<br>
 
-ikfastkins.c must be edited and the #include line changed.
+<tt>ikfastkins.c</tt> must be edited and the #include line changed.
 
 There is also an example of the Barret Wam 7DoF robot.  This robot is included in the openrave installation.  The robot can be run
-using the <tt>robotarm.wam</tt>.  Remember to edit ikfastkins.c to include the correct ik module (ikfast62.Transform6D.0_1_3_4_5_6_f2.inc)
+using the <tt>robotarm.wam</tt>.  Remember to edit ikfastkins.c to include the correct ik module (<tt>ikfast62.Transform6D.0_1_3_4_5_6_f2.inc</tt>)
 
 ![ikfast3.png]({{ site.baseurl }}/images/ikfast3.png)
 <br><br>Barret Wam 7DoF robot<br>
