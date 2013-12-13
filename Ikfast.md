@@ -33,8 +33,8 @@ The recommended way of generating the ik code is to use the openrave.py program,
 For example, to generate the 3d translation ik...
 
 <pre>
-$> openrave.py --database inversekinematics --robot=../simple.robot.xml --iktype=Translation
-3D --freejoint=Wrist --freejoint=WristR --numiktests=1000
+$> openrave.py --database inversekinematics --robot=../simple.robot.xml --iktyp
+e=Translation3D --freejoint=Wrist --freejoint=WristR --numiktests=1000
 
 getIndicesFromJointNames [3, 4] ['Wrist', 'WristR']
 openravepy.databases.inversekinematics: generate, Generating inverse kinematics 
@@ -65,9 +65,60 @@ lutions: 0.000000, no solutions: 0.001000, missing solution: 0.000000
 
 </pre>
 
-Specifying <tt>--numiktests</tt> runs a series of tests with the ik module to confirm it works correctly.  I suspect the output shown above is a bug, as the first test coordinate looks dodgey.  This is important because may ik solutions don't provide a very high success rate.
+Specifying <tt>--numiktests</tt> runs a series of tests with the ik module to confirm it works correctly.  I suspect the output shown above is a bug, as the first test coordinate looks dodgey.  This is important because many ik solutions don't provide a very high success rate.  If this happens you'll need to look at changing the iktype, or possibly selecting different free joints.  
 
-$> openrave.py --database inversekinematics --robot=../simple.robot.xml --iktype=Translation3D --freejoint=Wrist --freejoint=WristR --outputlang=c 
+For more details on how to use openrave, visit the openrave website, www.openrave.org
+
+To generate the ikfast code for linuxcnc, just add the <tt>--outputlang=c</tt> option, eg...
+
+<pre>
+$> openrave.py --database inversekinematics --robot=../simple.robot.xml --iktyp
+e=Translation3D --freejoint=Wrist --freejoint=WristR --outputlang=c 
+
+getIndicesFromJointNames [3, 4] ['Wrist', 'WristR']
+openravepy.databases.inversekinematics: generate, Generating inverse kinematics 
+for manip arm: Translation3D [0, 1, 2] (this might take up to 10 min)
+openravepy.databases.inversekinematics: generate, creating ik file /home/frankt/
+.openrave/kinematics.587828202130adcfd9bfdcd543fb17e2/ikfast62.Translation3D.0_1
+_2_f3_4.c
+
+... Lots more output ...
+
+openravepy.ikfast: writeIkSolver, generating c code...
+openravepy.databases.inversekinematics: generate, compiling ik file to /home/fra
+nkt/.openrave/kinematics.587828202130adcfd9bfdcd543fb17e2/ikfast62.Translation3D
+.i686.0_1_2_f3_4.so
+openravepy.databases.inversekinematics: generate, cannot continue further if out
+putlang c is not cpp
+openravepy.databases.inversekinematics: save, inversekinematics generation is do
+ne, compiled shared object: /home/frankt/.openrave/kinematics.587828202130adcfd9
+bfdcd543fb17e2/ikfast62.Translation3D.i686.0_1_2_f3_4.so
+</pre>
+
+Note the name of the output file in the program logs.  The directory name and file name are dependant on the robot model.
+In this case it is...
+
+<tt>/home/frankt/.openrave/kinematics.587828202130adcfd9bfdcd543fb17e2/ikfast62.Translation3D.0_1_2_f3_4.c</tt>
+
+To use this file in linuxcnc, copy the file to the linuxcnc source tree...
+
+<tt>src/emc/kinematics</tt>
+
+and rename it from .c to .inc.  Also copy the file ikfastkins_c.h. 
+
+Edit ikfastkins.c in this directory to include the .inc file.  There should already be a line like...
+
+<pre>
+#include "ikfast62.Translation3D.0_1_2_f3_4.inc"
+</pre>
+
+Just change that one.
+
+## Building
+
+### Simulator
+
+Just do a standard linuxcnc build.
 
 
 
