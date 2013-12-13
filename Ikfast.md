@@ -146,11 +146,91 @@ Just change that one.
 
 ## Building
 
-### Simulator
+### Closed Form Solution
+If the ikfast code is closed form solution, just do a normal build.  (make from the src directory).
 
-Just do a standard linuxcnc build.
+### Numerical Solution
+If the ikfast code is a numerical solution, the code needs to compile and link with the lapack linear algebra libraries.  
+Because of the slow speed of the numerical solution, this really only works in simulation, but instructions for a realtime build
+are also provided.
+
+For a simulator build, edit the main make file (src/Makefile) and uncomment the line...
+
+<pre>
+#IKFASTLIBS := -llapack
+</pre>
+
+A realtime build is a little more tricky; the kinematics object is a kernel object which has tight restrictions: c only (hence the new ikfast c generator) and no external libraries.
+
+To work around this, there is a patch file, ikfast_fortran_kernel_header.patch, in src/emc/kinematics that has to be applied to the kernel headers to change the kernel makefiles to support compiling fortran.  Note - this patch file has only been tested against the <tt>linux-headers-2.6.32-122-rtai</tt> headers.
+
+Then edit the src/Makefile and uncomment the very long line that looks like ...
+
+<pre>
+#ikfastkins-objs += emc/kinematics/lapack/lapack/blas/daxpy.o emc/kinematics/lap
+ack/lapack/blas/dcopy.o emc/kinematics/lapack/lapack/blas/ddot.o emc/kinematics/
+lapack/lapack/blas/dgemv.o emc/kinematics/lapack/lapack/blas/dger.o emc/kinemati
+cs/lapack/lapack/blas/dnrm2.o emc/kinematics/lapack/lapack/blas/drot.o emc/kinem
+atics/lapack/lapack/blas/dscal.o emc/kinematics/lapack/lapack/blas/dswap.o emc/k
+...
+</pre>
+
+The kernel build will now compile the required lapack functions and link them directly with the ikfastkins component.
+
+## ikfastkins - the Kinematics Module
+
+The ikfastkins module provides a simple interface to the ikfast [ComputeFk()](ComputeFk().html) and [ComputeIk()](ComputeIk().html) functions.
+
+Any free joints that are determined by ikfast are mapped to free axis (ABCUVW) so these joints can be moved when in world coordinate mode.
+
+A call to [ComputeIk()](ComputeIk().html) will usually return more than one solution.  ikfastkins will compare the current joint positions to each solution and pick the closest.  This is a simple method that can cause joints to flip if the wrong solution is chosen.
+
+If no ik solution is found, ikfastkins returns GO_RESULT_ERROR, which is ignored by motmod - the robot stops moving, but motmod doesn't, until either the cartesian movement finds a new ik solution, or the robot backs up out of the "deadzone".
+
+For a fully defined 6DoF robot, there is no interface to define the end effector orientation.  Currently that has to be defined when
+in joint mode, then the orientation will be maintained when switching to world mode.
 
 
+## Display
+
+In the config/ikfast-demo directory is a simple python hal script to display robot model, openravedisplay.  The script uses the openrave libraries so they must be installed.
+
+The program will automatically create hal pins for each joint (openravedisplay.joint%d).  These can be connected to the hal joint positions.  
+
+Eg...
+
+<pre>
+loadusr -W ./openravedisplay --robot=wam.robot.env.xml --refreshrate=15 --showtrail
+
+net j0 axis.0.joint-pos-fb openravedisplay.joint0
+net j1 axis.1.joint-pos-fb openravedisplay.joint1
+net j2 axis.2.joint-pos-fb openravedisplay.joint2
+net j3 axis.3.joint-pos-fb openravedisplay.joint3
+net j4 axis.4.joint-pos-fb openravedisplay.joint4
+net j5 axis.5.joint-pos-fb openravedisplay.joint5
+net j6 axis.6.joint-pos-fb openravedisplay.joint6
+</pre>
+
+## Samples
+
+There are some samples in the config/ikfast-demo directory.
+
+Running <tt>robotarm.simple</tt> will show the robot above.  Edit the simple.robot.env.xml to change the model.  There are 2 ikfast files in src/emc/kinematics that work with this robot...
+
+ikfast62.Translation3D.0_1_2_f3_4.inc - simple 3d translation
+ikfast62.TranslationZAxisAngle4D.0_1_2_3_f4.inc - slow numerical 4d solution
+
+ikfastkins.c must be edited and the #include line changed.
+
+There is also an example of the Barret Wam 7DoF robot.  This robot is included in the openrave installation.  The robot can be run
+using the <tt>robotarm.wam</tt>.  Remember to edit ikfastkins.c to include the correct ik module (ikfast62.Transform6D.0_1_3_4_5_6_f2.inc)
 
 ![ikfast3.png]({{ site.baseurl }}/images/ikfast3.png)
-<br>Barret Wam 7DoF robot<br>
+<br><br>Barret Wam 7DoF robot<br>
+
+## [ToDo](ToDo.html)
+
+* Redesign robot to fit the 321 style
+* Provide a runtime interface to orient the end effector
+* Provide a runtime interface to change tools
+* ik should place tool at coordinate
