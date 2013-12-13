@@ -234,3 +234,4 @@ using the <tt>robotarm.wam</tt> script.  Remember to edit <tt>ikfastkins.c</tt> 
 * Provide a runtime interface to orient the end effector
 * Provide a runtime interface to change tools
 * ik should place tool at coordinate
+* provide an interface so openrave (planner, etc) can drive the robot.
