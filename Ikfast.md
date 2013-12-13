@@ -223,7 +223,7 @@ Running <tt>robotarm.simple</tt> will show the robot above.  Edit <tt>simple.rob
 <tt>ikfastkins.c</tt> must be edited and the #include line changed.
 
 There is also an example of the Barret Wam 7DoF robot.  This robot is included in the openrave installation.  The robot can be run
-using the <tt>robotarm.wam</tt>.  Remember to edit ikfastkins.c to include the correct ik module (<tt>ikfast62.Transform6D.0_1_3_4_5_6_f2.inc</tt>)
+using the <tt>robotarm.wam</tt> script.  Remember to edit <tt>ikfastkins.c</tt> to include the correct ik module (<tt>ikfast62.Transform6D.0_1_3_4_5_6_f2.inc</tt>)
 
 ![ikfast3.png]({{ site.baseurl }}/images/ikfast3.png)
 <br><br>Barret Wam 7DoF robot<br>
