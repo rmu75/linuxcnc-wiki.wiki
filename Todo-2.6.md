@@ -101,8 +101,8 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## (done) <strike> some build errors in Spanish and French docs.</strike>
 ## the ini config doc, Servo section, "INPUT_SCALE" and "ENCODER_SCALE" read strangely
 ## homing docs could be more clear about index
-# splash gcode in axis says it's scalable by #3, but it's not
-##  The current version of ttt (4fae2ee48ff919a8819941f2e7afcbf632c691cd) supports #3, so just regenerate it
+# (done) <strike>splash gcode in axis says it's scalable by #3, but it's not
+## <strike>The current version of ttt (4fae2ee48ff919a8819941f2e7afcbf632c691cd) supports #3, so just regenerate it</strike>
 # Shut up linuxcnc startup warnings (http://article.gmane.org/gmane.linux.distributions.emc.user/47407)
 # missing licenses on some files in master, [http://thread.gmane.org/gmane.linux.distributions.emc.devel/11120](http://thread.gmane.org/gmane.linux.distributions.emc.devel/11120)
 # remove freqgen?  The manpage says "freqgen may be eliminated at any time, and almost certainly will be eliminated for the version 2.2 release of EMC."
