@@ -63,7 +63,8 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## Here's the OP: [http://www.linuxcnc.org/index.php/english/forum/40-subroutines-and-ngcgui/26290-subroutine-stops-without-warning](http://www.linuxcnc.org/index.php/english/forum/40-subroutines-and-ngcgui/26290-subroutine-stops-without-warning)
 ## OP reports that it fails in 2.5 and works in master...
 ## discussed on irc: [http://linuxcnc.mah.priv.at/irc/%23linuxcnc-devel/2013-03-16.html](http://linuxcnc.mah.priv.at/irc/%23linuxcnc-devel/2013-03-16.html)
-# micges' rt-net 7i80 work
+# ethernet udp driver for 7i80 and 7i76E from Mesanet
+## works under new RTOS branch only with xenomai-user or rt-preempt kernel
 ## needs hm2-tram for non-sucky performance, which is not in yet
 # debian packaging
 ## dont Provide: emc2 any more?
