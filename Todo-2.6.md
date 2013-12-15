@@ -37,7 +37,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## write tests of the functionality that's changed?  joint & axis pos, vel, acc limits, etc?
 ## look at yishin li's ja3 branch on github
 ## jogwheel is broken?
-## cradek's gantry homing work?
+## (does not exist) <strike>cradek's gantry homing work?</strike>
 ## Problems with gantrykins in 2.5, maybe fixed in ja?
 ### In Free mode (aka joint mode) it honors the soft limits, but in Teleop mode (aka world mode) it doesn't.
 ### No incremental jogging in Teleop mode.
