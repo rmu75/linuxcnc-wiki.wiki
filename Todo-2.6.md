@@ -4,12 +4,12 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## We will keep supporting RTAI on Hardy & Lucid, like we did for 2.5
 ## Add support for RTAI on Precise
 ### Document seb's build of the Shabby/memleak RTAI branch/fork for Linux 3.4
-### Put the new Linux 3.4/RTAI kernel in the linuxcnc.org debian archive
-### Update the buildbot to build precise-rtai debs
+### (done) <strike>Put the new Linux 3.4/RTAI kernel in the linuxcnc.org debian archive</strike>
+### (done) <strike>Update the buildbot to build precise-rtai debs</strike>
 ### Verify the RTL 8168 NIC works
 ### integrate rtai build with zultron's kernel builder?
 ### make a non-lapic, non-smp capable kernel for use on older hardware to make is less painful to drop hardy (memleak offered to produce the kernel config)
-### As of 2013-10-30, building on precise-rtai-i386 produces many of this warning:  <tt>/usr/src/linux-headers-3.4.55-rtai-1/include/linux/types.h:13:2: warning: #warning "Attempt to use kernel headers from user space, see [http://kernelnewbies.org/KernelHeaders"](http://kernelnewbies.org/KernelHeaders") [-Wcpp]</tt>
+### (done) <strike>As of 2013-10-30, building on precise-rtai-i386 produces many of this warning:  <tt>/usr/src/linux-headers-3.4.55-rtai-1/include/linux/types.h:13:2: warning: #warning "Attempt to use kernel headers from user space, see [http://kernelnewbies.org/KernelHeaders"](http://kernelnewbies.org/KernelHeaders") [-Wcpp]</tt></strike>
 ### make a new Ubuntu Precise i386 RTAI Live CD
 ### amd6 support?  [http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852](http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852)
 # '''review & merge new RTOS branch'''
