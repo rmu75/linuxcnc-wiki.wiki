@@ -1,5 +1,9 @@
 This page describes the .ini config changes needed to run the joints_axes branches.
 
+As of 18/12/13 there is a script (<tt>scripts/update_in</tt>i) which will attempt to auto-rearrange the configuration files (INI and HAL). There is no script to revert the config, so the suggestion to make a backup config still applies. The script makes a backup of the INI and HAL files in an ini-name.old directory, but that is not a complete usable configuration. 
+
+To run the script you should navigate to the config directory in a terminal window and issue the command <tt>update_ini myinifile.ini</tt>. 
+
 The joints_axes branches need some (fairly straightforward) changes your .ini file, and master and 2.5 won't run with those changes.  So i suggest that you copy your foo.ini file to (for example) foo-ja3.ini and make your changes in the ja3 version of your ini.  That way you'll be able to go back and forth between ja3 and the regular branches whenever you want to, by starting linuxcnc with the two different .ini files.
 
 I may have missed some ini changes, if something doesn't work let us know (on the mailing list) and i'll try to update these instructions.
