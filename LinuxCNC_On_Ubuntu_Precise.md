@@ -5,7 +5,7 @@
 # Create a file called <tt><i>/etc/apt/sources.list.d/linuxcnc.list</i></tt>, containing the line: <tt><b>deb [http://linuxcnc.org](http://linuxcnc.org) precise base</b></tt>
 # Add the <nowiki>LinuxCNC</nowiki> Archive Signing Key to your apt keyring by running <tt><b>gpg --recv-key 8F374FEF</b></tt> followed by <tt><b>gpg --armor --export 8F374FEF | sudo apt-key add -</b></tt>
 # Run <tt><b>sudo apt-get update</b></tt> again to fetch the package list from linuxcnc.org.
-# Install the RTAI kernel and modules by running: <tt><b>apt-get install  linux-image-3.4.55-rtai-2 rtai-modules-3.4.55-rtai-2</b></tt>
+# Install the RTAI kernel and modules by running: <tt><b>sudo apt-get install  linux-image-3.4.55-rtai-2 rtai-modules-3.4.55-rtai-2</b></tt>
 # If you want to be able to build <nowiki>LinuxCNC</nowiki> from source using the git repo, also run <tt><b>sudo apt-get install linux-headers-3.4.55-rtai-2</b></tt>
 # Reboot, and make sure you boot into the rtai kernel.  When you log in, verify that <tt><b>uname -r</b></tt> says <tt><i>3.4.55-rtai-2</i></tt>
 # Create a file called <tt><i>/etc/apt/sources.list.d/linuxcnc-buildbot.list</i></tt>, containing the line: <tt><b>deb [http://buildbot.linuxcnc.org](http://buildbot.linuxcnc.org) precise master-rt</b></tt> or <tt><b>deb [http://buildbot.linuxcnc.org](http://buildbot.linuxcnc.org) precise v2.5_branch-rt</b></tt>
