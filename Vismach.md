@@ -21,7 +21,7 @@ Details about the functions have to be found out from vismach.py. One can see th
 Classes defined in vismach.py
 
 
-Transform Objects:
+### Transform/place Objects:
 
 * Translate()
 * Scale()
@@ -33,9 +33,10 @@ Transform Objects:
 * Capture();
 
 Example for object "ram":
+
 ram = Translate([ram], 0,0,150)
 
-* Hud(); </nowiki>
+* Hud()
 * 0
 
 * Color()
