@@ -17,10 +17,10 @@ The scripts are located in /usr/bin. At the moment are more simulations availabl
 * pumagui
 * scaragui
 
-Details about the functions have to be found out from vismach.py. One can see the funtions in use in the scripts named above.
-Classes defined in vismach.py
 
+## Classes defined in vismach.py
 
+Details about functions have can be found from vismach.py an the already existing examples like 5axisgui or scaragui; a short summary follows:
 ### Transform/place Objects:
 
 * Translate()
@@ -59,7 +59,6 @@ ram = Translate([ram], 0,0,150)
 table = Collection([
 	crotary,    # relation to previous object
 	Box(-150,-50, 81, 150, 50, 100),
-	# ways - box, not dovetail
 	Box(-150,-40, 75, 150, 40, 81),
 	])
 
@@ -70,10 +69,9 @@ table = Collection([
 * 0
 
 
-  
+The use of the classes can be seen in the scaragui script located in /usr/bin. For first experiments one might just have a look at 5axisgui, where geometry ist generated with simple boxes.
 
-The comfortable way to generate a machine for a simulation is using CAD and export .obj or .stl files for each axis consisting the geometry, then read it in your script using the class <nowiki>AsciiOBJ</nowiki> or <nowiki>AsciiSTL</nowiki>. The use of the classes can be seen in the scaragui script located in /usr/bin. For first experiments one might just have a look at 5axisgui, where geometry ist generated with simple boxes.
-
+The comfortable way to generate a machine for a simulation is using CAD and export .obj or .stl files for each axis consisting the geometry, then read it in your script using the class <nowiki>AsciiOBJ</nowiki> or <nowiki>AsciiSTL</nowiki>. This files can be produced using FreeCAD: Model the solid for each axis, create a mesh an save it as .obj.
 
 
 Here are some screenshots:
