@@ -1,15 +1,33 @@
 # Vismach
 
-Vismach is a simulator to show 3D previews of a physical machine. It's supposed to be a quick hack and as such doesn't have any documentation.
-The source on git is in [lib/python/vismach.py](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;hb=HEAD;f=lib/python/vismach.py)
-and the models on git are in [configs/sim/axis/vismach/](http://git.linuxcnc.org/gitweb?p=linuxcnc.git;a=tree;f=configs/sim/axis/vismach;h=541128011d398a4eb33fa960c776b1f5e5404b02;hb=HEAD)
+Vismach is a simulator to show 3D previews of a physical machine. Vismach.py is a python library to draw objects in the simulation window. It is located in /usr/share/pyshare (can't find it on git - was it removed?). The simultion itself needs a further a script in which following things are described using the functions defined in vismach.py:
 
-here are some screenshots:
+* geometry is defined or loaded from a .stl or .obj file 
+* joints are defined an and connected to a hal PIN
+* colour is definded
+
+The scripts are located in /usr/bin. At the moment are more simulations available:
+
+* 5axisgui
+* hbmgui
+* hexagui
+* maho600gui
+* max5gui
+* puma560gui
+* pumagui
+* scaragui
+
+Details about the functions have to be found out from  vismach.py - there is no documetation at the moment. One can see the funtions in use in the scripts named above.
+   
+
+
+
+Here are some screenshots:
 
 ![puma_vismach.png]({{ site.baseurl }}/images/puma_vismach.png)
 
 ![hbm-vismach-ss1.png]({{ site.baseurl }}/images/hbm-vismach-ss1.png)
-
+'
 ![hbm-vismach-ss2.png]({{ site.baseurl }}/images/hbm-vismach-ss2.png)
 
 ![scara_vismach.png]({{ site.baseurl }}/images/scara_vismach.png)
