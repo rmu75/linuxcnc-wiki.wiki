@@ -26,11 +26,11 @@ Transform Objects:
 
 * Translate()
 * Scale()
-* Hal""Translate()
-* HalRotate()
+* <nowiki>HalTranslate()</nowiki>
+* <nowiki>HalRotate()</nowiki>
 * Rotate()
 * Track()
-* CordsBase()
+* <nowiki>CordsBase()</nowiki>
 * Capture();
 
 * Hud()
@@ -40,23 +40,23 @@ Transform Objects:
 
 Create Geometry:
 
-* TriangleXY()
-* TriangleXZ()
-* TriangleYZ()
-* ArcX()
+* <nowiki>TriangleXY()</nowiki>
+* <nowiki>TriangleXZ()</nowiki>
+* <nowiki>TriangleYZ()</nowiki>
+* <nowiki>ArcX()</nowiki>
 
 * Box()
-* BoxCentred(x width,y width,z width); Box is centred on the origin
-* BoxCentredXY(x width,y width,z width); Box is centred in x and y an is extruded from z = 0.
+* <nowiki>BoxCentred</nowiki>(x width,y width,z width); Box is centred on the origin
+* <nowiki>BoxCentredXY</nowiki>(x width,y width,z width); Box is centred in x and y an is extruded from z = 0.
 
 * <nowiki>CylinderX()</nowiki>
-* CylinderY()
-* CylinderZ()
+* <nowiki>CylinderY()</nowiki>
+* <nowiki>CylinderZ()</nowiki>
 
 * Sphere()
 
-* AsciiSTL
-* AsciiOBJ
+* <nowiki>AsciiSTL</nowiki>
+* <nowiki>AsciiOBJ</nowiki>
    
 
 The comfortable way to generate a machine for a simulation is using CAD and export .obj or .stl files for each axis consisting the geometry, then read it in your script using the class AsciiOBJ or AsciiSTL. The use of the classes can be seen in the scaragui script locates in /usr/bin. For first experiments one might just have a look at 5axisgui, where geometry ist generated with simple boxes.
