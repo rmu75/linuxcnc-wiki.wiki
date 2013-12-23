@@ -26,14 +26,14 @@ Transform Objects:
 
 * Translate()
 * Scale()
-* <nowiki>HalTranslate()</nowiki>
-* <nowiki>HalRotate()</nowiki>
-* Rotate()
-* Track()
+* <nowiki>HalTranslate(part, x ,y ,z )</nowiki>
+* <nowiki>HalRotate(part, x ,y ,z )</nowiki>
+* Rotate(part, x ,y ,z )
+* Track(part, x ,y ,z )
 * <nowiki>CordsBase()</nowiki>
 * Capture();
 
-* Hud()
+* Hud(); </nowiki>
 * 0
 
 * Color()
@@ -59,7 +59,7 @@ Create Geometry:
 * <nowiki>AsciiOBJ</nowiki>
    
 
-The comfortable way to generate a machine for a simulation is using CAD and export .obj or .stl files for each axis consisting the geometry, then read it in your script using the class AsciiOBJ or AsciiSTL. The use of the classes can be seen in the scaragui script locates in /usr/bin. For first experiments one might just have a look at 5axisgui, where geometry ist generated with simple boxes.
+The comfortable way to generate a machine for a simulation is using CAD and export .obj or .stl files for each axis consisting the geometry, then read it in your script using the class <nowiki>AsciiOBJ</nowiki> or <nowiki>AsciiSTL</nowiki>. The use of the classes can be seen in the scaragui script located in /usr/bin. For first experiments one might just have a look at 5axisgui, where geometry ist generated with simple boxes.
 
 
 
