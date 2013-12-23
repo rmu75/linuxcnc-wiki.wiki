@@ -1,12 +1,12 @@
 # Vismach
 
-Vismach is a simulator to show 3D previews of a physical machine. Vismach.py is a python library to draw objects in the simulation window. It is located in /usr/share/pyshare (can't find it on git - was it removed?). The simultion itself needs a further script in which following things are described using the functions defined in vismach.py:
+Vismach is a simulator to show 3D previews of a physical machine. Vismach.py is a python library to draw objects in the simulation window. It is located in /usr/share/pyshare (can't find it on git - was it removed?). The simultion itself needs a script, which is based on vismach.py. The scripts are located in /usr/bin. They are included in the .hal file of your machine with "loadusr".  Following things are described in the script:
 
 * geometry is defined or loaded from a .stl or .obj file 
 * joints are defined an and connected to a hal PIN
 * colour is definded
 
-The scripts are located in /usr/bin. At the moment are more simulations available:
+At the moment, these simulations are available:
 
 * 5axisgui
 * hbmgui
@@ -68,13 +68,16 @@ table = Collection([
 * Hud(); head up display
 * 0
 
-
 The use of the classes can be seen in the scaragui script located in /usr/bin. For first experiments one might just have a look at 5axisgui, where geometry ist generated with simple boxes.
 
-The comfortable way to generate a machine for a simulation is using CAD and export .obj or .stl files for each axis consisting the geometry, then read them in your script using the class <nowiki>AsciiOBJ</nowiki> or <nowiki>AsciiSTL</nowiki>. The files can be produced using [FreeCAD](http://www.freecadweb.org): Model the solid for each axis, create a mesh an [export](http://www.youtube.com/watch?v=9-6npcoG-C0) it as .obj or .stl.
+## Set up your own Simulation
 
+#Use a CAD and export .obj or .stl files for each axis consisting the geometry. The files can be produced using [FreeCAD](http://www.freecadweb.org): Model the solid for each axis, create a mesh an [export](http://www.youtube.com/watch?v=9-6npcoG-C0) it as .obj or .stl.
+#Create a *gui file for your machine in /usr/bin. Have a look at the existing scripts like scaragui.
+#Read the geometry files with your script using the class <nowiki>AsciiOBJ</nowiki> or <nowiki>AsciiSTL</nowiki> 
+#Connect the script to your machine 
 
-Here are some screenshots:
+### Screenshots
 
 ![puma_vismach.png]({{ site.baseurl }}/images/puma_vismach.png)
 
