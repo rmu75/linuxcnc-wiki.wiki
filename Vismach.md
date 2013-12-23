@@ -49,7 +49,7 @@ Create Geometry:
 * BoxCentred(x width,y width,z width); Box is centred on the origin
 * BoxCentredXY(x width,y width,z width); Box is centred in x and y an is extruded from z = 0.
 
-* <nowiki>CylinderX()<nowiki>
+* <nowiki>CylinderX()<nowiki/>
 * CylinderY()
 * CylinderZ()
 
