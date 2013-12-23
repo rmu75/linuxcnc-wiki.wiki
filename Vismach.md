@@ -71,7 +71,7 @@ table = Collection([
 
 The use of the classes can be seen in the scaragui script located in /usr/bin. For first experiments one might just have a look at 5axisgui, where geometry ist generated with simple boxes.
 
-The comfortable way to generate a machine for a simulation is using CAD and export .obj or .stl files for each axis consisting the geometry, then read them in your script using the class <nowiki>AsciiOBJ</nowiki> or <nowiki>AsciiSTL</nowiki>. The files can be produced using [FreeCAD|http//:www.freecadweb.org](FreeCAD|http//:www.freecadweb.org.html): Model the solid for each axis, create a mesh an [export|http://www.youtube.com/watch?v=9-6npcoG-C0](export|http://www.youtube.com/watch?v=9-6npcoG-C0.html) it as .obj or .stl.
+The comfortable way to generate a machine for a simulation is using CAD and export .obj or .stl files for each axis consisting the geometry, then read them in your script using the class <nowiki>AsciiOBJ</nowiki> or <nowiki>AsciiSTL</nowiki>. The files can be produced using [[FreeCAD](http//:www.freecadweb.org)]: Model the solid for each axis, create a mesh an [[export](http://www.youtube.com/watch?v=9-6npcoG-C0)] it as .obj or .stl.
 
 
 Here are some screenshots:
