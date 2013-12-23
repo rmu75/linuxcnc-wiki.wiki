@@ -1,8 +1,8 @@
 # Vismach
 
 Vismach is a simulator to show 3D previews of a physical machine. It's supposed to be a quick hack and as such doesn't have any documentation.
-The source is in [lib/python/vismach.py](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;hb=HEAD;f=lib/python/vismach.py)
-and the models are in [src/hal/user_comps/vismach](http://git.linuxcnc.org/gitweb?p=emc2.git;a=tree;hb=HEAD;f=src/hal/user_comps/vismach)
+The source on git is in [lib/python/vismach.py](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;hb=HEAD;f=lib/python/vismach.py)
+and the models on git are in [configs/sim/axis/vismach/](http://git.linuxcnc.org/gitweb?p=linuxcnc.git;a=tree;f=configs/sim/axis/vismach;h=541128011d398a4eb33fa960c776b1f5e5404b02;hb=HEAD)
 
 here are some screenshots:
 
