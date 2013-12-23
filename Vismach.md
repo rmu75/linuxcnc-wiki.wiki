@@ -36,12 +36,8 @@ Example for object "ram":
 
 ram = Translate([ram], 0,0,150)
 
-* Hud()
-* 0
 
-* Color()
-
-Create Geometry:
+### Create Geometry
 
 * <nowiki>TriangleXY()</nowiki>
 * <nowiki>TriangleXZ()</nowiki>
@@ -67,7 +63,14 @@ table = Collection([
 	Box(-150,-40, 75, 150, 40, 81),
 	])
 
-   
+### further classes
+
+* Color(); apply colour for the specified part 
+* Hud(); head up display
+* 0
+
+
+  
 
 The comfortable way to generate a machine for a simulation is using CAD and export .obj or .stl files for each axis consisting the geometry, then read it in your script using the class <nowiki>AsciiOBJ</nowiki> or <nowiki>AsciiSTL</nowiki>. The use of the classes can be seen in the scaragui script located in /usr/bin. For first experiments one might just have a look at 5axisgui, where geometry ist generated with simple boxes.
 
