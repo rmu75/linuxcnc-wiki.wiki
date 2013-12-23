@@ -20,7 +20,7 @@ The scripts are located in /usr/bin. At the moment are more simulations availabl
 Details about the functions have to be found out from  vismach.py. One can see the funtions in use in the scripts named above.
 Classes defined in vismach.py
 
-* Collection(): sum up properties
+* Collection(); sum up properties
 
 Transform Objects:
 
@@ -31,7 +31,7 @@ Transform Objects:
 * Rotate()
 * Track()
 * CordsBase()
-* Capture()
+* Capture();
 
 * Hud()
 * 0
@@ -46,10 +46,10 @@ Create Geometry:
 * ArcX()
 
 * Box()
-* BoxCentred()
-* BoxCentredXY()
+* BoxCentred(x width,y width,z width); Box is centred on the origin
+* BoxCentredXY(x width,y width,z width); Box is centred in x and y an is extruded from z = 0.
 
-* CylinderX()
+* <nowiki>CylinderX()<nowiki>
 * CylinderY()
 * CylinderZ()
 
