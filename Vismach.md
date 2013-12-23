@@ -1,4 +1,4 @@
-==vismach==
+!vismach
 
 vismach.py is a simulator to show 3D previews of a physical machine. it's supposed to be a quick hack and as such doesn't have any documentation.
 the source is in [lib/python/vismach.py](http://git.linuxcnc.org/gitweb?p=emc2.git;a=blob_plain;hb=HEAD;f=lib/python/vismach.py)
