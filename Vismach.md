@@ -26,11 +26,11 @@ Transform Objects:
 
 * Translate()
 * Scale()
-* HalTranslate()
-* HalRotate()
+* ~HalTranslate()
+* ~HalRotate()
 * Rotate()
 * Track()
-* CordsBase()
+* ~CordsBase()
 * Capture()
 
 * Hud()
@@ -40,23 +40,23 @@ Transform Objects:
 
 Create Geometry:
 
-* TriangleXY()
-* TriangleXZ()
-* TriangleYZ()
-* ArcX()
+* ~TriangleXY()
+* ~TriangleXZ()
+* ~TriangleYZ()
+* ~ArcX()
 
 * Box()
-* BoxCentred()
-* BoxCentredXY()
+* ~BoxCentred()
+* ~BoxCentredXY()
 
-* CylinderX()
-* CylinderY()
-* CylinderZ()
+* ~CylinderX()
+* ~CylinderY()
+* ~CylinderZ()
 
 * Sphere()
 
-* AsciiSTL
-* AsciiOBJ
+* ~AsciiSTL
+* ~AsciiOBJ
    
 
 The comfortable way to generate a machine for a simulation is using CAD and export .obj or .stl files for each axis consisting the geometry, then read it in your script using the class AsciiOBJ or AsciiSTL. The use of the classes can be seen in the scaragui script locates in /usr/bin. For first experiments one might just have a look at 5axisgui, where geometry ist generated with simple boxes.
