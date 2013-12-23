@@ -20,7 +20,7 @@ The scripts are located in /usr/bin. At the moment are more simulations availabl
 
 ## Classes defined in vismach.py
 
-Details about functions have can be found from vismach.py an the already existing examples like 5axisgui or scaragui; a short summary follows:
+Details about functions can be found from vismach.py itself and the already existing examples like 5axisgui or scaragui; a short summary follows:
 ### Transform/place Objects:
 
 * Translate()
