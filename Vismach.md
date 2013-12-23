@@ -17,21 +17,23 @@ The scripts are located in /usr/bin. At the moment are more simulations availabl
 * pumagui
 * scaragui
 
-Details about the functions have to be found out from  vismach.py. One can see the funtions in use in the scripts named above.
+Details about the functions have to be found out from vismach.py. One can see the funtions in use in the scripts named above.
 Classes defined in vismach.py
 
-* Collection(); sum up properties
 
 Transform Objects:
 
 * Translate()
 * Scale()
-* <nowiki>HalTranslate(part, x ,y ,z )</nowiki>
-* <nowiki>HalRotate(part, x ,y ,z )</nowiki>
-* Rotate(part, x ,y ,z )
-* Track(part, x ,y ,z )
+* <nowiki>HalTranslate()</nowiki>
+* <nowiki>HalRotate()</nowiki>
+* Rotate()
+* Track()
 * <nowiki>CordsBase()</nowiki>
 * Capture();
+
+Example for object "ram":
+ram = Translate([ram], 0,0,150)
 
 * Hud(); </nowiki>
 * 0
@@ -48,15 +50,22 @@ Create Geometry:
 * Box()
 * <nowiki>BoxCentred</nowiki>(x width,y width,z width); Box is centred on the origin
 * <nowiki>BoxCentredXY</nowiki>(x width,y width,z width); Box is centred in x and y an is extruded from z = 0.
-
 * <nowiki>CylinderX()</nowiki>
 * <nowiki>CylinderY()</nowiki>
 * <nowiki>CylinderZ()</nowiki>
-
 * Sphere()
-
 * <nowiki>AsciiSTL</nowiki>
 * <nowiki>AsciiOBJ</nowiki>
+
+* Collection(objects); sum up geometry objects for one axis of the machine. Example of Syntax:
+
+table = Collection([
+	crotary,    # relation to previous object
+	Box(-150,-50, 81, 150, 50, 100),
+	# ways - box, not dovetail
+	Box(-150,-40, 75, 150, 40, 81),
+	])
+
    
 
 The comfortable way to generate a machine for a simulation is using CAD and export .obj or .stl files for each axis consisting the geometry, then read it in your script using the class <nowiki>AsciiOBJ</nowiki> or <nowiki>AsciiSTL</nowiki>. The use of the classes can be seen in the scaragui script located in /usr/bin. For first experiments one might just have a look at 5axisgui, where geometry ist generated with simple boxes.
