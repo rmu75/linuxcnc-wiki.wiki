@@ -1,6 +1,6 @@
 # Vismach
 
-Vismach is a simulator to show 3D previews of a physical machine. Vismach.py is a python library to draw objects in the simulation window. It is located in /usr/share/pyshare (can't find it on git - was it removed?). The simultion itself needs a further a script in which following things are described using the functions defined in vismach.py:
+Vismach is a simulator to show 3D previews of a physical machine. Vismach.py is a python library to draw objects in the simulation window. It is located in /usr/share/pyshare (can't find it on git - was it removed?). The simultion itself needs a further script in which following things are described using the functions defined in vismach.py:
 
 * geometry is defined or loaded from a .stl or .obj file 
 * joints are defined an and connected to a hal PIN
