@@ -17,8 +17,49 @@ The scripts are located in /usr/bin. At the moment are more simulations availabl
 * pumagui
 * scaragui
 
-Details about the functions have to be found out from  vismach.py - there is no documetation at the moment. One can see the funtions in use in the scripts named above.
+Details about the functions have to be found out from  vismach.py. One can see the funtions in use in the scripts named above.
+Classes defined in vismach.py
+
+* Collection(): sum up properties
+
+Transform Objects:
+
+* Translate()
+* Scale()
+* HalTranslate()
+* HalRotate()
+* Rotate()
+* Track()
+* CordsBase()
+* Capture()
+
+* Hud()
+* 0
+
+* Color()
+
+Create Geometry:
+
+* TriangleXY()
+* TriangleXZ()
+* TriangleYZ()
+* ArcX()
+
+* Box()
+* BoxCentred()
+* BoxCentredXY()
+
+* CylinderX()
+* CylinderY()
+* CylinderZ()
+
+* Sphere()
+
+* AsciiSTL
+* AsciiOBJ
    
+
+The comfortable way to generate a machine for a simulation is using CAD and export .obj or .stl files for each axis consisting the geometry, then read it in your script using the class AsciiOBJ or AsciiSTL. The use of the classes can be seen in the scaragui script locates in /usr/bin. For first experiments one might just have a look at 5axisgui, where geometry ist generated with simple boxes.
 
 
 
@@ -33,8 +74,6 @@ Here are some screenshots:
 ![scara_vismach.png]({{ site.baseurl }}/images/scara_vismach.png)
 
 ![hexapod_sim3.png]({{ site.baseurl }}/images/hexapod_sim3.png)
-
-
 
 
 
