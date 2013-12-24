@@ -247,3 +247,14 @@ The functions are used this way:
 part = AsciiOBJ(filename="path/to/OBJ_file.obj")
  
 </pre>
+
+## To do
+
+* improve documentation on the script
+* explain how tool can be added
+* explain how tool path can be shown in simulation
+
+## Ideas
+
+* a gui function to import further .stl or .obj files while running the script => change tool, vise or working piece when running the software
+* machine simualtion of cutting: function to remove material from defined geometry 
