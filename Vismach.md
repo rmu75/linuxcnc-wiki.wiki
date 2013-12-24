@@ -75,7 +75,7 @@ table = Collection([
 
 
 ### Screenshots
-[![puma_vismach.png]({{ site.baseurl }}/images/puma_vismach.png)|s]
+![puma_vismach.png]({{ site.baseurl }}/images/puma_vismach.png)
 ![hbm-vismach-ss1.png]({{ site.baseurl }}/images/hbm-vismach-ss1.png)
 ![hbm-vismach-ss2.png]({{ site.baseurl }}/images/hbm-vismach-ss2.png)
 
