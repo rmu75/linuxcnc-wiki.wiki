@@ -111,7 +111,7 @@ A Window with the 5 axis simulation should appear (it is not connectetd to a con
 
 loadusr -W  5axisgui
 
-The -W option tells Axis to wait for the simulator. Then start your machine configuration. This time the 5axisgui window will appear with ist (again it is not connectetd to a controller, so you can't do anything with it now, than view it). 
+The -W option tells Axis to wait for the simulator. Start AXIS your machine with configuration. This time the 5axisgui window will appear with ist (again it is not connectetd to a controller, so you can't do anything with it now, than view it). 
 
 ### set up own script
 Type in a Terminal (where "my_machine stands" for your deserved name):
