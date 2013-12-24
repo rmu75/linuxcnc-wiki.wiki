@@ -90,7 +90,7 @@ Another example on what one can do with <nowiki>LinuxCNC</nowiki> (ex Enhanced M
 
 ## Set up your own Simulation
 
-=== get familiar with HAL===
+### get familiar with HAL
 
 The Simulator is loaded as Hal Component. Open a terminal and type:
 
@@ -104,8 +104,23 @@ A Window with the 5 axis simulation should appear (it is not connectetd to a con
 
 loadusr -W  5axisgui
 
-The -W option tells Axis to wait for the simulator. Then start your machine configuration. This time the 5axisgui window will appear with ist (again it is not connectetd to a controller, so you can't do anything with it now, than view it)
+The -W option tells Axis to wait for the simulator. Then start your machine configuration. This time the 5axisgui window will appear with ist (again it is not connectetd to a controller, so you can't do anything with it now, than view it). 
 
+Now we will set up our own script. Type in a Terminal (where "my_machine stands" for your deserved name):
+
+sudo su
+cp /usr/bin/5axisgui /usr/bin/my_machine_gui
+chmod 755 /usr/bin/my_machine_gui
+
+This will copy the 5axisgui script to a new file an makes it executable. Go to your /home/usr/linuxcnc/config/your_machine folder and edit the .hal file. Add at the bottom change the line
+    from:
+loadusr -W  5axisgui
+to 
+loadusr -W  my_machine_gui
+
+Save ist and open Axis with your machine conig - the window should popp up again. Now we will edit the script file:
+
+sudo gedit /usr/bin/my_machine_gui
 
 
 #Use a CAD and export .obj or .stl files for each axis consisting the geometry. The files can be produced using [FreeCAD](http://www.freecadweb.org): Model the solid for each axis, create a mesh and [export](http://www.youtube.com/watch?v=9-6npcoG-C0) it as .obj or .stl.
