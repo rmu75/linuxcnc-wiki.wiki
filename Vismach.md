@@ -115,7 +115,7 @@ Then you will get the command interface for HAL. Type:
 <pre>
 loadusr 5axisgui
 </pre>
-A Window with the 5 axis simulation should appear (it is not connectetd to Axis, so you can't do anything with it now, than view it). To test the connection with Hal you might try following commands:
+A Window with the 5 axis simulation should appear (it is not connectetd to AXIS, so you can't do anything with it now, than view it). To test the connection with Hal you might try following commands:
 <pre>
 halcmd: show pin
 halcmd: show param
@@ -130,7 +130,7 @@ Now go to your /home/usr/linuxcnc/config/your_machine folder and edit the .hal f
 <pre>
 loadusr -W  5axisgui
 </pre>
-The -W option tells Axis to wait for the simulator. Start AXIS your machine with configuration. This time the 5axisgui window will appear with it (again it is not connectetd to a controller, so you can't do anything with it now, than view it).
+The -W option tells Axis to wait for the simulator. Now start AXIS with your machine configuration. This time the 5axisgui window will appear with it (again it is not connectetd to a controller, so you can't do anything with it now, than view it).
 
 ### set up own script
 Type in a Terminal (where "my_machine stands" for your deserved name):
