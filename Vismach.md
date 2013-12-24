@@ -251,7 +251,7 @@ Beeing this far, you might change the geometry in the script (use .stl or .obj i
 
 ## .stl or .obj import
 
-Note that the <nowiki>AsciiOBJ</nowiki> class searches for the last # (which means comment) to start reading the file. Files generated with freecad don't include comment at the beginning, so you manually have to ad a #. 
+Note that the <nowiki>AsciiOBJ</nowiki> class searches for the last # (which means comment) to start reading the file. Files generated with freecad don't include comment at the beginning, so you manually have to add a #. 
 
 The functions are used this way:
 <pre>
