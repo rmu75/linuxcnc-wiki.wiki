@@ -31,8 +31,6 @@ Details about functions can be found from vismach.py itself and the already exis
 * Scale()
 * Rotate()
 * Track()
-* <nowiki>CordsBase()</nowiki>
-* Capture();
 
 Example for object "ram":
 
@@ -70,6 +68,8 @@ table = Collection([
 ### further classes
 
 * Color(); apply colour for the specified part 
+* <nowiki>CordsBase()</nowiki>
+* Capture()
 * Hud(); head up display
 * 0
 
@@ -136,6 +136,10 @@ This will load your script. Using the "net" command, it will connect the Feedbac
 
 Type in a Terminal:
 sudo gedit /usr/bin/my_machine_gui
+
+The following shows a script with the basics:
+
+  
 
 
 
