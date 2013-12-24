@@ -111,7 +111,7 @@ A Window with the 5 axis simulation should appear (it is not connectetd to a con
 <pre>
 loadusr -W  5axisgui
 </pre>
-The -W option tells Axis to wait for the simulator. Start AXIS your machine with configuration. This time the 5axisgui window will appear with ist (again it is not connectetd to a controller, so you can't do anything with it now, than view it). 
+The -W option tells Axis to wait for the simulator. Start AXIS your machine with configuration. This time the 5axisgui window will appear with it (again it is not connectetd to a controller, so you can't do anything with it now, than view it). 
 
 ### set up own script
 Type in a Terminal (where "my_machine stands" for your deserved name):
@@ -128,12 +128,15 @@ loadusr -W  5axisgui
 Add the lines:
 <pre>
 loadusr -W  my_machine_gui
+
+net j0 axis.0.joint-pos-fb => my_machine_gui.joint0
+net j1 axis.1.joint-pos-fb => my_machine_gui.joint1
+net j2 axis.2.joint-pos-fb => my_machine_gui.joint2
 </pre>
 
-This will load your script. Using the "net" command, it will connect the Feedback Signal of your machine to the script for every joint. Save it and open Axis with your machine conig - the window should pop up again. This time, you should be able to move something in the Simulator, when controlling the machine with the key arrows. Of course - thats not your machine, and it might move anything.  Close <nowiki>LinuxCNC</nowiki>. 
+This will load your script. Using the "net" command, it will connect the Feedback Signal of your machines joints 0,1 and 2 to the script 5axisgui for every joint. Save it and open Axis with your machine config - the window should pop up again. This time, you should be able to move something in the simulator, when controlling the machine with the key arrows. Of course - that's not your machine, and it might move anything.  Close <nowiki>LinuxCNC</nowiki>. 
 
 ### edit the script file
-
 Type in a Terminal:
 <pre>
 sudo gedit /usr/bin/my_machine_gui
