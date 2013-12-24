@@ -1,9 +1,11 @@
 # Vismach
 
-Vismach is a simulator to show 3D previews of a physical machine. Vismach.py is a python library to draw objects in the simulation window. It is located in /usr/share/pyshare (can't find it on git - was it removed?). The simultion itself needs a script, which is based on vismach.py. The scripts are located in /usr/bin. The .hal file of your machine loads this script with "loadusr" and connects the axis.  Following things are described in the script:
+Vismach is a simulator to show 3D previews of a physical machine. The function an screenshots are presented below, for a tutorial, look at the bottom of the page.
+
+Vismach.py is a python library to draw objects in a simulation window. It is located in /usr/share/pyshare (can't find it on git - was it removed?). The simultion itself is a script, which is based on vismach.py. The scripts are located in /usr/bin  (Hal components)). The .hal file of your machine in your /home/user/linuxcnc/config/yourmachine loads this script with "loadusr" als a HAL component and connects the axis.  Following important things are described in the script:
 
 * geometry is defined or loaded from a .stl or .obj file 
-* joints are defined an and connected to a hal PIN
+* joints are defined an and connected to a HAL PIN
 * colour is definded
 
 At the moment, these simulations are available:
@@ -19,14 +21,13 @@ At the moment, these simulations are available:
 
 
 ## Classes defined in vismach.py
+Details about functions can be found from vismach.py itself and the already existing examples. For first experiments one might just have a look at 5axisgui, where geometry is generated with simple boxes. Scaragui shows how to load .obj files. A short summary of the classes follows:
 
-Details about functions can be found from vismach.py itself and the already existing examples like 5axisgui or scaragui; a short summary follows:
+
 ### Transform/place Objects:
 
 * Translate()
 * Scale()
-* <nowiki>HalTranslate()</nowiki>
-* <nowiki>HalRotate()</nowiki>
 * Rotate()
 * Track()
 * <nowiki>CordsBase()</nowiki>
@@ -35,7 +36,6 @@ Details about functions can be found from vismach.py itself and the already exis
 Example for object "ram":
 
 ram = Translate([ram], 0,0,150)
-
 
 ### Create Geometry
 
@@ -61,6 +61,10 @@ table = Collection([
 	Box(-150,-50, 81, 150, 50, 100),
 	Box(-150,-40, 75, 150, 40, 81),
 	])
+### Define joints as rotating/translating axis
+
+* <nowiki>HalTranslate()</nowiki>
+* <nowiki>HalRotate()</nowiki>
 
 ### further classes
 
@@ -68,36 +72,24 @@ table = Collection([
 * Hud(); head up display
 * 0
 
-The use of the classes can be seen in the scaragui script located in /usr/bin. For first experiments one might just have a look at 5axisgui, where geometry ist generated with simple boxes.
+
+### Screenshots
+
+![puma_vismach.png]({{ site.baseurl }}/images/puma_vismach.png)
+![hbm-vismach-ss1.png]({{ site.baseurl }}/images/hbm-vismach-ss1.png)
+![hbm-vismach-ss2.png]({{ site.baseurl }}/images/hbm-vismach-ss2.png)
+![scara_vismach.png]({{ site.baseurl }}/images/scara_vismach.png)
+![hexapod_sim3.png]({{ site.baseurl }}/images/hexapod_sim3.png)
+
+
+Vismach can be used to verify motions that don't show up in AXIS preview, such as custom kinematics or m-codes. This screenshot shows a "virtual rotary table" using the C-axis. 
+![rotatekins.png]({{ site.baseurl }}/images/rotatekins.png)
+Another example on what one can do with <nowiki>LinuxCNC</nowiki> (ex Enhanced Machine Controller) and Vismach help. 
+![Dab_Tetrapod.png]({{ site.baseurl }}/images/Dab_Tetrapod.png)
 
 ## Set up your own Simulation
-
 #Use a CAD and export .obj or .stl files for each axis consisting the geometry. The files can be produced using [FreeCAD](http://www.freecadweb.org): Model the solid for each axis, create a mesh an [export](http://www.youtube.com/watch?v=9-6npcoG-C0) it as .obj or .stl.
 #Create a *gui file for your machine in /usr/bin. Have a look at the existing scripts like scaragui.
 #Read the geometry files with your script using the class <nowiki>AsciiOBJ</nowiki> or <nowiki>AsciiSTL</nowiki>. Define the axis (geometry, position, color, hal connection)
 #Connect the script to your machine in .hal file with "loadusr" and the needed connections.
 
-### Screenshots
-
-![puma_vismach.png]({{ site.baseurl }}/images/puma_vismach.png)
-
-![hbm-vismach-ss1.png]({{ site.baseurl }}/images/hbm-vismach-ss1.png)
-'
-![hbm-vismach-ss2.png]({{ site.baseurl }}/images/hbm-vismach-ss2.png)
-
-![scara_vismach.png]({{ site.baseurl }}/images/scara_vismach.png)
-
-![hexapod_sim3.png]({{ site.baseurl }}/images/hexapod_sim3.png)
-
-
-
-
-vismach can be used to verify motions that don't show up in AXIS preview, such as custom kinematics or m-codes
-
-this screenshot shows a "virtual rotary table" using the C-axis
-
-![rotatekins.png]({{ site.baseurl }}/images/rotatekins.png)
-
-Another example on what one can do with <nowiki>LinuxCNC</nowiki> (ex Enhanced Machine Controller) and Vismach help.
- 
-![Dab_Tetrapod.png]({{ site.baseurl }}/images/Dab_Tetrapod.png)
