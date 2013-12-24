@@ -123,8 +123,11 @@ Add the lines:
 loadusr -W  my_machine_gui
 
 
-This will load your script. Using the "net" command, it will connect the Feedback Signal of your machine to the script for every joint. Save it and open Axis with your machine conig - the window should pop up again. This time, you should be able to move something in the Simulator, when controlling the machine with the key arrows. Of course - thats not your machine, and it might move anything.  Close LinuxCNC. Now we will edit the script file:
+This will load your script. Using the "net" command, it will connect the Feedback Signal of your machine to the script for every joint. Save it and open Axis with your machine conig - the window should pop up again. This time, you should be able to move something in the Simulator, when controlling the machine with the key arrows. Of course - thats not your machine, and it might move anything.  Close <nowiki>LinuxCNC</nowiki>. 
 
+### edit the script file
+
+Type in a Terminal:
 sudo gedit /usr/bin/my_machine_gui
 
 
