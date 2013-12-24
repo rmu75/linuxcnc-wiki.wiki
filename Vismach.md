@@ -76,6 +76,12 @@ table = Collection([
 
 ### Screenshots
 
+You can navigate in the simulation window by moving your mouse and holding one button:
+
+* hold mouse M to rotate
+* hold mouse right to zoom
+* hold mouse left to translate geometry
+
 ![puma_vismach.png]({{ site.baseurl }}/images/puma_vismach.png)
 ![hbm-vismach-ss1.png]({{ site.baseurl }}/images/hbm-vismach-ss1.png)
 ![hbm-vismach-ss2.png]({{ site.baseurl }}/images/hbm-vismach-ss2.png)
