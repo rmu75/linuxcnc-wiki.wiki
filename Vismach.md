@@ -90,6 +90,13 @@ Another example on what one can do with <nowiki>LinuxCNC</nowiki> (ex Enhanced M
 
 ## Set up your own Simulation
 
+Setting up a Simulation is basically done in following steps. To get familiar how it is done, you should start below to see how the scripting an d debugging works.
+
+#Use a CAD and export .obj or .stl files for each axis consisting the geometry. The files can be produced using [FreeCAD](http://www.freecadweb.org): Model the solid for each axis, create a mesh and [export](http://www.youtube.com/watch?v=9-6npcoG-C0) it as .obj or .stl.
+#Create a *gui file for your machine in /usr/bin an make it executable
+#Read the geometry files with your script using the class <nowiki>AsciiOBJ</nowiki> or <nowiki>AsciiSTL</nowiki>. Define the axis (geometry, position, color, hal connection)
+#Connect the script to your machine in .hal file with "loadusr" and the needed connections.
+
 ### get familiar with HAL
 
 The Simulator is loaded as Hal Component. Open a terminal and type:
@@ -131,8 +138,6 @@ Type in a Terminal:
 sudo gedit /usr/bin/my_machine_gui
 
 
-#Use a CAD and export .obj or .stl files for each axis consisting the geometry. The files can be produced using [FreeCAD](http://www.freecadweb.org): Model the solid for each axis, create a mesh and [export](http://www.youtube.com/watch?v=9-6npcoG-C0) it as .obj or .stl.
-#Create a *gui file for your machine in /usr/bin. Have a look at the existing scripts like scaragui.
-#Read the geometry files with your script using the class <nowiki>AsciiOBJ</nowiki> or <nowiki>AsciiSTL</nowiki>. Define the axis (geometry, position, color, hal connection)
-#Connect the script to your machine in .hal file with "loadusr" and the needed connections.
+
+
 
