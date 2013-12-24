@@ -139,7 +139,7 @@ sudo gedit /usr/bin/my_machine_gui
 
 The following shows a script with the basics:
 
-<code python>
+<pre>
 #!/usr/bin/python
 
 #import needed python libs
@@ -168,7 +168,7 @@ table = Collection([work,Box(-500,-500,-400, 500,500,-450)])
 model = Collection([part, table])
 main(model, tooltip, work, 1500)
 
-</code>
+</pre>
 
 You might test it from the terminal with:
 
