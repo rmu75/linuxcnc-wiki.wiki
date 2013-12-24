@@ -126,7 +126,7 @@ Type in a Terminal (where "my_machine stands" for your deserved name):
 <pre>
 sudo su
 cp /usr/bin/5axisgui /usr/bin/my_machine_gui
-chmod 755 /usr/bin/my_machine_gui
+chmod +x /usr/bin/my_machine_gui
 </pre>
 This will copy the 5axisgui script to a new file an makes it executable. Go to your /home/usr/linuxcnc/config/your_machine folder and edit the .hal file. Go to the bottom.
 Remove the line:
