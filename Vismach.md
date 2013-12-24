@@ -145,7 +145,7 @@ halrun
 loadusr my_machine_gui
 
 There seem to be further issues I don't understand right now: Although this works from terminal using halcmnd, I can't load this script from AXIS without crashing. Seems to be some details which might be found out from vismach.py. It has nothing to do with the connection from Axis to the script made in the . hal file of your machine. Feel free to improve our knowledge and document it here :)  
-The good thing is, that it works with following script, where 7 joints are defined (seem to be always 7 in the other scripts - I just don't know why):
+The good thing is that it works with following script, where 7 joints are defined (seem to be always 7 in the other scripts - I just don't know why):
 
 
 
