@@ -139,7 +139,7 @@ sudo gedit /usr/bin/my_machine_gui
 
 The following shows a script with the basics:
 
-<code>
+<code python>
 #!/usr/bin/python
 
 #import needed python libs
