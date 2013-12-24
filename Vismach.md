@@ -139,6 +139,35 @@ sudo gedit /usr/bin/my_machine_gui
 
 The following shows a script with the basics:
 
+#!/usr/bin/python
+
+#import needed python libs
+from vismach import *
+import hal
+import math
+import sys
+
+#define HAL pins that can be connected in the .hal file of the machine
+#to work propper, 7 pins have to be defined and connected to a geometry
+#this file is for demonstration only
+c = hal.component("lathegui")
+c.newpin("joint0", hal.HAL_FLOAT, hal.HAL_IN)
+c.ready()
+
+# geometry, placement, joints, colour
+tooltip = Capture()
+
+part = Collection([tooltip,Box(-100,-100,200, 100,100,900)])
+part = [HalRotate([part],c,"joint0",1,0,0,1)](HalRotate([part],c,"joint0",1,0,0,1).html)
+
+work = Capture()
+table = Collection([work,Box(-500,-500,-400, 500,500,-450)])
+
+#model() and main() have a certain structure always you have to use 
+model = Collection([part, table])
+main(model, tooltip, work, 1500)
+
+
 You might test it from the terminal with:
 
 halrun
@@ -148,6 +177,15 @@ There seem to be further issues I don't understand right now: Although this work
 The good thing is that it works with following script, where 7 joints are defined (seem to be always 7 in the other scripts - I just don't know why):
 
 
-Beeing this far, you might change the geometry in the script (use .stl or .obj import), the placement of the parts and the type of joint (translation/roatation and their direction/axis).
+Beeing this far, you might change the geometry in the script (use .stl or .obj import), the placement of the parts and the type of joint (translation/roatation and their direction/axis):
 
+
+## .stl or .obj import
+
+Note that the AsciiOBJ class searches for the last # (which means comment) to start reading the file. Files generated with freecad don't include comment at the beginning, so you manually have to ad a #. 
+
+The functions are used this way:
+
+part = AsciiOBJ(filename="path/to/OBJ_file.obj")
+ 
 
