@@ -109,17 +109,28 @@ Setting up a Simulation is basically done in following steps. To get familiar ho
 
 The Simulator is loaded as Hal Component. Open a terminal and type:
 <pre>
-halrun
+$ halrun
 </pre>
-Then you will get the command line for HAL. Type:
+Then you will get the command interface for HAL. Type:
 <pre>
 loadusr 5axisgui
 </pre>
-A Window with the 5 axis simulation should appear (it is not connectetd to a controller, so you can't do anything with it now, than view it). Close the Window an Terminal. Now go to your /home/usr/linuxcnc/config/your_machine folder and edit the .hal file. Add at the bottom the line:
+A Window with the 5 axis simulation should appear (it is not connectetd to a controller, so you can't do anything with it now, than view it). To test the connection with Hal you might try following commands:
+<pre>
+halcmd: show pin
+halcmd: show param
+halcmd: show sig
+</pre>
+When you are ready you can unload the module again using and return to the normal shell:
+<pre>
+halcmd: unloadusr 5axisgui
+halcmd: exit
+</pre>
+Now go to your /home/usr/linuxcnc/config/your_machine folder and edit the .hal file. Add at the bottom the line:
 <pre>
 loadusr -W  5axisgui
 </pre>
-The -W option tells Axis to wait for the simulator. Start AXIS your machine with configuration. This time the 5axisgui window will appear with it (again it is not connectetd to a controller, so you can't do anything with it now, than view it). 
+The -W option tells Axis to wait for the simulator. Start AXIS your machine with configuration. This time the 5axisgui window will appear with it (again it is not connectetd to a controller, so you can't do anything with it now, than view it).
 
 ### set up own script
 Type in a Terminal (where "my_machine stands" for your deserved name):
