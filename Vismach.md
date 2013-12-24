@@ -151,7 +151,8 @@ import sys
 #define HAL pins that can be connected in the .hal file of the machine
 #to work propper, 7 pins have to be defined and connected to a geometry
 #this file is for demonstration only
-c = hal.component("lathegui")
+#enter the name of your file in the line below, where your_machine_gui stands; don't remove the " "
+c = hal.component("your_machine_gui")
 c.newpin("joint0", hal.HAL_FLOAT, hal.HAL_IN)
 c.ready()
 
@@ -164,7 +165,7 @@ part = [HalRotate([part],c,"joint0",1,0,0,1)](HalRotate([part],c,"joint0",1,0,0,
 work = Capture()
 table = Collection([work,Box(-500,-500,-400, 500,500,-450)])
 
-#model() and main() have a certain structure always you have to use 
+#model() and main() have a certain structure you always have to use 
 model = Collection([part, table])
 main(model, tooltip, work, 1500)
 
@@ -178,6 +179,47 @@ loadusr my_machine_gui
 There seem to be further issues I don't understand right now: Although this works from terminal using halcmnd, I can't load this script from AXIS without crashing. Seems to be some details which might be found out from vismach.py. It has nothing to do with the connection from Axis to the script made in the . hal file of your machine. Feel free to improve our knowledge and document it here :)  
 The good thing is that it works with following script, where 7 joints are defined (seem to be always 7 in the other scripts - I just don't know why):
 
+#!/usr/bin/python
+
+from vismach import *
+import hal
+import math
+import sys
+
+c = hal.component("5axisgui")
+c.newpin("joint0", hal.HAL_FLOAT, hal.HAL_IN)
+c.newpin("joint1", hal.HAL_FLOAT, hal.HAL_IN)
+c.newpin("joint2", hal.HAL_FLOAT, hal.HAL_IN)
+c.newpin("joint3", hal.HAL_FLOAT, hal.HAL_IN)
+c.newpin("joint4", hal.HAL_FLOAT, hal.HAL_IN)
+c.newpin("joint5", hal.HAL_FLOAT, hal.HAL_IN)
+c.newpin("tool_length", hal.HAL_FLOAT, hal.HAL_IN)
+c.ready()
+
+tooltip = Capture()
+tool = Collection([HalTranslate([tooltip], c, "tool_length", 0,0,-1)])
+
+tool = Collection([tool, CylinderY(-100,75, -10,75)])
+tool = [HalRotate([tool],c,"joint4",1,0,-1,0)](HalRotate([tool],c,"joint4",1,0,-1,0).html)
+
+wrist = Collection([tool, Box(-50,-100,0, 50,-25,100)])
+wrist = [HalRotate([wrist],c,"joint5",1,0,0,1)](HalRotate([wrist],c,"joint5",1,0,0,1).html)
+
+ram = Collection([wrist,Box(-100,-100,200, 100,100,900)])
+ram = [HalTranslate([ram],c,"joint2",0,0,1)](HalTranslate([ram],c,"joint2",0,0,1).html)
+ram = Collection([ram,Box(-100,100,350, 100,200,550)])
+ram = [HalTranslate([ram],c,"joint0",1,0,0)](HalTranslate([ram],c,"joint0",1,0,0).html)
+ram = Collection([ram,Box(-800,200,350, 800,400,550)])
+ram = [HalTranslate([ram],c,"joint1",0,1,0)](HalTranslate([ram],c,"joint1",0,1,0).html)
+ram = Collection([ram, Box(800,1000,-1000, 1000,-1000,-900)
+                   ])
+
+work = Capture()
+table = Collection([work,Box(-500,-500,-400, 500,500,-450)])
+
+model = Collection([ram, table])
+
+main(model, tooltip, work, 1500)
 
 Beeing this far, you might change the geometry in the script (use .stl or .obj import), the placement of the parts and the type of joint (translation/roatation and their direction/axis):
 
