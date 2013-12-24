@@ -182,6 +182,9 @@ The good thing is that it works with following script, where 7 joints are define
 <pre>
 #!/usr/bin/python
 
+#this file works for me and can be loaded with axis
+#all pins are connected, the part ram ist connected to 3 degrees of freedom respectively to 4 joints as dummy
+
 from vismach import *
 import hal
 import math
@@ -212,8 +215,7 @@ ram = Collection([ram,Box(-100,100,350, 100,200,550)])
 ram = [HalTranslate([ram],c,"joint0",1,0,0)](HalTranslate([ram],c,"joint0",1,0,0).html)
 ram = Collection([ram,Box(-800,200,350, 800,400,550)])
 ram = [HalTranslate([ram],c,"joint1",0,1,0)](HalTranslate([ram],c,"joint1",0,1,0).html)
-ram = Collection([ram, Box(800,1000,-1000, 1000,-1000,-900)
-                   ])
+ram = Collection([ram, Box(800,1000,-1000, 1000,-1000,-900)])
 
 work = Capture()
 table = Collection([work,Box(-500,-500,-400, 500,500,-450)])
@@ -222,7 +224,7 @@ model = Collection([ram, table])
 main(model, tooltip, work, 1500)
 
 </pre>
-Beeing this far, you might change the geometry in the script (use .stl or .obj import), the placement of the parts and the type of joint (translation/roatation and their direction/axis):
+Beeing this far, you might change the geometry in the script (use .stl or .obj import), the placement of the parts and the type of joint (translation/roatation and their direction/axis). Look into the other example simulations in /usr/bin to see how it is done.
 
 
 ## .stl or .obj import
