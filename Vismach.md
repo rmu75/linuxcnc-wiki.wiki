@@ -115,7 +115,7 @@ Then you will get the command interface for HAL. Type:
 <pre>
 loadusr 5axisgui
 </pre>
-A Window with the 5 axis simulation should appear (it is not connectetd to a controller, so you can't do anything with it now, than view it). To test the connection with Hal you might try following commands:
+A Window with the 5 axis simulation should appear (it is not connectetd to Axis, so you can't do anything with it now, than view it). To test the connection with Hal you might try following commands:
 <pre>
 halcmd: show pin
 halcmd: show param
