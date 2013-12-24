@@ -148,6 +148,6 @@ There seem to be further issues I don't understand right now: Although this work
 The good thing is that it works with following script, where 7 joints are defined (seem to be always 7 in the other scripts - I just don't know why):
 
 
-
+Beeing this far, you might change the geometry in the script (use .stl or .obj import), the placement of the parts and the type of joint (translation/roatation and their direction/axis).
 
 
