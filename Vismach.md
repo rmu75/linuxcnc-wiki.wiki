@@ -100,43 +100,44 @@ Setting up a Simulation is basically done in following steps. To get familiar ho
 ### get familiar with HAL
 
 The Simulator is loaded as Hal Component. Open a terminal and type:
-
+<pre>
 halrun
-
+</pre>
 Then you will get the command line for HAL. Type:
-
+<pre>
 loadusr 5axisgui
-
+</pre>
 A Window with the 5 axis simulation should appear (it is not connectetd to a controller, so you can't do anything with it now, than view it). Close the Window an Terminal. Now go to your /home/usr/linuxcnc/config/your_machine folder and edit the .hal file. Add at the bottom the line:
-
+<pre>
 loadusr -W  5axisgui
-
+</pre>
 The -W option tells Axis to wait for the simulator. Start AXIS your machine with configuration. This time the 5axisgui window will appear with ist (again it is not connectetd to a controller, so you can't do anything with it now, than view it). 
 
 ### set up own script
 Type in a Terminal (where "my_machine stands" for your deserved name):
-
+<pre>
 sudo su
 cp /usr/bin/5axisgui /usr/bin/my_machine_gui
 chmod 755 /usr/bin/my_machine_gui
-
+</pre>
 This will copy the 5axisgui script to a new file an makes it executable. Go to your /home/usr/linuxcnc/config/your_machine folder and edit the .hal file. Go to the bottom.
 Remove the line:
-
+<pre>
 loadusr -W  5axisgui
-
+</pre>
 Add the lines:
-
+<pre>
 loadusr -W  my_machine_gui
-
+</pre>
 
 This will load your script. Using the "net" command, it will connect the Feedback Signal of your machine to the script for every joint. Save it and open Axis with your machine conig - the window should pop up again. This time, you should be able to move something in the Simulator, when controlling the machine with the key arrows. Of course - thats not your machine, and it might move anything.  Close <nowiki>LinuxCNC</nowiki>. 
 
 ### edit the script file
 
 Type in a Terminal:
+<pre>
 sudo gedit /usr/bin/my_machine_gui
-
+</pre>
 The following shows a script with the basics:
 
 <pre>
@@ -168,14 +169,13 @@ table = Collection([work,Box(-500,-500,-400, 500,500,-450)])
 #model() and main() have a certain structure you always have to use 
 model = Collection([part, table])
 main(model, tooltip, work, 1500)
-
 </pre>
 
-You might test it from the terminal with:
-
+You might copy it in your editor, save it and test it from the terminal with:
+<pre>
 halrun
 loadusr my_machine_gui
-
+</pre>
 There seem to be further issues I don't understand right now: Although this works from terminal using halcmnd, I can't load this script from AXIS without crashing. Seems to be some details which might be found out from vismach.py. It has nothing to do with the connection from Axis to the script made in the . hal file of your machine. Feel free to improve our knowledge and document it here :)  
 The good thing is that it works with following script, where 7 joints are defined (seem to be always 7 in the other scripts - I just don't know why):
 
@@ -222,8 +222,8 @@ table = Collection([work,Box(-500,-500,-400, 500,500,-450)])
 
 model = Collection([ram, table])
 main(model, tooltip, work, 1500)
-
 </pre>
+
 Beeing this far, you might change the geometry in the script (use .stl or .obj import), the placement of the parts and the type of joint (translation/roatation and their direction/axis). Look into the other example simulations in /usr/bin to see how it is done.
 
 
