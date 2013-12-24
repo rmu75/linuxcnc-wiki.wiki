@@ -2,11 +2,12 @@
 
 Vismach is a simulator to show 3D previews of a physical machine. The function an screenshots are presented below, for a tutorial, look at the bottom of the page.
 
-Vismach.py is a python library to draw objects in a simulation window. It is located in /usr/share/pyshare (can't find it on git - was it removed?). The simultion itself is a script, which is based on vismach.py. The scripts are located in /usr/bin  (Hal components)). The .hal file of your machine in your /home/user/linuxcnc/config/yourmachine loads this script with "loadusr" als a HAL component and connects the axis.  Following important things are described in the script:
+Vismach.py is a python library to draw objects in a simulation window. It is located in /usr/share/pyshare (can't find it on git - was it removed?). The simultion itself is a script, based on vismach.py. The scripts are located in /usr/bin  (Hal components). The .hal file of your machine in your /home/user/linuxcnc/config/yourmachine loads this script with "loadusr" al a HAL component and connects the axis.  Following important things are described in the script:
 
-* geometry is defined or loaded from a .stl or .obj file 
+* geometry is defined or loaded from a .stl or .obj file
+* placement of geometry
 * joints are defined an and connected to a HAL PIN
-* colour is definded
+* colour is defined
 
 At the moment, these simulations are available:
 
@@ -88,7 +89,26 @@ Another example on what one can do with <nowiki>LinuxCNC</nowiki> (ex Enhanced M
 ![Dab_Tetrapod.png]({{ site.baseurl }}/images/Dab_Tetrapod.png)
 
 ## Set up your own Simulation
-#Use a CAD and export .obj or .stl files for each axis consisting the geometry. The files can be produced using [FreeCAD](http://www.freecadweb.org): Model the solid for each axis, create a mesh an [export](http://www.youtube.com/watch?v=9-6npcoG-C0) it as .obj or .stl.
+
+=== get familiar with HAL===
+
+The Simulator is loaded as Hal Component. Open a terminal and type:
+
+halrun
+
+Then you will get the command line for HAL. Type:
+
+loadusr 5axisgui
+
+A Window with the 5 axis simulation should appear (it is not connectetd to a controller, so you can't do anything with it now, than view it). Close the Window an Terminal. Now go to your /home/usr/linuxcnc/config/your_machine folder and edit the .hal file. Add at the bottom the line:
+
+loadusr -W  5axisgui
+
+The -W option tells Axis to wait for the simulator. Then start your machine configuration. This time the 5axisgui window will appear with ist (again it is not connectetd to a controller, so you can't do anything with it now, than view it)
+
+
+
+#Use a CAD and export .obj or .stl files for each axis consisting the geometry. The files can be produced using [FreeCAD](http://www.freecadweb.org): Model the solid for each axis, create a mesh and [export](http://www.youtube.com/watch?v=9-6npcoG-C0) it as .obj or .stl.
 #Create a *gui file for your machine in /usr/bin. Have a look at the existing scripts like scaragui.
 #Read the geometry files with your script using the class <nowiki>AsciiOBJ</nowiki> or <nowiki>AsciiSTL</nowiki>. Define the axis (geometry, position, color, hal connection)
 #Connect the script to your machine in .hal file with "loadusr" and the needed connections.
