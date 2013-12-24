@@ -106,19 +106,24 @@ loadusr -W  5axisgui
 
 The -W option tells Axis to wait for the simulator. Then start your machine configuration. This time the 5axisgui window will appear with ist (again it is not connectetd to a controller, so you can't do anything with it now, than view it). 
 
-Now we will set up our own script. Type in a Terminal (where "my_machine stands" for your deserved name):
+### set up own script
+Type in a Terminal (where "my_machine stands" for your deserved name):
 
 sudo su
 cp /usr/bin/5axisgui /usr/bin/my_machine_gui
 chmod 755 /usr/bin/my_machine_gui
 
-This will copy the 5axisgui script to a new file an makes it executable. Go to your /home/usr/linuxcnc/config/your_machine folder and edit the .hal file. Add at the bottom change the line
-    from:
+This will copy the 5axisgui script to a new file an makes it executable. Go to your /home/usr/linuxcnc/config/your_machine folder and edit the .hal file. Go to the bottom.
+Remove the line:
+
 loadusr -W  5axisgui
-to 
+
+Add the lines:
+
 loadusr -W  my_machine_gui
 
-Save ist and open Axis with your machine conig - the window should popp up again. Now we will edit the script file:
+
+This will load your script. Using the "net" command, it will connect the Feedback Signal of your machine to the script for every joint. Save it and open Axis with your machine conig - the window should pop up again. This time, you should be able to move something in the Simulator, when controlling the machine with the key arrows. Of course - thats not your machine, and it might move anything.  Close LinuxCNC. Now we will edit the script file:
 
 sudo gedit /usr/bin/my_machine_gui
 
