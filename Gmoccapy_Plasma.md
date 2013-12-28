@@ -47,8 +47,9 @@ All of these things happen outside of the normal gcode arena. That means we will
 There are two approaches when it comes to THC. Both of these will involve external hardware to interface with the plasma equipment.
 
 ## # Gcode driven approach
-When this method is applied the user generally has to endure that the gcode program contains all the required sub routines to do material probing.
-Typically something like this:
+When this method is applied the user generally has to endure that the gcode program contains all the required sub routines to do material probing.<br>
+Typically something like this:<br>
+<b>Example 1</b>
 <pre>
 o<touchoff> sub
 (#1 pierce height, #2 pierce delay, #3 cut height, #4 switch offset)
@@ -68,7 +69,10 @@ F500
 Z#3 (goto cut height)
 o<touchoff> endsub
 M2
+</pre>
 
+<b>Example 2</b>
+<pre>
 o<touchoff> sub
 (#1 pierce height, #2 pierce delay, #3 cut height)
 
@@ -102,4 +106,6 @@ o<touchoff> endsub
 M2
 
 </pre>
+This two pieces of code will probe the surface of the material and adjust the Z axis to the correct pierce height. It will start the torch and check for ARC_OK signal. If the ARC_OK fails, as in the case of the second piece of code, it will retry several times after which it will abort the operation. <b>These are examples and might contain errors. Please check them before using.</b><br>
+
 
