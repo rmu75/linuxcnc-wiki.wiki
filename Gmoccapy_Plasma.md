@@ -41,6 +41,65 @@ The process is as follows:
 * Look at Arc voltage level
 * If the voltage is to low - lift the torch or if to high drop the torch
 
+All of these things happen outside of the normal gcode arena. That means we will have some component that does all this work as well as create an interface to some hardware that will in turn interface with the plasma equipment. Well that is not all entirely true as it depends on how you implement your THC functionality. In the next section we will deal with the various methods of control.<br>
 
+### # THC methods
+There are two approaches when it comes to THC. Both of these will involve external hardware to interface with the plasma equipment.
 
+## # Gcode driven approach
+When this method is applied the user generally has to endure that the gcode program contains all the required sub routines to do material probing.
+Typically something like this:
+<pre>
+o<touchoff> sub
+(#1 pierce height, #2 pierce delay, #3 cut height, #4 switch offset)
+F500
+G38.2 Z-300 (Probe to find the surface)
+G92 Z-30
+G38.4 Z5
+G91
+G1 Z#4 (Raise up to Offset)
+G90
+G92 Z0 (Set Z0)
+G1 Z#1
+M3 S1
+M66 P0 L3 Q5 (Wait for Arc OK from Torch)
+G4 P#2 (Pause for pierce delay)
+F500
+Z#3 (goto cut height)
+o<touchoff> endsub
+M2
+
+o<touchoff> sub
+(#1 pierce height, #2 pierce delay, #3 cut height)
+
+#<arc-fails> = 0
+
+F40
+    o100 do   
+    G38.2 Z-1.25 (Probe to find the surface)
+    G91
+    G1 Z0.185 (Raise up to Z0)
+    G90
+    G92 Z0 (Set Z0)
+    G1 Z#1  (Raise to pierce height)
+    M3 S1   (Fire torch)
+    M66 P0 L1 Q2 (Wait 2 seconds for Arc OK from Torch)
+     o200 if [#5399 EQ -1] (Check to see if torch failed to fire)
+      (MSG, Arc Fail)
+      M5
+      #<arc-fails> = [#<arc-fails> + 1]
+        o300 if [#<arc-fails> GT 3.0000] (Check if torch has failed 4 times in a row)
+          Z2.0000 (raise torch high enough to change consumables)
+          #<arc-fails> = 0 (reset arc failure counter)
+          M1 (pause)
+        o300 endif
+     o200 endif
+  o100 while [#5399 EQ -1](#5399_EQ_-1.html)
+    G4 P#2 (Pause for pierce delay)
+    F25
+    Z#3 (goto cut height)
+o<touchoff> endsub
+M2
+
+</pre>
 
