@@ -123,6 +123,17 @@ The control functions are grouped in program or logical groups in order to make 
 
 ## # Signals
 
+* FloatSw - This LED indicated the condition of the float switch. The float switch is located on the Z axis. The torch mounting should be floating in the sense that the torch can be pushed upwards until a switch is reached. When the switched is closed the THC component will deduct the switch distance from the reading and calculate the material location in the Z plane. The switch distance or travel is a setting that is found in the INI file. It is obtained by letting the torch head hang free. The distance from the torch to table is measured as a reference. Now push the head upwards until the switch is made. Keep that position and measure the distance from the table again. The switch travel is calculated by deducting the reference measurement from the second measurement. Remember that answer and enter it in the INI file.<br>
+* Torch On - This signal will indicate when the TORCH_ON request has been given to the plasma equipment.<br>
+
+* Arc Ok - When the plasma has fired up and the conditions for the flame is correct, the plasma or THC equipment will pass a signal indicating that the arc is OK. The THC and other components will look at this signal to determine if they should function or not.<br>
+
+* Z Up - This is a signal that is passed on from the THC to tell the control component to lift the torch as it is to low.<br>
+
+* Z Down - This is a signal that is passed on from the THC to tell the control component to drop the torch as it is to high.<br>
+
+* Cnr Lock - This LED will show when the corner lock function has been activated. More about this later.
+
 ## # Control
 
 ## # Limits
@@ -135,3 +146,5 @@ The control functions are grouped in program or logical groups in order to make 
 
 ## # THC Voltage
 
+
+## # INI file settings
