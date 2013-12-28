@@ -47,7 +47,7 @@ All of these things happen outside of the normal gcode arena. That means we will
 There are two approaches when it comes to THC. Both of these will involve external hardware to interface with the plasma equipment.
 
 ## # Gcode driven approach
-When this method is applied the user generally has to endure that the gcode program contains all the required sub routines to do material probing.<br>
+When this method is applied the user generally has to ensure that the gcode program contains all the required sub routines to do material probing.<br>
 Typically something like this:<br>
 <b>Example 1</b>
 <pre>
@@ -108,4 +108,12 @@ M2
 </pre>
 This two pieces of code will probe the surface of the material and adjust the Z axis to the correct pierce height. It will start the torch and check for ARC_OK signal. If the ARC_OK fails, as in the case of the second piece of code, it will retry several times after which it will abort the operation. <b>These are examples and might contain errors. Please check them before using.</b><br>
 
+### # HAL configuration files and components
+This method uses HAL configuration files and components to discretely connect and create a control system. There are several examples on the wiki and although they work mostly for the creators, it is not an easy way to start. These configurations are very complex and only the brightest of scientists seem to get them going. Although I would like to understand the implementation of some of these, I am afraid the time required to do is just not available.
 
+### # HAL Component approach
+With this method we write a HAL component that does all the controlling of the THC process. This is the preferred method as it can easily adapt to most THC hardware without much trouble.
+
+## # Plasma GUI
+The Gmoccapy_plasma GUI is written to accommodate most of the preferred implementations of THC and general plasma cutting. It does not require any of the plasma functions, with exception of the torch_on function, to operate normally.<br>
+You will notice from the screen above that some of the normal cnc functions are not present or are replaced with another functions. In the next couple of sections I will explain the function of every program group. I will try and expand on the application of each as well.
