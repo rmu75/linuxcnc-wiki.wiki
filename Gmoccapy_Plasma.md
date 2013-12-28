@@ -119,4 +119,19 @@ The Gmoccapy_plasma GUI is written to accommodate most of the preferred implemen
 You will notice from the screen above that some of the normal cnc functions are not present or are replaced with another functions. In the next couple of sections I will explain the function of every program group. I will try and expand on the application of each as well.
 
 ### # Control functions
+The control functions are grouped in program or logical groups in order to make it simple to operate.
+
 ## # Signals
+
+## # Control
+
+## # Limits
+
+## # Cutting
+
+## # Piercing
+
+## # Corner Lock
+
+## # THC Voltage
+
