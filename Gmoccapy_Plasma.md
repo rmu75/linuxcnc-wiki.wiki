@@ -117,3 +117,6 @@ With this method we write a HAL component that does all the controlling of the T
 ## # Plasma GUI
 The Gmoccapy_plasma GUI is written to accommodate most of the preferred implementations of THC and general plasma cutting. It does not require any of the plasma functions, with exception of the torch_on function, to operate normally.<br>
 You will notice from the screen above that some of the normal cnc functions are not present or are replaced with another functions. In the next couple of sections I will explain the function of every program group. I will try and expand on the application of each as well.
+
+### # Control functions
+## # Signals
