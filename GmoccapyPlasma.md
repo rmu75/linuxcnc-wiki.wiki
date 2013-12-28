@@ -1,3 +1,5 @@
+[DeletePage](DeletePage.html)
+
 # Gmoccapy Plasma - the plasma version of Gmoccapy
 
 ![gmoccapy_plasma.png]({{ site.baseurl }}/images/gmoccapy_plasma.png)
