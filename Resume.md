@@ -1,3 +1,7 @@
+## Note
+The HAL component toggle2nist is designed to provide this function. 
+An example is on the forum [here](http://linuxcnc.org/index.php/english/forum/47-hal-examples/13201-runstep-holdresume-buttons).
+
 ### Introduction
 I recently added 3 large, physical buttons to control my machine.  All three are used Allen Bradley buttons like those that can be found on eBay, that should last forever.  The three buttons are:
     E-Stop -A red, protruding, button that locks in position that signals [LinuxCnc](LinuxCnc.html) to trigger an E-Stop condition
