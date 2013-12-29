@@ -253,5 +253,10 @@ EXTINGUISH_TIMEOUT = 0.2
 * Some example using various THC hardware
 
 
+## # Credits
+
+* Chris Morley - for giving us the revolutionary Gscreen.<br>
+* Norbert - for his awesome creation, Gmoccapy.<br>
+
 
 
