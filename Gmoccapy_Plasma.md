@@ -106,9 +106,9 @@ F40
     Z#3 (goto cut height)
 o<touchoff> endsub
 M2
-
+</pre>
 <b>A typical piece of Gcode </b>
-
+<pre>
 (Filename: mc200 plasma test.ngc)
 (Post processor: EMC-Plasma mc200.scpost)
 (Date: 28/04/2013)
