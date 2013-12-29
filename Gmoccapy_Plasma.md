@@ -107,6 +107,51 @@ F40
 o<touchoff> endsub
 M2
 
+<b>A typical piece of Gcode </b>
+
+(Filename: mc200 plasma test.ngc)
+(Post processor: EMC-Plasma mc200.scpost)
+(Date: 28/04/2013)
+G21 (Units: Metric)
+G40 (Cancel Cutter Comp)
+G90 (Absolute Mode)
+G64 P0.005 (Continuous mode + path tolerance)
+G92 X0 Y0
+(Part: box_200_80_100_3m6)
+(Process: Outside Offset, LAYER_1, T1: Plasma, 1.5 mm kerf)
+G0 Z20.0000
+    X55.3233 Y206.5092
+    Z5.0000
+o<touchoff> call [5.000] [0.5] [3] (Touchoff and start cutting)
+    F100
+G1
+G2 X56.6665 Y205.1680 I0.0010 J-1.3422 F4000.0
+G1 X56.7371 Y112.3663 F4000
+G2 X53.4628 Y109.0870 I-3.2768 J-0.0025 F4000.0
+M5 (Torch Off)
+G0 Z20.0000
+    X31.3802 Y49.0450
+    Z5.0000
+o<touchoff> call [5.000] [0.5] [3] (Touchoff and start cutting)
+    F100
+G1
+G2 X34.0017 Y51.6665 I2.6214 J0.0000 F4000.0
+G1 X226.8018 F4000
+G2 X228.1439 Y50.3243 I0.0000 J-1.3422 F4000.0
+M5 (Torch Off)
+G0 Z20.0000
+    X33.7025 Y266.8252
+    Z5.0000
+o<touchoff> call [5.000] [0.5] [3] (Touchoff and start cutting)
+    F100
+G1
+G2 X35.0447 Y268.1674 I1.3422 J0.0000 F4000.0
+G1 X227.8448 F4000
+G2 X231.1216 Y264.8906 I0.0000 J-3.2768 F4000.0
+M5 (Torch Off)
+
+
+
 </pre>
 This two pieces of code will probe the surface of the material and adjust the Z axis to the correct pierce height. It will start the torch and check for ARC_OK signal. If the ARC_OK fails, as in the case of the second piece of code, it will retry several times after which it will abort the operation. <b>These are examples and might contain errors. Please check them before using.</b><br>
 
