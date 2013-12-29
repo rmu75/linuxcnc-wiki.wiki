@@ -2,7 +2,7 @@
 
 ![gmoccapy_plasma.png]({{ site.baseurl }}/images/gmoccapy_plasma.png)
 
-<b> As with the main GUI, the plasma screen is designed to be used with a touch screen and is thus optimized for touch </b><br>
+<b> As with the main GUI, the plasma screen is designed to be used with a touch screen and is thus optimized for touch at 1024px x 768px</b><br>
 <b>It can however be used with keyboard and mouse </b><br>
 <br>
 <br><toc><br>
