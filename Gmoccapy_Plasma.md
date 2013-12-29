@@ -223,18 +223,18 @@ THC_Target_Voltage_max = 255
 THC_Target_Voltage_min = 55
 THC_Target_Voltage_incr = 1
 
-# Note that setting Ignition timeout to high can cause issues with very short cuts, problems can arrise when the timeout has not expired and starting to cut a new part
+// Note that setting Ignition timeout to high can cause issues with very short cuts, problems can arrise when the timeout has not expired and starting to cut a new part
 
-# - Ignition fault timeout, the time allwed from [TorchOn](TorchOn.html) untill ArcOK before re-probing and re-initiating, in seconds
+// - Ignition fault timeout, the time allwed from [TorchOn](TorchOn.html) untill ArcOK before re-probing and re-initiating, in seconds
 IGNITION_TIMEOUT = 3
 
-#- ArcOK timeout, a filter, for a signal to be valid it needs to exceed the specified time period, in seconds
+// - ArcOK timeout, a filter, for a signal to be valid it needs to exceed the specified time period, in seconds
 ARC_OK_FILTER_TIME = 0.2
 
-#- Ignition Retries before abort, the number of attempts to re-probe and start the torch before estop
+// - Ignition Retries before abort, the number of attempts to re-probe and start the torch before estop
 MAX_FAILED_IGNITIONS = 5
 
-#- Extinguish Timeout, a grace period after loosing ArcOK before shutting off the torch and re-probing, in seconds
+// - Extinguish Timeout, a grace period after loosing ArcOK before shutting off the torch and re-probing, in seconds
 EXTINGUISH_TIMEOUT = 0.2
 
 
