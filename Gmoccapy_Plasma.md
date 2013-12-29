@@ -5,6 +5,8 @@
 <b> As with the main GUI, the plasma screen is designed to be used with a touch screen and is thus optimized for touch at 1024px x 768px</b><br>
 <b>It can however be used with keyboard and mouse </b><br>
 <br>
+For a full description of the screen functions please visit the main wiki at [gmoccapy wiki page](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Gmoccapy)
+<br>
 <br><toc><br>
 <br>
 
