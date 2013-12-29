@@ -151,11 +151,34 @@ The control functions are grouped in program or logical groups in order to make 
 
 * Cut Gap - Two buttons are provided for adjusting the cut gap up or down. The cut gap is the travel height of the torch above the material. Adjusting the cut gap will influence the cut quality and is often different after a change of consumables.<br>
 
+* G0 Gap - Two buttons are provided to adjust the G0 Gap. The G0 Gap is the height that you want the torch to travel at between cuts. Also known as the rapid moves. Why would we want to adjust this parameter? When it comes to rpoduction costs, time is money. So many operators will want to optimize the machine time in order to up the production rate. If you cut many small parts a lot of time is wasted in retracting the Z axis to a safe height. Safe height can vary from job to job. Say you are cutting a lot of small parts that is smaller than the width of your table slats. These small parts have the tendency to "flip" up or tilt to protrude above the material. As the torch travels it will strike these parts and the machine can loose setting. If you used the Gcode option, this rapid height will have been set in the CAM process and you will have some problems managing the situation. If the job allows, you can lower the retract height to a very small distance and still operate safely. This will allow you to cut a lot of time of the production process.<br>
+This setting does not only effect the retract time but also the probe time.<br>
+
 ## # Piercing
 
+* Autostart - When this setting is enabled, the control component will retry the ARC_ON several times until the retry count (in the INI file) has been reached. At this time it is only effective at the onset of each cut but attempts will be made later to be able to recover from the flame-out position during moves. Arc failure is usually attributed to either consumable failure or air flow problems. Although these are not the only reasons they are the most common.<br>
+
+* Gap - Two buttons are provided to adjust the pierce Gap. This is the distance that the torch will be from the material when the arc is turned on. This should be set as large as possible to prolong the consumable life. There is s huge blow back of molten metal for the complete duration of the pierce process. On 30mm material, the pierce time could be as long as 8 seconds.<br>
+
+* Delay - This parameter means different things to different hardware. If you used the Gcode option to control your THC, this setting will be of little use to you. If you use the component option, this setting will be used to control the pierce time. What this means is that there is a time it takes for the flame to penetrate the material and pierce right through. Once this has happened, the move can commence. If you make this time very small you can still use the gcode option to time the pierce. If the time is to short the cut will fail. If it too long you will end up with a hole larger than the kerf where the pierce took place. If you use a "lead in" in your CAM (recommended ) this will not be too much of a crisis. Waiting too long however can cause a flame out.<br>
+
+
 ## # Corner Lock
+Let me first explain the purpose and process of corner lock. When cutting very thin material with a plasma machine, the machine has to move at very high velocity rates. This will mean that when you get to a sharp corner, the machine will have to slow down and accelerate again around the corner. Due to mechanical limitations of most machines it is almost if not completely impossible to move at constant speed around sharp corners. If you have a machine with a very heavy gantry the problem will be compounded. A lighter gantry is best for plasma machines.<br>
+With a laser cutter the power of the laser is reduced towards the corner and thus the reduction in speed will not affect the cut quality. With a plasma this is not possible at present. I say at present as I am aware of the fact that Hypertherm is working on a machine that will give us the ability to control the power from our software. In the mean time we have aproblem that is not easy to overcome. As the machine reduces the speed toward the corner, the flame will cutt away more and more material. In other words the kerf get thicker. When this happens the tip v oltage of the plasma cutter will increase. This tells the THC to drop the torch and the next thing you know the torch is craching the job at the corners. <br>
+The corner lock setting will help us here. When we turn this feature on the component will look at the velocity of the machine and once it has dropped to the percentage that we specify in the threshold setting, it will disable the THC. Ass soon as we leave the corner and the velocity has increased again, the THC will be enabled again.<br>
+
+* Enable - Turns the Corner Lock on<br>
+
+* Threshold - As described above<br>
+
+* Torch on/off - This button is a manual control for the torch.<br>
+
 
 ## # THC Voltage
 
+* Actual Tip Volts - This is a voltage input from the THC equipment that can either be used for height control or just to display the current voltage. If you use the THCAD from Mesa, you will have to make use of this feature to provide feedback to your control component.<br>
+
+* The second DRO reflects the set voltage or required tip voltage. If you make use of a manually controlled THC, you will not need this setting. This HAL pin can be connected to a PWM output to drive THC hardware.
 
 ## # INI file settings
