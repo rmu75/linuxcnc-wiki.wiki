@@ -242,6 +242,14 @@ MAX_FAILED_IGNITIONS = 5
 EXTINGUISH_TIMEOUT = 0.2
 
 
+## TO DO
+
+* Installation details
+* INI file details
+* Simple component
+* More complex component
+* Some example using various THC hardware
+
 
 
 
