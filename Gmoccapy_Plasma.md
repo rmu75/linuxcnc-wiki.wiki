@@ -123,7 +123,7 @@ The control functions are grouped in program or logical groups in order to make 
 
 ## # Signals
 
-* Float Sw - This LED indicated the condition of the float switch. The float switch is located on the Z axis. The torch mounting should be floating in the sense that the torch can be pushed upwards until a switch is reached. When the switched is closed the THC component will deduct the switch distance from the reading and calculate the material location in the Z plane. The switch distance or travel is a setting that is found in the INI file. It is obtained by letting the torch head hang free. The distance from the torch to table is measured as a reference. Now push the head upwards until the switch is made. Keep that position and measure the distance from the table again. The switch travel is calculated by deducting the reference measurement from the second measurement. Remember that answer and enter it in the INI file.<br>
+* Float Sw - This LED indicates the condition of the float switch. The float switch is located on the Z axis. The torch mounting should be floating in the sense that the torch can be pushed upwards until a switch is reached. When the switched is closed the THC component will deduct the switch distance from the reading and calculate the material location in the Z plane. The switch distance or travel is a setting that is found in the INI file. It is obtained by letting the torch head hang free. The distance from the torch to table is measured as a reference. Now push the head upwards until the switch is made. Keep that position and measure the distance from the table again. The switch travel is calculated by deducting the reference measurement from the second measurement. Remember that answer and enter it in the INI file.<br>
 
 * Torch On - This signal will indicate when the TORCH_ON request has been given to the plasma equipment.<br>
 
@@ -133,13 +133,23 @@ The control functions are grouped in program or logical groups in order to make 
 
 * Z Down - This is a signal that is passed on from the THC to tell the control component to drop the torch as it is to high.<br>
 
-* Cnr Lock - This LED will show when the corner lock function has been activated. More about this later.
+* Cnr Lock - This LED will show when the corner lock function has been activated. More about this later.<br>
 
 ## # Control
 
+* Corr - This field displays the amount of correction that is applied to the probed Z axis position. This field is cleared at the end of every cut cycle or when an M5 is received.<br>
+
 ## # Limits
 
+* Pos - The THC correction is programmed to have a positive and a negative limit. This is a setting in the INI file and will tell the control component how much it can go up or down from the probed height. When tis limit is reached the LED will indicate.<br>
+
+* Neg - Same as for the Pos limit.<br>
+
 ## # Cutting
+
+* THC Spd - Two buttons are provided for setting the THC Speed setting. This setting is used to calculated the rate at which the control component can vary the torch height with. It is as percentage of the gcode requested FEED. The THC speed must be synchronized with the current feed rate. If the THC speed is too high the torch can oscillate or hunt up and down and like wise when the speed is set too slow. This setting is seldom changed once the working envelope of a machine is found.<br>
+
+* Cut Gap - Two buttons are provided for adjusting the cut gap up or down. The cut gap is the travel height of the torch above the material. Adjusting the cut gap will influence the cut quality and is often different after a change of consumables.<br>
 
 ## # Piercing
 
