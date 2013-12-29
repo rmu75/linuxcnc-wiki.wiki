@@ -155,10 +155,10 @@ M5 (Torch Off)
 </pre>
 This two pieces of code will probe the surface of the material and adjust the Z axis to the correct pierce height. It will start the torch and check for ARC_OK signal. If the ARC_OK fails, as in the case of the second piece of code, it will retry several times after which it will abort the operation. <b>These are examples and might contain errors. Please check them before using.</b><br>
 
-### # HAL configuration files and components
+## # HAL configuration files and components
 This method uses HAL configuration files and components to discretely connect and create a control system. There are several examples on the wiki and although they work mostly for the creators, it is not an easy way to start. These configurations are very complex and only the brightest of scientists seem to get them going. Although I would like to understand the implementation of some of these, I am afraid the time required to do is just not available.
 
-### # HAL Component approach
+## # HAL Component approach
 With this method we write a HAL component that does all the controlling of the THC process. This is the preferred method as it can easily adapt to most THC hardware without much trouble.
 
 ## # Plasma GUI
