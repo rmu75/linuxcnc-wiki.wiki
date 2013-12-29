@@ -183,6 +183,7 @@ The corner lock setting will help us here. When we turn this feature on the comp
 
 ## # INI file settings
 The setting in the INI file is very much still under development and will change on a regular basis. I will update the details of this section at a later stage.<br>
+
 HC_Speed = 15
 THC_Speed_max = 50
 THC_Speed_min = 1
