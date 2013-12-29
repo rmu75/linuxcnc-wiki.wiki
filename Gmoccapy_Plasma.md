@@ -184,45 +184,45 @@ The corner lock setting will help us here. When we turn this feature on the comp
 ## # INI file settings
 The setting in the INI file is very much still under development and will change on a regular basis. I will update the details of this section at a later stage.<br>
 
-HC_Speed = 15
-THC_Speed_max = 50
-THC_Speed_min = 1
-THC_Speed_incr = 1
-
-Cut_Gap = 4.0
-Cut_Gap_max = 10
-Cut_Gap_min = 1
-Cut_Gap_incr = 0.5
-
-G0_Gap = 45
-G0_Gap_max = 55
-G0_Gap_min = 5
-G0_Gap_incr = 5
-
-Piercing_autostart = 1
-
-Pierce_Gap = 7
-Pierce_Gap_max = 12
-Pierce_Gap_min = 2
-Pierce_Gap_incr = 0.5
-
-Pierce_Delay = 0.5
-Pierce_Delay_max = 10
-Pierce_Delay_min = 0.01
-Pierce_Delay_incr = 0.01
-
-enable_Height_Lock = 1
-
-CHL_Threshold = 85
-CHL_Threshold_max = 100
-CHL_Threshold_min = 10
-CHL_Threshold_incr = 5
-
-THC_Target_Voltage = 120
-THC_Target_Voltage_max = 255
-THC_Target_Voltage_min = 55
-THC_Target_Voltage_incr = 1
-
+HC_Speed = 15<br>
+THC_Speed_max = 50<br>
+THC_Speed_min = 1<br>
+THC_Speed_incr = 1<br>
+<br>
+Cut_Gap = 4.0<br>
+Cut_Gap_max = 10<br>
+Cut_Gap_min = 1<br>
+Cut_Gap_incr = 0.5<br>
+<br>
+G0_Gap = 45<br>
+G0_Gap_max = 55<br>
+G0_Gap_min = 5<br>
+G0_Gap_incr = 5<br>
+<br>
+Piercing_autostart = 1<br>
+<br>
+Pierce_Gap = 7<br>
+Pierce_Gap_max = 12<br>
+Pierce_Gap_min = 2<br>
+Pierce_Gap_incr = 0.5<br>
+<br>
+Pierce_Delay = 0.5<br>
+Pierce_Delay_max = 10<br>
+Pierce_Delay_min = 0.01<br>
+Pierce_Delay_incr = 0.01<br>
+<br>
+enable_Height_Lock = 1<br>
+<br>
+CHL_Threshold = 85<br>
+CHL_Threshold_max = 100<br>
+CHL_Threshold_min = 10<br>
+CHL_Threshold_incr = 5<br>
+<br>
+THC_Target_Voltage = 120<br>
+THC_Target_Voltage_max = 255<br>
+THC_Target_Voltage_min = 55<br>
+THC_Target_Voltage_incr = 1<br>
+<br>
 // Note that setting Ignition timeout to high can cause issues with very short cuts, problems can arrise when the timeout has not expired and starting to cut a new part,<br>
 
 // - Ignition fault timeout, the time allwed from [TorchOn](TorchOn.html) untill ArcOK before re-probing and re-initiating, in seconds<br>
