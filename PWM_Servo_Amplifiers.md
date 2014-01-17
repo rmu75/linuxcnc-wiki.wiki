@@ -67,7 +67,7 @@ in raw encoder count units per servo period.  (Other encoder counter methods may
 <tr><td>
 I have turned up the P gain, and the error while moving is smaller (note the error scale
 is now 500 u-inch/div).  But, there is still a lot of error before the move starts, and an
-opposite error after the end of movement.  This is due to static friction, and indicates more
+opposite error after the end of movement.  This is due to static friction and mass, and indicates more
 gain is desirable.  Also, you can see peaks in the error during the acceleration and deceleration
 parts of the move.</td><td>
 <img src="http://pico-systems.com/images/emcwiki/lowgain2.png"></td></tr>
@@ -78,7 +78,11 @@ Here is what happens when you have too much P gain and not enough damping with t
 Here is with more gain, going as far as we can go with just P gain.  When the P is as high as
 you can get without instability (using D conservatively until you have the highest P possible)
 you need to start adding FF1 and FF2 to improve the error during constant-speed movement and
-also at the accelerations.</td><td>
+also at the accelerations.  FF1 adds additional power to the motor at constant velocity,
+and can reduce error during the "cruise" phase of motion.  FF2 adds additional power
+during acceleration, and should be used in VERY small amounts.  Try starting with
+.001, and adjust for minimum error during the accel/decel part of the move.  If in doubt,
+reduce the value to make sure you are not overdoing the amount of FF2.</td><td>
 <img src="http://pico-systems.com/images/emcwiki/moregain.png"></td></tr>
 <tr><td>
 You can see the spikes during acceleration and deceleration, and see that the following
