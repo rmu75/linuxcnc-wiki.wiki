@@ -38,7 +38,8 @@ With the servo cycle at 1 KHz (the default) then a 1000 point log will cover one
 second of real time.  By default, with the servo update at 1 KHz, Halscope takes a
 4 second trace.  You can set the HAL pins or signals to be displayed by clicking on the
 numbered buttons at the left bottom of the screen.  Sliders just to the right of
-the main display window control offset of the zero value and the scale factor.
+the main display window control offset of the zero value and the scale factor for the
+channel currently selected by the channel buttons at the bottom.
 At the lower right, you can select which display channel will be used to trigger
 the trace, and what level and direction will cause the trigger.  You can see at the left
 of the main display window in colors matching the trace the name of the HAL pins
