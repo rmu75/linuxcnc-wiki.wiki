@@ -19,14 +19,14 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ### (done, but with build-depends) <strike>add a file to the tree telling the buildbot what (distro, kernel) combinations to build on</strike>
 ## this branch changes how debs are made (and named), figure out how to deal with that and teach the buildbot
 ## (done as per Dec 4,2013) <strike> lots of feedback from jeff here: [http://article.gmane.org/gmane.linux.distributions.emc.devel/11034</strike>](http://article.gmane.org/gmane.linux.distributions.emc.devel/11034</strike>)
-## debs don't currently build in this branch
+## (done) <strike> debs don't currently build in this branch </strike>
 # '''new realtime kernels (RTAI, Xenomai, & RT-Preempt)'''
 ## figure out what kernels we want to ship
 ### RTAI: Lucid & Precise, i386, amd64?
 ### Xenomai: Lucid & Precise, i386, amd64, arm?
 ### RT-Preempt: Lucid & Precise, i386, amd64, arm?
 ## use zultron's kernel builder to build the kernels
-### it currently builds xenomai & rt-preempt kernel debs, teach it to build rtai too?
+### it currently builds xenomai kernel debs, teach it to build the others too?
 ## Build & test all these kernels
 ## Put the kernels in the debian archive at linuxcnc.org
 ## Build Live CDs
