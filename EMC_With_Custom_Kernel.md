@@ -30,6 +30,8 @@ wget [http://www.linuxcnc.org/hardy/dists/hardy/base/source/rtai_3.6.1-linuxcnc.
 </pre></div></td></tr></table></html>
 Now extract all three files. The easiest way is from "Places | Home Folder", right click on the files and select "Extract Here". This will create three folders, "emc2-<current version>" i.e. "emc2-2.3.0", "ubuntu-hardy", and "rtai".
 
+Also you can find kernel source here: [http://www.linuxcnc.org/dists/lucid/base/source/](http://www.linuxcnc.org/dists/lucid/base/source/)
+
 ### # Install required packages
 
 Open a terminal session, or use synaptic to install the following packages. Command line install is shown below.<br><br>
@@ -187,5 +189,4 @@ If the intent is to install an smp kernel as per these instructions, edit /boot/
 
 ### # System Monitor
 The system monitor (System | Administration | System Monitor) can be used to show that 2 CPUs are recognized, however if menu.lst is modified as above, CPU 2 will always show a load of 0%. This is not an indication of a problem other than system monitor does not report properly on a CPU dedicated to real time tasks.
-
 
