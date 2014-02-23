@@ -5,11 +5,12 @@ With the work of Robert Ellenberg Look ahead has been greatly improved.  Origina
 The new TP allows you to set the number of segments it looks ahead.  Most of the testing here had the TP set to 50 segment look ahead.
 Here is a great ongoing thread that shows how to test the new TP.
 
-Couple notes.  There are some design changes at this time with the new TP.  
--exact stops between G0 and Feed moves (and vice versa..)
--In G64 - P and Q needs to be explicitly entered.  (in the current TP if you don't have a Q then Q=P.)
-
 [New TP thread](http://www.linuxcnc.org/index.php/english/forum/10-advanced-configuration/27368-new-trajectory-planner-testersprograms-wanted)
+
+Couple notes.  There are some design changes at this time with the new TP.  
+    exact stops between G0 and Feed moves (and vice versa..)
+    In G64 - P and Q needs to be explicitly entered.  (in the current TP if you don't have a Q then Q=P.)
+
 
 Most testing on this page have done have been with a config setup with 500ipm and 30in/s^2.
 
