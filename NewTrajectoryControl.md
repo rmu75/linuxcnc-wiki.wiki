@@ -4,4 +4,30 @@ With the work of Robert Ellenberg Look ahead has been greatly improved.  Origina
 
 The new TP allows you to set the number of segments it looks ahead.  Most of the testing here had the TP set to 50 segment look ahead.
 Here is a great ongoing thread that shows how to test the new TP.
+
 [New TP thread](http://www.linuxcnc.org/index.php/english/forum/10-advanced-configuration/27368-new-trajectory-planner-testersprograms-wanted)
+
+Lets start with a simple program here.
+<pre>
+%
+(1" square with 1/4"r corners)
+G90 G54 G20
+G64
+G0 X0 Y.25 Z.25
+z0
+G1 Y.75 F999
+G2 X.25 Y1 I.25
+G1 X.75
+G2 X1 Y.75 J-.25
+G1 Y.25
+G2 X.75 Y0 I-.25
+G1 X.25
+G2 X0 Y.25 J.25
+G0z.25
+M30
+</pre>
+
+This is what it looks like.
+
+![BoxTP.png]({{ site.baseurl }}/images/BoxTP.png)
+
