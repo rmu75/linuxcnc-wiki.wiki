@@ -45,3 +45,13 @@ Here is the New TP velocity plot.  (notice the exact stops at the GO transitions
 
 ![BoxNewTP.png]({{ site.baseurl }}/images/BoxNewTP.png)
 
+Here is an actual logging of the step/dir signals though a mesa 7i80 board.  (linuxcnc)
+
+![BoxNewTPLog.png]({{ site.baseurl }}/images/BoxNewTPLog.png)
+
+Here is a actual logging of Mach's step/dir signals.  I have noticed mach seems to violate the set acceleration..  40+in/s^2  (mach seems to exact stop at the begining - not the end of G0 transitions.)
+
+![BoxMach3log.png]({{ site.baseurl }}/images/BoxMach3log.png)
+
+
+
