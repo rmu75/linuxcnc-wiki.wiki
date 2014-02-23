@@ -7,6 +7,8 @@ Here is a great ongoing thread that shows how to test the new TP.
 
 [New TP thread](http://www.linuxcnc.org/index.php/english/forum/10-advanced-configuration/27368-new-trajectory-planner-testersprograms-wanted)
 
+Most testing on this page have done have been with a config setup with 500ipm and 30in/s^2.
+
 Lets start with a simple program here.
 <pre>
 %
@@ -30,4 +32,12 @@ M30
 This is what it looks like.
 
 ![BoxTP.png]({{ site.baseurl }}/images/BoxTP.png)
+
+Here is the Current TP velocity plot.
+
+![BoxCurTp.png]({{ site.baseurl }}/images/BoxCurTp.png)
+
+Here is the New TP velocity plot.
+
+![BoxNewTP.png]({{ site.baseurl }}/images/BoxNewTP.png)
 
