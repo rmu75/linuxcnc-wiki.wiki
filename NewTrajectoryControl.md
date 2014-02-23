@@ -41,7 +41,7 @@ Here is the Current TP velocity plot.
 
 ![BoxCurTp.png]({{ site.baseurl }}/images/BoxCurTp.png)
 
-Here is the New TP velocity plot.
+Here is the New TP velocity plot.  (notice the exact stops at the GO transitions)
 
 ![BoxNewTP.png]({{ site.baseurl }}/images/BoxNewTP.png)
 
