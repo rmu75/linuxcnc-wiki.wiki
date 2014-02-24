@@ -104,6 +104,20 @@ The path time is then similar to linuxcnc (again - just a bit faster) but still 
 
 ![Screenshot%20from%202014-02-23%2021_54_43.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-23%2021_54_43.png)
 
+This is machs following of path with the above 'CV Dist Tolerance_____Units' set to .5
+
+![Screenshot%20from%202014-02-23%2021_52_47.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-23%2021_52_47.png)
+
+![Screenshot%20from%202014-02-23%2021_52_55.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-23%2021_52_55.png)
+
+Here is Linuxcnc's path following with P.1Q.1
+![Screenshot%20from%202014-02-24%2000_40_11.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-24%2000_40_11.png)
+![Screenshot%20from%202014-02-24%2000_39_57.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-24%2000_39_57.png)
+
+
+
+
+
 
 
 
