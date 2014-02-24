@@ -83,3 +83,20 @@ This is the above profile logged through the step/dir
 
 ![ProfileNewTPG64PQlog.png]({{ site.baseurl }}/images/ProfileNewTPG64PQlog.png)
 
+Now trying not to be too confusing - but the next screenshot is the above path - just scoped at 200ms/div...  This follows the path pretty closely.  
+
+![Screenshot%20from%202014-02-23%2022_01_07.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-23%2022_01_07.png)
+
+Now this is mach running the path with strait G64.  It seems to run it quite a bit faster.  (about 400ms faster) but you can also see that it violates the acceleration constraints >40in/s^2 and approaching 50in/sec^2
+
+![Screenshot%20from%202014-02-23%2021_49_44.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-23%2021_49_44.png)
+
+Mach actual path for strait G64 (actually - all mach has is G64 as far as I can tell - if you want to adjust path following - it is done in the machine config. (not adjustable by gcode))
+The squares are .5mm
+
+![ProfileMachRightG64.png]({{ site.baseurl }}/images/ProfileMachRightG64.png)
+![ProfileMachLeftG64.png]({{ site.baseurl }}/images/ProfileMachLeftG64.png)
+
+
+
+
