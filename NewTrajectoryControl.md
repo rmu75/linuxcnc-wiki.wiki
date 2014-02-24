@@ -97,6 +97,15 @@ The squares are .5mm
 ![ProfileMachRightG64.png]({{ site.baseurl }}/images/ProfileMachRightG64.png)
 ![ProfileMachLeftG64.png]({{ site.baseurl }}/images/ProfileMachLeftG64.png)
 
+Now - I modified the config setting in mach 'CV Dist Tolerance_____Units' to get it to follow the path as close as linuxcnc does with P.1Q.1.. A setting of .5 (what ever that means) seems to be closer deviation wise.  (this is comparing apples to oranges I know)
+
+The path time is then similar to linuxcnc (again - just a bit faster) but still violating constraints by quite a bit.
+
+
+![Screenshot%20from%202014-02-23%2021_54_43.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-23%2021_54_43.png)
+
+
+
 
 
 
