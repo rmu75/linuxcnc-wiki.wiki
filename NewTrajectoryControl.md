@@ -79,4 +79,7 @@ This is the new TP with G64P.1Q.1 (metric)
 
 ![ProfileNewTPG64PQ.png]({{ site.baseurl }}/images/ProfileNewTPG64PQ.png)
 
+This is the above profile logged through the step/dir
+
+![ProfileNewTPG64PQlog.png]({{ site.baseurl }}/images/ProfileNewTPG64PQlog.png)
 
