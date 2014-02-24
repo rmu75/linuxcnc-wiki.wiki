@@ -54,5 +54,15 @@ Here is a actual logging of Mach's step/dir signals.  I have noticed mach seems 
 
 ![BoxMach3log.png]({{ site.baseurl }}/images/BoxMach3log.png)
 
+*
+*
+*
+*
+
+This is an other profile.  Here is the program upload:kafa5.ngc
+
+![Profile.png]({{ site.baseurl }}/images/Profile.png)
+ 
+
 
 
