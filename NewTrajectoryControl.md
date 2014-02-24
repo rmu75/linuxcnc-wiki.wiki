@@ -63,6 +63,12 @@ This is an other profile.  Here is the program upload:kafa5.ngc
 
 ![Profile.png]({{ site.baseurl }}/images/Profile.png)
  
+This is the current TP strait G64.  Notice the horizontal divisions.  It had to be set to 1sec/div to fit the whole program
 
+![ProfileCurrTPG64.png]({{ site.baseurl }}/images/ProfileCurrTPG64.png)
+
+This is the New TP strait G64.  Now set to 500msec/div  (that is twice as fast...)
+
+![ProfileNewTPG64.png]({{ site.baseurl }}/images/ProfileNewTPG64.png)
 
 
