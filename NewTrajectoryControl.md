@@ -71,4 +71,12 @@ This is the New TP strait G64.  Now set to 500msec/div  (that is twice as fast..
 
 ![ProfileNewTPG64.png]({{ site.baseurl }}/images/ProfileNewTPG64.png)
 
+This is the current TP with G64P.1Q.1 (metric)
+
+![ProfilecurrTPG64PQ.png]({{ site.baseurl }}/images/ProfilecurrTPG64PQ.png)
+
+This is the new TP with G64P.1Q.1 (metric)
+
+![ProfileNewTPG64PQ.png]({{ site.baseurl }}/images/ProfileNewTPG64PQ.png)
+
 
