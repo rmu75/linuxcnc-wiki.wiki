@@ -33,19 +33,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ### Can we add freecad, pycam, ttt?  anything else?
 ### make a read-only(?) live usb stick image: [https://help.ubuntu.com/community/Installation/FromUSBStick](https://help.ubuntu.com/community/Installation/FromUSBStick)
 ## build images for the Beagle Bone Black?  Based on Charles Steinkuehler's <nowiki>MachineKit</nowiki> work probably
-# '''review & merge the joints_axes branch'''
-## it'd be nice to build each commit, but it'd be a lot of work to get the branch into that good a shape
-## write tests of the functionality that's changed?  joint & axis pos, vel, acc limits, etc?
-## look at yishin li's ja3 branch on github
-## jogwheel is broken?
-## (does not exist) <strike>cradek's gantry homing work?</strike>
-## Problems with gantrykins in 2.5, maybe fixed in ja?
-### In Free mode (aka joint mode) it honors the soft limits, but in Teleop mode (aka world mode) it doesn't.
-### No incremental jogging in Teleop mode.
-### Jogging the gantry in Free mode racks it, and there's no way that I could find to forbid it.
-### Running MDI via halui switches to Free mode.
-## (done) <strike>test jog speed - Tomaz T reports on emc-users 2013-10-10 or so that ja3 jogging speed is not controllable</strike>
-## patch up Stepconf and PNCconf to build config files in the new joints_axes way.
+# (we decided not to) <strike>'''review & merge the joints_axes branch'''</strike>
 # finish integrating the buildbot docs build with the www.linuxcnc.org/docs
 ## (done) <strike>the buildbot puts its stuff in stage-docs on w.l.o, need to update the index page to make the pointers work right</strike>
 ## teach the docs builder to put official release docs in special places (like we do with debs)
