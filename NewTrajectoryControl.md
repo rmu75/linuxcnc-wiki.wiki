@@ -115,7 +115,10 @@ Here is Linuxcnc's path following with P.1Q.1
 ![Screenshot%20from%202014-02-24%2000_39_57.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-24%2000_39_57.png)
 
 
+Here is another screenshot of mach running a profile flat out with G64.  (again the graph in the background is .5mm squares)
 
+
+![Screenshotmach.png]({{ site.baseurl }}/images/Screenshotmach.png)
 
 
 
