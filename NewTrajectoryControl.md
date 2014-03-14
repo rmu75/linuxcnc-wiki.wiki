@@ -1,6 +1,6 @@
 This is an extension of this page [TrajectoryControl](TrajectoryControl.html)
 
-With the work of Robert Ellenberg Look ahead has been greatly improved.  Originally the TP could only look 1 segment ahead.  This worked well for most machining operations - but large gcode programs made up of short line/arc segments run poorly at higher speeds.  This page is comparing Linuxcnc's current TP (on segment look ahead) with the new TP (Robs work) and also some other machine controls.
+With the work of Robert Ellenberg look-ahead has been greatly improved.  Originally the TP could only look 1 segment ahead.  This worked well for most machining operations - but large gcode programs made up of short line/arc segments ran poorly at higher speeds.  This page is comparing Linuxcnc's current TP (on segment look ahead) with the new TP (Robs work) and also some other machine controls.
 
 The new TP allows you to set the number of segments it looks ahead.  Most of the testing here had the TP set to 50 segment look ahead.
 Here is a great ongoing thread that shows how to test the new TP.
@@ -63,11 +63,11 @@ This is an other profile.  Here is the program upload:kafa5.ngc
 
 ![Profile.png]({{ site.baseurl }}/images/Profile.png)
  
-This is the current TP strait G64.  Notice the horizontal divisions.  It had to be set to 1sec/div to fit the whole program
+This is the current TP straight G64.  Notice the horizontal divisions.  It had to be set to 1sec/div to fit the whole program
 
 ![ProfileCurrTPG64.png]({{ site.baseurl }}/images/ProfileCurrTPG64.png)
 
-This is the New TP strait G64.  Now set to 500msec/div  (that is twice as fast...)
+This is the New TP straight G64.  Now set to 500msec/div  (that is twice as fast...)
 
 ![ProfileNewTPG64.png]({{ site.baseurl }}/images/ProfileNewTPG64.png)
 
@@ -87,24 +87,24 @@ Now trying not to be too confusing - but the next screenshot is the above path -
 
 ![Screenshot%20from%202014-02-23%2022_01_07.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-23%2022_01_07.png)
 
-Now this is mach running the path with strait G64.  It seems to run it quite a bit faster.  (about 400ms faster) but you can also see that it violates the acceleration constraints >40in/s^2 and approaching 50in/sec^2
+Now this is mach running the path with straight G64.  It seems to run it quite a bit faster.  (about 400ms faster) but you can also see that it violates the acceleration constraints >40in/s^2 and approaching 50in/sec^2
 
 ![Screenshot%20from%202014-02-23%2021_49_44.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-23%2021_49_44.png)
 
-Mach actual path for strait G64 (actually - all mach has is G64 as far as I can tell - if you want to adjust path following - it is done in the machine config. (not adjustable by gcode))
+Mach actual path for straight G64 (actually - all Mach has is G64 as far as I can tell - if you want to adjust path following - it is done in the machine config. (not adjustable by gcode))
 The squares are .5mm
 
 ![ProfileMachRightG64.png]({{ site.baseurl }}/images/ProfileMachRightG64.png)
 ![ProfileMachLeftG64.png]({{ site.baseurl }}/images/ProfileMachLeftG64.png)
 
-Now - I modified the config setting in mach 'CV Dist Tolerance_____Units' to get it to follow the path as close as linuxcnc does with P.1Q.1.. A setting of .5 (what ever that means) seems to be closer deviation wise.  (this is comparing apples to oranges I know)
+Now - I modified the config setting in Mach 'CV Dist Tolerance_____Units' to get it to follow the path as close as linuxcnc does with P.1Q.1.. A setting of .5 (whatever that means) seems to be closer deviation wise.  (this is comparing apples to oranges, I know)
 
 The path time is then similar to linuxcnc (again - just a bit faster) but still violating constraints by quite a bit.
 
 
 ![Screenshot%20from%202014-02-23%2021_54_43.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-23%2021_54_43.png)
 
-This is machs following of path with the above 'CV Dist Tolerance_____Units' set to .5
+This is Mach's following of path with the above 'CV Dist Tolerance_____Units' set to .5
 
 ![Screenshot%20from%202014-02-23%2021_52_47.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-23%2021_52_47.png)
 ![Screenshot%20from%202014-02-23%2021_52_55.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-23%2021_52_55.png)
@@ -115,7 +115,7 @@ Here is Linuxcnc's path following with P.1Q.1
 ![Screenshot%20from%202014-02-24%2000_39_57.png]({{ site.baseurl }}/images/Screenshot%20from%202014-02-24%2000_39_57.png)
 
 
-Here is another screenshot of mach running a profile flat out with G64.  (again the graph in the background is .5mm squares)
+Here is another screenshot of Mach running a profile flat out with G64.  (again the graph in the background is .5mm squares)
 
 
 ![Screenshotmach.png]({{ site.baseurl }}/images/Screenshotmach.png)
