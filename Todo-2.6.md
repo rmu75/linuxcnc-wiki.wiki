@@ -99,5 +99,5 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 # missing licenses on some files in master, [http://thread.gmane.org/gmane.linux.distributions.emc.devel/11120](http://thread.gmane.org/gmane.linux.distributions.emc.devel/11120)
 # (done) <strike>remove freqgen?  The manpage says "freqgen may be eliminated at any time, and almost certainly will be eliminated for the version 2.2 release of EMC."
 ## done except dallur-thc config which maybe should be moved to attic anyway if doing dgarr/config-cleanup? see g.l.o/remove-freqgen</strike>
-# Consider integrating [Vismach](Vismach.html) documentation
+# (moved to bug tracker) <strike>Consider integrating [Vismach](Vismach.html) documentation</strike>
 # (done)<strike>Fix rename misses in gladeVCP - EMC_Action widgets (this breaks configs that have gladevcp panels with actions in them)</strike>
