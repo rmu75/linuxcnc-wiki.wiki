@@ -61,6 +61,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## lintian issues
 ## our debian/control Standards-Version is ancient...
 # Curtis Dutton's Hitachi WJ200 driver
+## the branch needs some cleanup still: [http://thread.gmane.org/gmane.linux.distributions.emc.devel/9617](http://thread.gmane.org/gmane.linux.distributions.emc.devel/9617)
 # Huanyang VFD driver (modified modbus): [http://www.cnczone.com/forums/diy_cnc_router_table_machines/91847-huanyang_vfd_rs485_modbus-6.html](http://www.cnczone.com/forums/diy_cnc_router_table_machines/91847-huanyang_vfd_rs485_modbus-6.html)
 # Rockhopper web interface: [http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html](http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html)
 # (done) <strike>update git docs (seb_kuzminsky, in progress)</strike>
