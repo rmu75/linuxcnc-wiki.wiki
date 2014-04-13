@@ -16,3 +16,6 @@ This page describes how to upgrade from <nowiki>LinuxCNC</nowiki> 2.5.x to <nowi
 
 ## Changes to your configuration
 HAL pin names for the hostmot2 daughter boards 7i64 and 8i20 have changed names.  If you use these daughterboards you will need to update your HAL configuration.
+
+## Important Behaviour Changes
+Feed override doesn't affect rapid moves anymore - use max-velocity override.
