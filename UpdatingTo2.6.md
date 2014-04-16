@@ -12,22 +12,22 @@ Do this if you have a running install of LinuxCNC on Ubuntu 10.04 Lucid, for exa
  
 First you need to tell your computer where to find the new <nowiki>LinuxCNC</nowiki> software:
 
-* Click on the <b>System</b> menu in the top panel and select Administration->Software Sources.
-* Select the Other Software tab.
+* Click on the <b>System</b> menu in the top panel and select <b>Administration</b>-><b>Software Sources</b>.
+* Select the <b>Other Software</b> tab.
 * Disable or delete all the old linuxcnc.org entries.
 * Add a new Apt line that looks like this:
   <tt>deb [http://linuxcnc.org/](http://linuxcnc.org/) lucid base 2.6</tt>
 
 ![updating-lucid-to-2.6.png]({{ site.baseurl }}/images/updating-lucid-to-2.6.png)
 
-When you add that line, Software Sources will pop up a window informing you that the information about available software is out-of-date.  Click the Reload button.
+When you add that line, <b>Software Sources</b> will pop up a window informing you that the information about available software is out-of-date.  Click the <b>Reload</b> button.
 
 Now your computer knows about the new software, next we need to tell it to install it:
 
-* Click on the <b>System</b> menu in the top panel and select Administration->Synaptic Package Manager
+* Click on the <b>System</b> menu in the top panel and select <b>Administration</b>-><b>Synaptic Package Manager</b>
 * In the Quick Search bar at the top, type <tt>linuxcnc</tt>.
 * Click the check box to mark the new linuxcnc package for installation.
-* Click the Apply button, and let your computer install the new package.  The old linuxcnc 2.5 package will be automatically removed to make room for the new linuxcnc 2.6 package.
+* Click the <b>Apply</b> button, and let your computer install the new package.  The old linuxcnc 2.5 package will be automatically upgraded to the new linuxcnc 2.6 package.
 
 ### Fresh install on Ubuntu 12.04 (Precise)
 
@@ -36,7 +36,7 @@ Now your computer knows about the new software, next we need to tell it to insta
 * Install Ubuntu Precise 12.04 x86 (32-bit).  Any flavor should work (regular Ubuntu, Xubuntu, Lubuntu, etc).  64-bit (AMD64) is currently <b>not</b> supported.  You can download the installer here: [http://releases.ubuntu.com/precise/](http://releases.ubuntu.com/precise/)
 * Run <tt><b>sudo apt-get update</b></tt> followed by <tt><b>sudo apt-get dist-upgrade</b></tt> to bring the machine up to date with the latest packages in Ubuntu Precise.
 * Add the <nowiki>LinuxCNC</nowiki> Archive Signing Key to your apt keyring by running <tt><b>gpg --recv-key 8F374FEF</b></tt> followed by <tt><b>gpg --armor --export 8F374FEF | sudo apt-key add -</b></tt>
-* Hit the "Windows" key to bring up the system search bar.  Search for "Software Center" and launch it.  Open the Edit menu and launch Software Sources.  Add a new Apt line that looks like this:
+* Hit the "Windows" key on your keyboard to bring up the system search bar.  Search for "Software Center" and launch it.  Open the <b>Edit</b> menu and launch <b>Software Sources</b>.  Add a new Apt line that looks like this:
   <tt>deb [http://linuxcnc.org/](http://linuxcnc.org/) precise base 2.6</tt>
 
 ![linuxcnc-2.6-on-precise.png]({{ site.baseurl }}/images/linuxcnc-2.6-on-precise.png)
@@ -44,7 +44,7 @@ Now your computer knows about the new software, next we need to tell it to insta
 * Run <tt><b>sudo apt-get update</b></tt> again to fetch the package list from linuxcnc.org.
 * Install the RTAI kernel and modules by running: <tt><b>sudo apt-get install  linux-image-3.4.55-rtai-2 rtai-modules-3.4.55-rtai-2</b></tt>
 * If you want to be able to build <nowiki>LinuxCNC</nowiki> from source using the git repo, also run <tt><b>sudo apt-get install linux-headers-3.4.55-rtai-2</b></tt>
-* Reboot, and make sure you boot into the rtai kernel.  When you log in, verify that <tt><b>uname -r</b></tt> says <tt><i>3.4.55-rtai-2</i></tt>
+* Reboot, and make sure you boot into the rtai kernel (you may have to fiddle with GRUB's boot menu).  When you log in, verify that <tt><b>uname -r</b></tt> says <tt><i>3.4.55-rtai-2</i></tt>
 * Run <tt><b>sudo apt-get install linuxcnc</b></tt>
 * Machine away!
 
