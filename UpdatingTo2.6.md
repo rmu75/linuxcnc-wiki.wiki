@@ -62,6 +62,7 @@ Hostmot2 7i64 digital output HAL pins changed names from <b><tt>hm2_5i23.0.7i64.
 HAL pin <b><tt>hm2_5i23.0.8i20.0.0.amp-enable</tt></b> was removed.
 
 HAL pin <b><tt>hm2_5i23.0.8i20.0.0.max_current</tt></b> was replaced by <b><tt>hm2_5i23.0.8i20.0.0.current.maxlim</tt></b> and <b><tt>hm2_5i23.0.8i20.0.0.current.minlim</tt></b>.
+A very significant further change is that the current is now a value in amps, not the previous 0 - 1 scaling. 
 
 Fault/Status registers are now individual pins:
 
