@@ -50,6 +50,18 @@ Now your computer knows about the new software, next we need to tell it to insta
 
 ## Changes to your configuration
 
+## Smart-serial MPG encoder changes
+In 2.5 the MPG encoders on the 7i73 and 7i84, and also the simple encoders on 7i77 GPIO export a single integer counts pin. 
+In 2.6 this channel becomes more like a full encoder, with scaling, reset, etc. 
+so, for example, hm2_5i23.0.7i73.0.0.enc0 is replaced by 
+hm2_5i23.0.7i73.0.0.enc0.count
+hm2_5i23.0.7i73.0.0.enc0.rawcounts
+hm2_5i23.0.7i73.0.0.enc0.position
+hm2_5i23.0.7i73.0.0.enc0.index-enable
+hm2_5i23.0.7i73.0.0.enc0.scale
+hm2_5i23.0.7i73.0.0.enc0.reset
+hm2_5i23.0.7i73.0.0.enc0.counts-per-rev
+
 ### Hostmot2 7i64 HAL pin changes
 
 Hostmot2 7i64 digital input HAL pins changed names from <b><tt>hm2_5i23.0.7i64.0.0.digin.00.in</tt></b> and <b><tt>hm2_5i23.0.7i64.0.0.digin.00.in-not</tt></b> to <b><tt>hm2_5i23.0.7i64.0.0.input-00</tt></b> and <b><tt>hm2_5i23.0.7i64.0.0.input-00-not</tt></b>.
