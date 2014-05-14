@@ -106,6 +106,9 @@ The under volt and no-enable pins appear as both status and fault, this is becau
 Typically in <nowiki>RevB</nowiki> boards both lack of enable and low bus voltage stop the card, whereas in the <nowiki>RevD</nowiki> boards the only stop the output and the board recovers when the condition is removed. 
 Either board version may run either firmware version, however. 
 
+## PID tuning change
+
+The pid option <tt>error-previous-target</tt> now defaults to <tt>TRUE</tt>.  This makes PID work better when there is <tt>I</tt> gain, or in torque-mode loops.  You may need to retune.  If you want to keep your old tuning, just set all your <tt>pid.N.error-previous-target</tt> pins to <tt>FALSE</tt>.
 
 ## Important Behaviour Changes
 Feed override doesn't affect rapid moves anymore - use max-velocity override.
