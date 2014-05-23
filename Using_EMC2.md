@@ -4,8 +4,8 @@ You immediately see the configuration wizard which shows a list of available sam
 
 # Documentation
 
-* [User Manual (pdf)](http://www.linuxcnc.org/docs/EMC2_User_Manual.pdf) or Applications > CNC > EMC2 User Manual
-* [Integrator Manual (pdf)](http://linuxcnc.org/docs/EMC2_Integrator_Manual.pdf) or Applications > CNC > EMC2 Integrator Manual
+* [User Manual (pdf)](http://www.linuxcnc.org/docs/2.4/EMC2_User_Manual.pdf) or Applications > CNC > EMC2 User Manual
+* [Integrator Manual (pdf)](http://www.linuxcnc.org/docs/2.4/EMC2_Integrator_Manual.pdf) or Applications > CNC > EMC2 Integrator Manual
 * [G-Code Quick Reference](http://linuxcnc.org/docs/html/gcode.html) or Applications > CNC > G-Code Quick Reference
 * [HTML documentation](http://linuxcnc.org/docs/html/).
 * Partial list of [Cam](Cam.html) software, including open source and free programs
