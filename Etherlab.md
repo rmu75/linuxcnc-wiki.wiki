@@ -1,4 +1,4 @@
-# Using Beckhoff [EtherCat(TM)](EtherCat(TM).html) I/O Bus clamps with EMC
+# Using Beckhoff EtherCAT(TM) I/O Bus clamps with EMC
 
 A german control systems firm called [Beckhoff Automation](http://www.beckhoff.de) sells a bus terminal system called EtherCAT. It is build of a Bus couppler and a number of input or output modules as terminals. You can order digital drive controllers speaking EtherCAT, too.
 Every module directly talks ethernet frames and optionally UDP. The modules insert and extract their data to/from the frame while transmitting it.
