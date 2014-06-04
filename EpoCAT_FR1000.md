@@ -22,3 +22,7 @@ Characteristics
     2-CH 12 bit analog-input 0+10Volt, input impedance 1Mohm, high precision for measuring device
     1 source output 5V for precision Switch
     1 receive low current, high speed signal from precision Switch
+
+Here is a photo of the board:
+
+[http://www.bausano.net/images/EpoCAT_Piccola.png](http://www.bausano.net/images/EpoCAT_Piccola.png)
