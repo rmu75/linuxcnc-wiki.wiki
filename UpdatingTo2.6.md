@@ -108,7 +108,7 @@ Either board version may run either firmware version, however.
 
 ## PID tuning change
 
-The pid option <tt>error-previous-target</tt> now defaults to <tt>TRUE</tt>.  This makes PID work better when there is <tt>I</tt> gain, or in torque-mode loops.  You may need to retune.  If you want to keep your old tuning, just set all your <tt>pid.N.error-previous-target</tt> pins to <tt>FALSE</tt>.
+The pid option <tt>error-previous-target</tt> now defaults to <tt>TRUE</tt>.  This makes PID work better when there is <tt>I</tt> gain, or in torque-mode loops.  You may need to retune.  If you want to keep your old tuning, just set all your <tt>pid.N.error-previous-target</tt> pins to <tt>FALSE</tt>.  If you want to use the new default, you probably only need to adjust your <tt>FF1</tt> setting.  In testing on a real machine, it was possible to get much better tuning with the new default of <tt>error-previous-target = TRUE</tt>.
 
 ## HAL syntax for conneting pins & signals is more strict
 
