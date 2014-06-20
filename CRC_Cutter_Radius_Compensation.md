@@ -20,12 +20,11 @@ To get best quality of your Parts it is nessesury and comen to go more then one 
 This is best to do on G-code using G41/G42 
 EXample G41 D1 sets the Mashine to Calculate the offset to the given G-code as tooltable Radius Left to the pathdirection! 
 
-You can get real quick  good parts by doing a Roph a smooth and a finish path 
-Where G10 L1 P1 R2.49 is used to set the tooltable out of the G-code so no handling to the tooltable is needed
+You can get real quick  good parts by doing a Roph a smooth and a finish path <br>
+Where G10 L1 P1 R2.49 is used to set the tooltable out of the G-code so no handling to the tooltable is needed<br>
 ![crc_path.jpg]({{ site.baseurl }}/images/crc_path.jpg)
 
-picture above showes the effect of a g-code prog. like 
-
+picture above showes the effect of a g-code programm like <br>
 
 G17 G21 G54 G90 G61<br>
 (Working on G10 L1 setting tooltable at runtiume)<br>
@@ -72,15 +71,14 @@ Z2<br>
 G01 Z-5 F100<br>
 '''G10 L1 P1 R2.49'''<br>
 G41 D1<br>
-O100 call<br><br>
+O100 call<br>
 
 M30<br><br>
 
+This is best to use in offen changing parts<br>
 
-This is best to use in offen changing parts
-
-you can also set more tooldiameters in the tooltable and use the offsets '''Dxx'''
-G41 D11 ...G41 D1
-it is commen use to set T1 T11 T21 as the same tool and use D1 D11 D12 as the Diameter CRC offet values.
+you can also set more tooldiameters in the tooltable and use the offsets '''Dxx'''<br>
+G41 D11 ...G41 D1<br>
+it is commen use to set T1 T11 T21 as the same tool and use D1 D11 D12 as the Diameter CRC offet values.<br>
 
 * * Written By lothar sammel Germany
