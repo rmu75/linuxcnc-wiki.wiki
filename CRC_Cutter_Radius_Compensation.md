@@ -15,10 +15,13 @@ G17 G21 G54 G90 G61
 (Working on G10 L1 setting tooltable at runtiume)
 
 (T1 Real diameter 4.98 D1  G10 L1 P1 R2.49)
+
 (T1 Rogph Diameter 6.0 D1)
+
 (T1 Smooth diameter 5.2 D1)
 
 T1 M06
+
 G00 X-5 Y5 S100 M03
 
 Z2
@@ -30,36 +33,70 @@ G10 L1 P1 R3
 G41 D1 (call first tool Diameter Rogph)
 
 (Path)
+
 O100 sub
+
 G03X0 Y10 I0 J5 F1200
+
 G01 X0 Y20
+
 X20 Y20
+
 X20 Y0
+
 X0 Y0
+
 X0 Y10
+
 G03X-5 Y15 I-5 J0
+
 G00 Z30
+
 G40
+
 O100 endsub
 
 (roghing path)
+
 O100 call
+
 (reset to the startpoint)
 
 G00 X-5 Y5 S100 M03
+
 Z2
+
 G01 Z-5 F100
+
 G10 L1 P1 R2.6
 
 (call the smooth path)
+
 G41 D1
+
 O100 call
 
 (finish path)
+
 G00 X-5 Y5 S100 M03
+
 Z2
+
 G01 Z-5 F100
+
 G10 L1 P1 R2.49
+
 G41 D1
+
 O100 call
+
 M30
+
+
+This is best to use in offen changing parts 
+
+you can also set more tooldiameters in the tooltable and use the offsets <b>Dxx</b>
+G41 D11 ...G41 D1
+it is commen use to set T1 T11 T21 as the same tool and use D1 D11 D12 as the Diameter CRC offet values.
+
+* * Written By lothar sammel Germany
