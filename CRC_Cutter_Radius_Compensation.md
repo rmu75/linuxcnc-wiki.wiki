@@ -1,3 +1,12 @@
+## What is CRC Cutter Radius Compensation
+here is our Integreater manual info on that 
+[http://linuxcnc.org/docs/devel/html/gcode/tool_compensation.html#sec:cutter-compensation](http://linuxcnc.org/docs/devel/html/gcode/tool_compensation.html#sec:cutter-compensation)
+Cutter Compensation allows the programmer to program the tool path without knowing the exact tool diameter. The only caveat is the programmer must program the lead in move to be at least as long as the largest tool radius that might be used.
+
+There are two possible paths the cutter can take while cutter compensation is on to the left or right side of a line when facing the direction of cutter motion from behind the cutter. To visualize this imagine you were standing on the part walking behind the tool as it progresses across the part. G41 is your left side of the line and G42 is the right side of the line.
+
+The end point of each move depends on the next move. If the next move creates an outside corner the move will be to the end point of the compensated cut line. If the next move creates in an inside corner the move will stop short so to not gouge the part. The following figure shows how the compensated move will stop at different points depending on the next move.
+## Usige G-code internal G10 tooltable settings
 To get  best quality of your Parts it is nessesury and comen to go more then one time over the Path  in different tool distance to the part 
 
 this is best to do on G-code using G41/G42 
