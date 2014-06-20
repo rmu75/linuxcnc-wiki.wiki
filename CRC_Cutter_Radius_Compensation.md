@@ -14,11 +14,9 @@ G17 G21 G54 G90 G61
 
 (Working on G10 L1 setting tooltable at runtiume)
 
-<b>(T1 Real diameter 4.98 D1  G10 L1 P1 R2.49)
-
-(T1 Rogph Diameter 6.0 D1)
-
-(T1 Smooth diameter 5.2 D1)</b>
+<b>(T1 Real diameter 4.98 D1  G10 L1 P1 R2.49)</b>
+<br>(T1 Rogph Diameter 6.0 D1)
+<br>(T1 Smooth diameter 5.2 D1)</b>
 
 T1 M06
 
