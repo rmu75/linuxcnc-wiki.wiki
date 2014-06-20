@@ -14,11 +14,11 @@ G17 G21 G54 G90 G61
 
 (Working on G10 L1 setting tooltable at runtiume)
 
-(T1 Real diameter 4.98 D1  G10 L1 P1 R2.49)
+<b>(T1 Real diameter 4.98 D1  G10 L1 P1 R2.49)
 
 (T1 Rogph Diameter 6.0 D1)
 
-(T1 Smooth diameter 5.2 D1)
+(T1 Smooth diameter 5.2 D1)</b>
 
 T1 M06
 
@@ -28,7 +28,7 @@ Z2
 
 G01 Z-5 F100
 
-G10 L1 P1 R3
+<b>G10 L1 P1 R3</b>
 
 G41 D1 (call first tool Diameter Rogph)
 
@@ -68,7 +68,7 @@ Z2
 
 G01 Z-5 F100
 
-G10 L1 P1 R2.6
+<b>G10 L1 P1 R2.6</b>
 
 (call the smooth path)
 
@@ -84,7 +84,7 @@ Z2
 
 G01 Z-5 F100
 
-G10 L1 P1 R2.49
+<b>G10 L1 P1 R2.49</b>
 
 G41 D1
 
