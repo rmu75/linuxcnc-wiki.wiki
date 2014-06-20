@@ -20,9 +20,13 @@ G17 G21 G54 G90 G61
 
 T1 M06
 G00 X-5 Y5 S100 M03
+
 Z2
+
 G01 Z-5 F100
+
 G10 L1 P1 R3
+
 G41 D1 (call first tool Diameter Rogph)
 
 (Path)
