@@ -1,0 +1,61 @@
+To get  best quality of your Parts it is nessesury and comen to go more then one time over the Path  in different tool distance to the part 
+
+this is best to do on G-code using G41/G42 
+EX G41 D1 sets the mashine to calculate the offset to the given G-code as tooltable Radius Left to the path 
+
+you can get real quick  good parts by doing a Roph a smooth and a finish path 
+Where G10 L1 P1 R2.49 is used to set the tooltable out of the G-code so no handling to the tooltable is needed
+![crc_path.jpg]({{ site.baseurl }}/images/crc_path.jpg)
+
+picture above showes the effect of a g-code prog. like 
+<toc>
+
+G17 G21 G54 G90 G61
+
+(Working on G10 L1 setting tooltable at runtiume)
+
+(T1 Real diameter 4.98 D1  G10 L1 P1 R2.49)
+(T1 Rogph Diameter 6.0 D1)
+(T1 Smooth diameter 5.2 D1)
+
+T1 M06
+G00 X-5 Y5 S100 M03
+Z2
+G01 Z-5 F100
+G10 L1 P1 R3
+G41 D1 (call first tool Diameter Rogph)
+
+(Path)
+O100 sub
+G03X0 Y10 I0 J5 F1200
+G01 X0 Y20
+X20 Y20
+X20 Y0
+X0 Y0
+X0 Y10
+G03X-5 Y15 I-5 J0
+G00 Z30
+G40
+O100 endsub
+
+(roghing path)
+O100 call
+(reset to the startpoint)
+
+G00 X-5 Y5 S100 M03
+Z2
+G01 Z-5 F100
+G10 L1 P1 R2.6
+
+(call the smooth path)
+G41 D1
+O100 call
+
+(finish path)
+G00 X-5 Y5 S100 M03
+Z2
+G01 Z-5 F100
+G10 L1 P1 R2.49
+G41 D1
+O100 call
+M30
