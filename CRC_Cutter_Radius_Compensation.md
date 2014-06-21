@@ -9,7 +9,7 @@ There are two possible paths the cutter can take while cutter compensation is
 '''on to the left or right side of a line when facing the direction of cutter motion from behind the cutter.'''
     To visualize this imagine you were standing on the part walking behind the tool as it progresses across the part.
 '''G41 is your left side of the line and G42 is the right side of the line.'''
-
+![crc_path_dir.jpg]({{ site.baseurl }}/images/crc_path_dir.jpg)
 The end point of each move depends on the next move.
     If the next move creates an outside corner the move will be to the end point of the compensated cut line.
     If the next move creates in an inside corner the move will stop short so to not gouge the part.
@@ -20,7 +20,7 @@ To get best quality of your Parts it is necessary and common to go more then one
 This is best to do on G-code using G41/G42 
 Example G41 D1 sets the Machine to Calculate the offset to the given G-code as tooltable Radius Left to the path direction! 
 
-You can get real quick  good parts by doing a rough cut, a smooth cut, and a finish path with same tool, but with different diameter values.<br>
+You can get real quick  good parts by doing a rough cut, a smooth cut, and a finish path with '''same tool''', but with '''different diameter values'''.<br>
 Where G10 L1 P1 R2.49 is used to set the tooltable out of the G-code so no handling to the tooltable is needed<br>
 ![crc_path.jpg]({{ site.baseurl }}/images/crc_path.jpg)
 
