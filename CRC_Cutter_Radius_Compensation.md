@@ -75,7 +75,7 @@ O100 call<br>
 
 M30<br><br>
 
-This is best to use in often changing parts<br>
+This is best to use if you will often change parts.<br>
 
 you can also set more tool diameters in the tooltable and use the offsets '''Dxx'''<br>
 G41 D11 ...G41 D1<br>
