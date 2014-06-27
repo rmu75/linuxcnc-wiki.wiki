@@ -1,5 +1,120 @@
 # LinuxCNC Integrator Meeting 2013 Europe -> Germany -> Stuttgart
+## What actually happened
+Quick writeup of what happened
 
+The general sense I (Christian) got was that most of us stumbled upon some great ideas and enjoyed meeting likeminded - some would say: a bit crazy people and as a bonus even got stuff done.
+
+
+### Participants/achievements on the weekend/linuxcnc experiences/general interests/offered services (in no particular order)
+
+
+* '''Sven Wesley''' (Sweden)
+: - simulated his 18-tool-toolchanger
+: - [took some good meeting photos](https://www.flickr.com/photos/svenneduva/sets/72157636752624624)
+
+: - built a linuxcnc 3-axis machine to mill foam inserts to surfboards in Portugal
+:   -> if you want to shape your board he suggests checking out [http://www.boardcad.com/](http://www.boardcad.com/)
+: - retrofits his 3?-axis CNC mill to LinuxCNC (+adds a toolchanger)
+
+: - does a lot of cool stuff including carbon fibre composite repairs + construction (flickr) 
+: - helped develop an ardiuno motor management tool (http://dmn.kuulalaakeri.org/dmn-edc/)
+: - CAM tip: madcam -> plugin for rhino
+: - does LinuxCNC retrofitting in Sweden.
+
+
+* '''Marius Alksnys''' (Lithuania)
+: - was working on getting a self-developed servo drive (which he still has plenty of) to work with LCNC which showed some success that hopefully gets him a step closer to making these available to others
+[https://lh6.googleusercontent.com/-tQswr8VI8FA/UnBboKIFA1I/AAAAAAAAXRE/GhWyZDAa_98/s480/IMG_20131020_203101.jpg](https://lh6.googleusercontent.com/-tQswr8VI8FA/UnBboKIFA1I/AAAAAAAAXRE/GhWyZDAa_98/s480/IMG_20131020_203101.jpg)
+
+: - has already programmed a rack-tool-changer with automatic tool length measuring for LinuxCNC 
+: - built oiling/lubing axes component for LCNC
+
+: - suggest having a look at grashopper algorithmic modeling for rhino
+: - does LinuxCNC retrofitting in Lithuania
+: (-> check out fiver.com for some logo or the like to setup a web business card)
+
+: - builds custom cnc machines.
+
+: Was interested in some more information on the nice [inductive scales from gemac](http://www.gemac-chemnitz.de/de/produkte/interpolation/wegmesssysteme).
+
+
+* '''Paulius K.''' (Lithuania)
+: I didn't get around to talking to him that much on the first day ... and he already left that evening.
+
+
+* Viesturs Lacis (Latvia)
+: - was working on getting some servo motors running with an "el cheapo" Kinco china servo drive for his 4 axis waterjet machine @LinuxCNC
+:   He made white smoke. And everybody wanted to see more - which didn't happen - but he's not sorry to have let us down on that account :-P
+
+: - Would want a working genserkins with support for linear joints - mixed with angular joints.
+:   He already tried coding it himself - which didn't proove successful by replacing the first rotary joint with linear kinematics
+
+: - Already set up a resolver to quadrature converter (made by Jon Elson)
+
+: - Earns a living building CNC machines
+
+: - Enjoyed meeting likeminded people.
+: - Gave lots of helpful advice.
+
+
+
+* '''Andreas Ruff'''
+: - provided his workshop
+: - is owed special thanks for feeding us all
+[https://lh6.googleusercontent.com/-c8leSbwAPTE/UnBbufQMECI/AAAAAAAAXRM/Wf9cz7JfKX0/s480/IMG_20131019_144801.jpg](https://lh6.googleusercontent.com/-c8leSbwAPTE/UnBbufQMECI/AAAAAAAAXRM/Wf9cz7JfKX0/s480/IMG_20131019_144801.jpg)
+: <needs to write some stuff>
+
+* '''Norbert Schechner'''  (Germany)
+: - introduction to gmoccha py (workshop text-based cad adaption software?)
+: - showed how to control a LCNC machine remotely (quick writeup?)
+
+: - tip: shopfloor pro cam software (link?)
+
+: - is working on an industrial gui für gmocca py
+
+: - He's a petrolhead (24h small moped racing, took an old cross bike with him ... in his station wagon *g*)
+ 
+
+* '''Rene + Kevin Baumgärtner''' (Germany) 
+: - wrote an algorithm for automatic height offset calibration
+: - were working with Norbert on gmoccapy a GUI for shoporiented usage with graphical support
+[https://lh5.googleusercontent.com/-78z8EZlKiks/UnBbuQ23XlI/AAAAAAAAXRM/_9rJi_iKEzc/s480/IMG_20131019_144124.jpg](https://lh5.googleusercontent.com/-78z8EZlKiks/UnBbuQ23XlI/AAAAAAAAXRM/_9rJi_iKEzc/s480/IMG_20131019_144124.jpg)
+
+: - develop a machine controller conversion kit including control panel based on LinuxCNC (tell us more!)
+: - Retrofit CNC machines (baumgärtner cnc technik .. link?)
+
+* '''Martin Schoeneck''' (Germany)
+: - is building an LCNC-based 3d printer
+: - setup his pyvcp panel
+: - setup a remote linuxcncrsh module for controlling (with Norbert) a cnc machine remotely
+
+* '''Michael Eisele'''
+: - uses LCNC with a high speed spindle (60k rpm)
+: - karvo spindle for milling pcbs (depth boundary 0.1 mm)
+
+: - recommends rhinocam 
+
+* '''Christian Stöveken''' (myself)
+: - was working on the simplified Denavit Hartenberg parameters for the Manutec R15 used in genserkins.
+[https://lh3.googleusercontent.com/-Eort-z9tQlY/UnBboHlCQfI/AAAAAAAAXRE/s613LJIRIH8/s500/IMG_20131020_195554.jpg](https://lh3.googleusercontent.com/-Eort-z9tQlY/UnBboHlCQfI/AAAAAAAAXRE/s613LJIRIH8/s500/IMG_20131020_195554.jpg)
+: - found out that the kinematics implementation crashes the kernel (or at least slows everything down to not be able to control anything anymore)
+: which you can tryout for yourself using the puma560 simulator
+
+: - wants to incorporate [rl (robotics library)](http://sourceforge.net/apps/mediawiki/roblib/index.php?title=Robotics_Library) instead (which even provides collision detection)
+: - wired a 6-axis R15 robot to LinuxCNC using Granite VSD-XE servo drives, different Mesa anything cards
+[https://lh6.googleusercontent.com/-xAMt_CXZXqs/UpUooqiO9yI/AAAAAAAAYYU/HzjsK-pRa-E/s480/IMG_20131016_160523.jpg](https://lh6.googleusercontent.com/-xAMt_CXZXqs/UpUooqiO9yI/AAAAAAAAYYU/HzjsK-pRa-E/s480/IMG_20131016_160523.jpg)
+: - built a pyvcp panel to show all axis positions and provide the possibility to clear VSD-XE drive faults 
+: - sorry, [no real good pictures](https://picasaweb.google.com/115792422633543473919/CamflightLinuxCNC2?authuser=0&authkey=Gv1sRgCPC0v76SkbvD2wE&feat=directlink) 
+
+: - tells everyone about the Stuttgart hackerspace and recommends visiting your [closest hackerpsace](http://hackerspaces.org/wiki/List_of_Hacker_Spaces). 
+
+* '''Benezan'''
+- builds awesome stepper motor controllers (http://benezan-electronics.de/shop/index.php?cPath=8&osCsid=leyxmgqqd)
+
+I unfortunately also didn't get around to take some notes with him.
+
+
+## Planning and Introduction
   * Date: 19.-20. Oktober 2013
   * Place:
    * Camflight, Löwentorstraße 68 / Bau VI, 70376 Stuttgart
