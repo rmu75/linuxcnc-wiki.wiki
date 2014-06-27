@@ -42,7 +42,7 @@ The general sense I (Christian) got was that most of us stumbled upon some great
 : I didn't get around to talking to him that much on the first day ... and he already left that evening.
 
 
-* Viesturs Lacis (Latvia)
+* '''Viesturs Lacis''' (Latvia)
 : - was working on getting some servo motors running with an "el cheapo" Kinco china servo drive for his 4 axis waterjet machine @LinuxCNC
 :   He made white smoke. And everybody wanted to see more - which didn't happen - but he's not sorry to have let us down on that account :-P
 
