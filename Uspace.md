@@ -17,13 +17,12 @@ Because of the way the machinekit project's git history was structured, it is no
 || unified || machinekit || N || Y || Y ||
 
 # Status
-The code works, but is undergoing review and will be rebased at least once more before being merged to master branch.
+The code works, but is undergoing review and will be rebased at least once more before being merged to master branch.  It is in branch jepler/rtos-uspace-apis.
 
-The work is actually split into three phases, two of which are likely to be merged in the near future, and the third which needs further work before it is suitable to merge:
+There are two other branches, but they are no longer going to be maintained by [JeffEpler:](JeffEpler:.html)
 
-* branch jepler/rtos-uspace: Change the userspace realtime from pth to pthreads.  Provides realtime guarantee under RT-PREEMPT, but no hardware access
-* branch jepler/rtos-uspace-aps: Implement additional rtapi_-prefixed APIs sufficient to allow hardware drivers serport and hm2_pci to build and work.
-* branch jepler/rtos-uspace-hm2-eth: Rebase of micges's hm2-eth / hm2-7i80 branch.  Allows hm2_eth to work, but breaks hm2_pci.  Will not be merged if as long as it breaks hm2_pci.
+* branch jepler/rtos-uspace: Change the userspace realtime from pth to pthreads.  Provides realtime guarantee under RT-PREEMPT, but no hardware access.  Will be merged with rtos-uspace-apis, no longer maintained separately.
+* branch jepler/rtos-uspace-hm2-eth: Rebase of micges's hm2-eth / hm2-7i80 branch.  Allows hm2_eth to work, but breaks hm2_pci.  Will not be merged if as long as it breaks hm2_pci.  No longer maintained--will need to be rebased on master branch once rtos-uspace-apis is merged.
 
 # Requirements
 In addition to the regular requirements of linuxcnc in sim mode, libudev-dev is required to build, and a -rt kernel is required for realtime scheduling guarantees.  libpth-dev is no long required.
@@ -42,21 +41,24 @@ If you do not "sudo make setuid", then linuxcnc runs without realtime guarantees
 
 # What's missing?
 ## Hardware support
-Hardware support: Only "serport" and "hm2_pci" are built and tested.  There's an existing userspace parport driver (dumb parport) that is built and expected to work, but is untested.
+Hardware support: The following drivers are built and tested:
+
+* hal_parport
+* serport
+* hm2_7i43 (tested with 7i43-4)
+* hm2_pci (tested with 5i20, 5i25)
+* hm2_test
 
 The other PCI drivers will need adaptation to the hostmot2-style PCI driver registration before they work.
 
-The EPP drivers need additional APIs implemented in userspace.
+Other EPP drivers should only require a small amount of work to adapt.
 
-ISA drivers are probably not worth tinkering with.
+ISA drivers are probably not worth tinkering with.  Any which use memory-mapped I/Os would require additional API work.
 
 Incomplete driver support will not hold back the merge of this branch.
 
 ## Improvements in response to review
-I have gotten many helpful review comments, and will make corresponding improvements to the code in the next (and last?) rebase of the branch.
-
-## Documentation
-A review of the in-tree documentation is needed to fix places that talk about "sim" to talk about "uspace".
+I have gotten many helpful review comments, and have incorporated most of them into the branch.
 
 ## Further testing
 So far, only a few machines have run this code.  If you try this branch, please give feedback, preferably on the developers' mailing list or IRC channel.
