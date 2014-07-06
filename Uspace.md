@@ -46,7 +46,7 @@ Hardware support: The following drivers are built and tested:
 * hal_parport
 * serport
 * hm2_7i43 (tested with 7i43-4)
-* hm2_pci (tested with 5i20, 5i25)
+* hm2_pci (tested with 5i20, 5i25, 5i22)
 * hm2_test
 
 The other PCI drivers will need adaptation to the hostmot2-style PCI driver registration before they work.
