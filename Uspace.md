@@ -22,7 +22,7 @@ The code works, but is undergoing review and will be rebased at least once more 
 There are two other branches, but they are no longer going to be maintained by [JeffEpler:](JeffEpler:.html)
 
 * branch jepler/rtos-uspace: Change the userspace realtime from pth to pthreads.  Provides realtime guarantee under RT-PREEMPT, but no hardware access.  Will be merged with rtos-uspace-apis, no longer maintained separately.
-* branch jepler/rtos-uspace-hm2-eth: Rebase of micges's hm2-eth / hm2-7i80 branch.  Allows hm2_eth to work, but breaks hm2_pci.  Will not be merged if as long as it breaks hm2_pci.  No longer maintained--will need to be rebased on master branch once rtos-uspace-apis is merged.
+* branch jepler/rtos-uspace-hm2-eth: Rebase of micges's hm2-eth / hm2-7i80 branch.  Allows hm2_eth to work, but breaks other hm2_xxx drivers.  Will not be merged as long as that is the case.  Will need to be rebased on master branch once rtos-uspace-apis is merged.
 
 # Requirements
 In addition to the regular requirements of linuxcnc in sim mode, libudev-dev is required to build, and a -rt kernel is required for realtime scheduling guarantees.  libpth-dev is no long required.
