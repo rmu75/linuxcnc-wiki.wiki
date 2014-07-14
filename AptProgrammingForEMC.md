@@ -19,21 +19,33 @@ ramblings from DF- more to come on this story
 I ran across a cool project that is dedicated to resurrecting the old APT processor here: [Aptos](http://aptos.sourceforge.net/)
 
 It seems that this project has inspired someone to write a viewer for APT (VAPT) and it can be found here: [Vapt](https://sourceforge.net/project/showfiles.php?group_id=85596)<br>
-(Note: the latest version of vapt never got uploaded to this page, we will direct you to a later version when we get it up on the aptos project page)
+(Note: the latest version of Vapt (0.2.6) never got uploaded to the Vapt page (0.2.1), but it did get uploaded to the aptos project page. More info on this shortly.) <br>
 
 This isn't a web link but, we have been hanging out in the freenode #cam channel (probably used to be dedicated to web cameras or something else : )
 
-I was able to get both projects to run on Ubuntu Dapper and have been pretty pleased with what they can do
+I was able to get both projects to run on Ubuntu Dapper and have been pretty pleased with what they can do. -DF <br>
+(Anyone else have more to say here about tested OS versions? Virtualbox?) <br>
 
 # Get Stuff
 
-(You might want to create an ~/aptos directory to contain the three following directories:)
+You might want to create an ~/aptos directory to contain the rest of the directories. <br>
+Download and untar the three Aptos files from sourceforge into the ~/aptos directory, they will have version numbers attached. <br>
+At this writing, the latest known are: <br>
+[apt360-1.0.2](http://sourceforge.net/projects/aptos/files/apt360/apt360/apt360-1.0.2.tar.gz/download), [postp-0.2.1](http://sourceforge.net/projects/aptos/files/postp/postp-0.2.0/postp-0.2.0.tar.gz/download), and [vapt-0.2.6](http://sourceforge.net/projects/aptos/files/vapt/vapt-0.2.6/vapt.tar.gz/download) <br> 
+Note that this most recent vapt seems to be missing a version number in compressed form, but it reveals itself after expanding. You might want to rename the tar file from vapt.tar.gz to vapt-0.2.6.tar.gz after downloading it if you plan to save it for future uses. 
 
-Notes on installing apt360
 # Build Stuff
+Notes on installing apt360 (If you don't already have "build-essentials", this would be a good time to install it/them.)
 
-<b>Install apt360: </b><br>
-<code>./configure, make, sudo make install</code> <br>
+<b>Fulfill apt360 and postp dependencies</b> (by using apt-get, synaptic, aptitude, etc.) <br>
+Install all of these:  libf2c ,  bison ,  flex <br>
+Maybe install  dxflib  (was at [http://www.ribbonsoft.com/dxflib_downloads.html](http://www.ribbonsoft.com/dxflib_downloads.html) and more recently at [http://www.qcad.org/en/dxflib-downloads](http://www.qcad.org/en/dxflib-downloads) ) <br>
+(not necessary just to use apt360, and even post .tap files, this is only for the optional 'posting' of dxf files. ) <br>
+
+<b>Install apt360: </b> in the ~/aptos/apt360-n.n.n directory, do: <br>
+<code>./configure</code> (if a warning scrolls by about "no gsl lib, can't TABCYL", then install gsl-lib and gsllib0-dev.)<br>
+<code>make</code> <br>
+<code>sudo make install</code> (I had to use sudo for this, your results may vary.)<br>
 Notes, problems, comments: <br>
 Ubuntu 7.10: There are some problems - maybe related to the stock terminal that comes with it. The configure and make scripts are getting mangled.
 
@@ -45,8 +57,26 @@ postp has a python installer, so, within the postp directory: <br>
 vapt has a python installer, so, within the vapt directory: <br>
 <code>sudo python setup.py install --prefix=/usr/local</code> <br>
 
-then go inside the apt360 directory and create a symbolic link to the directory in which vapt resides. <br>
-(Maybe something like this: <code>ln -s ~/aptos/vapt-0.2.6/ ~/aptos/apt360-1.0.2/</code> ) <br>
+<b>Fulfill vapt dependencies</b> (by using apt-get, synaptic, aptitude, etc.) <br>
+install  python-dev (development version of python) <br> 
+install  pyopengl (some problems, python-opengl-togl seems to be broken in Ubuntu 7.10) 
+
+Now create the two main symbolic links (change any of these if as needed if you want to switch between versions): <br>
+<code>ln -s ~/aptos/apt360-1.0.2/ ~/aptos/apt360</code> <br>
+<code>ln -s ~/aptos/postp-0.2.1/ ~/aptos/postp</code> <br>
+Then go inside the apt360-n.n.n directory and create a symbolic link to the directory in which vapt resides. <br>
+<code>ln -s ~/aptos/vapt-0.2.6/ ~/aptos/apt360-1.0.2/vapt</code> <br>
+
+If you try to run vapt (first time) and you get an error about "install missing python-tk", install it, and the related -debug also. <br>
+Now if you try to run vapt (second time) and you get an error about "can't find package Togl", congratulations, you're getting close!
+
+Togl is on Sourceforge, so go [here](http://togl.sourceforge.net/download.html#prereq) and install the dependencies needed, You may already have Tk, Tcl, etc. <br>
+Also install everything connected with libxmu- there are several, but they're all small. <br>
+You can install Togl from the download directory you're storing it in, or from wherever you wish. <br>
+Download and install Togl (1.7 for now, more on this later), then run ./configure and look at the errors. <br>
+Install whatever is needed to fix the error (Google helps). Keep re-running ./configure until it will complete without errors. <br>
+Do the same thing with make, but every time you install another thing, go back and re-run ./configure so ./configure knows about it. <br>
+Then try to start vapt, look at the errors that occur, and Google them to learn what to install next. Keep at it until vapt will start and display a screen. 
 
 Now, on to the fun part....
 
