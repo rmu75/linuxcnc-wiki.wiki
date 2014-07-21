@@ -4,25 +4,24 @@ When used with the RT-PREEMPT kernel, max latency on most hardware is enough for
 
 "uspace" is desirable because it allows LinuxCNC to work with a kernel shipped by Debian, and enables new hardware interfaces such as ethernet (mesa 7i80).
 
-The work is mostly being done by [JeffEpler,](JeffEpler,.html) with help from a variety of the usual suspects.  Some code is adapted from "unified-build-candidate-3", an ancestor branch of the machinekit project.
+The work was mostly done by [JeffEpler,](JeffEpler,.html) with help from a variety of the usual suspects.  Some code is adapted from "unified-build-candidate-3", an ancestor branch of the machinekit project.
 
 Because of the way the machinekit project's git history was structured, it is not possible to merge just their userspace rtapi implementation.  That is why [JeffEpler](JeffEpler.html) chose to make a fresh implementation instead.
 
 # Comparison of RTAPI implementations
-|| Name || in version.. || Kernelspace || Realtime guarantee || Hardware Access ||
-|| rtai || all linuxcnc || Y || Y || Y ||
-|| sim  || all linuxcnc || N || N || N ||
-|| uspace || linuxcnc branch || N || Y || Y ||
+|||||||| |||||| Hardware access ||
+|| Name || in version.. || Kernelspace || Realtime guarantee || PCI || ISA || Ethernet ||
+|| rtai || all linuxcnc || Y || Y || Y || Y || N ||
+|| sim  || 2.6 and earlier || N || N || N || N || Y ||
+|| uspace || master branch || N || Y || Y || no memory-mapped || Y ||
 |||||||||| ||
-|| unified || machinekit || N || Y || Y ||
+|| unified || machinekit || N || Y || Y || no memory-mapped || Y ||
 
 # Status
-The code works, but is undergoing review and will be rebased at least once more before being merged to master branch.  It is in branch jepler/rtos-uspace-apis.
+Everything but Mesa Ethernet board hardware support has been merged with the linuxcnc master branch.  The last version based on the 2.6 branch is preserved at jepler/rtos-uspace-for-2.6.
 
-There are two other branches, but they are no longer going to be maintained by [JeffEpler:](JeffEpler:.html)
-
-* branch jepler/rtos-uspace: Change the userspace realtime from pth to pthreads.  Provides realtime guarantee under RT-PREEMPT, but no hardware access.  Will be merged with rtos-uspace-apis, no longer maintained separately.
-* branch jepler/rtos-uspace-hm2-eth: Rebase of micges's hm2-eth / hm2-7i80 branch.  Allows hm2_eth to work, but breaks other hm2_xxx drivers.  Will not be merged as long as that is the case.  Will need to be rebased on master branch once rtos-uspace-apis is merged.
+## Status of ethernet code
+The ethernet code is not merged, because it breaks other hm2_xxx drivers (e.g., hm2_pci).  It lives in branch jepler/hm2-eth.  The last version based on the 2.6 branch is preserved at jepler/hm2-eth-for-2.6.
 
 # Requirements
 In addition to the regular requirements of linuxcnc in sim mode, libudev-dev is required to build, and a -rt kernel is required for realtime scheduling guarantees.  libpth-dev is no long required.
@@ -31,7 +30,7 @@ All testing to date has been done on Debian 7 "Wheezy" with the 3.2.0-rt-amd64 a
 kernels.  Ubuntu used to offer -rt kernels, but no longer appears to do so.
 
 # Getting the code
-The code is on git.linuxcnc.org.  If you want to try it with a 7i80 card, use branch jepler/rtos-uspace-hm2-eth, otherwise use branch jepler/rtos-uspace-apis.
+The code is on git.linuxcnc.org.  If you want to try it with a 7i80 card, use branch jepler/hm2-eth, otherwise use branch master.
 
 # Configuring and building
     ./configure --with-realtime=uspace
@@ -48,6 +47,7 @@ Hardware support: The following drivers are built and tested:
 * hm2_7i43 (tested with 7i43-4)
 * hm2_pci (tested with 5i20, 5i25, 5i22)
 * hm2_test
+* hm2_eth (tested with 7i80; use branch jepler/hm2-eth)
 
 The other PCI drivers will need adaptation to the hostmot2-style PCI driver registration before they work.
 
@@ -55,10 +55,5 @@ Other EPP drivers should only require a small amount of work to adapt.
 
 ISA drivers are probably not worth tinkering with.  Any which use memory-mapped I/Os would require additional API work.
 
-Incomplete driver support will not hold back the merge of this branch.
-
-## Improvements in response to review
-I have gotten many helpful review comments, and have incorporated most of them into the branch.
-
-## Further testing
-So far, only a few machines have run this code.  If you try this branch, please give feedback, preferably on the developers' mailing list or IRC channel.
+# Further testing and feedback
+If you try uspace and have feedback of any kind, or if you find any evidence it affects rtai realtime, please post to the developers' mailing list.
