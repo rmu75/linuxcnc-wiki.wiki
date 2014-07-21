@@ -48,6 +48,7 @@ Hardware support: The following drivers are built and tested:
 * hm2_pci (tested with 5i20, 5i25, 5i22)
 * hm2_test
 * hm2_eth (tested with 7i80; use branch jepler/hm2-eth)
+* hal_ppmc (tested by dgarr)
 
 The other PCI drivers will need adaptation to the hostmot2-style PCI driver registration before they work.
 
