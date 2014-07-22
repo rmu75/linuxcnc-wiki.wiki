@@ -1,3 +1,9 @@
+## Use Debian Wheezy instead
+
+Unless you have a good reason to choose Ubuntu, consider Debian Wheezy instead.  There is a live+install image customized with RTAI and LinuxCNC 2.6; announcement here:
+
+[http://article.gmane.org/gmane.linux.distributions.emc.user/52401](http://article.gmane.org/gmane.linux.distributions.emc.user/52401)
+
 ## To run <nowiki>LinuxCNC</nowiki> on Ubuntu Precise 12.04 with RTAI
 
 # Install Ubuntu Precise 12.04 x86 (32-bit).  Any flavor should work (regular Ubuntu, Xubuntu, Lubuntu, etc).  64-bit (AMD64) is currently <b>not</b> supported.  You can download the installer here: [http://releases.ubuntu.com/precise/](http://releases.ubuntu.com/precise/)
