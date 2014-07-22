@@ -38,9 +38,8 @@ The code is on git.linuxcnc.org.  If you want to try it with a 7i80 card, use br
     sudo make setuid
 If you do not "sudo make setuid", then linuxcnc runs without realtime guarantees and without access to hardware.  If you run "sudo make setuid", then linuxcnc runs with access to hardware.  If you run "sudo make setuid", and run with a RT-PREEMPT kernel, then linuxcnc runs with access to hardware and with realtime guarantees.
 
-# What's missing?
-## Hardware support
-Hardware support: The following drivers are built and tested:
+# Hardware support
+The following drivers are built and tested:
 
 * hal_parport
 * serport
@@ -52,7 +51,7 @@ Hardware support: The following drivers are built and tested:
 
 The other PCI drivers will need adaptation to the hostmot2-style PCI driver registration before they work.
 
-Other EPP drivers should only require a small amount of work to adapt.
+Other EPP drivers should only require a small amount of work to adapt. (except that's only pluto, which is likely to be removed during the 2.7 development cycle)
 
 ISA drivers are probably not worth tinkering with.  Any which use memory-mapped I/Os would require additional API work.
 
