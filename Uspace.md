@@ -55,5 +55,21 @@ Other EPP drivers should only require a small amount of work to adapt. (except t
 
 ISA drivers are probably not worth tinkering with.  Any which use memory-mapped I/Os would require additional API work.
 
+# Using a debugger
+Since f396a90, rtapi_app will refuse to run under "sudo" unless a non-root "fallback UID" is specified in the environment variable RTAPI_UID.  In order to debug rtapi_app (e.g., with gdb), start rtapi_app in one terminal:
+<pre>
+$ sudo env RTAPI_UID=`id -n` gdb rtapi_app
+... # set breakpoints or whatever
+(gdb) run
+</pre>
+Then in another terminal, interact with <tt>halcmd</tt> (not <tt>halrun</tt>):
+<pre>
+$ halcmd -f testfile.hal
+...
+$ halcmd stop
+$ halcmd unload all
+</pre>
+There's probably a slightly more irritating sequence that can be used to debug rtapi_app when running linuxcnc instead of halcmd, but in the case that you need to debug motion remember that you can also just skip "sudo make setuid" and use a sim-only configuration.
+
 # Further testing and feedback
 If you try uspace and have feedback of any kind, or if you find any evidence it affects rtai realtime, please post to the developers' mailing list.
