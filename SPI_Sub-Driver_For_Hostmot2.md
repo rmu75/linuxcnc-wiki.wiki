@@ -1,3 +1,6 @@
+# See src/hal/drivers/mesa_7i65.comp for an example of how to access the Mesa Hostmot2 BSPI channels
+But only in 2.6, as mentioned below. 
+
 # This framework proved to be largely unworkable. An alternative approach has been implemented which will appear in 2.6
 because of the sequence in which various parts of <nowiki>LinuxCNC</nowiki> (and especially Hostmot2) load, and the complexity of the SPI protocol, it was decided to allow a sub-driver written in [comp](comp.html) to fetch a pointer to a BSPI module, and interact with it directly rather than through an unmanageable number of HAL pins.  
 
