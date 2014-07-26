@@ -18,10 +18,7 @@ Because of the way the machinekit project's git history was structured, it is no
 || unified || machinekit || N || Y || Y || no memory-mapped || Y ||
 
 # Status
-Everything but Mesa Ethernet board hardware support has been merged with the linuxcnc master branch.  The last version based on the 2.6 branch is preserved at jepler/rtos-uspace-for-2.6.
-
-## Status of ethernet code
-The ethernet code is not merged, because it breaks other hm2_xxx drivers (e.g., hm2_pci).  It lives in branch jepler/hm2-eth.  The last version based on the 2.6 branch is preserved at jepler/hm2-eth-for-2.6.
+Everything has been merged with the linuxcnc master branch.  The last version based on the 2.6 branch is preserved at jepler/rtos-uspace-for-2.6 (without ethernet) and jepler/hm2-eth-for-2.6 (with ethernet, but non-ethernet hm2 card support broken).
 
 # Requirements
 In addition to the regular requirements of linuxcnc in sim mode, libudev-dev is required to build, and a -rt kernel is required for realtime scheduling guarantees.  libpth-dev is no long required.
@@ -30,7 +27,7 @@ All testing to date has been done on Debian 7 "Wheezy" with the 3.2.0-rt-amd64 a
 kernels.  Ubuntu used to offer -rt kernels, but no longer appears to do so.
 
 # Getting the code
-The code is on git.linuxcnc.org.  If you want to try it with a 7i80 card, use branch jepler/hm2-eth, otherwise use branch master.
+The code is on git.linuxcnc.org in the master branch.
 
 # Configuring and building
     ./configure --with-realtime=uspace
