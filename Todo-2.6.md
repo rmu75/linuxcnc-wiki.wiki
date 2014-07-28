@@ -1,17 +1,17 @@
 This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.  The list is not prioritized.
 
-# '''Finalize new RTAI support'''
-## We will keep supporting RTAI on Hardy & Lucid, like we did for 2.5
-## Add support for RTAI on Precise
-### Document seb's build of the Shabby/memleak RTAI branch/fork for Linux 3.4
+# (done) <strike>'''Finalize new RTAI support'''</strike>
+## (dropped hardy, kept lucid) <strike>We will keep supporting RTAI on Hardy & Lucid, like we did for 2.5</strike>
+## (done) <strike>Add support for RTAI on Precise</strike>
+### (done) <strike>Document seb's build of the Shabby/memleak RTAI branch/fork for Linux 3.4</strike>
 ### (done) <strike>Put the new Linux 3.4/RTAI kernel in the linuxcnc.org debian archive</strike>
 ### (done) <strike>Update the buildbot to build precise-rtai debs</strike>
-### Verify the RTL 8168 NIC works
-### integrate rtai build with zultron's kernel builder?
-### make a non-lapic, non-smp capable kernel for use on older hardware to make is less painful to drop hardy (memleak offered to produce the kernel config)
+### (works) <strike>Verify the RTL 8168 NIC works</strike>
+### (done) <strike>integrate rtai build with zultron's kernel builder?</strike>
+### (done) <strike>make a non-lapic, non-smp capable kernel for use on older hardware to make is less painful to drop hardy (memleak offered to produce the kernel config)</strike>
 ### (done) <strike>As of 2013-10-30, building on precise-rtai-i386 produces many of this warning:  <tt>/usr/src/linux-headers-3.4.55-rtai-1/include/linux/types.h:13:2: warning: #warning "Attempt to use kernel headers from user space, see [http://kernelnewbies.org/KernelHeaders"](http://kernelnewbies.org/KernelHeaders") [-Wcpp]</tt></strike>
-### make a new Ubuntu Precise i386 RTAI Live CD
-### amd6 support?  [http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852](http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852)
+### (wheezy live image) <strike>make a new Ubuntu Precise i386 RTAI Live CD</strike>
+### (later maybe) <strike>amd6 support?  [http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852</strike>](http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852</strike>)
 # '''review & merge new RTOS branch'''
 ## review all the commits again
 ## (done, zultron says this works now) <strike>verify that parallel builds work</strike>
