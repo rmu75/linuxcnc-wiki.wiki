@@ -20,19 +20,19 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## (later) <strike>this branch changes how debs are made (and named), figure out how to deal with that and teach the buildbot</strike>
 ## (done as per Dec 4,2013) <strike> lots of feedback from jeff here: [http://article.gmane.org/gmane.linux.distributions.emc.devel/11034</strike>](http://article.gmane.org/gmane.linux.distributions.emc.devel/11034</strike>)
 ## (done) <strike> debs don't currently build in this branch </strike>
-# '''new realtime kernels (RTAI, Xenomai, & RT-Preempt)'''
-## figure out what kernels we want to ship
-### RTAI: Lucid & Precise, i386, amd64?
-### Xenomai: Lucid & Precise, i386, amd64, arm?
-### RT-Preempt: Lucid & Precise, i386, amd64, arm?
-## use zultron's kernel builder to build the kernels
-### it currently builds xenomai kernel debs, teach it to build the others too?
-## Build & test all these kernels
-## Put the kernels in the debian archive at linuxcnc.org
-## Build Live CDs
-### Can we add freecad, pycam, ttt?  anything else?
-### make a read-only(?) live usb stick image: [https://help.ubuntu.com/community/Installation/FromUSBStick](https://help.ubuntu.com/community/Installation/FromUSBStick)
-## build images for the Beagle Bone Black?  Based on Charles Steinkuehler's <nowiki>MachineKit</nowiki> work probably
+# (skipped for 2.6) <strike>'''new realtime kernels (RTAI, Xenomai, & RT-Preempt)'''</strike>
+## (later) <strike>figure out what kernels we want to ship</strike>
+### (old set) <strike>RTAI: Lucid & Precise, i386, amd64?</strike>
+### (old set) <strike>Xenomai: Lucid & Precise, i386, amd64, arm?</strike>
+### (old set) <strike>RT-Preempt: Lucid & Precise, i386, amd64, arm?</strike>
+## (sort of) <strike>use zultron's kernel builder to build the kernels</strike>
+### <strike>it currently builds xenomai kernel debs, teach it to build the others too?</strike>
+## <strike>Build & test all these kernels</strike>
+## <strike>Put the kernels in the debian archive at linuxcnc.org</strike>
+## <strike>Build Live CDs</strike>
+### <strike>Can we add freecad, pycam, ttt?  anything else?</strike>
+### <strike>make a read-only(?) live usb stick image: [https://help.ubuntu.com/community/Installation/FromUSBStick</strike>](https://help.ubuntu.com/community/Installation/FromUSBStick</strike>)
+## <strike>build images for the Beagle Bone Black?  Based on Charles Steinkuehler's <nowiki>MachineKit</nowiki> work probably</strike>
 # (we decided not to) <strike>'''review & merge the joints_axes branch'''</strike>
 # finish integrating the buildbot docs build with the www.linuxcnc.org/docs
 ## (done) <strike>the buildbot puts its stuff in stage-docs on w.l.o, need to update the index page to make the pointers work right</strike>
