@@ -53,17 +53,17 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## Here's the OP: [http://www.linuxcnc.org/index.php/english/forum/40-subroutines-and-ngcgui/26290-subroutine-stops-without-warning](http://www.linuxcnc.org/index.php/english/forum/40-subroutines-and-ngcgui/26290-subroutine-stops-without-warning)
 ## OP reports that it fails in 2.5 and works in master...
 ## discussed on irc: [http://linuxcnc.mah.priv.at/irc/%23linuxcnc-devel/2013-03-16.html](http://linuxcnc.mah.priv.at/irc/%23linuxcnc-devel/2013-03-16.html)
-# ethernet udp driver for 7i80 and 7i76E from Mesanet
+# (moved to 2.7) <strike>ethernet udp driver for 7i80 and 7i76E from Mesanet</strike>
 ## works under new RTOS branch only with xenomai-user or rt-preempt kernel
 ## needs hm2-tram for non-sucky performance, which is not in yet
-# debian packaging
+# (postponed...) <strike>debian packaging</strike>
 ## dont Provide: emc2 any more?
 ## lintian issues
 ## our debian/control Standards-Version is ancient...
-# Curtis Dutton's Hitachi WJ200 driver
+# (done) <strike>Curtis Dutton's Hitachi WJ200 driver</strike>
 ## the branch needs some cleanup still: [http://thread.gmane.org/gmane.linux.distributions.emc.devel/9617](http://thread.gmane.org/gmane.linux.distributions.emc.devel/9617)
-# Huanyang VFD driver (modified modbus): [http://www.cnczone.com/forums/diy_cnc_router_table_machines/91847-huanyang_vfd_rs485_modbus-6.html](http://www.cnczone.com/forums/diy_cnc_router_table_machines/91847-huanyang_vfd_rs485_modbus-6.html)
-# Rockhopper web interface: [http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html](http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html)
+# (https://sourceforge.net/p/emc/feature-requests/119/) <strike>Huanyang VFD driver (modified modbus): [http://www.cnczone.com/forums/diy_cnc_router_table_machines/91847-huanyang_vfd_rs485_modbus-6.html</strike>](http://www.cnczone.com/forums/diy_cnc_router_table_machines/91847-huanyang_vfd_rs485_modbus-6.html</strike>)
+# (nope) <strike>Rockhopper web interface: [http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html</strike>](http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html</strike>)
 # (done) <strike>update git docs (seb_kuzminsky, in progress)</strike>
 ## (done) <strike>move wiki content to git-managed docs, clean up</strike>
 # update hm2 manpage (seb_kuzminsky, in progress)
