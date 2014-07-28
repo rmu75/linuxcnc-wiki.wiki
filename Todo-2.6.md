@@ -12,12 +12,12 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ### (done) <strike>As of 2013-10-30, building on precise-rtai-i386 produces many of this warning:  <tt>/usr/src/linux-headers-3.4.55-rtai-1/include/linux/types.h:13:2: warning: #warning "Attempt to use kernel headers from user space, see [http://kernelnewbies.org/KernelHeaders"](http://kernelnewbies.org/KernelHeaders") [-Wcpp]</tt></strike>
 ### (wheezy live image) <strike>make a new Ubuntu Precise i386 RTAI Live CD</strike>
 ### (later maybe) <strike>amd6 support?  [http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852</strike>](http://thread.gmane.org/gmane.linux.distributions.emc.devel/10852</strike>)
-# '''review & merge new RTOS branch'''
-## review all the commits again
+# (skipped for 2.6) <strike>'''review & merge new RTOS branch'''</strike>
+## (nope) <strike>review all the commits again</strike>
 ## (done, zultron says this works now) <strike>verify that parallel builds work</strike>
 ## (done) <strike>this branch does not build on hardy, so teach the buildbot not to build it on hardy</strike>
 ### (done, but with build-depends) <strike>add a file to the tree telling the buildbot what (distro, kernel) combinations to build on</strike>
-## this branch changes how debs are made (and named), figure out how to deal with that and teach the buildbot
+## (later) <strike>this branch changes how debs are made (and named), figure out how to deal with that and teach the buildbot</strike>
 ## (done as per Dec 4,2013) <strike> lots of feedback from jeff here: [http://article.gmane.org/gmane.linux.distributions.emc.devel/11034</strike>](http://article.gmane.org/gmane.linux.distributions.emc.devel/11034</strike>)
 ## (done) <strike> debs don't currently build in this branch </strike>
 # '''new realtime kernels (RTAI, Xenomai, & RT-Preempt)'''
