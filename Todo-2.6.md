@@ -49,7 +49,7 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 ## (done) <strike>remove any that require weird hardware (demo-mazak, etch-servo, etc)?</strike>
 # (done) <strike>Frederic Rible's (aka fl0at's) jog pendant driver (USB Pendant XHC HB04)</strike>
 ## <strike>http://thread.gmane.org/gmane.linux.distributions.emc.user/44230/focus=44659</strike>
-# halui mdi probe bug?
+# (https://sourceforge.net/p/emc/bugs/381/) <strike>halui mdi probe bug?</strike>
 ## Here's the OP: [http://www.linuxcnc.org/index.php/english/forum/40-subroutines-and-ngcgui/26290-subroutine-stops-without-warning](http://www.linuxcnc.org/index.php/english/forum/40-subroutines-and-ngcgui/26290-subroutine-stops-without-warning)
 ## OP reports that it fails in 2.5 and works in master...
 ## discussed on irc: [http://linuxcnc.mah.priv.at/irc/%23linuxcnc-devel/2013-03-16.html](http://linuxcnc.mah.priv.at/irc/%23linuxcnc-devel/2013-03-16.html)
