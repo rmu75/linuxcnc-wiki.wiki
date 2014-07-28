@@ -66,37 +66,37 @@ This is the 2.6 Release Manager's list of things to do for LinuxCNC 2.6 release.
 # (nope) <strike>Rockhopper web interface: [http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html</strike>](http://www.mail-archive.com/emc-developers@lists.sourceforge.net/msg08774.html</strike>)
 # (done) <strike>update git docs (seb_kuzminsky, in progress)</strike>
 ## (done) <strike>move wiki content to git-managed docs, clean up</strike>
-# update hm2 manpage (seb_kuzminsky, in progress)
+# (https://sourceforge.net/p/emc/feature-requests/120/) <strike>update hm2 manpage (seb_kuzminsky, in progress)</strike>
 ## hostmot2 manpage could be clearer on what encoder.scale means
 ## hm2 docs on pwmgen are missing some kind of break between the per-instance pins and the module-wide pins.
-# 7i90 driver (Kim Kirwan and seb_kuzminsky, in progress)
+# (done) <strike>7i90 driver (Kim Kirwan and seb_kuzminsky, in progress)</strike>
 ## clean up epp api with jepler's suggestions (indicate endian-ness in function names)
 ## add epp manpage
 ## test out Michal Geszkiewicz's mesaflash program, put the deb in our deb archive
-# update our architecture docs & diagrams
+# (https://sourceforge.net/p/emc/feature-requests/121/) <strike>update our architecture docs & diagrams</strike>
 ## make a diagram for task
 ## make a diagram for motion
-# asciidoc latex equations
+# (https://sourceforge.net/p/emc/bugs/382/) <strike>asciidoc latex equations</strike>
 ## we currently hand-generate pngs and post-process the html files to to insert them, which is just embarrassing
 # (done) <strike>add vfd-b driver from Yishin Li (seb_kuzminsky, in progress)</strike>
 ## (done) <strike>describe ini variables in manpage</strike>
 ## (done) <strike>are all those pins & params working?  .at-speed wasnt (fixed in vfd-b-2 branch)</strike>
 ## (done) <strike>go through the Delta VFD-B manual and the driver, remove code that doesnt apply (from the vfs11 source)</strike>
 ## (done) <strike>verify that .motor-rpm out pin matches .speed-command in pin</strike>
-# '''clean up translation mess'''
+# (later) <strike>'''clean up translation mess'''</strike>
 ## gettext + po4a?
 ## might save this one for after 2.6...
 # '''Triage SF bugs: [https://sourceforge.net/p/emc/bugs/?limit=250'''](https://sourceforge.net/p/emc/bugs/?limit=250''')
-# Docs issues:
+# <strike>Docs issues:</strike>
 ## (done) <strike>docs/man/man1/linuxcnc.1 does not get built from docs/src/man/man1/linuxcnc.1.in</strike>
-## both gcode/overview and gcode/machining_center define the parameter file format.  Unify/simplify.
+## (invalid) <strike>both gcode/overview and gcode/machining_center define the parameter file format.  Unify/simplify.</strike>
 ## (done) <strike> some build errors in Spanish and French docs.</strike>
-## the ini config doc, Servo section, "INPUT_SCALE" and "ENCODER_SCALE" read strangely
-## homing docs could be more clear about index
+## (https://sourceforge.net/p/emc/feature-requests/122/) <strike>the ini config doc, Servo section, "INPUT_SCALE" and "ENCODER_SCALE" read strangely</strike>
+## (not sure what i was talking about) <strike>homing docs could be more clear about index</strike>
 # (done) <strike>splash gcode in axis says it's scalable by #3, but it's not
 ## The current version of ttt (4fae2ee48ff919a8819941f2e7afcbf632c691cd) supports #3, so just regenerate it</strike>
 # (done) <strike>Shut up linuxcnc startup warnings (http://article.gmane.org/gmane.linux.distributions.emc.user/47407)</strike>
-# missing licenses on some files in master, [http://thread.gmane.org/gmane.linux.distributions.emc.devel/11120](http://thread.gmane.org/gmane.linux.distributions.emc.devel/11120)
+# (https://sourceforge.net/p/emc/bugs/383/) <strike>missing licenses on some files in master, [http://thread.gmane.org/gmane.linux.distributions.emc.devel/11120</strike>](http://thread.gmane.org/gmane.linux.distributions.emc.devel/11120</strike>)
 # (done) <strike>remove freqgen?  The manpage says "freqgen may be eliminated at any time, and almost certainly will be eliminated for the version 2.2 release of EMC."
 ## done except dallur-thc config which maybe should be moved to attic anyway if doing dgarr/config-cleanup? see g.l.o/remove-freqgen</strike>
 # (moved to bug tracker) <strike>Consider integrating [Vismach](Vismach.html) documentation</strike>
