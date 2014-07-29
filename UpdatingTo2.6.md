@@ -1,6 +1,3 @@
-This page is a work in progress...
-
-
 ## Overview
 This page describes how to upgrade from <nowiki>LinuxCNC</nowiki> 2.5.x to <nowiki>LinuxCNC</nowiki> 2.6.x.  There is no one-step upgrade from EMC 2.4 or earlier to <nowiki>LinuxCNC</nowiki> 2.6.  To perform such an upgrade,  follow the instructions to upgrade to 2.5 first. (http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UpdatingTo2.5) and then follow the steps on this page.
 
