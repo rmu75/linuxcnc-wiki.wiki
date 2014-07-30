@@ -41,6 +41,7 @@ The following drivers are built and tested:
 * hal_parport
 * serport
 * hm2_7i43 (tested with 7i43-4)
+* hm2_7i90
 * hm2_pci (tested with 5i20, 5i25, 5i22)
 * hm2_test
 * hm2_eth (tested with 7i80hd)
