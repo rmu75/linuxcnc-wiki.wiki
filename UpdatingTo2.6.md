@@ -26,6 +26,13 @@ Now your computer knows about the new software, next we need to tell it to insta
 * Click the check box to mark the new linuxcnc package for installation.
 * Click the <b>Apply</b> button, and let your computer install the new package.  The old linuxcnc 2.5 package will be automatically upgraded to the new linuxcnc 2.6 package.
 
+### Fresh install on Debian 7 (Wheezy)
+
+The <nowiki>LinuxCNC</nowiki> Live+Install Debian Wheezy image is the preferred way to make fresh installs of <nowiki>LinuxCNC</nowiki> 2.6.  Full instructions and details here:
+
+[http://article.gmane.org/gmane.linux.distributions.emc.user/52401](http://article.gmane.org/gmane.linux.distributions.emc.user/52401)
+
+
 ### Fresh install on Ubuntu 12.04 (Precise)
 
 * Install Ubuntu Precise 12.04 x86 (32-bit).  Any flavor should work (regular Ubuntu, Xubuntu, Lubuntu, etc).  64-bit (AMD64) is currently <b>not</b> supported.  You can download the installer here: [http://releases.ubuntu.com/precise/](http://releases.ubuntu.com/precise/)
