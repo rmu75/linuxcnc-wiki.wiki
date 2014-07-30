@@ -28,20 +28,18 @@ Now your computer knows about the new software, next we need to tell it to insta
 
 ### Fresh install on Ubuntu 12.04 (Precise)
 
-[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?LinuxCNC_On_Ubuntu_Precise](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?LinuxCNC_On_Ubuntu_Precise)
-
 * Install Ubuntu Precise 12.04 x86 (32-bit).  Any flavor should work (regular Ubuntu, Xubuntu, Lubuntu, etc).  64-bit (AMD64) is currently <b>not</b> supported.  You can download the installer here: [http://releases.ubuntu.com/precise/](http://releases.ubuntu.com/precise/)
 * Run <tt><b>sudo apt-get update</b></tt> followed by <tt><b>sudo apt-get dist-upgrade</b></tt> to bring the machine up to date with the latest packages in Ubuntu Precise.
-* Add the <nowiki>LinuxCNC</nowiki> Archive Signing Key to your apt keyring by running <tt><b>gpg --recv-key 8F374FEF</b></tt> followed by <tt><b>gpg --armor --export 8F374FEF | sudo apt-key add -</b></tt>
+* Add the <nowiki>LinuxCNC</nowiki> Archive Signing Key to your apt keyring by running <tt><b>sudo apt-key adv --keyserver hkp://keys.gnupg.net --recv-key 8f374fef</b></tt>
 * Hit the "Windows" key on your keyboard to bring up the system search bar.  Search for "Software Center" and launch it.  Open the <b>Edit</b> menu and launch <b>Software Sources</b>.  Add a new Apt line that looks like this:
   <tt>deb [http://linuxcnc.org/](http://linuxcnc.org/) precise base 2.6</tt>
 
 ![linuxcnc-2.6-on-precise.png]({{ site.baseurl }}/images/linuxcnc-2.6-on-precise.png)
 
 * Run <tt><b>sudo apt-get update</b></tt> again to fetch the package list from linuxcnc.org.
-* Install the RTAI kernel and modules by running: <tt><b>sudo apt-get install  linux-image-3.4.55-rtai-2 rtai-modules-3.4.55-rtai-2</b></tt>
-* If you want to be able to build <nowiki>LinuxCNC</nowiki> from source using the git repo, also run <tt><b>sudo apt-get install linux-headers-3.4.55-rtai-2</b></tt>
-* Reboot, and make sure you boot into the rtai kernel (you may have to fiddle with GRUB's boot menu).  When you log in, verify that <tt><b>uname -r</b></tt> says <tt><i>3.4.55-rtai-2</i></tt>
+* Install the RTAI kernel and modules by running: <tt><b>sudo apt-get install  linux-image-3.4-9-rtai-686-pae rtai-modules-3.4-9-rtai-686-pae</b></tt>
+* If you want to be able to build <nowiki>LinuxCNC</nowiki> from source using the git repo, also run <tt><b>sudo apt-get install linux-headers-3.4-9-rtai-686-pae</b></tt>
+* Reboot, and make sure you boot into the rtai kernel.  When you log in, verify that <tt><b>uname -r</b></tt> says <tt><i>3.4-9-rtai-686-pae</i></tt>
 * Run <tt><b>sudo apt-get install linuxcnc</b></tt>
 * Machine away!
 
