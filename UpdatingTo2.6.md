@@ -112,7 +112,7 @@ Either board version may run either firmware version, however.
 
 The pid option <tt>error-previous-target</tt> now defaults to <tt>TRUE</tt>.  This makes PID work better when there is <tt>I</tt> gain, or in torque-mode loops.  You may need to retune.  If you want to keep your old tuning, just set all your <tt>pid.N.error-previous-target</tt> pins to <tt>FALSE</tt>.  If you want to use the new default, you probably only need to adjust your <tt>FF1</tt> setting.  In testing on a real machine, it was possible to get much better tuning with the new default of <tt>error-previous-target = TRUE</tt>.
 
-## HAL syntax for conneting pins & signals is more strict
+## HAL syntax for connecting pins & signals is more strict
 
 The halcmd manpage has always shown "<=", "=>", and "<=>", preceeded and followed by a space character, as the accepted arrows for connecting pins and signals.  However, before 2.6 halcmd would accept any number of "=" characters in the arrows.  As of 2.6, only the documented arrows are accepted.  If you have a "net" command in a .hal file that uses multiple "=" signs, you'll get a load-time error.  Simply change it to use the documented arrow styles to fix it.  
   
