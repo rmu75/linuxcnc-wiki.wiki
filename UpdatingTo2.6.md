@@ -32,6 +32,18 @@ The <nowiki>LinuxCNC</nowiki> Live+Install Debian Wheezy image is the preferred 
 
 [http://article.gmane.org/gmane.linux.distributions.emc.user/52401](http://article.gmane.org/gmane.linux.distributions.emc.user/52401)
 
+A couple of notes:
+
+* Download the iso file and burn it to a DVD.
+* To install pick graphical install at the first prompt.
+* To enable auto login edit etc/lightdm/lightdm.conf and look for the <nowiki>[SeatDefaults]</nowiki> section snd uncomment autologin name and add your user name and autologin timeout.
+* * mousepad is similar to gedit so open a terminal and:
+* * sudo mousepad etc/lightdm/lightdm.conf
+
+If you prefer gedit then you need to update apt-get
+
+* sudo apt-get update
+* sudo apt-get install gedit 
 
 ### Fresh install on Ubuntu 12.04 (Precise)
 
