@@ -13,8 +13,9 @@ here's a script which takes an arbitrary boolean expression, and creates the tru
 Variables are named i0..i4
 
 The expression may contain arbitrary logical or bitwise operators, like 'i0 and i1 or i2' or 'i0 &  i1 &  ((i2 << i3) |  i4)'
+Note that the "~" operator may not be used for negation, because in Python, ~True = -2(!)
 
-Number of inputs: default 5, can be set with '-n <number of inputs>'
+Number of inputs: default (and maximum) 5, can be set with '-n <number of inputs>'
 
 Copy & paste output into .hal file as documentation - done.
 
