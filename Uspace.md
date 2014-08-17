@@ -69,5 +69,21 @@ $ halcmd unload all
 </pre>
 There's probably a slightly more irritating sequence that can be used to debug rtapi_app when running linuxcnc instead of halcmd, but in the case that you need to debug motion remember that you can also just skip "sudo make setuid" and use a sim-only configuration.
 
+# What kind of system is this?
+While the <html>&lt;rtapi_xxx.h&gt;</html> headers provide the portability APIs required by most realtime components, sometimes it's necessary to make decisions based on the details of the system.  Here are some checks that you may find it useful to perform.
+## Preprocessor checks
+
+* Building "realtime" code?  defined(RTAPI)
+* * APIs specified as "realtime only" (e.g., rtapi_parport_get) are available
+* Building "userspace" code?  defined(ULAPI)
+* * Not all RTAPI APIs available
+* Building on a Linux operating system?  defined(__linux__)
+* Building this code in kernel space?  defined(__KERNEL__)
+
+## Runtime checks
+
+* Realtime resides in kernelspace?  rtapi_is_kernelspace()
+* Underlying OS provides realtime guarantees? rtapi_is_realtime()
+
 # Further testing and feedback
 If you try uspace and have feedback of any kind, or if you find any evidence it affects rtai realtime, please post to the developers' mailing list.
