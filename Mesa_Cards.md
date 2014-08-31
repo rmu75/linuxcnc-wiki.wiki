@@ -8,7 +8,7 @@ with the 5i20 and is no longer actively developed. The newer [HostMot2](HostMot2
 [HostMot2](HostMot2.html) is available in many different firmware configurations in LinuxCNC.
 
 * OEM website: [http://www.mesanet.com/](http://www.mesanet.com/) <br>
-* Dealers in Europe: [http://www.retrofit-plus.at](http://www.retrofit-plus.at) or [http://www.duzi.cz/shop_cnc/index.php?main_page=index&language=cz<br>](http://www.duzi.cz/shop_cnc/index.php?main_page=index&language=cz<br>)
+* Dealers in Europe: [http://shop.cncmonster.de](http://shop.cncmonster.de) or [http://www.retrofit-plus.at](http://www.retrofit-plus.at) or [http://www.duzi.cz/shop_cnc/index.php?main_page=index&language=cz<br>](http://www.duzi.cz/shop_cnc/index.php?main_page=index&language=cz<br>)
 
 
 ## # LinuxCNC Supported FPGA-cards
