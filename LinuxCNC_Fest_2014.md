@@ -1,0 +1,56 @@
+## Contents
+<toc>
+
+## # Intro
+
+The LinuxCNC Fest for 2014 will be held in at Tx/Rx Labs in Houston, TX. The official website for Tx/Rx is [here](http://www.txrxlabs.org). 
+
+The workshop official days are Saturday October 18 through Friday October 24, 2014, but some may be planning to arrive earlier or stay later, so check all your options. 
+
+Google directions to some of the places mentioned on the official page are available: 
+
+[Tx/Rx Labs](https://www.google.com/maps/place/TX%2FRX+Labs/@29.750829,-95.340412,17z/data=!3m1!4b1!4m2!3m1!1s0x8640bee81fcfab8f:0xe68c28de500bac86)
+
+## # Planning to attend
+
+Chris Kelley - Tx/Rx - hosting
+
+Roland V. - Tx/Rx president - hosting
+
+Mark S. - Tx/Rx
+
+Jeremy G. - Tx/Rx
+
+Jeff Epler - 
+
+Sebastian K. -
+
+    add your name here, see instructions and link at bottom of page under [BasicSteps](BasicSteps.html) or email: lcncfest2014 -at- txrxlabs.org .
+
+## # Planning to bring
+
+* Move this example line down and add what you're bringing and your --name
+
+## # Hope someone else brings
+
+* Add what you'd like to have someone else bring and your --name
+
+## # Things we hope to discuss or work on
+
+* The on conversion of the Burgmaster Powerhawk with ATC (formerly a Fanuc 6M control) should be nearing completion -- Chris Kelley
+* An 88 ton CNC press brake is next for conversion -- Chris Kelley
+* Add what projects you'd like to work on and your --name
+
+## # Workshops, Presentations, Classes
+
+* his success with writing code for and building a custom usb breakout board for LinuxCNC -- Mark S.
+* his home built LinuxCNC laser cutter with hal components -- Jeremy G.
+* Add what presentations you'd like to make and your --name
+
+## # LinuxCNC Fest Cam
+
+* If the Webcam gets set up this year, a link should be here.
+
+## # IRC
+
+* IRC Freenode #linuxcnc will be there as always. 
