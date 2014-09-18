@@ -19,7 +19,7 @@ Roland V. - <nowiki>Tx/Rx</nowiki> president - hosting
 
 Mark S. - <nowiki>Tx/Rx</nowiki>
 
-Jeremy G. - Tx/Rx
+Jeremy G. - <nowiki>Tx/Rx</nowiki>
 
 Jeff Epler - 
 
