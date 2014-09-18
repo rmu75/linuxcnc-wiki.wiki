@@ -3,7 +3,7 @@
 
 ## # Intro
 
-The LinuxCNC Fest for 2014 will be held in at Tx/Rx Labs in Houston, TX. The official website for Tx/Rx is [here](http://www.txrxlabs.org). 
+The LinuxCNC Fest for 2014 will be held in at Tx/Rx Labs in Houston, TX. The official website for <nowiki>Tx/Rx</nowiki> is [here](http://www.txrxlabs.org). 
 
 The workshop official days are Saturday October 18 through Friday October 24, 2014, but some may be planning to arrive earlier or stay later, so check all your options. 
 
@@ -13,11 +13,11 @@ Google directions to some of the places mentioned on the official page are avail
 
 ## # Planning to attend
 
-Chris Kelley - Tx/Rx - hosting
+Chris Kelley - <nowiki>Tx/Rx</nowiki> - hosting
 
-Roland V. - Tx/Rx president - hosting
+Roland V. - <nowiki>Tx/Rx</nowiki> president - hosting
 
-Mark S. - Tx/Rx
+Mark S. - <nowiki>Tx/Rx</nowiki>
 
 Jeremy G. - Tx/Rx
 
