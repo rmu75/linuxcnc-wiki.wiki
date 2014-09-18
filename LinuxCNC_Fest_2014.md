@@ -21,6 +21,8 @@ Mark S. - <nowiki>Tx/Rx</nowiki>
 
 Jeremy G. - <nowiki>Tx/Rx</nowiki>
 
+Mike G. - <nowiki>Tx/Rx</nowiki>
+
 Jeff Epler - 
 
 Sebastian K. -
@@ -37,8 +39,9 @@ Sebastian K. -
 
 ## # Things we hope to discuss or work on
 
-* The on conversion of the Burgmaster Powerhawk with ATC (formerly a Fanuc 6M control) should be nearing completion -- Chris Kelley
+* The conversion of the Burgmaster Powerhawk with ATC (formerly a Fanuc 6M control) should be nearing completion -- Chris Kelley
 * An 88 ton CNC press brake is next for conversion -- Chris Kelley
+* recently rebuilt control cabinet on Smithy CNC mill -- Mike G.
 * Add what projects you'd like to work on and your --name
 
 ## # Workshops, Presentations, Classes
