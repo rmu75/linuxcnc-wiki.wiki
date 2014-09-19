@@ -29,6 +29,8 @@ Sebastian K. -
 
 Mark Johnsen -
 
+Moses [McKnight](McKnight.html) -
+
     add your name here, see instructions and link at bottom of page under [BasicSteps](BasicSteps.html) or email: lcncfest2014 -at- txrxlabs.org .
 
 ## # Planning to bring
