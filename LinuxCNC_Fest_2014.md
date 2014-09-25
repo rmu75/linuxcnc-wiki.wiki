@@ -36,6 +36,11 @@ Chris Radek
     add your name here, see instructions and link at bottom of page under [BasicSteps](BasicSteps.html) or email: lcncfest2014 -at- txrxlabs.org .
 
 ## # Planning to bring
+Yakasawa Motoman Robot Arm - Roland von Kurnatowski
+1 5i25 + 7I77 - Roland von Kurnatowski
+1 5I25 + 7I76 - Roland von Kurnatowski
+1 100W yag fiber coupled laser - Roland von Kurnatowski
+1 Flow 45k PSI abrasive waterjet w/ allen bradley controls - Roland von Kurnatowski 
 
 * Move this example line down and add what you're bringing and your --name
 
