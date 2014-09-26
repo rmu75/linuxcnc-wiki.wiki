@@ -1,6 +1,6 @@
 # Next meeting
 
-The next meeting will be at 1600UTC on Saturday 2014-09-28.
+The next meeting will be at 1600UTC on Saturday 2014-09-27.
 
 The meeting format is described in [MeetingsOnIRC](MeetingsOnIRC.html)
 
