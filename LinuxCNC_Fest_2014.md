@@ -45,7 +45,7 @@ Yakasawa Motoman Robot Arm - Roland von Kurnatowski
 1 Flow 45k PSI abrasive waterjet w/ allen bradley controls - Roland von Kurnatowski
 
 * X2-size minimill with servo motors and servo spindle, plus USB centering microscope, can do rigid tapping - Jon Elson
-* "board servo system" all parts of a LinuxCNC motion control system for brushless motors - Jon Elson
+* "board servo system" all parts of a LinuxCNC motion control system for brushless motors mounted on plywood - Jon Elson
 * Atom CPU with 2 steppers and touch screen interface using Touchy - Jon Elson
 * Beagle Bone with CRAMPS controller board - Jon Elson
 * Move this example line down and add what you're bringing and your --name
