@@ -33,6 +33,8 @@ Moses [McKnight](McKnight.html) -
 
 Chris Radek
 
+Jon Elson
+
     add your name here, see instructions and link at bottom of page under [BasicSteps](BasicSteps.html) or email: lcncfest2014 -at- txrxlabs.org .
 
 ## # Planning to bring
@@ -40,7 +42,12 @@ Yakasawa Motoman Robot Arm - Roland von Kurnatowski
 1 5i25 + 7I77 - Roland von Kurnatowski
 1 5I25 + 7I76 - Roland von Kurnatowski
 1 100W yag fiber coupled laser - Roland von Kurnatowski
-1 Flow 45k PSI abrasive waterjet w/ allen bradley controls - Roland von Kurnatowski 
+1 Flow 45k PSI abrasive waterjet w/ allen bradley controls - Roland von Kurnatowski
+X2-size minimill with servo motors and servo spindle, plus USB centering microscope,
+          can do rigid tapping - Jon Elson
+"board servo system" all parts of a LinuxCNC motion control system for brushless motors - Jon Elson
+Atom CPU with 2 steppers and touch screen interface using Touchy - Jon Elson
+Beagle Bone with CRAMPS controller board - Jon Elson
 
 * Move this example line down and add what you're bringing and your --name
 
@@ -59,6 +66,7 @@ Yakasawa Motoman Robot Arm - Roland von Kurnatowski
 
 * his success with writing code for and building a custom usb breakout board for LinuxCNC -- Mark S.
 * his home built LinuxCNC laser cutter with hal components -- Jeremy G.
+* servo tuning presentation with live hardware -- Jon Elson
 * Add what presentations you'd like to make and your --name
 
 ## # LinuxCNC Fest Cam
