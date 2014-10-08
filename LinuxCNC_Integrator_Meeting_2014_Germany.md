@@ -3,6 +3,7 @@
   * [Check here what happened last year](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?LinuxCNC_Integrator_Meeting_2013_Germany)
 
   * Date: 25.- 26. Oktober 2014
+  * Time: 8:30 - open end
   * Place:
    * Camflight, Löwentorstraße 68 / Bau VI, 70376 Stuttgart
      [http://staticmap.openstreetmap.de/staticmap.php?center=48.808046260297,9.1925549483521&zoom=16&size=400x200&markers=48.808343466204,9.1950225806327,ylw-pushpin,helpthewikidisplaythisas.gif](http://staticmap.openstreetmap.de/staticmap.php?center=48.808046260297,9.1925549483521&zoom=16&size=400x200&markers=48.808343466204,9.1950225806327,ylw-pushpin,helpthewikidisplaythisas.gif)
