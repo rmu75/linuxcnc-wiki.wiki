@@ -275,6 +275,9 @@ part = AsciiOBJ(filename="path/to/OBJ_file.obj")
 <pre>
 [https://videobin.org/+87f/b08.html](https://videobin.org/+87f/b08.html)  9 axis gantry
 [https://videobin.org/+87g/b09.html](https://videobin.org/+87g/b09.html)  circular interpolation tilted
+[https://videobin.org/+87i/b0b.html](https://videobin.org/+87i/b0b.html)  DMG style AB axis, like a knucklehead mill but for workpiece tilting under std cartesian machine
+[https://videobin.org/+87j/b0c.html](https://videobin.org/+87j/b0c.html)  7axis hole drill edm, shows use of STL objects ( the turbine blades ) and resuse of object by instancing them
+[https://videobin.org/+87k/b0d.html](https://videobin.org/+87k/b0d.html)  shuttle style rack ATC  ( rack moves in &out of work area) with tool in chuck morphing to whats in pod
 
 example 9 axis code with notes explaining some call, some limitations
 enough joints where you can see a coding pattern of how to add another
