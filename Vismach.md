@@ -248,7 +248,7 @@ main(model, tooltip, work, 1500)
 
 Beeing this far, you might change the geometry in the script (use .stl or .obj import), the placement of the parts and the type of joint (translation/roatation and their direction/axis). You can connect tool parameters like the length to the simulation. Look into the other example simulations in /usr/bin and in the config files of the examples to see how it is done. The puma560gui is a good start point, because well commented and not to complexe.
 
-
+btw: the original 5axis gui has some errors. if you add small blocks onto the parts to be rotated, you'll discover the wrong bits rotate. since its round you dont notice. so, adding markers is a good thing! 
 ## .stl or .obj import
 
 Note that the <nowiki>AsciiOBJ</nowiki> class searches for the last # (which means comment) to start reading the file. Files generated with freecad don't include comment at the beginning, so you manually have to add a #. 
@@ -264,8 +264,19 @@ part = AsciiOBJ(filename="path/to/OBJ_file.obj")
 * improve documentation on the script
 * explain how tool can be added
 * explain how tool path can be shown in simulation
+* erase old tool path rather than exit linuxcnc and rerun
 
 ## Ideas
 
 * a gui function to import further .stl or .obj files while running the script => change tool, vise or working piece when running the software
 * machine simualtion of cutting: function to remove material from defined geometry 
+
+## Quick links to vismach movies
+<pre>
+[https://videobin.org/+87f/b08.html](https://videobin.org/+87f/b08.html)  9 axis gantry
+[https://videobin.org/+87g/b09.html](https://videobin.org/+87g/b09.html)  circular interpolation tilted
+
+example 9 axis code with notes explaining some call, some limitations
+enough joints where you can see a coding pattern of how to add another
+upload:5axis3bgui
+</pre>
