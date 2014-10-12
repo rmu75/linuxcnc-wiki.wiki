@@ -2,7 +2,7 @@
 
 Vismach is a simulator to show 3D previews of a physical machine. The function an screenshots are presented below, for a tutorial, look at the bottom of the page.
 
-Vismach.py is a python library to draw objects in a simulation window. It is located in /usr/share/pyshare (can't find it on git - was it removed?). The simultion itself is a script, based on vismach.py. The scripts are located in /usr/bin  (Hal components). The .hal file of your machine in your /home/user/linuxcnc/config/yourmachine loads this script with "loadusr" al a HAL component and connects the axis.  Following important things are described in the script:
+Vismach.py is a python library to draw objects in a simulation window. It is located in /usr/lib/pymodules/python2.6/vismach.py (or, for Run-in-place systems, src/lib/python). The simultion itself is a script, based on vismach.py. The scripts are located in /usr/bin  (Hal components). The .hal file of your machine in your /home/user/linuxcnc/config/yourmachine loads this script with "loadusr" al a HAL component and connects the axis.  Following important things are described in the script:
 
 * geometry is defined or loaded from a .stl or .obj file
 * placement of geometry
