@@ -69,6 +69,7 @@ Yakasawa Motoman Robot Arm - Roland von Kurnatowski
 * his home built LinuxCNC laser cutter with hal components -- Jeremy G.
 * servo tuning presentation with live hardware -- Jon Elson
 * Developing Realtime Components for LinuxCNC -- [JeffEpler](JeffEpler.html)
+* * draft presentation [http://emergent.unpythonic.net/files/sandbox/comptalk.pdf](http://emergent.unpythonic.net/files/sandbox/comptalk.pdf)
 * Add what presentations you'd like to make and your --name
 
 ## # LinuxCNC Fest Cam
