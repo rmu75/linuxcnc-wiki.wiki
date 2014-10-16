@@ -50,11 +50,13 @@ Yakasawa Motoman Robot Arm - Roland von Kurnatowski
 * "board servo system" all parts of a LinuxCNC motion control system for brushless motors mounted on plywood - Jon Elson
 * Atom CPU with 2 steppers and touch screen interface using Touchy - Jon Elson
 * Beagle Bone with CRAMPS controller board - Jon Elson
+* Gantry homing test jig with servos/encoders with index/home switches - Chris Radek
 * Move this example line down and add what you're bringing and your --name
 
 ## # Hope someone else brings
 
 * Add what you'd like to have someone else bring and your --name
+* Power supply, 24ish volts at a few amps - Chris Radek
 
 ## # Things we hope to discuss or work on
 
