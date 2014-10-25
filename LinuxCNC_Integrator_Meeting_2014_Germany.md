@@ -6,7 +6,8 @@
   * Time: 8:30 - open end
   * Place:
    * Camflight, Löwentorstraße 68 / Bau VI, 70376 Stuttgart
-     [http://staticmap.openstreetmap.de/staticmap.php?center=48.808046260297,9.1925549483521&zoom=16&size=400x200&markers=48.808343466204,9.1950225806327,ylw-pushpin,helpthewikidisplaythisas.gif](http://staticmap.openstreetmap.de/staticmap.php?center=48.808046260297,9.1925549483521&zoom=16&size=400x200&markers=48.808343466204,9.1950225806327,ylw-pushpin,helpthewikidisplaythisas.gif)
+     Location on [google maps](https://www.google.com/maps/place/48%C2%B048'30.3%22N+9%C2%B011'43.0%22E/@48.808412,9.195284,157m/data=!3m2!1e3!4b1!4m2!3m1!1s0x0:0x0)
+   * or ring us up if you have trouble finding us: 07119120110
 
   * This year's opportunity: hack and get an ABB robot of your own:
     [https://lh6.googleusercontent.com/-5wBwdaa9rMY/U6iKm4uSsJI/AAAAAAAAg18/lGfLbsj6QJc/s480/IMG_20140623_154353.jpg](https://lh6.googleusercontent.com/-5wBwdaa9rMY/U6iKm4uSsJI/AAAAAAAAg18/lGfLbsj6QJc/s480/IMG_20140623_154353.jpg)
