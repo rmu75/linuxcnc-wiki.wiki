@@ -1,3 +1,5 @@
+## Supported Platforms
+
 LinuxCNC 2.7 supports the following platforms:
 
 || '''Distribution''' || '''Architecture''' || '''kernel''' || '''apt source line'''                                     || '''typical use''' ||
@@ -12,3 +14,8 @@ LinuxCNC 2.7 supports the following platforms:
 The RTAI kernels are available in the linuxcnc.org debian archive.
 
 The RT-Preempt kernels are available in the debian.org debian archive, as part of Debian Wheezy.
+
+
+## INI changes required
+
+To be determined...
