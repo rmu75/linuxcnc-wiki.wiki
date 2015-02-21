@@ -1,3 +1,10 @@
+## 2015 February 21: <nowiki>LinuxCNC</nowiki> 2.6.7
+
+Changes since 2.6.6:
+
+* axis gui: fix transition to world mode
+
+
 ## 2015 February 19: <nowiki>LinuxCNC</nowiki> 2.6.6
 
 Changes since 2.6.5:
