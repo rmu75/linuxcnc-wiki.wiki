@@ -1,4 +1,4 @@
-==Spindle Orientation==
+:Spindle Orientation:
 
 The image below shows a basic schematic of how to run a spindle in closed loop mode in both position (controlled by M19) and velocity modes
 
