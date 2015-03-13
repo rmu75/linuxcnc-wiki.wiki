@@ -10,4 +10,5 @@ There are many values and settings not shown for clarity. Clearly both PID compo
 
 On most web browsers Ctrl-+ will increase the image size to view the SVG. 
 
-<object>upload:orient.svg</object>
+[image:upload:orient.svg]
+
