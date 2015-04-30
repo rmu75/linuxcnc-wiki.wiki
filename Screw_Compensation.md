@@ -2,7 +2,7 @@ This page is to describe the Screw Compensation in <nowiki>LinuxCNC</nowiki>.
 
 If your screw is not as perfect as you desire you can use screw compensation.
 
-[http://www.linuxcnc.org/docview/html//config_ini_config.html#sub:%5BAXIS%5D-Section](http://www.linuxcnc.org/docview/html//config_ini_config.html#sub:%5BAXIS%5D-Section)
+[http://linuxcnc.org/docs/html/config/ini_config.html#sub:AXIS-section](http://linuxcnc.org/docs/html/config/ini_config.html#sub:AXIS-section)
 
 There are two types of compensation
 
