@@ -1,3 +1,27 @@
+## 2015 May 11: <nowiki>LinuxCNC</nowiki> 2.6.8
+
+Changes since 2.6.7:
+
+* Axis GUI: Fix regression of control disabling, SF#423
+* Axis GUI: Use a preferred form of "switch" (closes: SF#411)
+* gmoccapy GUI: bug in ignore limits solved
+* gmoccapy GUI: search also in the users dir for themes
+* gmoccapy GUI: fixed division by zero error on spindle
+* gmoccapy GUI: introduced french translation
+* gmoccapy GUI: bug in btn_brake_macro
+* tooledit: fix a typo/bug in a switch statement
+* stepconf: fix check for spindle encoder signals for pp2
+* stepconf: fix check for spindle signals for pp2
+* xhc-hb04 sim configs: typo fix
+* emccalib.tcl: allow whitespace on detected setp lines
+* halcmd: err msg applies pins or params
+* hal: fix fatal memory corruption bug on linking pin to a signal
+* hal: fix a dubious type cast
+* docs: fix hal_pin_new() and hal_param_new() manpages
+* packaging: depend on a GPLv2 version of readline
+* build system: clean up cache files
+
+
 ## 2015 February 21: <nowiki>LinuxCNC</nowiki> 2.6.7
 
 Changes since 2.6.6:
