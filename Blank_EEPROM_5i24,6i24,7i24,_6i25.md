@@ -5,6 +5,7 @@ You will need the latest mesaflash ver from:
 [https://github.com/micges/mesaflash](https://github.com/micges/mesaflash)
 
 NOTE: You must use --device 6i25 for this step regardless the target board!
+
 sudo ./mesaflash --device 6i25 --recovery --write hm2flash.bit (example: 5i24_16_justio.bit)
 
 power cycle the board
