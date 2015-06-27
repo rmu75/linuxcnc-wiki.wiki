@@ -41,11 +41,8 @@ So, far the parameters are:
 
 <span style="color: #008000; font-weight: bold">import</span> <span style="color: #0000FF; font-weight: bold">sys</span>
 <span style="color: #008000; font-weight: bold">import</span> <span style="color: #0000FF; font-weight: bold">linuxcnc</span>
-<span style="color: #008000; font-weight: bold">import</span> <span style="color: #0000FF; font-weight: bold">interpreter</span>
 <span style="color: #008000; font-weight: bold">from</span> <span style="color: #0000FF; font-weight: bold">interpreter</span> <span style="color: #008000; font-weight: bold">import</span> INTERP_OK
 <span style="color: #008000; font-weight: bold">import</span> <span style="color: #0000FF; font-weight: bold">math</span>
-
-throw_exceptions <span style="color: #666666">=</span> <span style="color: #666666">1</span> <span style="color: #408080; font-style: italic"># raises [InterpreterException](InterpreterException.html) if execute() or read() fail</span>
 
 <span style="color: #008000; font-weight: bold">def</span> <span style="color: #0000FF">g740</span>(<span style="color: #008000">self</span>, <span style="color: #666666">**</span>words):
     <span style="color: #008000; font-weight: bold">print</span> <span style="color: #BA2121">&quot;---kaw - g740 words = &quot;</span>, words
@@ -53,10 +50,9 @@ throw_exceptions <span style="color: #666666">=</span> <span style="color: #6666
     <span style="color: #408080; font-style: italic"># G74 is typically called like so:</span>
     <span style="color: #408080; font-style: italic"># G74 x ? z ? k ? (x = diameter, usually 0; z = hole endpoint; k = peck length) </span>
 
-    <span style="color: #008000">self</span><span style="color: #666666">.</span>status <span style="color: #666666">=</span> linuxcnc<span style="color: #666666">.</span>stat()      <span style="color: #408080; font-style: italic">#get status channel instantiated</span>
-    <span style="color: #008000">self</span><span style="color: #666666">.</span>status<span style="color: #666666">.</span>poll()
+    <span style="color: #008000">self</span><span style="color: #666666">.</span>status <span style="color: #666666">=</span> linuxcnc<span style="color: #666666">.</span>stat()      <span style="color: #408080; font-style: italic">#get status channel instantiated</span>    <span style="color: #008000">self</span><span style="color: #666666">.</span>status<span style="color: #666666">.</span>poll()
 
-    <span style="color: #408080; font-style: italic"># get machine G30 position in current G20/21 units</span>
+    <span style="color: #408080; font-style: italic"># get current position, in current G20/21 units and offsets</span>
     x_start <span style="color: #666666">=</span> <span style="color: #008000">self</span><span style="color: #666666">.</span>params[<span style="color: #666666">5420</span>]
     z_start <span style="color: #666666">=</span> <span style="color: #008000">self</span><span style="color: #666666">.</span>params[<span style="color: #666666">5422</span>]
 
@@ -69,6 +65,7 @@ throw_exceptions <span style="color: #666666">=</span> <span style="color: #6666
         peck_length <span style="color: #666666">=</span> words[<span style="color: #BA2121">&#39;k&#39;</span>]
     <span style="color: #008000; font-weight: bold">else</span>:
         peck_length <span style="color: #666666">=</span> <span style="color: #666666">0</span>
+
     z_range <span style="color: #666666">=</span> z_end <span style="color: #666666">-</span> z_start
     <span style="color: #008000; font-weight: bold">if</span> peck_length <span style="color: #666666">&gt;</span> <span style="color: #666666">0</span>:
         num_pecks <span style="color: #666666">=</span> <span style="color: #008000">int</span>(math<span style="color: #666666">.</span>fabs(z_range <span style="color: #666666">/</span> peck_length))
