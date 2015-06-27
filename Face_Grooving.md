@@ -1,4 +1,4 @@
-# Notes on creating a new lathe g-code, G74 Peck <nowiki>Drill/Face</nowiki> Groove using Python remaping
+# Notes on creating a new lathe g-code, G74 Peck <nowiki>Drill/Face</nowiki> Groove using Python remapping
 (Page started 2015/06/27 Kirk Wallace)
 
 == .ini file entry ===
