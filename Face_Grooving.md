@@ -98,3 +98,62 @@ So, far the parameters are:
 
 <br>
 The above is just a simple peck drilling routine. The X parameter (maybe more) and face grooving still need to be defined and implemented. A section in Peter Smid's book "CNC Programming Handbook, 3rd Edition" Page 222, covering G74 was used as a reference: [https://books.google.com/books?id=w7-jBgAAQBAJ&pg=PA222](https://books.google.com/books?id=w7-jBgAAQBAJ&pg=PA222)
+----
+## Another Approach - Using .ngc
+## .ini
+<html>
+<!-- HTML generated using hilite.me --><div style="background: #f0f0f0; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%">
+<br>
+...
+<span style="color: #007020; font-weight: bold">[RS274NGC]</span>
+...
+<span style="color: #60a0b0; font-style: italic"># REMAPPING</span>
+<span style="color: #4070a0">REMAP</span><span style="color: #666666">=</span><span style="color: #4070a0">g74 modalgroup=1 argspec=xzk ngc=g740</span>
+...
+<br>
+</pre></div>
+</html>
+
+## g740.ngc
+<html>
+<!-- HTML generated using hilite.me --><div style="background: #f0f0f0; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%">o&lt;g740&gt;sub
+(Peck Drill)
+
+(capture start position)
+#&lt;x_start&gt; <span style="color: #666666">=</span> #<span style="color: #40a070">5420</span>   (Current X Location)
+#&lt;z_start&gt; <span style="color: #666666">=</span> #<span style="color: #40a070">5422</span>   (Current Z Location)
+
+#&lt;z_end&gt; <span style="color: #666666">=</span> #&lt;z&gt;
+#&lt;peck&gt; <span style="color: #666666">=</span> #&lt;k&gt;
+#&lt;z_range&gt; <span style="color: #666666">=</span> [ABS[#&lt;z_end&gt; - #&lt;z_start&gt;]]
+
+#&lt;num_pecks&gt; <span style="color: #666666">=</span> [#&lt;z_range&gt; / #&lt;peck&gt;]
+o<span style="color: #40a070">10</span> <span style="color: #007020; font-weight: bold">if</span> [#&lt;peck&gt; GT <span style="color: #40a070">0</span>]
+    #&lt;num_pecks&gt; <span style="color: #666666">=</span> [#&lt;z_range&gt; / #&lt;peck&gt;]
+o<span style="color: #40a070">10</span> <span style="color: #007020; font-weight: bold">else</span>
+    #&lt;num_pecks&gt; <span style="color: #666666">=</span> <span style="color: #40a070">0</span>
+o<span style="color: #40a070">10</span> endif
+
+o<span style="color: #40a070">20</span> <span style="color: #007020; font-weight: bold">if</span> [#&lt;_metric&gt;]
+    #&lt;back_off&gt; <span style="color: #666666">=</span> <span style="color: #40a070">0</span>.<span style="color: #40a070">500</span>  (mm)
+o<span style="color: #40a070">20</span> <span style="color: #007020; font-weight: bold">else</span>
+    #&lt;back_off&gt; <span style="color: #666666">=</span> <span style="color: #40a070">0</span>.<span style="color: #40a070">0200</span>  (inch)
+o<span style="color: #40a070">20</span> endif
+
+#&lt;pass&gt; <span style="color: #666666">=</span> <span style="color: #40a070">1</span>
+o<span style="color: #40a070">30</span> repeat [#&lt;num_pecks&gt;]
+    #&lt;z_target&gt; <span style="color: #666666">=</span> [#&lt;z_start&gt; - [#&lt;pass&gt; * #&lt;peck&gt;]]
+    G<span style="color: #40a070">1</span> Z #&lt;z_target&gt;
+    G0 Z [#&lt;z_target&gt; + #&lt;back_off&gt;]
+    #&lt;pass&gt; <span style="color: #666666">=</span> [#&lt;pass&gt; + <span style="color: #40a070">1</span>]
+o<span style="color: #40a070">30</span> endrepeat
+
+G<span style="color: #40a070">1</span> Z #&lt;z_end&gt;
+G0 Z #&lt;z_start&gt;
+
+o&lt;g740&gt; endsub
+M<span style="color: #40a070">2</span>
+</pre></div>
+</html>
+<br>
+The above could use some input parameter checking. The loop does a needless back-off if the the peck length fits evenly in the Z range. Maybe a while z_target > z_end loop would be better.
