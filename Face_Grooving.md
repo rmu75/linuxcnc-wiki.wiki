@@ -45,7 +45,6 @@ So, far the parameters are:
 <span style="color: #007020; font-weight: bold">import</span> <span style="color: #0e84b5; font-weight: bold">math</span>
 
 <span style="color: #007020; font-weight: bold">def</span> <span style="color: #06287e">g740</span>(<span style="color: #007020">self</span>, <span style="color: #666666">**</span>words):
-
     <span style="color: #60a0b0; font-style: italic"># G74 is typically called like so:</span>
     <span style="color: #60a0b0; font-style: italic"># G74 x ? z ? k ? (x = diameter, usually 0; z = hole endpoint; k = peck length) </span>
 
@@ -85,7 +84,6 @@ So, far the parameters are:
     <span style="color: #007020">self</span><span style="color: #666666">.</span>execute(<span style="color: #4070a0">&quot;G1 Z </span><span style="color: #70a0d0; font-style: italic">%s</span><span style="color: #4070a0">&quot;</span> <span style="color: #666666">%</span> z_end)
     <span style="color: #007020">self</span><span style="color: #666666">.</span>execute(<span style="color: #4070a0">&quot;G0 Z </span><span style="color: #70a0d0; font-style: italic">%s</span><span style="color: #4070a0">&quot;</span> <span style="color: #666666">%</span> z_start)
 
-    sys<span style="color: #666666">.</span>stdout<span style="color: #666666">.</span>flush()
     <span style="color: #007020; font-weight: bold">return</span> INTERP_OK
 <br>
 </pre></div>
@@ -214,8 +212,9 @@ The above could use some input parameter checking. The loop does a needless back
 <span style="color: #4070a0; font-style: italic">    self.execute(&quot;G0 Z %s&quot; % z_start)</span>
 <span style="color: #4070a0; font-style: italic">    #&quot;&quot;&quot;</span>
 
-    sys<span style="color: #666666">.</span>stdout<span style="color: #666666">.</span>flush()
     <span style="color: #007020; font-weight: bold">return</span> INTERP_OK
 <br>
 </pre></div>
 </html>
+<br>
+There are two sets of motion command blocks. One block uses g-code commands which get interpreted and converted to lower level machine commands. The other uses the low level commands directly. Remove the # in front of the begging #""" to comment the block of code out, or add # to the beginning """ to comment the block in.
