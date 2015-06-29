@@ -37,61 +37,56 @@ So, far the parameters are:
 
 ## remap.py
 <html>
-<!-- HTML generated using hilite.me --><div style="background: #f8f8f8; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%"><span style="color: #408080; font-style: italic">#!/usr/bin/python</span>
+<!-- HTML generated using hilite.me --><div style="background: #f0f0f0; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%"><span style="color: #60a0b0; font-style: italic">#!/usr/bin/python</span>
 
-<span style="color: #008000; font-weight: bold">import</span> <span style="color: #0000FF; font-weight: bold">sys</span>
-<span style="color: #008000; font-weight: bold">import</span> <span style="color: #0000FF; font-weight: bold">linuxcnc</span>
-<span style="color: #008000; font-weight: bold">from</span> <span style="color: #0000FF; font-weight: bold">interpreter</span> <span style="color: #008000; font-weight: bold">import</span> INTERP_OK
-<span style="color: #008000; font-weight: bold">import</span> <span style="color: #0000FF; font-weight: bold">math</span>
+<span style="color: #007020; font-weight: bold">import</span> <span style="color: #0e84b5; font-weight: bold">sys</span>
+<span style="color: #007020; font-weight: bold">import</span> <span style="color: #0e84b5; font-weight: bold">linuxcnc</span>
+<span style="color: #007020; font-weight: bold">from</span> <span style="color: #0e84b5; font-weight: bold">interpreter</span> <span style="color: #007020; font-weight: bold">import</span> INTERP_OK
+<span style="color: #007020; font-weight: bold">import</span> <span style="color: #0e84b5; font-weight: bold">math</span>
 
-<span style="color: #008000; font-weight: bold">def</span> <span style="color: #0000FF">g740</span>(<span style="color: #008000">self</span>, <span style="color: #666666">**</span>words):
-    <span style="color: #008000; font-weight: bold">print</span> <span style="color: #BA2121">&quot;---kaw - g740 words = &quot;</span>, words
+<span style="color: #007020; font-weight: bold">def</span> <span style="color: #06287e">g740</span>(<span style="color: #007020">self</span>, <span style="color: #666666">**</span>words):
 
-    <span style="color: #408080; font-style: italic"># G74 is typically called like so:</span>
-    <span style="color: #408080; font-style: italic"># G74 x ? z ? k ? (x = diameter, usually 0; z = hole endpoint; k = peck length) </span>
+    <span style="color: #60a0b0; font-style: italic"># G74 is typically called like so:</span>
+    <span style="color: #60a0b0; font-style: italic"># G74 x ? z ? k ? (x = diameter, usually 0; z = hole endpoint; k = peck length) </span>
 
-    <span style="color: #008000">self</span><span style="color: #666666">.</span>status <span style="color: #666666">=</span> linuxcnc<span style="color: #666666">.</span>stat()      <span style="color: #408080; font-style: italic">#get status channel instantiated</span>    <span style="color: #008000">self</span><span style="color: #666666">.</span>status<span style="color: #666666">.</span>poll()
+    <span style="color: #60a0b0; font-style: italic"># get current position, in current G20/21 units and offsets</span>
+    x_start <span style="color: #666666">=</span> <span style="color: #007020">self</span><span style="color: #666666">.</span>params[<span style="color: #40a070">5420</span>]
+    z_start <span style="color: #666666">=</span> <span style="color: #007020">self</span><span style="color: #666666">.</span>params[<span style="color: #40a070">5422</span>]
 
-    <span style="color: #408080; font-style: italic"># get current position, in current G20/21 units and offsets</span>
-    x_start <span style="color: #666666">=</span> <span style="color: #008000">self</span><span style="color: #666666">.</span>params[<span style="color: #666666">5420</span>]
-    z_start <span style="color: #666666">=</span> <span style="color: #008000">self</span><span style="color: #666666">.</span>params[<span style="color: #666666">5422</span>]
-
-    <span style="color: #008000; font-weight: bold">if</span> <span style="color: #BA2121">&#39;z&#39;</span> <span style="color: #AA22FF; font-weight: bold">in</span> words:
-        z_end <span style="color: #666666">=</span> words[<span style="color: #BA2121">&#39;z&#39;</span>]
-    <span style="color: #008000; font-weight: bold">else</span>:
+    <span style="color: #007020; font-weight: bold">if</span> <span style="color: #4070a0">&#39;z&#39;</span> <span style="color: #007020; font-weight: bold">in</span> words:
+        z_end <span style="color: #666666">=</span> words[<span style="color: #4070a0">&#39;z&#39;</span>]
+    <span style="color: #007020; font-weight: bold">else</span>:
         z_end <span style="color: #666666">=</span> z_start
 
-    <span style="color: #008000; font-weight: bold">if</span> <span style="color: #BA2121">&#39;k&#39;</span> <span style="color: #AA22FF; font-weight: bold">in</span> words:
-        peck_length <span style="color: #666666">=</span> words[<span style="color: #BA2121">&#39;k&#39;</span>]
-    <span style="color: #008000; font-weight: bold">else</span>:
-        peck_length <span style="color: #666666">=</span> <span style="color: #666666">0</span>
+    <span style="color: #007020; font-weight: bold">if</span> <span style="color: #4070a0">&#39;k&#39;</span> <span style="color: #007020; font-weight: bold">in</span> words:
+        peck_length <span style="color: #666666">=</span> words[<span style="color: #4070a0">&#39;k&#39;</span>]
+    <span style="color: #007020; font-weight: bold">else</span>:
+        peck_length <span style="color: #666666">=</span> <span style="color: #40a070">0</span>
 
     z_range <span style="color: #666666">=</span> z_end <span style="color: #666666">-</span> z_start
-    <span style="color: #008000; font-weight: bold">if</span> peck_length <span style="color: #666666">&gt;</span> <span style="color: #666666">0</span>:
-        num_pecks <span style="color: #666666">=</span> <span style="color: #008000">int</span>(math<span style="color: #666666">.</span>fabs(z_range <span style="color: #666666">/</span> peck_length))
-    <span style="color: #008000; font-weight: bold">else</span>:
-        num_pecks <span style="color: #666666">=</span> <span style="color: #666666">0</span>
+    <span style="color: #007020; font-weight: bold">if</span> peck_length <span style="color: #666666">&gt;</span> <span style="color: #40a070">0</span>:
+        num_pecks <span style="color: #666666">=</span> <span style="color: #007020">int</span>(math<span style="color: #666666">.</span>fabs(z_range <span style="color: #666666">/</span> peck_length))
+    <span style="color: #007020; font-weight: bold">else</span>:
+        num_pecks <span style="color: #666666">=</span> <span style="color: #40a070">0</span>
 
-    <span style="color: #008000; font-weight: bold">if</span> (<span style="color: #008000">self</span><span style="color: #666666">.</span>status<span style="color: #666666">.</span>gcodes[<span style="color: #666666">5</span>] <span style="color: #666666">==</span> <span style="color: #666666">210</span>):  <span style="color: #408080; font-style: italic"># if is_metric</span>
-        backoff_length <span style="color: #666666">=</span> <span style="color: #666666">0.50</span>  <span style="color: #408080; font-style: italic"># mm</span>
-    <span style="color: #008000; font-weight: bold">else</span>:
-        backoff_length <span style="color: #666666">=</span> <span style="color: #666666">0.020</span>  <span style="color: #408080; font-style: italic"># inch</span>
-    <span style="color: #BA2121; font-style: italic">&quot;&quot;&quot;</span>
+    <span style="color: #007020">self</span><span style="color: #666666">.</span>status <span style="color: #666666">=</span> linuxcnc<span style="color: #666666">.</span>stat()
+    <span style="color: #007020">self</span><span style="color: #666666">.</span>status<span style="color: #666666">.</span>poll()
+    <span style="color: #007020; font-weight: bold">if</span> (<span style="color: #007020">self</span><span style="color: #666666">.</span>status<span style="color: #666666">.</span>gcodes[<span style="color: #40a070">5</span>] <span style="color: #666666">==</span> <span style="color: #40a070">210</span>):  <span style="color: #60a0b0; font-style: italic"># if is_metric</span>
+        backoff_length <span style="color: #666666">=</span> <span style="color: #40a070">0.50</span>  <span style="color: #60a0b0; font-style: italic"># mm</span>
+    <span style="color: #007020; font-weight: bold">else</span>:
+        backoff_length <span style="color: #666666">=</span> <span style="color: #40a070">0.020</span>  <span style="color: #60a0b0; font-style: italic"># inch</span>
 
-<span style="color: #BA2121; font-style: italic">    for i in range(num_pecks):</span>
-<span style="color: #BA2121; font-style: italic">        z_target = z_start - ((i + 1) * peck_length)</span>
-<span style="color: #BA2121; font-style: italic">        self.execute(&quot;G1 Z %s&quot; % z_target)</span>
-<span style="color: #BA2121; font-style: italic">        z_backoff = z_target + backoff_length</span>
-<span style="color: #BA2121; font-style: italic">        self.execute(&quot;G0 Z %s&quot; % z_backoff)</span>
-<span style="color: #BA2121; font-style: italic">    &quot;&quot;&quot;</span>
+    <span style="color: #007020; font-weight: bold">for</span> i <span style="color: #007020; font-weight: bold">in</span> <span style="color: #007020">range</span>(num_pecks):
+        z_target <span style="color: #666666">=</span> z_start <span style="color: #666666">-</span> ((i <span style="color: #666666">+</span> <span style="color: #40a070">1</span>) <span style="color: #666666">*</span> peck_length)
+        <span style="color: #007020">self</span><span style="color: #666666">.</span>execute(<span style="color: #4070a0">&quot;G1 Z </span><span style="color: #70a0d0; font-style: italic">%s</span><span style="color: #4070a0">&quot;</span> <span style="color: #666666">%</span> z_target)
+        z_backoff <span style="color: #666666">=</span> z_target <span style="color: #666666">+</span> backoff_length
+        <span style="color: #007020">self</span><span style="color: #666666">.</span>execute(<span style="color: #4070a0">&quot;G0 Z </span><span style="color: #70a0d0; font-style: italic">%s</span><span style="color: #4070a0">&quot;</span> <span style="color: #666666">%</span> z_backoff)
 
-    <span style="color: #008000">self</span><span style="color: #666666">.</span>execute(<span style="color: #BA2121">&quot;G1 Z&quot;</span>)
-    <span style="color: #BA2121; font-style: italic">&quot;&quot;&quot;</span>
-<span style="color: #BA2121; font-style: italic">    self.execute(&quot;G1 Z %s&quot; % z_end)</span>
-<span style="color: #BA2121; font-style: italic">    self.execute(&quot;G0 Z %s&quot; % z_start)</span>
-<span style="color: #BA2121; font-style: italic">    &quot;&quot;&quot;</span>
+    <span style="color: #007020">self</span><span style="color: #666666">.</span>execute(<span style="color: #4070a0">&quot;G1 Z </span><span style="color: #70a0d0; font-style: italic">%s</span><span style="color: #4070a0">&quot;</span> <span style="color: #666666">%</span> z_end)
+    <span style="color: #007020">self</span><span style="color: #666666">.</span>execute(<span style="color: #4070a0">&quot;G0 Z </span><span style="color: #70a0d0; font-style: italic">%s</span><span style="color: #4070a0">&quot;</span> <span style="color: #666666">%</span> z_start)
+
     sys<span style="color: #666666">.</span>stdout<span style="color: #666666">.</span>flush()
-    <span style="color: #008000; font-weight: bold">return</span> INTERP_OK
+    <span style="color: #007020; font-weight: bold">return</span> INTERP_OK
 <br>
 </pre></div>
 </html>
@@ -157,3 +152,70 @@ M<span style="color: #40a070">2</span>
 </html>
 <br>
 The above could use some input parameter checking. The loop does a needless back-off if the the peck length fits evenly in the Z range. Maybe a while z_target > z_end loop would be better.
+----
+## Yet Another version
+## remap.py
+<html>
+<!-- HTML generated using hilite.me --><div style="background: #f0f0f0; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%"><span style="color: #60a0b0; font-style: italic">#!/usr/bin/python</span>
+
+<span style="color: #007020; font-weight: bold">import</span> <span style="color: #0e84b5; font-weight: bold">sys</span>
+<span style="color: #007020; font-weight: bold">import</span> <span style="color: #0e84b5; font-weight: bold">linuxcnc</span>
+<span style="color: #007020; font-weight: bold">from</span> <span style="color: #0e84b5; font-weight: bold">interpreter</span> <span style="color: #007020; font-weight: bold">import</span> INTERP_OK
+<span style="color: #007020; font-weight: bold">import</span> <span style="color: #0e84b5; font-weight: bold">math</span>
+<span style="color: #007020; font-weight: bold">import</span> <span style="color: #0e84b5; font-weight: bold">emccanon</span>
+
+<span style="color: #007020; font-weight: bold">def</span> <span style="color: #06287e">g740</span>(<span style="color: #007020">self</span>, <span style="color: #666666">**</span>words):
+    <span style="color: #60a0b0; font-style: italic"># G74 is typically called like so:</span>
+    <span style="color: #60a0b0; font-style: italic"># G74 x ? z ? k ? (x = diameter, usually 0; z = hole endpoint; k = peck length) </span>
+
+    <span style="color: #60a0b0; font-style: italic"># get machine G30 position in current G20/21 units</span>
+    x_start <span style="color: #666666">=</span> <span style="color: #007020">self</span><span style="color: #666666">.</span>params[<span style="color: #40a070">5420</span>]
+    z_start <span style="color: #666666">=</span> <span style="color: #007020">self</span><span style="color: #666666">.</span>params[<span style="color: #40a070">5422</span>]
+
+    <span style="color: #007020; font-weight: bold">if</span> <span style="color: #4070a0">&#39;z&#39;</span> <span style="color: #007020; font-weight: bold">in</span> words:
+        z_end <span style="color: #666666">=</span> words[<span style="color: #4070a0">&#39;z&#39;</span>]
+    <span style="color: #007020; font-weight: bold">else</span>:
+        z_end <span style="color: #666666">=</span> z_start
+
+    <span style="color: #007020; font-weight: bold">if</span> <span style="color: #4070a0">&#39;k&#39;</span> <span style="color: #007020; font-weight: bold">in</span> words:
+        peck_length <span style="color: #666666">=</span> words[<span style="color: #4070a0">&#39;k&#39;</span>]
+    <span style="color: #007020; font-weight: bold">else</span>:
+        peck_length <span style="color: #666666">=</span> <span style="color: #40a070">0</span>
+
+    z_range <span style="color: #666666">=</span> z_end <span style="color: #666666">-</span> z_start
+    <span style="color: #007020; font-weight: bold">if</span> peck_length <span style="color: #666666">&gt;</span> <span style="color: #40a070">0</span>:
+        num_pecks <span style="color: #666666">=</span> <span style="color: #007020">int</span>(math<span style="color: #666666">.</span>fabs(z_range <span style="color: #666666">/</span> peck_length))
+    <span style="color: #007020; font-weight: bold">else</span>:
+        num_pecks <span style="color: #666666">=</span> <span style="color: #40a070">0</span>
+
+    <span style="color: #007020; font-weight: bold">if</span> (<span style="color: #007020">self</span><span style="color: #666666">.</span>params[<span style="color: #4070a0">&#39;_metric&#39;</span>]):  <span style="color: #60a0b0; font-style: italic"># if is_metric</span>
+        backoff_length <span style="color: #666666">=</span> <span style="color: #40a070">0.50</span>  <span style="color: #60a0b0; font-style: italic"># mm</span>
+    <span style="color: #007020; font-weight: bold">else</span>:
+        backoff_length <span style="color: #666666">=</span> <span style="color: #40a070">0.020</span>  <span style="color: #60a0b0; font-style: italic"># inch</span>
+
+    <span style="color: #007020; font-weight: bold">for</span> i <span style="color: #007020; font-weight: bold">in</span> <span style="color: #007020">range</span>(num_pecks):
+    <span style="color: #60a0b0; font-style: italic">#&quot;&quot;&quot;</span>
+        z_target <span style="color: #666666">=</span> z_start <span style="color: #666666">-</span> ((i <span style="color: #666666">+</span> <span style="color: #40a070">1</span>) <span style="color: #666666">*</span> peck_length)
+        line <span style="color: #666666">=</span> i <span style="color: #666666">*</span> <span style="color: #40a070">2</span>
+        emccanon<span style="color: #666666">.</span>STRAIGHT_FEED(line,x_start,<span style="color: #40a070">0</span>,z_target,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>)
+        emccanon<span style="color: #666666">.</span>STRAIGHT_TRAVERSE(line <span style="color: #666666">+</span> <span style="color: #40a070">1</span>,x_start,<span style="color: #40a070">0</span>,(z_target <span style="color: #666666">+</span> backoff_length),<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>)
+
+    emccanon<span style="color: #666666">.</span>STRAIGHT_FEED(line <span style="color: #666666">+</span> <span style="color: #40a070">1</span>,x_start,<span style="color: #40a070">0</span>,z_end,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>)
+    emccanon<span style="color: #666666">.</span>STRAIGHT_TRAVERSE(line <span style="color: #666666">+</span> <span style="color: #40a070">2</span>,x_start,<span style="color: #40a070">0</span>,(z_start),<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>,<span style="color: #40a070">0</span>)
+    <span style="color: #60a0b0; font-style: italic">#&quot;&quot;&quot;</span>
+
+    <span style="color: #4070a0; font-style: italic">&quot;&quot;&quot;</span>
+<span style="color: #4070a0; font-style: italic">        z_target = z_start - ((i + 1) * peck_length)</span>
+<span style="color: #4070a0; font-style: italic">        self.execute(&quot;G1 Z %s&quot; % z_target)</span>
+<span style="color: #4070a0; font-style: italic">        z_backoff = z_target + backoff_length</span>
+<span style="color: #4070a0; font-style: italic">        self.execute(&quot;G0 Z %s&quot; % z_backoff)</span>
+
+<span style="color: #4070a0; font-style: italic">    self.execute(&quot;G1 Z %s&quot; % z_end)</span>
+<span style="color: #4070a0; font-style: italic">    self.execute(&quot;G0 Z %s&quot; % z_start)</span>
+<span style="color: #4070a0; font-style: italic">    #&quot;&quot;&quot;</span>
+
+    sys<span style="color: #666666">.</span>stdout<span style="color: #666666">.</span>flush()
+    <span style="color: #007020; font-weight: bold">return</span> INTERP_OK
+<br>
+</pre></div>
+</html>
