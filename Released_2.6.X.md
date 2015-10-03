@@ -1,3 +1,31 @@
+## 2015 October 2: <nowiki>LinuxCNC</nowiki> 2.6.10
+
+Changes since 2.6.9:
+
+* docs: specify that G92.1 and G92.2 only affect the G92 offsets
+* docs: update the GFDL blurb
+* docs: remove a stray ")" in User Intro
+
+* fix constraint violations with rotated G18/G19 arcs (SF bug #430)
+
+* touchy: G64 now takes optional Q
+
+* gmoccapy: fix single stepping through a program
+
+* pncconf: fix spindle control error
+
+* toggle2nist: does not require floating-point
+
+* motion: set the "In Position" status flag when aborting
+
+* task: fix a compile warning (heartbeat is unsigned long)
+* latency-plot: don't depend on a specific wish interpreter
+* sim_rtapi_app: clean up on failed "realtime" module load
+* build system: make the git scripts more user friendly
+* tests: add another loadrt test
+* packaging: switch to dh_python2 on Jessie and later
+* packaging: Debian Jessie and Ubuntu 14.04 don't have libgnomeprintui2.2
+
 ## 2015 August 11: <nowiki>LinuxCNC</nowiki> 2.6.9
 
 Changes since 2.6.8:
