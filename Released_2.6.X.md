@@ -1,3 +1,17 @@
+## 2015 November 1: <nowiki>LinuxCNC</nowiki> 2.6.11
+
+* docs: update code notes on M61
+* hm2_7i90 manpage: clarify firmware management
+* hm2_7i90 manpage: remove incorrect EPP info
+* gmoccapy: bug in tool info handling with tool number being "-1"
+* interp: fix an old bug in canned cycle preliminary & in-between moves
+* io: "no tool" is spelled "0", not "-1"
+* io: fix HAL pins on "M61 Q0"
+* tests: add an interpreter test of G81
+* tests: add spindle unloading to m61 test
+* add motion-logger, a debugging tool
+* motion: motion_debug.h needs to include motion.h
+
 ## 2015 October 2: <nowiki>LinuxCNC</nowiki> 2.6.10
 
 Changes since 2.6.9:
