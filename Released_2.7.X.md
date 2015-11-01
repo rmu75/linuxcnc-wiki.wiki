@@ -1,3 +1,16 @@
+## 2015 November 1: 2.7.2
+
+* docs: improve parport docs
+* hm2_7i90 manpage: clarify firmware management
+* hm2_7i90 manpage: remove incorrect EPP info
+* interp: fix an old bug in canned cycle preliminary & in-between moves
+* sample configs: fix homing in sim/axis/halui_pyvcp
+* sample configs: fix homing in sim/axis/classicladder
+* realtime script: wait for the last rtapi_app to die when stopping realtime
+* tests: add an interpreter test of G81
+* tests: add motion-logger, a debugging tool
+* motion: motion_debug.h needs to include motion.h
+
 ## 2015 October 18: 2.7.1
 
 * docs: correct and expand description of #<_coord_system>
