@@ -1,3 +1,24 @@
+# The WIKI documentation will not be mantained any more.
+<br>
+<b>Please see the offisial doku:</b><br>
+<br>
+[gmoccapy 2.7 documentation](http://linuxcnc.org/docs/html/gui/gmoccapy.html)<br>
+[gmoccapy master documentation](http://linuxcnc.org/docs/devel/html/gui/gmoccapy.html)<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 # gmoccapy - A GUI for linuxcnc written in Python
 
 ![gmoccapy_4_axis.png]({{ site.baseurl }}/images/gmoccapy_4_axis.png)
