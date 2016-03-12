@@ -64,3 +64,27 @@ With "uspace" realtime and the hm2_7i90 driver, USB ethernet dongles fail to wor
 
 ### # RS232 Serial
 Many PCs have a common, easy-to-program chip for RS232 serial interfaces, the 16550 FIFO.   However, the top speed is 115200baud.  In 200us, only 16 usable bits can be transmitted in each direction (10 bit times per character, 2 characters = 173uS), which is not enough to send DAC commands and retrieve position feedback for multiple axes.
+
+### # Why not use a micro controller over USB to as a step generator
+
+Short answer:
+
+because it breaks the idea of the project - Linuxcnc as a machine controller.
+
+Long answer:
+
+If you wished to do rigid tapping with your usb based controller - you would have to add the tapping code to your microcontroller.<br>
+USB wil not allow reliable communication between the motion controller (linuxcnc) and the motor controller (your micro)<br>
+multiply that by other options and now you have basically made your micro controller into a motion controller.<br>
+This has been done in a fork of linuxcnc - usb to a mesa 7i43 card. araisrobo project (now uses machinekit IFAIK)<br>
+
+Now if someone added some cool option to linuxcnc's motion controller you won't able to use it until you added it to your motion controller.
+
+By using relatively 'dumb' hardware, we avoid that scenario - what ever linuxcnc can do it can do with all hardware that supports the basic requirements.<br>
+You can even run an analog servo using the parallel port - just the performance would be low.
+
+So is it a waste of time for simple I/O stuff? yes I guess you could say that - but when you look at the bigger picture it makes sense - linuxcnc does a lot more then just simple step driven mills.
+
+We prefer that the motion controller is in one place - linuxcnc.
+
+Now if you could figure out how to get USB3 to be low latency relatime...now you are talking!
