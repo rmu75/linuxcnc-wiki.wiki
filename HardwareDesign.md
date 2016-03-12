@@ -65,7 +65,7 @@ With "uspace" realtime and the hm2_7i90 driver, USB ethernet dongles fail to wor
 ### # RS232 Serial
 Many PCs have a common, easy-to-program chip for RS232 serial interfaces, the 16550 FIFO.   However, the top speed is 115200baud.  In 200us, only 16 usable bits can be transmitted in each direction (10 bit times per character, 2 characters = 173uS), which is not enough to send DAC commands and retrieve position feedback for multiple axes.
 
-## # Why not use a micro controller over USB to as a step generator
+## # Why not use a micro controller over USB as a step generator
 
 Short answer:
 
