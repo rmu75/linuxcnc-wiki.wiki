@@ -78,7 +78,8 @@ USB wil not allow reliable communication between the motion controller (linuxcnc
 multiply that by other options and now you have basically made your micro controller into a motion controller.<br>
 This has been done in a fork of linuxcnc - usb to a mesa 7i43 card. araisrobo project (now uses machinekit IFAIK)<br>
 
-Now if someone added some cool option to linuxcnc's motion controller you won't able to use it until you added it to your motion controller.
+Now if someone added some cool option to linuxcnc's motion controller you won't able to use it until you added it to your motion controller.<br>
+It also doesn't allow linuxcnc's builtin scope and meters access to the micro controller's internal test points.
 
 By using relatively 'dumb' hardware, we avoid that scenario - what ever linuxcnc can do it can do with all hardware that supports the basic requirements.<br>
 You can even run an analog servo using the parallel port - just the performance would be low.
