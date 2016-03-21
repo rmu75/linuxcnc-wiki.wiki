@@ -381,7 +381,7 @@ Changes since 2.7.0~pre3:
 
 Changes since 2.7.0~pre2:
 
-* parport: removed probe_parport component (details here: [http://linuxcnc.org/docs/2.7/html/getting-started/index.html#_updating_your_config)](http://linuxcnc.org/docs/2.7/html/getting-started/index.html#_updating_your_config))
+* parport: removed probe_parport component (details here: [http://linuxcnc.org/docs/2.7/html/getting-started/updating-linuxcnc.html#_parallel_port)](http://linuxcnc.org/docs/2.7/html/getting-started/updating-linuxcnc.html#_parallel_port))
 * add moveoff, a simple jog-while-paused implementation
 
 * axis gui: fix too-fast UVW jogs on inch machines displaying mm
