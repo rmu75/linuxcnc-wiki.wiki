@@ -6,6 +6,7 @@ In tame testing environments, it's easy to have packet loss rates lower than 1 i
 
 * *Don't miss realtime deadlines when a read response doesn't arrive
 * *Use a packet count register to detect lost write packets, and recover somehow
+* *Also make sure to discard any packet that has arrived too late (recv() to blackhole before sending read request?)
 * *what to do about reads and writes with side effects (not idempotent), such as UART FIFOs, index/latch enable writes, etc
 #Allow hm2_eth to detect high packet loss in a way that can be hooked to the estop chain
 #Allow the rest of linuxcnc to work properly
