@@ -30,7 +30,7 @@ Below is a schematic of the circuit used and a listing of the Arduino code:
 [http://wiki.linuxcnc.org/uploads/ArduinoResolver.png](http://wiki.linuxcnc.org/uploads/ArduinoResolver.png)
 
 [Edit]
-I went mad and had a bunch of Arduino shield boards made for this. Contact me at andy at bodgesoc dot org if you are interested in one or more. 
+<strike>I went mad and had a bunch of Arduino shield boards made for this. Contact me at andy at bodgesoc dot org if you are interested in one or more.</strike> None left, sorry
 
 [Edit some more]
 I didn't like the quadrature stage, as it loses the absolute aspect of Resolvers, I now send the positions at 1Mbps as serial data from the Arduino to a Mesa-card UART function. 
