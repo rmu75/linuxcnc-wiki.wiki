@@ -31,5 +31,7 @@ This is the place to discuss, sell and adjust an idea. The meeting is for voting
 
 [Meeting201409](Meeting201409.html)
 
+[Meeting201606](Meeting201606.html)
+
 ## Next meeting
 
