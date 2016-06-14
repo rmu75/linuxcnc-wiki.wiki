@@ -10,3 +10,7 @@ log of previous meetings is here: [http://meetlog.archivist.info/](http://meetlo
 
 # Agenda Items
 Please add a link to pertinent info of your proposal, so others can research and understand what you are proposing. (eg. if you want to be release manager - how you would actually do the job) To further the discussion before the meeting it is common to send a message to the dev maillist with the title similar to: 'DISCUSS: my agenda item idea' changing my agenda item idea to an appropriate title. The meeting is for voting on an item - only a little discussion is allowed (approx max 15 mins per item).
+
+# Thank all developers who have contributed to the joints-axes project, but particularly Dewey Garrett, Michael Geszkiewicz, Alex Joni, and Andy Pugh for their major contributions. [jepler]
+# Rebase and then merge the most current "joints-axes" branch to the linuxcnc.org master branch. [jepler]
+# Recommend to developers and to release manager Moses [McKnight](McKnight.html) to shift the emphasis of master branch development to stability rather than new features, so that we can release "2.7+1" with JA features sooner rather than later. [jepler]
