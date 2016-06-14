@@ -2,7 +2,7 @@ At the linuxcnc meeting on June 21, 2013 in Wichita, Kansas at MPM, Inc., the at
 
 The process is as follows:
 
-#Approximately one month prior to the meeting, a wiki page will be created with the title of Meeting<yyyymm>. For example, the page concerned with the June 2013 meeting would be titled Meeting201306.
+#If it hasn't been created yet, make a wiki page with the name Meeting<yyyymm>. For example, the page concerned with the June 2013 meeting was titled Meeting201306.
 #Once created, the page is open to any concerned individual who wants to raise an issue for discussion during the meeting. Others may use the space on the wiki page to add commentary and links to materials relevant to any issue. Concerned individuals that are unable to attend the meeting may also express their preferences so as to be considered during the discussion.
 #Meetings will be held on #linuxcnc-meet on irc.freenode.net the fourth Saturday of each month at 1600 UTC.
 #Agenda items will be considered in an order to be determined by the urgency, complexity, and the order they were added to the agenda.
