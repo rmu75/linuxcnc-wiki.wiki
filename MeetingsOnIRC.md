@@ -8,7 +8,7 @@ The process is as follows:
 #Agenda items will be considered in an order to be determined by the urgency, complexity, and the order they were added to the agenda.
 #The discussion will be logged and a summary of the issues discussed, and decisions made will be posted to the emc-developers e-mail list.
 #To further the discussion before the meeting, send a message to the dev maillist with the title similar to: 'DISCUSS: my agenda item idea', changing my agenda item idea to an appropriate title.<br>The mailing list is the place to discuss, sell and adjust an idea. The meeting is for voting on an item - only a little discussion is allowed (approx max 15 mins)
-#If there are no issues, no IRC meeting is held.
+#If there are no agenda items, no IRC meeting is held.
 ## Past meetings
 
 [Meeting201306](Meeting201306.html)
