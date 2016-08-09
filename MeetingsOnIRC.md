@@ -25,7 +25,8 @@ The process is as follows:
 
 [Meeting201409](Meeting201409.html)
 
+[Meeting201606](Meeting201606.html)
 
 ## Next meeting
 
-[Meeting201606](Meeting201606.html)
+(nothing scheduled so far.)
