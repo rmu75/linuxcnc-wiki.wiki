@@ -51,7 +51,7 @@ If the read and write is not "fairly fast", two problems occur.  First, there is
 LinuxCNC supports two different styles of realtime, kernel-space realtime with RTAI and user-space realtime with PREEMPT-RT (called "uspace").  In RTAI, Linux hardware drivers cannot be used from the realtime context, so it is not possible to reuse them.  "uspace" is new in LinuxCNC 2.7.  For this reason, almost all hal hardware drivers have been written in the lowest possible terms: inb(), outb() and the like.
 
 ### # Ethernet
-Several people have had positive experience with "uspace" realtime and UDP ethernet communication.  However.  realtime ethernet performance depends on the Linux network driver itself having good realtime performance.
+Several people have had positive experience with "uspace" realtime and UDP ethernet communication.  However, realtime ethernet performance depends on the Linux network driver itself having good realtime performance.
 
 In principle, the RTAI realtime kernel has a network interface, <html><a href="http://www.rtnet.org/">RTnet</a></html>.  However, no one has ever submitted a driver that uses RTnet.  It is not clear whether RTnet as written will work with HAL's timing model.
 
@@ -63,29 +63,29 @@ In principle, there is an RTAI project to add USB support, <html><a href="http:/
 With "uspace" realtime and the hm2_7i90 driver, USB ethernet dongles fail to work reliably at a 1ms servo cycle time.
 
 ### # RS232 Serial
-Many PCs have a common, easy-to-program chip for RS232 serial interfaces, the 16550 FIFO.   However, the top speed is 115200baud.  In 200us, only 16 usable bits can be transmitted in each direction (10 bit times per character, 2 characters = 173uS), which is not enough to send DAC commands and retrieve position feedback for multiple axes.
+Many PCs have a common, easy-to-program chip for RS232 serial interfaces, the 16550 FIFO.   However, the top speed is 115200 baud.  In 200us, only 16 usable bits can be transmitted in each direction (10 bit times per character, 2 characters = 173uS), which is not enough to send DAC commands and retrieve position feedback for multiple axes.
 
 ## # Why not use a micro controller over USB as a step generator
 
 Short answer:
 
-because it breaks the idea of the project - Linuxcnc as a machine controller.
+because it breaks the idea of the project - LinuxCNC as a machine controller.
 
 Long answer:
 
-If you wished to do rigid tapping with your usb based controller - you would have to add the tapping code to your microcontroller.<br>
-USB wil not allow reliable communication between the motion controller (linuxcnc) and the motor controller (your micro)<br>
-multiply that by other options and now you have basically made your micro controller into a motion controller.<br>
-This has been done in a fork of linuxcnc - usb to a mesa 7i43 card. araisrobo project (now uses machinekit IFAIK)<br>
+If you wished to do rigid tapping with your USB-based controller - you would have to add the tapping code to your microcontroller.<br>
+USB will not allow reliable communication between the motion controller (LinuxCNC) and the motor controller (your micro).<br>
+Multiply that by other options and now you have basically made your micro controller into a motion controller.<br>
+This has been done in a fork of LinuxCNC - USB to a mesa 7i43 card in the araisrobo project (now uses machinekit AFAIK).<br>
 
-Now if someone added some cool option to linuxcnc's motion controller you won't able to use it until you added it to your motion controller.<br>
-It also doesn't allow linuxcnc's builtin scope and meters access to the micro controller's internal test points.
+Now if someone added some cool option to LinuxCNC's motion controller you wouldn't be able to use it until you added it to your motion controller.<br>
+It also doesn't allow LinuxCNC's built-in scope and meters access to the micro controller's internal test points.
 
-By using relatively 'dumb' hardware, we avoid that scenario - what ever linuxcnc can do it can do with all hardware that supports the basic requirements.<br>
-You can even run an analog servo using the parallel port - just the performance would be low.
+By using relatively 'dumb' hardware, we avoid that scenario - whatever LinuxCNC can do it can do with all hardware that supports the basic requirements.<br>
+You can even run an analog servo using the parallel port - just the performance would be low.<br>
 
-So is it a waste of time for simple I/O stuff? yes I guess you could say that - but when you look at the bigger picture it makes sense - linuxcnc does a lot more then just simple step driven mills.
+So is it a waste of time for simple I/O stuff? Yes, I guess you could say that - but when you look at the bigger picture it makes sense - LinuxCNC does a lot more than just simple step driven mills.
 
-We prefer that the motion controller is in one place - linuxcnc.
+We prefer that the motion controller is in one place - LinuxCNC.
 
 Now if you could figure out how to get USB3 to be low latency relatime...now you are talking!
