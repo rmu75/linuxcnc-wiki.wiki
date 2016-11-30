@@ -1,27 +1,27 @@
-    THIS PAGE IS BEING EDITED TO REFLECT THE AGREEMENT TO REBRAND EMC2 TO LINUXCNC
+This page was edited to reflect the agreement to rebrand (the earlier name) to LinuxCNC. (Remove this line after awhile.)
 
 ----
 
 ## Improvements
 
 * Thoughts about a future [ToolChangerImplementation](ToolChangerImplementation.html)
-* Some [AdditionalGCodeFunctionality](AdditionalGCodeFunctionality.html) , might be done as a different interpreter for EMC2
-* Adding a configuration program based on [EmcConfig](EmcConfig.html)
+* Some [AdditionalGCodeFunctionality](AdditionalGCodeFunctionality.html) , might be done as a different interpreter for LinuxCNC
+* Adding a configuration program based on (done?)
 * Thoughts on [MessagingLayer](MessagingLayer.html)
 * Thoughts on [G0_Feedrates](G0_Feedrates.html) and [G0_Feedrate_Override](G0_Feedrate_Override.html) 
 * Thoughts on [SynchronizedOutputs](SynchronizedOutputs.html)
 * [G-Wiz](G-Wiz.html): A Conversational GCode Generator
 * customizable HAL control panels with [pyVCP](pyVCP.html) (also integrates with AXIS)
-* customizable, EMC2 specific text [highlighting_in_gedit](highlighting_in_gedit.html)
+* customizable, LinuxCNC specific text [highlighting_in_gedit](highlighting_in_gedit.html)
 * blah blah blah blah [highlighting_in_vim](highlighting_in_vim.html)
-* [Introspection](Introspection.html) - the ability for g-code to access EMC2's state (in #variables)
+* [Introspection](Introspection.html) - the ability for g-code to access LinuxCNC's state (in #variables)
 * [Advanced_Configuration](Advanced_Configuration.html) - advconf - Advanced configuration Wizard (based on stepconf)
 
 ## Interpreter changes
 
 * [Named Parameters](Named_Parameters.html) A Proposal by Lerman
 * [AlternativeNamedParameterSyntax](AlternativeNamedParameterSyntax.html) the sequel
-* [PythonBindings](PythonBindings.html) provide a python shell to access emc's canonical interface and rs274 interp
+* [PythonBindings](PythonBindings.html) provide a python shell to access LinuxCNC's canonical interface and rs274 interp
 
 ## Get-together's
 # Fest 2005
@@ -42,10 +42,9 @@
 * If you want to touch NML parts, have a look at adding a [CustomNMLMessage](CustomNMLMessage.html)
 * building an [StandAloneInterpreter](StandAloneInterpreter.html)
 * using different [Interfaces](Interfaces.html)
-* [http://www.linuxcnc.org/EMC2_Code_Notes.pdf](http://www.linuxcnc.org/EMC2_Code_Notes.pdf) is a little dated, but still has some good info. <- dead
-* [http://www.linuxcnc.org/docs/EMC2_Developer_Manual.pdf](http://www.linuxcnc.org/docs/EMC2_Developer_Manual.pdf) explains coding conventions and a general overview of emc's internals
+* [http://www.linuxcnc.org/docs/LinuxCNC_Developer_Manual.pdf](http://www.linuxcnc.org/docs/LinuxCNC_Developer_Manual.pdf) explains coding conventions and a general overview of LinuxCNC's internals
 * [Terminology_Definitions](Terminology_Definitions.html)
-* [EMC2 Documentation](EMC2_Documentation.html)
+* [LinuxCNC Documentation](LinuxCNC_Documentation.html)
 * [MakefileDeMystified](MakefileDeMystified.html)
 * [DeveloperTipsAndTricks](DeveloperTipsAndTricks.html)
 * [BooksToRead](BooksToRead.html)
@@ -59,8 +58,7 @@
 * [ReleaseCheckList](ReleaseCheckList.html)
 
 ## Developers
-(short list with links to people working on emc; changeset count is from
-5/29/2009)
+(short list with links to people working on LinuxCNC; changeset count is from 5/29/2009)
 
 || Author               || Changes || Last activity || Git change? ||
 || [JeffEpler](JeffEpler.html)            || 2654 || May 2009 || In favor ||
