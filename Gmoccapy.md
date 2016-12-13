@@ -2,9 +2,9 @@
 <br>
 <b>Please see the documentation at:</b><br>
 <br>
-[gmoccapy 2.6 documentation](http://linuxcnc.org/docs/2.6/html/gui/gmoccapy.html)<br>
-[gmoccapy 2.7 documentation](http://linuxcnc.org/docs/html/gui/gmoccapy.html)<br>
-[gmoccapy master documentation](http://linuxcnc.org/docs/devel/html/gui/gmoccapy.html)<br>
+[LinuxCNC 2.6 documentation](http://linuxcnc.org/docs/2.6/html/gui/gmoccapy.html)<br>
+[LinuxCNC 2.7 documentation](http://linuxcnc.org/docs/html/gui/gmoccapy.html)<br>
+[LinuxCNC master documentation](http://linuxcnc.org/docs/devel/html/gui/gmoccapy.html)<br>
 <br>
 <br>
 <br>
