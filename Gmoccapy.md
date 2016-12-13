@@ -1,6 +1,6 @@
 # The WIKI documentation will not be mantained any more.
 <br>
-<b>Please see the offisial doku:</b><br>
+<b>Please see the documentation at:</b><br>
 <br>
 [gmoccapy 2.7 documentation](http://linuxcnc.org/docs/html/gui/gmoccapy.html)<br>
 [gmoccapy master documentation](http://linuxcnc.org/docs/devel/html/gui/gmoccapy.html)<br>
