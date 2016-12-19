@@ -5,7 +5,7 @@
   * Date: 17.- 19. Dec 2016
   * Place: Camflight, Löwentorstraße 68 / Bau VI, 70376 Stuttgart
 
-  * Organizer: Andreas Ruff (Camflight)
+  * Organizer: Andreas Ruff (Camflight), Rene-dev (stmbl)
 
 We met in Stuttgart at Camflight. The founder Andreas was a great host and his workshop is an awesome playground for CNC enthusiasts. We put his machines to good use during the days of the event, fixed some bits and bobs and learned a lot. The machine park is impressive. All of us enjoyed free access and introductions for the tools on site.
 
