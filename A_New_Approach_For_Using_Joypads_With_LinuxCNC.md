@@ -34,7 +34,7 @@ Now set up a hal-file (for example joypad_v3.hal). Write in the line:
 
 (taking a part of the name of the joypad will work, also other input definitions, see manpages)
 
-The -W option is important, as it forces LinuxCNC to wait until this userspace component is fully loaded (hal_ready()). Otherwise it would't find the pins later used in the hal-file, because they are not exported by hal_input at that time.
+The -W option is important, as it forces <nowiki>LinuxCNC</nowiki> to wait until this userspace component is fully loaded (hal_ready()). Otherwise it would't find the pins later used in the hal-file, because they are not exported by hal_input at that time.
 
 Set the hal-filename in the ini-files [HAL] section:
 
@@ -54,7 +54,7 @@ The joyhandle component is of course not limited to joypads but may also serve f
 
 To use the joyhandle component, compile and install it:
     sudo comp --install joyhandle.comp
-this requires that you have previously installed the build-essential and emc2-dev packages (see [ContributedComponents](ContributedComponents.html) for more information)
+this requires that you have previously installed the build-essential and linuxcnc-dev packages (see [ContributedComponents](ContributedComponents.html) for more information)
 
 Now setting up the halfile is straight forward. If you do not want to use joyhandle, please delete or uncomment the corresponding lines. We also use (different to Manfredis approach) the new halui components for manual jogging (set HALUI = halui) in the [HAL] section of the ini-file). Use the names for your pins and axes, you found out earlier.
 
