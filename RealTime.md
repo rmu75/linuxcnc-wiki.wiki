@@ -24,7 +24,7 @@ Realtime tasks are privileged (that is, they have direct access to hardware), an
 
 RTLinux co-exists along with the Linux kernel since it leaves the Linux kernel untouched. Via a set of relatively simple modifications, it manages to convert the existing Linux kernel into a hard realtime environment without hindering future Linux development.
 
-## How to improve [RealTime](RealTime.html) performance
+## How to improve realtime performance
 First of all, see [TroubleShooting](TroubleShooting.html).
 
 * disable hyperthreading.  It's rare for  HT to help at all these days, and for many workloads it's a net loss.
