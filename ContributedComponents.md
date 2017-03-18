@@ -390,9 +390,9 @@ upload:lsrio16.comp
 
 This is a python component that will extract all the sensor readings for the motherboard/CPU/fan and make them available as HAL pin values. These Temperature, RPM, Voltage readings can then be displayed in a pyVCP, or used in any other interesting manor. When the script starts up, it will parse and create the various output pin values on the fly based on what it finds in the output from the 'sensors' command.
 
-[http://www.linuxcnc.org/images/fbfiles/files/sensors.txt](http://www.linuxcnc.org/images/fbfiles/files/sensors.txt)
+[https://forum.linuxcnc.org/media/kunena//attachments/legacy/files/sensors.txt](https://forum.linuxcnc.org/media/kunena//attachments/legacy/files/sensors.txt)
 
-[http://www.linuxcnc.org/images/fbfiles/images/sensors.jpg](http://www.linuxcnc.org/images/fbfiles/images/sensors.jpg)
+[https://forum.linuxcnc.org/media/kunena/attachments/legacy/images/sensors.jpg](https://forum.linuxcnc.org/media/kunena/attachments/legacy/images/sensors.jpg)
 
 ===== # Parameter Saver  ===
 
