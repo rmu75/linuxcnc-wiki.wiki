@@ -8,14 +8,14 @@
 
 ### Install the Elographics driver package
     From that same command line, type - 
-<pre>Modprobe elo</pre> 
+<pre>sudo modprobe elo</pre> 
 
     It should install and return you right back to the prompt 
 
 ### Installing the package " xinput-calibrator "
 
     Add the " sid " repository to /etc/apt/sources.list so that you can install the " xinput-calibrator " package.
-    If you dont do this, it will not find the package and will not be able to install it. 
+    If you don't do this, it will not find the package and will not be able to install it. 
     I typed these lines exactly as you see here -
 
 <pre>#USE STRICTLY FOR INSTALLING OR UPDATING XINPUT-CALIBRATOR
@@ -42,9 +42,9 @@ deb http.debian.net/debian sid main contrib non-free</pre>
 
     Now, you want to get some information about your touchscreen 
     From the command line, type - 
-<pre>$> cat /proc/bus/input/devices</pre>
+<pre>cat /proc/bus/input/devices</pre>
 
-    The result of this is that some information will be retrned to the screen. 
+    The result of this is that some information will be returned to the screen. 
 
     Look for your touchscreen's section and make note of the serial port being used.
 
@@ -106,7 +106,7 @@ Write these down and then edit the 99-elographics.conf file to reflect them in t
 ### Restart X or reboot and the touchscreen should work.
 
 <pre>I want to thank everyone that help me get through this on the Linuxcnc discussion forum. In no particular order - [ArcEye,](ArcEye,.html) cncbasher, [BigJohnT,](BigJohnT,.html) DaBit, EW57. 
-If I've fogotten someone, I apologize.
+If I've forgotten someone, I apologize.
 
 There you have it. I hope this helps someone retain the amount of hair I myself lost and avoid 
 the long term effects of the conclusions by avoiding slamming one's head into the wall repeatedly.</pre>
