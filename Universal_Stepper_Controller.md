@@ -44,8 +44,8 @@ I have also got it to work with the PCI4008A chip used on some PCI plug-in
 parallel port boards, and with SIIG PCI parallel ports.  The latter may have a configuration PROM on board
 that needs to be set for EPP mode using their DOS utility.  Contact elson@pico-systems.com for more info on this
 procedure.  The [NetMos](NetMos.html) 9805 parallel port chip does not perform EPP mode properly. SIIG PCI cards work, but SIIG's PCIe card
-(and others that use the Oxford OXPCIe952 chip, such as Startech and Rosewill) do not work.  The Syba PCIe card with the 
-[NetMos](NetMos.html) 9900 chip works fine.
+(and others that use the Oxford OXPCIe952 chip, such as Startech and Rosewill) do not work with older versions of LinuxCNC.  Latest versions of LinuxCNC since
+March, 2017 have this problem fixed.  The Syba PCIe card with the [NetMos](NetMos.html) 9900 or 9901 chip works fine.
 
 (I'll be glad to put LinuxCNC on your Dell desktop or Intel D525 motherboard.)
 
