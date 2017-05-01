@@ -45,10 +45,10 @@ I have also gotten it to work with the PCI4008A chip used on some PCI plug-in
 parallel port boards.  Watch out for Comp USA, as they sell several different
 PCI parallel port boards under the SAME SKU number, and they have different chips.
 The ITE8875F chip does not work.  The [NetMos](NetMos.html) NM9805 does not perform EPP mode
-properly. SIIG PCI parallel ports work well. Also, Dell motherboard parallel
+properly. SIIG PCI parallel ports work properly. Also, Dell motherboard parallel
 ports work well. SIIG PCI cards work, but SIIG's PCIe card
-(and others that use the Oxford OXPCIe952 chip, such as Startech and Rosewill) do not work.  The Syba PCIe card with the 
-[NetMos](NetMos.html) 9900 chip works fine.
+(and others that use the Oxford OXPCIe952 chip, such as Startech and Rosewill) do not work with older versions of LinuxCNC.  Latest versions of LinuxCNC since
+March, 2017 have this problem fixed.  The Syba PCIe card with the [NetMos](NetMos.html) 9900 or 9901 chip works fine.
 
 I have a diagnostic program (currently separate from LinuxCNC, available for download
 from the UPC web page at [http://pico-systems.com/univpwm.html](http://pico-systems.com/univpwm.html) , look for
