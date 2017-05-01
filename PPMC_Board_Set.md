@@ -7,9 +7,9 @@ The Digital I/O board has 17 opto-isolated digital inputs and positions where up
 
 This board set interfaces to the PC through an EPP parallel port. An IEEE-1284 compliant cable must be used. I have tested it with 2' through 15' cables.  I have never had a problem EVER with Dell motherboards. I have also seen the SMC37C665, 37C666 and 37C669 family of chips work fine. The Winbond W83977TF-AM chip on a Supero motherboard has also worked fine when set to EPP mode. The UMC chips have not worked at all, and the timing of the signals clearly demonstrates serious problems with the chip or the integration of the chip to the motherboard. Hopefully these are completely obsolete, and we won't be seeing them again.
 
-I have also gotten it to work with the PCI4008A chip used on some PCI plug-in parallel port boards. Watch out for Comp USA, as they sell several different PCI parallel port boards under the SAME SKU number, and they have different chips. The ITE8875F chip does not work. I have also tried the [NetMos](NetMos.html) board, and had no luck with that one, either. SIIG PCI parallel ports work well. These may have a configuration PROM on board that needs to be set for EPP mode using their DOS utility. Contact elson@pico-systems.com for more info on this procedure. SIIG PCI cards work, but SIIG's PCIe card
-(and others that use the Oxford OXPCIe952 chip, such as Startech and Rosewill) do not work.  They Syba PCIe card with the 
-[NetMos](NetMos.html) 9900 chip works fine.
+I have also gotten it to work with the PCI4008A chip used on some PCI plug-in parallel port boards. Watch out for Comp USA, as they sell several different PCI parallel port boards under the SAME SKU number, and they have different chips. The ITE8875F chip does not work. The [NetMos](NetMos.html) MCS9705 is known not to perform EPP mode correctly. SIIG PCI parallel ports work well. These may have a configuration PROM on board that needs to be set for EPP mode using their DOS utility. Contact elson@pico-systems.com for more info on this procedure. SIIG PCI cards work, but SIIG's PCIe card
+(and others that use the Oxford OXPCIe952 chip, such as Startech and Rosewill) do not work with older versions of LinuxCNC.  Latest versions of LinuxCNC since
+March, 2017 have this problem fixed.  They Syba PCIe card with the [NetMos](NetMos.html) 9900 or 9901 chip works fine.
 
 (I'll be glad to put LinuxCNC on your Dell desktop or Intel D525 motherboard to prevent these sorts of disasters.)
 
