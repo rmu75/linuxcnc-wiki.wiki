@@ -12,5 +12,4 @@ log of previous meetings is here: [http://meetlog.archivist.info/](http://meetlo
 Please add a link to pertinent info of your proposal, so others can research and understand what you are proposing. (eg. if you want to be release manager - how you would actually do the job) To further the discussion before the meeting send a message to the dev maillist with the title similar to: 'DISCUSS: my agenda item idea' changing my agenda item idea to an appropriate title. The meeting is for voting on an item - only a little discussion is allowed (approx max 15 mins per item).
 
 # Thank Chris Radek for hosting and administering cvs.linuxcnc.org and git.linuxcnc.org for so many years [jepler]
-# Move primary git to github and retire the signed-off-by procedure [jepler] PR41463 Add Edit > Delete menu item in frame bim
-
+# Move primary git to github and retire the signed-off-by procedure [jepler] [https://sourceforge.net/p/emc/mailman/message/35845586/](https://sourceforge.net/p/emc/mailman/message/35845586/)
