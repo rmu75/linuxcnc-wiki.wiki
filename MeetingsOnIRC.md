@@ -29,4 +29,4 @@ The process is as follows:
 
 ## Next meeting
 
-(nothing scheduled so far.)
+[Meeting201706](Meeting201706.html)
