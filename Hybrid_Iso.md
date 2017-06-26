@@ -7,8 +7,6 @@ There is an issue writing hybrid images to a usb using unetbootin/ubuntu's start
 ## Windows
 Download and install win32diskimager (free and open source) 
 
-CAUTION! : Sourceforge downloads come with non-optional nagware. There is a clause in the terms/conditions but generally there is no option to install/not install the additional nagware, it is installed by default.
-
 [http://sourceforge.net/projects/win32diskimager/](http://sourceforge.net/projects/win32diskimager/) 
 
 When you run it - you will get a screen like this.
