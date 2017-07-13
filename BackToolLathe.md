@@ -5,39 +5,7 @@
 
 ## # Axis .axisrc file settings.
 
-To display a rear tool lathe in Axis, create an .axisrc file in your home directory and place the following code.
-
-
-<pre>
-if lathe:
-    bind_axis("Down", "Up", 0)
-    def set_view_y(event=None):
-	widgets.view_z.configure(relief="link")
-	widgets.view_z2.configure(relief="link")
-	widgets.view_x.configure(relief="link")
-	widgets.view_y.configure(relief="sunken")
-	widgets.view_p.configure(relief="link")
-	vars.view_type.set(4)
-	o.reset()
-	glRotatef(90, 1, 0, 0)
-	glRotatef(90, 0, 1, 0)
-	if o.canon:
- 		mid = [(a+b)/2 for a, b in zip(o.canon.max_extents, o.canon.min_extents)]
- 		glTranslatef(-mid[0], -mid[1], -mid[2])
- 		size = [(a-b) for a, b in zip(o.canon.max_extents, o.canon.min_extents)]
- 		o.set_eyepoint_from_extents(size[0], size[2])
- 	else:
-		o.set_eyepoint(5.)
-	o.perspective = False
-	o.lat = -90
-	o.lon = 0
-	o.tkRedraw()
-  
-[TclCommands.set_view_y](TclCommands.set_view_y.html) = commands.set_view_y = set_view_y
-root_window.bind("v", commands.set_view_y)
-root_window.after_idle(commands.set_view_y)
-</pre>
-
+To display a rear tool lathe in Axis, add BACK_TOOL_LATHE = 1 to your DISPLAY section in the ini file.
 
 ## # Linuxcnc tool orientations & arcs
  
