@@ -1,3 +1,5 @@
+See also: [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?SpindleOrient](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?SpindleOrient)
+
 Here is what i use to get my spindle orientation to work with a coustom Mcode function and also work from ladder output at tool change time.
 see videos here
 <br><br>
