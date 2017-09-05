@@ -10,10 +10,10 @@ Debido a una disputa de marca, después de EMC 2.4 el proyecto va a ser llamado 
 [Official announcement](http://mid.gmane.org/4132D14768A44BE1A70DDE0F1F9B6FF2@AJDESKTOP) de los paquete precompilados y un Live CD para Ubuntu 10.04 LTS "Lucid Lynx"".
 ### Por que solo hay paquetes para 8.04 y 10.04 (OBSOLETO)
 Hemos elegido usar 8.04 y 10.04 porque estos son "long term support" (LTS). Si tu usas una version con un soporte largo, tu puedes estar seguro del soporte y de la seguridad que te brindara el equipo de Ubuntu durante 3-5 Años. Sin embargo, nosotros también aceptamos muy contentos y dariamos el host para las versiones de los usuarios/desarrolladores de <nowiki>LinuxCNC</nowiki> deseosos de contribuir con el proyecto.
-### Actualización de <nowiki>LinuxCNC</nowiki> desde Ubuntu 8.04 a 10.04 será removida
+### Actualización de <nowiki>LinuxCNC</nowiki> desde Ubuntu 8.04 a 10.04 será removida (OBSOLETO)
 Si tu usas el actualizador ubuntu para hacer la actualización desde 8.04 a 10.04, esto removerá los paquetes de <nowiki>LinuxCNC</nowiki>.  Despues de la actualizion, tu puedes instalar los nuevos paquetes para 10.04. En lugar de una actualización, nosotros recomendamos realizar una nueva instalacion de 10.04 para que su actual instalacion sobre 8.04 sea conservada; despumes de la instalación de 10.04 copie sus antiguos archivos de configuración y actualízalos de ser necesario. Este camino, si tu encuentras que los paquetes experimentales 10.04 no trabajan como esperas, simplemente puedes devolverte a trabajar con 8.04.
 
-## <nowiki>LinuxCNC</nowiki> 2.4.7 Publicada
+## <nowiki>LinuxCNC</nowiki> 2.4.7 Publicada (OBSOLETO)
 Version 2.4.7 of <nowiki>LinuxCNC</nowiki> is available. 
 La versión 2.4.7 de <nowiki>LinuxCNC</nowiki> esta disponible. [Released|View a list of changes in this release](Released|View_a_list_of_changes_in_this_release.html) [UpdatingTo2.4|Instructions on upgrading from 2.3.x to 2.4.x](UpdatingTo2.4|Instructions_on_upgrading_from_2.3.x_to_2.4.x.html)
 ----  
