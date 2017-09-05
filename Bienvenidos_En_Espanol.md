@@ -29,11 +29,9 @@
 * * [Case Studies|Ejemplos varios](Case_Studies|Ejemplos_varios.html) - ejemplos de maquinas bajo <nowiki>LinuxCNC</nowiki> (desactualizado; muchos enlaces inservibles)
 * [Documentation|Documentación](Documentation|Documentación.html)
 * * Los manuales en PDF:
-* ** [<nowiki>LinuxCNC</nowiki> Getting Started Guide (PDF) Very Short Guide](http://www.linuxcnc.org/docs/LinuxCNC_Getting_Started.pdf) Guía de inicio (PDF), <nowiki>LinuxCNC</nowiki> Una guía muy corta
-* ** [<nowiki>LinuxCNC</nowiki> User Manual (PDF)](http://linuxcnc.org/docs/LinuxCNC_User_Manual.pdf) [Manuel de l'utilisateur de LinuxCNC (French)](http://linuxcnc.org/docs/LinuxCNC_User_Manual_fr.pdf) 
-* ** [<nowiki>LinuxCNC</nowiki> Integrator Manual (PDF)](http://www.linuxcnc.org/docs/LinuxCNC_Integrator_Manual.pdf) [Manuel de l'intégrateur de LinuxCNC (French)](http://www.linuxcnc.org/docs/devel/LinuxCNC_Integrator_Manual_fr.pdf)
-* ** [<nowiki>LinuxCNC</nowiki> Developer Manual (PDF)](http://www.linuxcnc.org/docs/devel/LinuxCNC_Developer_Manual.pdf) <nowiki>LinuxCNC</nowiki> Manual de desarrollo (PDF)
-* ** [HAL User Manual (PDF)](http://www.linuxcnc.org/docs/HAL_User_Manual.pdf) [Manuel de HAL (French)](http://www.linuxcnc.org/docs/devel/HAL_User_Manual_fr.pdf)
+* * Manuales LinuxCNC 2.7.11: [http://www.linuxcnc.org/docs/2.7/](http://www.linuxcnc.org/docs/2.7/)
+* * Manuales LinuxCNC 2.6.13: [http://www.linuxcnc.org/docs/2.6/](http://www.linuxcnc.org/docs/2.6/)
+* * Pagina General de Manuales LinuxCNC: [http://www.linuxcnc.org/docs/](http://www.linuxcnc.org/docs/)
 * * El manual en HTML:
 * ** [http://www.linuxcnc.org/docs/](http://www.linuxcnc.org/docs/) - Sitio para documentación generada automáticamente
 * * [ClassicLadder](ClassicLadder.html) version 7.100 (<nowiki>LinuxCNC</nowiki> 2.1-<nowiki>LinuxCNC</nowiki> 2.2.9) online docs.
