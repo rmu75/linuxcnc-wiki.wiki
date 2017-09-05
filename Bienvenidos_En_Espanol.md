@@ -11,16 +11,16 @@
 # Tabla de contenido
 
 * [LinuxCNCVersion2|Acerca de LinuxCNC](LinuxCNCVersion2|Acerca_de_LinuxCNC.html) - Descripción
-* * [HardwareDesign|Diseños hardware](HardwareDesign|Diseños_hardware.html) Modelo de diseño de hardware de linuxcnc explicado
-* * [Released|Versiones](Released|Versiones.html) descripción de cambios en cada versión
+* * [HardwareDesign|Diseños hardware](HardwareDesign|Diseños_hardware.html) - Modelo de diseño de hardware de linuxcnc explicado
+* * [Released|Versiones](Released|Versiones.html) - descripción de cambios en cada versión
 * Empezando
 * * [Hardware Requirements|Requerimientos de hardware](Hardware_Requirements|Requerimientos_de_hardware.html) - que clase de PC se puede usar?
 * * [LinuxCNC Supported Hardware|Hardware soportado](LinuxCNC_Supported_Hardware|Hardware_soportado.html) - hardware que trabaja con <nowiki>LinuxCNC</nowiki>
-* * [Latency-test|Tests de latencia](Latency-test|Tests_de_latencia.html) - base de datos de rendimiento de tiempo real
-* * [Installing LinuxCNC|Instalacion de LinuxCNC](Installing_LinuxCNC|Instalacion_de_LinuxCNC.html) - como obtener el software
-* * [Buildbot -get pre official-release bugfixes](http://buildbot.linuxcnc.org/)
-* * [Install To [CompactFlash](Install_To_CompactFlash.html)](CompactFlash](Install_To_CompactFlash.html).html) instruction to install in solid state <nowiki>CompactFlash</nowiki> memory.
-* * [LinuxCNC_Pure_Simulator](LinuxCNC_Pure_Simulator.html) How to get the simulator version (no realtime)
+* * [Latency-test|Tests de latencia](Latency-test|Tests_de_latencia.html) - base de datos de rendimiento de maquinas bajo tiempo real
+* * [Installing LinuxCNC|Instalación de LinuxCNC](Installing_LinuxCNC|Instalación_de_LinuxCNC.html) - como obtener el software
+* * [Buildbot -get pre official-release bugfixes](http://buildbot.linuxcnc.org/) - sitio web con paquetes precompilados (master y versiones)
+* * [Install To [CompactFlash|Instalacion](CompactFlash|Instalacion.html) CompactFlash](Install_To_CompactFlash|Instalacion_CompactFlash.html) instrucciones para instalar en memorias de estado solido <nowiki>CompactFlash</nowiki>.
+* * [LinuxCNC_Pure_Simulator|Simulador puro](LinuxCNC_Pure_Simulator|Simulador_puro.html) Como obtener la versión de simulacion (no real-time; no usar en maquinaria real)
 * Introducción
 * * [Hardware Requirements](Hardware_Requirements.html) - Que clase de PC puedes usar?
 * * [LinuxCNC Supported Hardware](LinuxCNC_Supported_Hardware.html) - hardware que funciona con <nowiki>LinuxCNC</nowiki>
