@@ -1,33 +1,26 @@
 <html><img style="float:right" src="http://wiki.linuxcnc.org/uploads/screen_thumb.png"></html>
 # Bienvenidos al sitio web mantenido por la comunidad del proyecto <nowiki>LinuxCNC</nowiki>
-# Noticias
+# Noticia: el password para la wiki ha cambiado; Ver [BasicSteps](BasicSteps.html)
 # Actualizado a 2017-08-05
-## Publicado <nowiki>LinuxCNC</nowiki> 2.7.11 !
-Tenemos el placer de anunciar la publicación de <nowiki>LinuxCNC</nowiki> 2.7.11. El log de los cambios (hasta ver. 2.7.4)  esta disponible en la pagina de publicaciones [Released|Released](Released|Released.html). Las instrucciones para la actualización desde la version 2.4 las encontrará en la pagina [UpdatingTo2.5|UpdatingTo2.5](UpdatingTo2.5|UpdatingTo2.5.html), y la actualización desde 2.5 a 2.6 en [UpdatingTo2.6|UpdatingTo2.6](UpdatingTo2.6|UpdatingTo2.6.html). Otros updates no están aun documentados en esta wiki. 
-## Renovación del proyecto
-Debido a una disputa de marca, después de EMC 2.4 el proyecto pasa a llamarse <nowiki>LinuxCNC</nowiki> - Es un nombre largo, pero describe mejor el propio proyecto.
-## <nowiki>LinuxCNC</nowiki> sobre Ubuntu 10.04 Lucid Lynx (OBSOLETO)
-[Official announcement](http://mid.gmane.org/4132D14768A44BE1A70DDE0F1F9B6FF2@AJDESKTOP) de los paquete precompilados y un Live CD para Ubuntu 10.04 LTS "Lucid Lynx"".
-### Por que solo hay paquetes para 8.04 y 10.04 (OBSOLETO)
-Hemos elegido usar 8.04 y 10.04 porque estos son "long term support" (LTS). Si tu usas una version con un soporte largo, tu puedes estar seguro del soporte y de la seguridad que te brindara el equipo de Ubuntu durante 3-5 Años. Sin embargo, nosotros también aceptamos muy contentos y dariamos el host para las versiones de los usuarios/desarrolladores de <nowiki>LinuxCNC</nowiki> deseosos de contribuir con el proyecto.
-### Actualización de <nowiki>LinuxCNC</nowiki> desde Ubuntu 8.04 a 10.04 será removida (OBSOLETO)
-Si tu usas el actualizador ubuntu para hacer la actualización desde 8.04 a 10.04, esto removerá los paquetes de <nowiki>LinuxCNC</nowiki>.  Despues de la actualizion, tu puedes instalar los nuevos paquetes para 10.04. En lugar de una actualización, nosotros recomendamos realizar una nueva instalacion de 10.04 para que su actual instalacion sobre 8.04 sea conservada; despumes de la instalación de 10.04 copie sus antiguos archivos de configuración y actualízalos de ser necesario. Este camino, si tu encuentras que los paquetes experimentales 10.04 no trabajan como esperas, simplemente puedes devolverte a trabajar con 8.04.
+## Ultima versión publicada <nowiki>LinuxCNC</nowiki> 2.7.11 !
 
-## <nowiki>LinuxCNC</nowiki> 2.4.7 Publicada (OBSOLETO)
-Version 2.4.7 of <nowiki>LinuxCNC</nowiki> is available. 
-La versión 2.4.7 de <nowiki>LinuxCNC</nowiki> esta disponible. [Released|View a list of changes in this release](Released|View_a_list_of_changes_in_this_release.html) [UpdatingTo2.4|Instructions on upgrading from 2.3.x to 2.4.x](UpdatingTo2.4|Instructions_on_upgrading_from_2.3.x_to_2.4.x.html)
+
+
 ----  
 
 # Tabla de contenido
 
 * [LinuxCNCVersion2|Acerca de LinuxCNC](LinuxCNCVersion2|Acerca_de_LinuxCNC.html) - Descripción
-* * [Screenshots|Capturas de pantallas](Screenshots|Capturas_de_pantallas.html) - Varias imagénes de  <nowiki>LinuxCNC</nowiki> y programas relacionados.
-* * [OldReleases|Versiones antiguas](OldReleases|Versiones_antiguas.html) diferencias entre viejas versiones de <nowiki>LinuxCNC</nowiki> (horriblemente desactualizado)
-* * [Released 2.4.X](Released_2.4.X.html) diferencias entre versiones de 2.4.X
-* * [Released 2.5.X](Released_2.5.X.html) diferencias entre versiones de 2.5.X
-* * [UPDATING](UPDATING.html) lista de cambios incompatibles entre versiones publicadas (hasta 2.4.x)
-* * [UpdatingConfigurationsForDevelopmentVersions|Cambios en ficheros de configuración; versión desarrollo](UpdatingConfigurationsForDevelopmentVersions|Cambios_en_ficheros_de_configuración;_versión_desarrollo.html) cambios en ficheros de configuracion; rama "master".
-* * [RaspberryPi](RaspberryPi.html) Wiki que habla acerca de Raspberry Pi con <nowiki>LinuxCNC</nowiki> corriendo.
+* * [HardwareDesign|Diseños hardware](HardwareDesign|Diseños_hardware.html) Modelo de diseño de hardware de linuxcnc explicado
+* * [ReleasedVersiones](ReleasedVersiones.html) descripción de cambios en cada versión
+* Empezando
+* * [Hardware Requirements|Requerimientos de hardware](Hardware_Requirements|Requerimientos_de_hardware.html) - que clase de PC se puede usar?
+* * [LinuxCNC Supported Hardware|Hardware soportado](LinuxCNC_Supported_Hardware|Hardware_soportado.html) - hardware que trabaja con <nowiki>LinuxCNC</nowiki>
+* * [Latency-test|Tests de latencia](Latency-test|Tests_de_latencia.html) - base de datos de rendimiento de tiempo real
+* * [Installing LinuxCNC|Instalacion de LinuxCNC](Installing_LinuxCNC|Instalacion_de_LinuxCNC.html) - como obtener el software
+* * [Buildbot -get pre official-release bugfixes](http://buildbot.linuxcnc.org/)
+* * [Install To [CompactFlash](Install_To_CompactFlash.html)](CompactFlash](Install_To_CompactFlash.html).html) instruction to install in solid state <nowiki>CompactFlash</nowiki> memory.
+* * [LinuxCNC_Pure_Simulator](LinuxCNC_Pure_Simulator.html) How to get the simulator version (no realtime)
 * Introducción
 * * [Hardware Requirements](Hardware_Requirements.html) - Que clase de PC puedes usar?
 * * [LinuxCNC Supported Hardware](LinuxCNC_Supported_Hardware.html) - hardware que funciona con <nowiki>LinuxCNC</nowiki>
