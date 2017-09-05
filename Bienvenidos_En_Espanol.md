@@ -3,9 +3,9 @@
 # Noticias
 # Actualizado a 2017-08-05
 ## Publicado <nowiki>LinuxCNC</nowiki> 2.7.11 !
-Tenemos el placer de anunciar la publicación de <nowiki>LinuxCNC</nowiki> 2.7.11. El log de los cambios (hasta ver. 2.7.4)  esta disponible en la pagina de publicaciones [Released|Released](Released|Released.html). Las instrucciones para la actualización desde la version 2.4 las encontrará en la pagina [UpdatingTo2.5|UpdatingTo2.5](UpdatingTo2.5|UpdatingTo2.5.html), y la actualización desde 2.5 a 2.6 en [UpdatingTo2.6|UpdatingTo2.6](UpdatingTo2.6|UpdatingTo2.6.html). Otos updates no están documentados en esta wiki. 
+Tenemos el placer de anunciar la publicación de <nowiki>LinuxCNC</nowiki> 2.7.11. El log de los cambios (hasta ver. 2.7.4)  esta disponible en la pagina de publicaciones [Released|Released](Released|Released.html). Las instrucciones para la actualización desde la version 2.4 las encontrará en la pagina [UpdatingTo2.5|UpdatingTo2.5](UpdatingTo2.5|UpdatingTo2.5.html), y la actualización desde 2.5 a 2.6 en [UpdatingTo2.6|UpdatingTo2.6](UpdatingTo2.6|UpdatingTo2.6.html). Otros updates no están aun documentados en esta wiki. 
 ## Renovación del proyecto
-Debido a una disputa de marca, después de EMC 2.4 el proyecto va a ser llamado <nowiki>LinuxCNC</nowiki> - Es un nombre largo, pero describe mejor el propio proyecto.
+Debido a una disputa de marca, después de EMC 2.4 el proyecto pasa a llamarse <nowiki>LinuxCNC</nowiki> - Es un nombre largo, pero describe mejor el propio proyecto.
 ## <nowiki>LinuxCNC</nowiki> sobre Ubuntu 10.04 Lucid Lynx (OBSOLETO)
 [Official announcement](http://mid.gmane.org/4132D14768A44BE1A70DDE0F1F9B6FF2@AJDESKTOP) de los paquete precompilados y un Live CD para Ubuntu 10.04 LTS "Lucid Lynx"".
 ### Por que solo hay paquetes para 8.04 y 10.04 (OBSOLETO)
@@ -20,9 +20,9 @@ La versión 2.4.7 de <nowiki>LinuxCNC</nowiki> esta disponible. [Released|View a
 
 # Tabla de contenido
 
-* [LinuxCNCVersion2|About LinuxCNC](LinuxCNCVersion2|About_LinuxCNC.html) - Descripción
-* * [Screenshots](Screenshots.html) - Varias imagénes de  <nowiki>LinuxCNC</nowiki> y programas relacionados.
-* * [OldReleases](OldReleases.html) diferencias entre viejas versiones de <nowiki>LinuxCNC</nowiki>
+* [LinuxCNCVersion2|Acerca de LinuxCNC](LinuxCNCVersion2|Acerca_de_LinuxCNC.html) - Descripción
+* * [Screenshots|Capturas de pantallas](Screenshots|Capturas_de_pantallas.html) - Varias imagénes de  <nowiki>LinuxCNC</nowiki> y programas relacionados.
+* * [OldReleases|Versiones antiguas](OldReleases|Versiones_antiguas.html) diferencias entre viejas versiones de <nowiki>LinuxCNC</nowiki> (horriblemente desactualizado)
 * * [Released 2.4.X](Released_2.4.X.html) diferencian entre versiones de 2.4.X
 * * [Released 2.5.X](Released_2.5.X.html) diferencian entre versiones de 2.5.X
 * * [UPDATING](UPDATING.html) lista de cambios incompatibles entre versiones publicadas
