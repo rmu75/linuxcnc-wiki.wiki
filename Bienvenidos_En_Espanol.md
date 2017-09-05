@@ -21,6 +21,10 @@
 * * [Buildbot -get pre official-release bugfixes](http://buildbot.linuxcnc.org/) - sitio web con paquetes precompilados (master y versiones)
 * * [Install To [CompactFlash|Instalacion](CompactFlash|Instalacion.html) CompactFlash](Install_To_CompactFlash|Instalacion_CompactFlash.html) instrucciones para instalar en memorias de estado solido <nowiki>CompactFlash</nowiki>.
 * * [LinuxCNC_Pure_Simulator|Simulador puro](LinuxCNC_Pure_Simulator|Simulador_puro.html) Como obtener la versión de simulacion (no real-time; no usar en maquinaria real)
+* Enlaces
+* * [Tutorials|Tutores](Tutorials|Tutores.html) - Enlaces a tutoriales y guias de <nowiki>LinuxCNC</nowiki>
+* * [Videos](Videos.html) - <nowiki>LinuxCNC</nowiki> Maquinas controladas en accion
+* * [Case Studies|Ejemplos varios](Case_Studies|Ejemplos_varios.html) - ejemplos de maquinas bajo <nowiki>LinuxCNC</nowiki> (desactualizado; muchos enlaces inservibles)
 * Introducción
 * * [Hardware Requirements](Hardware_Requirements.html) - Que clase de PC puedes usar?
 * * [LinuxCNC Supported Hardware](LinuxCNC_Supported_Hardware.html) - hardware que funciona con <nowiki>LinuxCNC</nowiki>
