@@ -6,7 +6,7 @@
 Tenemos el placer de anunciar la publicación de <nowiki>LinuxCNC</nowiki> 2.7.11. El log de los cambios (hasta ver. 2.7.4)  esta disponible en la pagina de publicaciones [Released|Released](Released|Released.html). Las instrucciones para la actualización desde la version 2.4 las encontrará en la pagina [UpdatingTo2.5|UpdatingTo2.5](UpdatingTo2.5|UpdatingTo2.5.html), y la actualización desde 2.5 a 2.6 en [UpdatingTo2.6|UpdatingTo2.6](UpdatingTo2.6|UpdatingTo2.6.html). Otos updates no están documentados en esta wiki. 
 ## Renovación del proyecto
 Debido a una disputa de marca, después de EMC 2.4 el proyecto va a ser llamado <nowiki>LinuxCNC</nowiki> - Es un nombre largo, pero describe mejor el propio proyecto.
-== <nowiki>LinuxCNC</nowiki> sobre Ubuntu 10.04 Lucid Lynx (OBSOLETO)== 
+## <nowiki>LinuxCNC</nowiki> sobre Ubuntu 10.04 Lucid Lynx (OBSOLETO)
 [Official announcement](http://mid.gmane.org/4132D14768A44BE1A70DDE0F1F9B6FF2@AJDESKTOP) de los paquete precompilados y un Live CD para Ubuntu 10.04 LTS "Lucid Lynx"".
 ### Por que solo hay paquetes para 8.04 y 10.04 (OBSOLETO)
 Hemos elegido usar 8.04 y 10.04 porque estos son "long term support" (LTS). Si tu usas una version con un soporte largo, tu puedes estar seguro del soporte y de la seguridad que te brindara el equipo de Ubuntu durante 3-5 Años. Sin embargo, nosotros también aceptamos muy contentos y dariamos el host para las versiones de los usuarios/desarrolladores de <nowiki>LinuxCNC</nowiki> deseosos de contribuir con el proyecto.
