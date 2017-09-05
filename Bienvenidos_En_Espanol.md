@@ -23,10 +23,10 @@ La versión 2.4.7 de <nowiki>LinuxCNC</nowiki> esta disponible. [Released|View a
 * [LinuxCNCVersion2|Acerca de LinuxCNC](LinuxCNCVersion2|Acerca_de_LinuxCNC.html) - Descripción
 * * [Screenshots|Capturas de pantallas](Screenshots|Capturas_de_pantallas.html) - Varias imagénes de  <nowiki>LinuxCNC</nowiki> y programas relacionados.
 * * [OldReleases|Versiones antiguas](OldReleases|Versiones_antiguas.html) diferencias entre viejas versiones de <nowiki>LinuxCNC</nowiki> (horriblemente desactualizado)
-* * [Released 2.4.X](Released_2.4.X.html) diferencian entre versiones de 2.4.X
-* * [Released 2.5.X](Released_2.5.X.html) diferencian entre versiones de 2.5.X
-* * [UPDATING](UPDATING.html) lista de cambios incompatibles entre versiones publicadas
-* * [UpdatingConfigurationsForDevelopmentVersions](UpdatingConfigurationsForDevelopmentVersions.html) cambios incompatible en el maestro.
+* * [Released 2.4.X](Released_2.4.X.html) diferencias entre versiones de 2.4.X
+* * [Released 2.5.X](Released_2.5.X.html) diferencias entre versiones de 2.5.X
+* * [UPDATING](UPDATING.html) lista de cambios incompatibles entre versiones publicadas (hasta 2.4.x)
+* * [UpdatingConfigurationsForDevelopmentVersions|Cambios en ficheros de configuración; versión desarrollo](UpdatingConfigurationsForDevelopmentVersions|Cambios_en_ficheros_de_configuración;_versión_desarrollo.html) cambios en ficheros de configuracion; rama "master".
 * * [RaspberryPi](RaspberryPi.html) Wiki que habla acerca de Raspberry Pi con <nowiki>LinuxCNC</nowiki> corriendo.
 * Introducción
 * * [Hardware Requirements](Hardware_Requirements.html) - Que clase de PC puedes usar?
