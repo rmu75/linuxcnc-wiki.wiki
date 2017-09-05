@@ -1,5 +1,5 @@
 <html><img style="float:right" src="http://wiki.linuxcnc.org/uploads/screen_thumb.png"></html>
-# Bienvenidos a la sitio web mantenido por la comunidad de el proyecto <nowiki>LinuxCNC</nowiki>
+# Bienvenidos al sitio web mantenido por la comunidad de el proyecto <nowiki>LinuxCNC</nowiki>
 # Noticias
 ## el <nowiki>LinuxCNC</nowiki> 2.5.3 fue publicado!
 Nosotros tenemos el placer de anunciar la publicación de <nowiki>LinuxCNC</nowiki> 2.5.3. El log de los cambios esta disponible en la pagina de publicaciones [Released|Released](Released|Released.html). Las instrucciones para la actualizacion desde la version 2.4 las encontraras en la pagina [UpdatingTo2.5|UpdatingTo2.5](UpdatingTo2.5|UpdatingTo2.5.html).
