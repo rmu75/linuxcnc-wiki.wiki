@@ -12,7 +12,7 @@
 
 * [LinuxCNCVersion2|Acerca de LinuxCNC](LinuxCNCVersion2|Acerca_de_LinuxCNC.html) - Descripción
 * * [HardwareDesign|Diseños hardware](HardwareDesign|Diseños_hardware.html) Modelo de diseño de hardware de linuxcnc explicado
-* * [ReleasedVersiones](ReleasedVersiones.html) descripción de cambios en cada versión
+* * [Released|Versiones](Released|Versiones.html) descripción de cambios en cada versión
 * Empezando
 * * [Hardware Requirements|Requerimientos de hardware](Hardware_Requirements|Requerimientos_de_hardware.html) - que clase de PC se puede usar?
 * * [LinuxCNC Supported Hardware|Hardware soportado](LinuxCNC_Supported_Hardware|Hardware_soportado.html) - hardware que trabaja con <nowiki>LinuxCNC</nowiki>
