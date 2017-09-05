@@ -1,8 +1,10 @@
 <html><img style="float:right" src="http://wiki.linuxcnc.org/uploads/screen_thumb.png"></html>
 # Bienvenidos al sitio web mantenido por la comunidad del proyecto <nowiki>LinuxCNC</nowiki>
 # Noticia: el password para la wiki ha cambiado; Ver [BasicSteps](BasicSteps.html)
-# Actualizado a 2017-08-05
+## Actualizado a 2017-08-05
 ## Ultima versión publicada <nowiki>LinuxCNC</nowiki> 2.7.11 !
+## Esta pagina pretende seguir lo mas fielmente posible a la pagina equivalente en Ingles
+[pagina en ingles](http://wiki.linuxcnc.org/cgi-bin/wiki.pl)
 
 
 
@@ -23,24 +25,9 @@
 * * [LinuxCNC_Pure_Simulator|Simulador puro](LinuxCNC_Pure_Simulator|Simulador_puro.html) Como obtener la versión de simulacion (no real-time; no usar en maquinaria real)
 * Enlaces
 * * [Tutorials|Tutores](Tutorials|Tutores.html) - Enlaces a tutoriales y guias de <nowiki>LinuxCNC</nowiki>
-* * [Videos](Videos.html) - <nowiki>LinuxCNC</nowiki> Maquinas controladas en accion
+* * [Videos](Videos.html) -  Maquinas controladas por <nowiki>LinuxCNC</nowiki> en accion (desactualizado; muchos enlaces inservibles)
 * * [Case Studies|Ejemplos varios](Case_Studies|Ejemplos_varios.html) - ejemplos de maquinas bajo <nowiki>LinuxCNC</nowiki> (desactualizado; muchos enlaces inservibles)
-* Introducción
-* * [Hardware Requirements](Hardware_Requirements.html) - Que clase de PC puedes usar?
-* * [LinuxCNC Supported Hardware](LinuxCNC_Supported_Hardware.html) - hardware que funciona con <nowiki>LinuxCNC</nowiki>
-* * [Latency-test](Latency-test.html) - rendimiento de la base de datos de tiempo real.
-* * [Installing LinuxCNC](Installing_LinuxCNC.html) - Como puedo adquirir el software.
-* * [Buildbot -ve al ya casi liberado sitio oficial para bugfixes (Errores y corrección)](http://buildbot.linuxcnc.org/)
-* * [Install To [CompactFlash](Install_To_CompactFlash.html)](CompactFlash](Install_To_CompactFlash.html).html) instrucciones para instalar en una tarjeta Flash o <nowiki>CompactFlash</nowiki> memory.
-* * [LinuxCNC_Pure_Simulator](LinuxCNC_Pure_Simulator.html) como adquirir la versión de simulación (No es en tiempo real)
-* * [RaspbianXenomaiBuild](RaspbianXenomaiBuild.html) Como crear una imagen mínima tipo Raspbian con Xenomai y <nowiki>LinuxCNC</nowiki> instalado para Raspberry Pi.
-
-* Enlaces
-* * [Tutorials](Tutorials.html) - enlaces para tutoriales y guías para <nowiki>LinuxCNC</nowiki>
-* * [Videos](Videos.html) - <nowiki>LinuxCNC</nowiki> maquinas controladas en accion
-* * [Case Studies](Case_Studies.html) - Ejemplos de maquinas controladas por <nowiki>LinuxCNC</nowiki>
-
-* [Documentation](Documentation.html) Documentacion
+* [Documentation|Documentación](Documentation|Documentación.html)
 * * Los manuales en PDF:
 * ** [<nowiki>LinuxCNC</nowiki> Getting Started Guide (PDF) Very Short Guide](http://www.linuxcnc.org/docs/LinuxCNC_Getting_Started.pdf) Guía de inicio (PDF), <nowiki>LinuxCNC</nowiki> Una guía muy corta
 * ** [<nowiki>LinuxCNC</nowiki> User Manual (PDF)](http://linuxcnc.org/docs/LinuxCNC_User_Manual.pdf) [Manuel de l'utilisateur de LinuxCNC (French)](http://linuxcnc.org/docs/LinuxCNC_User_Manual_fr.pdf) 
