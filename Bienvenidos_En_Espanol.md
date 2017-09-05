@@ -2,13 +2,13 @@
 # Bienvenidos al sitio web mantenido por la comunidad del proyecto <nowiki>LinuxCNC</nowiki>
 # Noticias
 # Actualizado a 2017-08-05
-## el <nowiki>LinuxCNC</nowiki> 2.5.3 fue publicado!
-Nosotros tenemos el placer de anunciar la publicación de <nowiki>LinuxCNC</nowiki> 2.5.3. El log de los cambios esta disponible en la pagina de publicaciones [Released|Released](Released|Released.html). Las instrucciones para la actualizacion desde la version 2.4 las encontraras en la pagina [UpdatingTo2.5|UpdatingTo2.5](UpdatingTo2.5|UpdatingTo2.5.html).
+## Publicado <nowiki>LinuxCNC</nowiki> 2.7.11 !
+Tenemos el placer de anunciar la publicación de <nowiki>LinuxCNC</nowiki> 2.7.11. El log de los cambios (hasta ver. 2.7.4)  esta disponible en la pagina de publicaciones [Released|Released](Released|Released.html). Las instrucciones para la actualización desde la version 2.4 las encontrará en la pagina [UpdatingTo2.5|UpdatingTo2.5](UpdatingTo2.5|UpdatingTo2.5.html), y la actualización desde 2.5 a 2.6 en [UpdatingTo2.6|UpdatingTo2.6](UpdatingTo2.6|UpdatingTo2.6.html). Otos updates no están documentados en esta wiki. 
 ## Renovación del proyecto
-Debido a una disputa de la marca, después de EMC 2.4 el proyecto el proyecto va a ser referido como <nowiki>LinuxCNC</nowiki> - Es un nombre largo, pero que describe mejor el proyecto.
-## <nowiki>LinuxCNC</nowiki> sobre Ubuntu 10.04 Lucid Lynx
+Debido a una disputa de marca, después de EMC 2.4 el proyecto va a ser llamado <nowiki>LinuxCNC</nowiki> - Es un nombre largo, pero describe mejor el propio proyecto.
+== <nowiki>LinuxCNC</nowiki> sobre Ubuntu 10.04 Lucid Lynx (OBSOLETO)== 
 [Official announcement](http://mid.gmane.org/4132D14768A44BE1A70DDE0F1F9B6FF2@AJDESKTOP) de los paquete precompilados y un Live CD para Ubuntu 10.04 LTS "Lucid Lynx"".
-### Por que solo hay paquetes para 8.04 y 10.04
+### Por que solo hay paquetes para 8.04 y 10.04 (OBSOLETO)
 Hemos elegido usar 8.04 y 10.04 porque estos son "long term support" (LTS). Si tu usas una version con un soporte largo, tu puedes estar seguro del soporte y de la seguridad que te brindara el equipo de Ubuntu durante 3-5 Años. Sin embargo, nosotros también aceptamos muy contentos y dariamos el host para las versiones de los usuarios/desarrolladores de <nowiki>LinuxCNC</nowiki> deseosos de contribuir con el proyecto.
 ### Actualización de <nowiki>LinuxCNC</nowiki> desde Ubuntu 8.04 a 10.04 será removida
 Si tu usas el actualizador ubuntu para hacer la actualización desde 8.04 a 10.04, esto removerá los paquetes de <nowiki>LinuxCNC</nowiki>.  Despues de la actualizion, tu puedes instalar los nuevos paquetes para 10.04. En lugar de una actualización, nosotros recomendamos realizar una nueva instalacion de 10.04 para que su actual instalacion sobre 8.04 sea conservada; despumes de la instalación de 10.04 copie sus antiguos archivos de configuración y actualízalos de ser necesario. Este camino, si tu encuentras que los paquetes experimentales 10.04 no trabajan como esperas, simplemente puedes devolverte a trabajar con 8.04.
