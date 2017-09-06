@@ -3,7 +3,6 @@
 # Noticia: el password para la wiki ha cambiado; Ver [BasicSteps](BasicSteps.html)
 ## Actualizado a 2017-08-05
 ## Ultima versión publicada <nowiki>LinuxCNC</nowiki> 2.7.11 !
-## Esta pagina pretende seguir lo mas fielmente posible a la pagina equivalente en Ingles
 [pagina en ingles](http://wiki.linuxcnc.org/cgi-bin/wiki.pl)
 
 
@@ -32,13 +31,10 @@
 * * Manuales LinuxCNC 2.7.11: [http://www.linuxcnc.org/docs/2.7/](http://www.linuxcnc.org/docs/2.7/)
 * * Manuales LinuxCNC 2.6.13: [http://www.linuxcnc.org/docs/2.6/](http://www.linuxcnc.org/docs/2.6/)
 * * Pagina General de Manuales LinuxCNC: [http://www.linuxcnc.org/docs/](http://www.linuxcnc.org/docs/)
-* * El manual en HTML:
-* ** [http://www.linuxcnc.org/docs/](http://www.linuxcnc.org/docs/) - Sitio para documentación generada automáticamente
-* * [ClassicLadder](ClassicLadder.html) version 7.100 (<nowiki>LinuxCNC</nowiki> 2.1-<nowiki>LinuxCNC</nowiki> 2.2.9) online docs.
-* * [Authors](Authors.html) - Personas trabajano sobre la wiki (nota: nosotros siempre necesitamos mas personas)
+* * [Authors|Autores](Authors|Autores.html) - Personas trabajando en la wiki (nota: siempre necesitamos mas personas)
 * * Contribuir a la documentación formal de <nowiki>LinuxCNC</nowiki>:
-* ** [Translation](Translation.html) Traducción de la documentación <nowiki>LinuxCNC</nowiki>
-* ** [Internationalization](Internationalization.html) Traduciendo archivos po usando GUIs
+* ** [Translation|Traducciones](Translation|Traducciones.html) Traducción de la documentación <nowiki>LinuxCNC</nowiki>
+* ** [Internationalization|Internacionalizacion](Internationalization|Internacionalizacion.html) Traduccion de archivos .po usados por las GUIs
 * ** <nowiki>LinuxCNC</nowiki> V2.4 [BeyondWiki](BeyondWiki.html)
 * ** <nowiki>LinuxCNC</nowiki> V2.5 [BeyondWikiToo](BeyondWikiToo.html)
 * * [Pasos Basicos en Espanol](Pasos_Basicos_en_Espanol.html) Enseña como se puede editar la wiki para añadir nueva información.
