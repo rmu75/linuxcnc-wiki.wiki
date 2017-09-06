@@ -35,8 +35,7 @@
 * * Contribuir a la documentación formal de <nowiki>LinuxCNC</nowiki>:
 * ** [Translation|Traducciones](Translation|Traducciones.html) Traducción de la documentación <nowiki>LinuxCNC</nowiki>
 * ** [Internationalization|Internacionalizacion](Internationalization|Internacionalizacion.html) Traduccion de archivos .po usados por las GUIs
-* ** <nowiki>LinuxCNC</nowiki> V2.4 [BeyondWiki](BeyondWiki.html)
-* ** <nowiki>LinuxCNC</nowiki> V2.5 [BeyondWikiToo](BeyondWikiToo.html)
+* ** <nowiki>Informacion sobre la cadena de herramientas de documentacion LinuxCNC (toolchain)</nowiki> [BeyondWikiToo](BeyondWikiToo.html)
 * * [Pasos Basicos en Espanol](Pasos_Basicos_en_Espanol.html) Enseña como se puede editar la wiki para añadir nueva información.
 
 
