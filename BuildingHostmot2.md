@@ -35,6 +35,7 @@ for yourself, you need only build the one you want; If you're building for
 others, you must build all combinations)
 
 ------------------------------------------------------------------------
+
 The above description of this process was written by Jeff Epler in 2008. It's now 2013 and, after becoming interested in FPGAs, I thought I would try to perform this procedure myself. Below is a record of my experiences...
 
 1. First, and even before I decided to build the hostmot2 firmware, I installed the latest free version of the Xilinx software for 32 bit linux. To install this, you go to:
@@ -43,3 +44,24 @@ and download "Full Installer for Linux" The file I got was Xilinx_ISE_DS_Lin_14.
 
 2. sudo apt-get install ghdl
 
+------------------------------------------------------------------------
+
+(Added in 2017 by <nowiki>KimK</nowiki>)
+
+Matt didn't finish his story in 2013, and now I'm looking at the same thing in 2017. 
+
+I'm not sure if it's still necessary to install ghdl, but ghdl is no longer available in the standard repos, and hasn't been updated since 2014. 
+
+Here's an article on building ghdl from source: [Installing ghdl from source on Ubuntu 16.04](https://theintobooks.wordpress.com/2016/08/24/installing-ghdl-from-source-on-ubuntu-16-04/)
+
+There's also a ghdl PPA: [ghdl PPA on Launchpad](https://launchpad.net/~pgavin/+archive/ubuntu/ghdl)
+
+If the PPA is still available then it just changes step 2 above to: 
+
+    sudo add-apt-repository ppa:pgavin/ghdl
+    sudo apt-get update
+    sudo apt-get install ghdl
+
+
+(Maybe I'll post more updates later, or maybe I'll disappear too.)
+------------------------------------------------------------------------
