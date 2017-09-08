@@ -63,7 +63,7 @@ Here's a [list](https://github.com/tgingold/ghdl/tags) of all the tagged release
     v0.33  2015-Oct-23
     v0.31  2014-Jan-08
 
-There are .debs available in both v0.33 and v0.34, install them according to the appropriate readme using something like: 
+There are .debs available in v0.33, install them according to the appropriate readme using something like: 
     sudo dpkg --install ghdl_0.33-1ubuntu1_amd64.deb
 
 If you don't like the debs, Here's an article on building ghdl from source: [Installing ghdl from source on Ubuntu 16.04](https://theintobooks.wordpress.com/2016/08/24/installing-ghdl-from-source-on-ubuntu-16-04/)
