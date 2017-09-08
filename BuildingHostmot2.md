@@ -8,7 +8,7 @@ Start Xilinx ise according to the instructions
 Select Project > Source Control > Import
 
 For "Project file to import", browse to
-{EMC2}/src/hal/drivers/mesa-hostmot2/firmware/7i43/SOURCE/hostmot2_import.tcl
+    {linuxcnc-dev}/src/hal/drivers/mesa-hostmot2/firmware/7i43/SOURCE/hostmot2_import.tcl
 
 For "Directory to import to", select a new empty directory (you can create an
 empty one using the "folder with sparkle" icon)
@@ -68,6 +68,28 @@ There are .debs available in v0.33, install them according to the appropriate re
 
 If you don't like the debs, Here's an article on building ghdl from source: [Installing ghdl from source on Ubuntu 16.04](https://theintobooks.wordpress.com/2016/08/24/installing-ghdl-from-source-on-ubuntu-16-04/)
 
+To be continued...
+
+OK, I was able to install ghdl (on Mint 18.2) using the above deb, but I had to first install dependencies gnat-4.8(>=4.8.2) and libgnat-4.8(>=4.8.2). 
+I used the amd64 versions (on my main desktop, not running realtime LinuxCNC), but here they all are: 
+    [http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/gnat-4.8_4.8.2-8ubuntu3_amd64.deb](http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/gnat-4.8_4.8.2-8ubuntu3_amd64.deb)
+    [http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/libgnat-4.8_4.8.2-8ubuntu3_amd64.deb](http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/libgnat-4.8_4.8.2-8ubuntu3_amd64.deb)
+    [http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/gnat-4.8-base_4.8.2-8ubuntu3_i386.deb](http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/gnat-4.8-base_4.8.2-8ubuntu3_i386.deb)
+    [http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/libgnat-4.8_4.8.2-8ubuntu3_i386.deb](http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/libgnat-4.8_4.8.2-8ubuntu3_i386.deb)
+
+Install your two as above using: 
+    sudo dpkg --install gnat-4.8_4.8.2-8ubuntu3_amd64.deb
+    sudo dpkg --install libgnat-4.8_4.8.2-8ubuntu3_amd64.deb
+
+or: 
+    sudo dpkg --install gnat-4.8-base_4.8.2-8ubuntu3_i386.deb
+    sudo dpkg --install libgnat-4.8_4.8.2-8ubuntu3_i386.deb
+
+Funny thing, I already had gnat-4.9 and libgnat-4.9 installed from the repos (no 4.8 there), so it resulted in a downgrade. 
+If someone knows a way to get gnat-4.9 to work, please write something here. 
+The standard repos also offer gnat-5, but maybe that's a major upgrade with too many changes?
+
+To be continued...
 
 (Maybe I'll post more updates on my progress later, or maybe I'll disappear too.)
 ------------------------------------------------------------------------
