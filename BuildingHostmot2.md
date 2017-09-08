@@ -50,18 +50,24 @@ and download "Full Installer for Linux" The file I got was Xilinx_ISE_DS_Lin_14.
 
 Matt didn't finish his story in 2013, and now I'm looking at the same thing in 2017. 
 
-I'm not sure if it's still necessary to install ghdl, but ghdl is no longer available in the standard repos, and hasn't been updated since 2014. 
+I'm not sure if it's still necessary to install ghdl, but ghdl is no longer available in the standard repos. 
 
-Here's an article on building ghdl from source: [Installing ghdl from source on Ubuntu 16.04](https://theintobooks.wordpress.com/2016/08/24/installing-ghdl-from-source-on-ubuntu-16-04/)
+The version that was in the standard repos (from Sourceforge?) hasn't been updated since 2014. 
 
-There's also a ghdl PPA: [ghdl PPA on Launchpad](https://launchpad.net/~pgavin/+archive/ubuntu/ghdl)
+The homepage of ghdl (there called GHDL) is here: [http://ghdl.free.fr/](http://ghdl.free.fr/)
 
-If the PPA is still available then it just changes step 2 above to: 
+It links to a version on [GitHub](https://github.com/tgingold/ghdl) that is much more recent (2017) and seems to be frequently updated. There are several tagged releases there, the currently featured one is [v0.33](https://github.com/tgingold/ghdl/releases/tag/v0.33), although there's a new just-released [v0.34](https://github.com/tgingold/ghdl/releases/tag/v0.34)
 
-    sudo add-apt-repository ppa:pgavin/ghdl
-    sudo apt-get update
-    sudo apt-get install ghdl
+Here's a [list](https://github.com/tgingold/ghdl/tags) of all the tagged releases and their release dates (summary follows): 
+    v0.34  2017-Aug-15
+    v0.33  2015-Oct-23
+    v0.31  2014-Jan-08
+
+There are .debs available in both v0.33 and v0.34, install them according to the appropriate readme using something like: 
+    sudo dpkg --install ghdl_0.33-1ubuntu1_amd64.deb
+
+If you don't like the debs, Here's an article on building ghdl from source: [Installing ghdl from source on Ubuntu 16.04](https://theintobooks.wordpress.com/2016/08/24/installing-ghdl-from-source-on-ubuntu-16-04/)
 
 
-(Maybe I'll post more updates later, or maybe I'll disappear too.)
+(Maybe I'll post more updates on my progress later, or maybe I'll disappear too.)
 ------------------------------------------------------------------------
