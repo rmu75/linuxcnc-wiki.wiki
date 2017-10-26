@@ -2,7 +2,7 @@
 
 ## Overview
 
-This driver tries to provide an easy-to-expand framework for the connection of LinuxCNC to EtherCAT devices.
+This driver tries to provide an easy-to-expand framework for the connection of <nowiki>LinuxCNC</nowiki> to <nowiki>EtherCAT</nowiki> devices.
 Some of the often used Beckhoff devices like digital and analog I/O, encoder input and pulse train output
 are already supported just as the [Stöber](http://www.stoeber.de/ajax_en/ajax/produkte.php) MDS5000 series of servo drives.
 The driver is based on [IgH's EtherCAT master](http://www.etherlab.org/de/ethercat/index.php) and builds a
@@ -20,7 +20,7 @@ in the [forum](http://www.linuxcnc.org/index.php/english/component/kunena/?func=
 ### Currently supported devices
 
 * Bus coupler
-* * EK1100* - EtherCAT Coupler
+* * EK1100* - <nowiki>EtherCAT</nowiki> Coupler
 * Digital in
 * * EL1002 - 2-channel digital input terminal 24 V DC, 3 ms
 * * EL1004 - 4-channel digital input terminal 24 V DC, 3 ms
@@ -39,7 +39,7 @@ in the [forum](http://www.linuxcnc.org/index.php/english/component/kunena/?func=
 * * EL1124 - 4-channel digital input terminals 5 V DC
 * * EL1134 - 4-channel digital input terminals 12 V DC
 * * EL1144 - 4-channel digital input terminals 48 V DC
-* * EL1808* - HD EtherCAT Terminal, 8-channel digital input 24 V DC, 2-wire connection
+* * EL1808* - HD <nowiki>EtherCAT</nowiki> Terminal, 8-channel digital input 24 V DC, 2-wire connection
 * Digital out
 * * EL2002 - 2-channel digital output terminal 24 V DC, 0.5 A
 * * EL2004 - 4-channel digital output terminal 24 V DC, 0.5 A
@@ -52,7 +52,7 @@ in the [forum](http://www.linuxcnc.org/index.php/english/component/kunena/?func=
 * * EL2084 - 4-channel digital output terminal 24 V DC, negative switching
 * * EL2088 - 8-channel digital output terminal 24 V DC, negative switching
 * * EL2124 - 4-channel digital output terminal 5 V DC
-* * EL2808* - HD EtherCAT Terminal, 8-channel digital output 24 V DC, 0.5 A
+* * EL2808* - HD <nowiki>EtherCAT</nowiki> Terminal, 8-channel digital output 24 V DC, 0.5 A
 * Analog in, 2ch, 16 bits
 * * EL3102 - 2-channel analog input terminal -10 to +10 V, differential input, 16 bits
 * * EL3112 - 2-channel analog input terminal 0 to 20 mA, differential input, 16 bits
@@ -85,7 +85,7 @@ that is not supported yet und you like to support development for this device, j
 
 ## Installation
 
-If you are using the current LinuxCNC Distribution (LCNC 2.6 Debian Wheezy based at time
+If you are using the current <nowiki>LinuxCNC</nowiki> Distribution (LCNC 2.6 Debian Wheezy based at time
 of writing) the installation is pretty simple:
 
 * create a file "/etc/apt/sources.list.d/linuxcnc-mds.list":
@@ -102,7 +102,7 @@ of writing) the installation is pretty simple:
 * # ethercat slaves
   this sould show your connected slaves
 
-* start working with Ethercat enabled LinuxCNC
+* start working with Ethercat enabled <nowiki>LinuxCNC</nowiki>
 
 ## Building
 
