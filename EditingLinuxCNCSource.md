@@ -1,6 +1,6 @@
-Editing <nowiki>LinuxCNC</nowiki> Source
+# Editing <nowiki>LinuxCNC</nowiki> Source
 
-== Style conventions =
+## Style conventions
 
 Information can be found in the docs in the Developer's Section at [http://www.linuxcnc.org/docs,](http://www.linuxcnc.org/docs,) especially at [http://linuxcnc.org/docs/devel/html/code/style-guide.html](http://linuxcnc.org/docs/devel/html/code/style-guide.html)
 
