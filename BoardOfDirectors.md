@@ -1,4 +1,4 @@
-# The LinuxCNC Board of Directors
+# The <nowiki>LinuxCNC</nowiki> Board of Directors
 
 Current members:
 # Chris Radek
@@ -10,12 +10,12 @@ Current members:
 A Chairperson needs to be elected for the current Board of Directors
 
 The board of directors will: 
-# develop a LinuxCNC mission statement
+# develop a <nowiki>LinuxCNC</nowiki> mission statement
 # oversee the move towards GPL
 # persue GPL infringments, etc.
 # oversee relationships with business and industrial users.
 # maintain a prioritized list of features to be added
-# establish broad guidelines for testing and release of LinuxCNC
+# establish broad guidelines for testing and release of <nowiki>LinuxCNC</nowiki>
 # be responsible for selecting the sourceforge project admins.
 # use both bug and feature trackers at [SourceForge](SourceForge.html) to keep track of possible problems / extensions
 
@@ -27,7 +27,7 @@ to the [BoardElection](BoardElection.html) page.
 ## Board Business
 
 === Mailing list motion 17.01.2012 ==
-Motion by Jeff that we officially rename the project "LinuxCNC"
+Motion by Jeff that we officially rename the project "<nowiki>LinuxCNC</nowiki>"
 
 The board will post an announcement about the change in a timely
 fashion.
