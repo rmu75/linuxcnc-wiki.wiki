@@ -1,4 +1,4 @@
-## Getting the Beaglebone board to work for LinuxCNC development, the Easy Way
+## Getting the Beaglebone board to work for <nowiki>LinuxCNC</nowiki> development, the Easy Way
 
 I've prepared a complete root filesystem for the beaglebone with all
 batteries included to boot/run from a server. This is a bit different
@@ -15,8 +15,8 @@ The parts are:
 * Ubuntu 12.04 precise
 * the Xenomai 3.2.21 kernel installed
 * the Xenomai userland support installed
-* all packages required for linuxcnc installed
-* linuxcnc built ready to run ( arm335x-hal-pru-module branch)
+* all packages required for <nowiki>LinuxCNC</nowiki> installed
+* <nowiki>LinuxCNC</nowiki> built ready to run ( arm335x-hal-pru-module branch)
 
 All that needs to be done to run/develop on this platform is:
 
@@ -442,7 +442,7 @@ looks we're in business!
 
 <KARnote: While I succeeded in reproducing a network-booting system ala Michael's recipe, my system works for less than 5 minutes before becoming catatonic---no serial port or ethernet communication. It's been suggested this is occurring because I've been powering my <nowiki>BeagleBone</nowiki> via the microUSB port but I'm now powering it from a 5V supply via the 5V bayonet plug and still suffering the problem. I'm looking into it. 20130101>
 
-Before running LinuxCNC with a remote display works, you might have to do the following on the PC:
+Before running <nowiki>LinuxCNC</nowiki> with a remote display works, you might have to do the following on the PC:
 
 * $ sudo vi /etc/X11/xinit/xserverrc      # delete  '-nolisten tcp' from command line
 * reboot
@@ -567,6 +567,6 @@ If you've already used this filesystem, the offending file will contain a second
 * Error: happens when running halstreamer/halsampler and the user is not member of group 'kmem'
 : Solution: add user to group 'kmem', logout, login
 
-===== alternatve Xenomai Kernels for the [BeagleBone](BeagleBone.html) =====
+===== Alternatve Xenomai Kernels for the [BeagleBone](BeagleBone.html) =====
 
 I recently found this: [http://yapatel.org/wiki/index.php/Installing_Xenomai_on_a_beaglebone](http://yapatel.org/wiki/index.php/Installing_Xenomai_on_a_beaglebone) - no idea how good it works. -m
