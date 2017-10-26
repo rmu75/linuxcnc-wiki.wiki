@@ -5,7 +5,7 @@ If you have a 5I20 or 4I65 follow the Spartan2 directions instead. Most newer ME
 
 
 
-This is a guide showing how to generate a bitfile for your [MESA](http://www.mesanet.com/) boards running [HOSTMOT2](http://www.linuxcnc.org/docs/html/drivers/hostmot2.html) in [LINUXCNC](http://www.linuxcnc.org) or at least what I encountered along the way. My Linuxcnc was installed on Ubuntu 10.04 from the live CD install and this tutorial uses Xilinx Design Suite 14.5 on Linux. If you haven't already installed the Xilinx Design Suite you can download it [here](http://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools.html).
+This is a guide showing how to generate a bitfile for your [Mesa](http://www.mesanet.com/) boards running [HostMot2](http://www.linuxcnc.org/docs/html/drivers/hostmot2.html) in [LinuxCNC](http://www.linuxcnc.org) or at least what I encountered along the way. My <nowiki>LinuxCNC</nowiki> was installed on Ubuntu 10.04 from the live CD install and this tutorial uses Xilinx Design Suite 14.5 on Linux. If you haven't already installed the Xilinx Design Suite you can download it [here](http://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools.html).
 
 ## Launching Xilinx Design Suite 14.5
 
@@ -22,7 +22,7 @@ In this example I will be using the hostmot2 EPPHM2 firmware.
 You will need to choose:
 
 * The right project file (.xise) for your board
-* The right FPGA chip selected in the Top(XXX)HostMot2 file. ( where (XXX) could be: epp,epps,spi,usb,ether,serial,pci etc).
+* The right FPGA chip selected in the Top(XXX)<nowiki>HostMot2</nowiki> file. ( where (XXX) could be: epp,epps,spi,usb,ether,serial,pci etc).
 * The right ucf file assosciated with the top vhdl file. (The card specific project files do that for you)
 
 Otherwise you will get bit hash/mish mash in PCW's words.
