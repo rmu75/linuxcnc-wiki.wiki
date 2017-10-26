@@ -3,27 +3,26 @@
 <toc><br><br>
 
 
-## # Axis .axisrc file settings.
+## # Axis .axisrc File Settings.
 
 To display a rear tool lathe in Axis, add BACK_TOOL_LATHE = 1 to your DISPLAY section in the ini file.
 
-## # Linuxcnc tool orientations & arcs
+## # <nowiki>LinuxCNC</nowiki> Tool Orientations & Arcs
  
 
-Information on rear/back tool display linuxcnc
+Information on rear/back tool display in <nowiki>LinuxCNC</nowiki>
 
 ![tool_positions-FandB.png]({{ site.baseurl }}/images/tool_positions-FandB.png)
 
-the above image shows how the linuxcnc tools should be shown for current tool orientations (as of 2.5.x)
-the front tool display is the current orientations,
-the Rear / back tool post is what it should look like if implemented properly.
-also shown is Arc directions when programed and back plotted. 
+The above image shows how the <nowiki>LinuxCNC</nowiki> tools should be shown for current tool orientations (as of 2.5.x). 
+The front tool displays are the current orientations, the <nowiki>Back/Rear</nowiki> tool post is what it should look like if implemented properly.
+Also shown are arc directions when programmed and back plotted. 
 
 
-## # Fanuc like tool orientations & Arcs
+## # Fanuc-like Tool Orientations & Arcs
 
 ![tool_positions-FandB-fanuc2.png]({{ site.baseurl }}/images/tool_positions-FandB-fanuc2.png)
 
-if Linuxcnc is ever to to be updated to follow fanuc, mitsubishi, hass, or other larger industrial controls, the above is what should be implemented. 
-also shown is Arc directions when programed and back plotted. 
+if <nowiki>LinuxCNC</nowiki> is ever to to be updated to follow Fanuc, Mitsubishi, Hass, or other larger industrial controls, the above is what should be implemented. 
+Also shown are arc directions when programmed and back plotted. 
 
