@@ -61,7 +61,7 @@ RTAI comes with a kernel module, which disables all or certain SMI interrupt. Th
 
 ## # Configuring SMI on Hardy or Lucid (Ubuntu 8.04 or 10.04, any LiveCD installation newer than about 2008 (emc2-2.3.0))
 
-To make EMC actually load the module at startup, you need to edit a couple lines in /etc/linuxcnc/rtapi.conf (Or /etc/emc2/rtapi.conf on versions < 2.5). With a Run-in-place compiled version you will need to find a version in /usr/local/etc/{linuxcnc / emc2} instead. You can work out which one is being used by renaming them to see which one stops LinuxCNC starting.)
+To make EMC actually load the module at startup, you need to edit a couple lines in /etc/linuxcnc/rtapi.conf (Or /etc/emc2/rtapi.conf on versions < 2.5). With a Run-in-place compiled version you will need to find a version in /usr/local/etc/{linuxcnc / emc2} instead. You can work out which one is being used by renaming them to see which one stops <nowiki>LinuxCNC</nowiki> starting.)
 
 ;; rtapi.conf : <pre>
 #List of realtime kernel modules to be loaded
