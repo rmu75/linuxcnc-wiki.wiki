@@ -1,3 +1,5 @@
+## Note: <nowiki>LinuxCNC</nowiki> was previously known as EMC2
+
 # What is EMC2?
 
 EMC2 is software that runs on Linux, on most standard PCs, that can interpret G-code and run a CNC machine. It was originally developed on a milling machine, but support was added for lathes and many other types of machine. It can be used with mills, lathes, plasma cutters, routers, robots, and so on.
@@ -10,7 +12,7 @@ EMC2 is actively developed, so if you want to try the latest features you should
 
 # What is different about EMC2?
 
-The RCSlib (Real-time Control System) was replaced with libNML (Neutral Messaging Language) which is a pruned version with just the functionality needed to support the NML communications needed by EMC. The new libNML is part of the EMC2 code tree so it is no longer necessary to compile or include the original RCSlib. Some recent discussion on the IRC channel has lead to ideas as to how, in an ideal world we would implement the messaging layer within EMC2 ... as ideas form they are documented on the Emc2MessagingLayer page.
+The RCSlib (Real-time Control System) was replaced with libNML (Neutral Messaging Language) which is a pruned version with just the functionality needed to support the NML communications needed by EMC. The new libNML is part of the EMC2 code tree so it is no longer necessary to compile or include the original RCSlib. Some recent discussion on the IRC channel has lead to ideas as to how, in an ideal world we would implement the messaging layer within EMC2 ... as ideas form they are documented on the EMC2 [MessagingLayer](MessagingLayer.html) page.
 
 Other parts of the code have been pruned somewhat to remove abandoned, non-Linux, platforms (Windows-NT and Sun-OS) and code with licensing restrictions incompatible with the open source nature of the project.
 
@@ -20,5 +22,4 @@ Documentation of concepts and code are being given much greater attention so tha
 
 GPL license terms have been applied to the newly derived code. 
 
-There are Documents available online in PDF and HTML format. Go to the www.LinuxCNC.org homepage and click Documents, or just click here: [[www.LinuxCNC.org Documents](http://www.linuxcnc.org/content/view/5/5/lang,english/)]
-
+Documents are available online. Go to the www.<nowiki>LinuxCNC</nowiki>.org homepage and click Documents, or just click here: [http://www.linuxcnc.org/docs/](http://www.linuxcnc.org/docs/)
