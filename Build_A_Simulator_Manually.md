@@ -1,4 +1,4 @@
-|| This wiki page is inaccurate and outdated.  Instead of modifying this wiki page, create github pull requests for the official documentation on building LinuxCNC.  You can read the current version of the compilation instructions here: [http://linuxcnc.org/docs/master/html/code/building-linuxcnc.html](http://linuxcnc.org/docs/master/html/code/building-linuxcnc.html) ||
+|| This wiki page is inaccurate and outdated.  Instead of modifying this wiki page, create github pull requests for the official documentation on building <nowiki>LinuxCNC</nowiki>.  You can read the current version of the compilation instructions here: [http://linuxcnc.org/docs/master/html/code/building-linuxcnc.html](http://linuxcnc.org/docs/master/html/code/building-linuxcnc.html) ||
 
 [Compilar el simulador manualmente](Compilar_el_simulador_manualmente.html)
 
@@ -78,7 +78,7 @@ Now you can compile with the command
 Add following to your path (such as .profile)
     export PATH=$PATH:[path to the linuxcnc dir]/linuxcnc/scripts
 
-Linuxcnc can now be started with the command
+<nowiki>LinuxCNC</nowiki> can now be started with the command
     ../scripts/linuxcnc
 
 Don't forget to use a simulator configuration (sim tree in the config selector).
