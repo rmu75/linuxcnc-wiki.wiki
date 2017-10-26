@@ -51,5 +51,5 @@ It seems redundant to measure the same axis twice, with two encoders.
 But often that gives significantly better results than using a single encoder.
 Whether it is two different kinds of sensor -- gyro, accelerometer, GPS [http://quadcopter.wordpress.com/2010/02/08/taking-a-break/].
 Or two identical sensors in two different locations, one with accuracy but bad latency, the other with good (low) latency but bad accuracy:
-Bob Pease, "What's All This P-I-D Stuff, Anyhow?"[http://electronicdesign.com/content.aspx?topic=what-s-all-this-p-i-d-stuff-anyhow-6131]
+Bob Pease, "What's All This P-I-D Stuff, Anyhow?"[http://www.electronicdesign.com/analog/whats-all-p-i-d-stuff-anyhow]
 
