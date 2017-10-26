@@ -1,9 +1,8 @@
-# Linuxcnc Bitfiles for MESA [HostMot2](HostMot2.html) Spartan2 boards
+# <nowiki>LinuxCNC</nowiki> Bitfiles for Mesa <nowiki>HostMot2</nowiki> Spartan2 boards
 
+If you have a 5I20 or 4I65 you are in the right place, otherwise, follow the directions for the other newer mesa cards.
 
-If you have a 5I20 or 4I65 you are in the right place otherwise follow the directions for the other newer mesa cards.
-
-This is a step by step guide showing how to install xilinx and make bitfiles for your <b>Spartan2 (5I20, 4I65)</b> [MESA](http://www.mesanet.com/) boards running running [HOSTMOT2](http://www.linuxcnc.org/docs/html/drivers/hostmot2.html) in [LINUXCNC](http://www.linuxcnc.org) or at least what I encountered along the way. 
+This is a step by step guide showing how to install xilinx and make bitfiles for your <b>Spartan2 (5I20, 4I65)</b> [Mesa](http://www.mesanet.com/) boards running running [HostMot2](http://www.linuxcnc.org/docs/html/drivers/hostmot2.html) in [LinuxCNC](http://www.linuxcnc.org) or at least what I encountered along the way. 
 
 Bitfiles for other boards should be built with Xilinx ISE 14.5 or greater which is covered in another tutorial. This software was installed on Ubuntu 10.04 from the live CD install.		
 
