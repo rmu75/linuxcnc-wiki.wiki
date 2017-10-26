@@ -2,7 +2,7 @@ The [BeagleBone](BeagleBone.html) is an ARM development board based on the TI AM
 
 [http://beagleboard.org/bone](http://beagleboard.org/bone)
 
-Work is underway to port LinuxCNC to the [BeagleBone](BeagleBone.html) platform, using the PRU co-processors for software-based stepgen, and a Xenomai kernel for reasonable real-time latency.
+Work is underway to port <nowiki>LinuxCNC</nowiki> to the [BeagleBone](BeagleBone.html) platform, using the PRU co-processors for software-based stepgen, and a Xenomai kernel for reasonable real-time latency.
 
 Additional information can be found on the following pages:
 
