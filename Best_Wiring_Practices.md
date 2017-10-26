@@ -6,7 +6,7 @@ When I built my first CNC machine, I didn't have a cabinet and really ran nothin
 
 When I built my second machine, I thought I would do a neater job of things and I made a metal drawer that would slide into a computer rack and mounted all my components to it.  I carefully bundled all the wires together.  I even used zip tie squares to hold the wiring to the enclosure.  It sure was purdey!
 
-Then I decided, I would make a series of tutorials on how to locate an input pin, write the G-Code and everything else related to setting up a touch off plate for the new guys and gals out there trying to figure all this stuff out.  It was during this exercise that I learned my neat and pretty wiring job was not conducive to a properly operating CNC Machine.  I discovered this when I was trying to run a G38.2 linear probe command and it would stop and some random position along the way.  I would restart it and it would stop again.  I had to run the commands several times before the probe command would finally complete.  I knew that something wasn't right, so I made a video and posted the question to the LinuxCNC forums.  Within a few hours, a couple of folks on the forum had given me enough information to understand what was going on.  A HUGE thank you goes to [ArcEye](ArcEye.html) and Andy Pugh for all the advice and suggestions they gave me.  The culprit it seemed was noise.
+Then I decided, I would make a series of tutorials on how to locate an input pin, write the G-Code and everything else related to setting up a touch off plate for the new guys and gals out there trying to figure all this stuff out.  It was during this exercise that I learned my neat and pretty wiring job was not conducive to a properly operating CNC Machine.  I discovered this when I was trying to run a G38.2 linear probe command and it would stop and some random position along the way.  I would restart it and it would stop again.  I had to run the commands several times before the probe command would finally complete.  I knew that something wasn't right, so I made a video and posted the question to the <nowiki>LinuxCNC</nowiki> forums.  Within a few hours, a couple of folks on the forum had given me enough information to understand what was going on.  A HUGE thank you goes to [ArcEye](ArcEye.html) and Andy Pugh for all the advice and suggestions they gave me.  The culprit it seemed was noise.
 
 So what is noise.  Electrical noise comes from a couple of things.  First is EMI (Electromagnetic Interference) caused by current flowing through wires and the second is electrical mechanical noise cause by physical switches bouncing when they open or close.  Both of these conditions can cause you problems with the daily operation of your CNC machine.  The mechanical noise can be dealt with pretty easily, but the EMI noise on the other hand requires a little work to help reduce and prevent it.  The guidelines that follow are some things that you can do to reduce this problem.  Before we get to the list of things to do, let's first discuss a little more what EMI is.
 
@@ -18,7 +18,7 @@ Now that we know what EMI is and the effects that it can have let's discuss what
 
 '''AC Line Voltage'''
 
-The AC that you use can inject noise into your power supplies and other equipment.  If you have motors running on the same circuit for example, can create noise on the line if it is running on the same circuit as your CNC components.  RF signals can also be superimposed onto AC line voltage.  Years ago, this fact was exploited in some home entertainment systems to provide music to a remote speaker over the AC line.  In-line filters are made to attenuate (reduce or block) this type of noise from the AC line voltage before it is run into your equipment.  AC Line Filters can be found at electronic supply houses.  LinuxCNC forum user lead_injection recommends Medical Grade filters as they have the lowest leakage current.
+The AC that you use can inject noise into your power supplies and other equipment.  If you have motors running on the same circuit for example, can create noise on the line if it is running on the same circuit as your CNC components.  RF signals can also be superimposed onto AC line voltage.  Years ago, this fact was exploited in some home entertainment systems to provide music to a remote speaker over the AC line.  In-line filters are made to attenuate (reduce or block) this type of noise from the AC line voltage before it is run into your equipment.  AC Line Filters can be found at electronic supply houses.  <nowiki>LinuxCNC</nowiki> forum user lead_injection recommends Medical Grade filters as they have the lowest leakage current.
 
 '''PSU's (Power Supply Units)'''
 
@@ -149,7 +149,7 @@ Mechanical Noise happens when mechanical contacts open and close, as in a switch
 
 :2. Debouncing a switch with HAL
 
-:The hardware abstraction layer (HAL) of LinuxCNC has a Debounce component.  The Debounce component has a single input pin and a single output pin.  Its job is to look at the input and to send the output after a programmed delay time.  The Debounce HAL component will be covered in a separate tutorial when we create a touchoff plate for the CNC machine. More information can be found for the Debounce component by visiting the following URLs:
+:The hardware abstraction layer (HAL) of <nowiki>LinuxCNC</nowiki> has a Debounce component.  The Debounce component has a single input pin and a single output pin.  Its job is to look at the input and to send the output after a programmed delay time.  The Debounce HAL component will be covered in a separate tutorial when we create a touchoff plate for the CNC machine. More information can be found for the Debounce component by visiting the following URLs:
 
 :http://linuxcnc.org/docs/html/hal/rtcomps.html#sec:Debounce and [http://linuxcnc.org/docs/html/man/man9/debounce.9.html](http://linuxcnc.org/docs/html/man/man9/debounce.9.html)
 
@@ -173,9 +173,9 @@ So, what should you document?  The list that follows probably should be the mini
 
 '''Additional Information'''
 
-:1. LinuxCNC and Machine Related Questions
+:1. <nowiki>LinuxCNC</nowiki> and Machine Related Questions
 
-:Additional Information and help can be found by using the LinuxCNC forums.  If you are not a member of these forums, I encourage you to join.  Please visit:
+:Additional Information and help can be found by using the <nowiki>LinuxCNC</nowiki> forums.  If you are not a member of these forums, I encourage you to join.  Please visit:
 
 :http://linuxcnc.org/index.php/english/forum/index
 
@@ -195,7 +195,7 @@ So, what should you document?  The list that follows probably should be the mini
 
 '''Acknowledgements'''
 
-I would like to thank the following people from the LinuxCNC forums for their input on this tutorial.  It is with their help I am able to give you the information contained herein.
+I would like to thank the following people from the <nowiki>LinuxCNC</nowiki> forums for their input on this tutorial.  It is with their help I am able to give you the information contained herein.
 
 Andy Pugh - Arc Eye - Clive S. - Jake - lead_injection - Peter Ommen
 
