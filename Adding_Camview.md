@@ -48,15 +48,15 @@ Example config for mplayer:
 
 
 
-# Adding camview-emc to Linuxcnc
+# Adding camview-emc to <nowiki>LinuxCNC</nowiki>
 
 camview-emc is modified version of camview. If you already have camview installed from the Google sources it will conflict with the installation of camview-emc.
 
-If you are using Linuxcnc packages for Ubuntu (10.04 or 8.04) just add the proper camview repository sources to your sources.list file.
+If you are using <nowiki>LinuxCNC</nowiki> packages for Ubuntu (10.04 or 8.04) just add the proper camview repository sources to your sources.list file.
 
 ### Add the repository
 
-If you are using Linuxcnc packages for Ubuntu (10.04 or 8.04) just add the proper camview repository sources to your sources.list file.
+If you are using <nowiki>LinuxCNC</nowiki> packages for Ubuntu (10.04 or 8.04) just add the proper camview repository sources to your sources.list file.
 
 Use a text editor to modify the text in your /etc/apt/sources.list file.
 
