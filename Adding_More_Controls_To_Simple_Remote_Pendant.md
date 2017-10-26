@@ -19,7 +19,7 @@ This article was originally written for EMC versions that did not support o<file
 In this example we have added some new features to the Simple Remote Pendant.  Machines are different and operators are different.  You would most likely modify these setting to match the way you work but they do show some of the  many options you have.
  
 
-The original article has become quite dated and is replaced with a newer version for LinuxCNC 2.5 or above.
+The original article has become quite dated and is replaced with a newer version for <nowiki>LinuxCNC</nowiki> 2.5 or above.
 
 # BELOW IS UNDER CONSTRUCTION AND MAY CONTAIN ERRORS POST PROBLEM ON FORUM!
 
