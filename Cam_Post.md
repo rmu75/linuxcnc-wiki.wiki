@@ -37,20 +37,17 @@ Mill:
 
 ## # Cam<html></html>works
 
-Camworks Post for LinuxCNC 2.4+
-V1.0.2<br>
-Non Random tool change machines
-upload:linuxcnc-camworks.rar<br>
-For Machiens with Random tool changers
-upload:linuxcnc-camworks_random.rar<br>
-unzipp in to \CAMWorksData\CAMWorks(version)\Posts<br>
+Camworks Post for <nowiki>LinuxCNC</nowiki> 2.4+ V1.0.2<br>
+Non Random tool change machines upload:linuxcnc-camworks.rar<br>
+For Machines with Random tool changers upload:linuxcnc-camworks_random.rar<br>
+Unzip to \CAMWorksData\CAMWorks(version)\Posts<br>
 
 Test file parts & Output Code<br>
 NOTE:Not updated with 1.0.2<br>
 upload:EMC2-Post-CAMWORKS.zip<br>
 
 Camworks Post info:<br>
-Post for machines running LinuxCNC<br>
+Post for machines running <nowiki>LinuxCNC</nowiki><br>
 Milling Post Only!
 
 
@@ -71,7 +68,7 @@ Functions Available:
 #G10 L20 Support.
 #Axis Support, 4=A, 5=B indexing only
 
-Nown Issues:
+Knwn Issues:
 #No G61 option Support : To be added as post option
 #5 axis Simultaneous to be tested
 
@@ -99,7 +96,7 @@ unzipp in \CAMWorksData\CAMWorks2009\Posts
 
 ( Available from [http://www.vectric.com](http://www.vectric.com) )
 <BR><BR>
-LinuxCNC post processors for Vectric cut2D and cut3D
+<nowiki>LinuxCNC</nowiki> post processors for Vectric cut2D and cut3D
 by cncbasher
 <BR><BR>
 Metric version: upload:Linuxcnc_mm.pp
@@ -117,11 +114,11 @@ Both versions: upload:ventric-linuxcnc-posts.zip
 
 <BR><BR>
 
-LinuxCNC post processors that i have changed are in this file -> HEEKSCNC folder Mai 2013 upload:heekscnc.zip
+<nowiki>LinuxCNC</nowiki> post processors that I have changed are in this file -> HEEKSCNC folder Mai 2013 upload:heekscnc.zip
 <BR>
-i use the 0.18 version on  ubuntu 10.04 there is a pre DEB pack in the download area of CAD and CNC
+I use the 0.18 version on ubuntu 10.04 there is a pre DEB pack in the download area of CAD and CNC
 
-then under "/usr/lib/ " there is a folder heekscnc wher the files belong that are in the ZIP 
+then under "/usr/lib/ " there is a folder heekscnc where the files belong that are in the ZIP 
 
 have fun 
 <BR><BR><BR><BR>
