@@ -1,6 +1,6 @@
     <b> Using linuxcncrsh:</b>
 
-  Include the following line in a .hal file that is loaded by your LinuxCNC installation at startup.
+  Include the following line in a .hal file that is loaded by your <nowiki>LinuxCNC</nowiki> installation at startup.
 
   loadusr linuxcncrsh {-- --port <port number> --name <server name> --connectpw <password>
                   --enablepw <password> --sessions <max sessions> -ini<inifile>}
@@ -15,12 +15,12 @@
   With -- -ini <inifile>, uses inifile instead of emc.ini. Double dashes are needed in front of all options, except the last -ini.
 
   When testing linuxcncrsh for the first time, none of the options are essential, so the line
-  loadusr linuxcncrsh appended to the end of your .hal file is sufficient to load the linuxcncrsh service when LinuxCNC is started.
-  Note you can start the LinuxCNC session interactively, or from a local or remote terminal session using /usr/bin/linuxcnc. 
-  You interact with the LinuxCNC session via the linuxcncrsh service from a remote terminal, using Telnet <server> <port>, where server is the 
-  name (or IP address) of  the machine running LinuxCNC. The default port is 5007, so a typical usage is telnet mycnc.local 5007.
+  loadusr linuxcncrsh appended to the end of your .hal file is sufficient to load the linuxcncrsh service when <nowiki>LinuxCNC</nowiki> is started.
+  Note you can start the <nowiki>LinuxCNC</nowiki> session interactively, or from a local or remote terminal session using /usr/bin/linuxcnc. 
+  You interact with the <nowiki>LinuxCNC</nowiki> session via the linuxcncrsh service from a remote terminal, using Telnet <server> <port>, where server is the 
+  name (or IP address) of  the machine running <nowiki>LinuxCNC</nowiki>. The default port is 5007, so a typical usage is telnet mycnc.local 5007.
 
-  There are six optional commands supported by linuxcncrsh, where the commands set and get are followed by LinuxCNC
+  There are six optional commands supported by linuxcncrsh, where the commands set and get are followed by <nowiki>LinuxCNC</nowiki>
   specific sub-commands. Commands and most parameters are not case sensitive. The exceptions are 
   passwords, file paths and text strings.
 
@@ -69,12 +69,12 @@ The supported <b>commands</b> are as follows:
   
   ==> <b>Get</b> <==
   
-  The get command includes one of the LinuxCNC sub-commands, described below and
+  The get command includes one of the <nowiki>LinuxCNC</nowiki> sub-commands, described below and
   zero or more additional parameters. 
   
   ==> <b>Set</b> <==
   
-  The set command inclides one of the LinuxCNC sub-commands, described below and
+  The set command inclides one of the <nowiki>LinuxCNC</nowiki> sub-commands, described below and
   one or more additional parameters.
   
   ==> <b>Quit</b> <==
@@ -83,7 +83,7 @@ The supported <b>commands</b> are as follows:
   
   ==> <b>Shutdown</b> <==
   
-  The shutdown command tells LinuxCNC to shutdown before quitting the connection. This
+  The shutdown command tells <nowiki>LinuxCNC</nowiki> to shutdown before quitting the connection. This
   command may only be issued if the Hello has been successfully negotiated and the
   connection has control of the CNC (see enable sub-command below). This command
   has no parameters.
@@ -140,12 +140,12 @@ Supported Get and Set <b>sub-commands</b> are:
   Returns the string value of <var> in section <section>, in EMC_INIFILE
 
 ;<b>debug {<new value>}</b>:
-  With get, returns the integer value of EMC_DEBUG, from LinuxCNC. Note that
+  With get, returns the integer value of EMC_DEBUG, from <nowiki>LinuxCNC</nowiki>. Note that
   it may not be true that the local EMC_DEBUG variable here (in linuxcncrsh and
-  the GUIs that use it) is the same as the EMC_DEBUG value in LinuxCNC. This
-  can happen if LinuxCNC is started from one .ini file, and the GUI is started
+  the GUIs that use it) is the same as the EMC_DEBUG value in <nowiki>LinuxCNC</nowiki>. This
+  can happen if <nowiki>LinuxCNC</nowiki> is started from one .ini file, and the GUI is started
   with another that has a different value for DEBUG.
-  With set, sends a command to LinuxCNC to set the new debug level,
+  With set, sends a command to <nowiki>LinuxCNC</nowiki> to set the new debug level,
   and sets the EMC_DEBUG global here to the same value. This will make
   the two values the same, since they really ought to be the same.
 
@@ -164,18 +164,18 @@ Supported Get and Set <b>sub-commands</b> are:
   wait forever.
 
 ;<b>update (none) | none | auto</b>:
-  With no arg, forces an update of the LinuxCNC status. With "none", doesn't
+  With no arg, forces an update of the <nowiki>LinuxCNC</nowiki> status. With "none", doesn't
   cause an automatic update of status with other emc_ words. With "auto",
   makes emc_ words automatically update status before they return values.
 
 ;<b>error</b>:
-  Returns the current LinuxCNC error string, or "ok" if no error.
+  Returns the current <nowiki>LinuxCNC</nowiki> error string, or "ok" if no error.
 
 ;<b>operator_display</b>:
-  Returns the current LinuxCNC operator display string, or "ok" if none.
+  Returns the current <nowiki>LinuxCNC</nowiki> operator display string, or "ok" if none.
 
 ;<b>operator_text</b>:
-  Returns the current LinuxCNC operator text string, or "ok" if none.
+  Returns the current <nowiki>LinuxCNC</nowiki> operator text string, or "ok" if none.
 
 ;<b>time</b>:
   Returns the time, in seconds, from the start of the epoch. This starting
@@ -340,7 +340,7 @@ Supported Get and Set <b>sub-commands</b> are:
 
 ;<b>user_linear_units</b>:
   Returns "inch", "mm", "cm", or "custom", for the
-  corresponding native user linear units of the LinuxCNC trajectory
+  corresponding native user linear units of the <nowiki>LinuxCNC</nowiki> trajectory
   level. This is obtained heuristically, based on the
   EMC_TRAJ_STAT::linearUnits numerical value of user units per mm.
   Something close to 0.03937 is deemed "inch", 1.000 is "mm", 0.1 is
@@ -348,7 +348,7 @@ Supported Get and Set <b>sub-commands</b> are:
 
 ;<b>user_angular_units</b>:
   Returns "deg", "rad", "grad", or "custom" for the corresponding native
-  user angular units of the LinuxCNC trajectory level. Like with linear units,
+  user angular units of the <nowiki>LinuxCNC</nowiki> trajectory level. Like with linear units,
   this is obtained heuristically.
 
 ;<b>display_linear_units</b>:
