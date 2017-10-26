@@ -1,4 +1,4 @@
-When LinuxCNC 2.7+ is built "--with-realtime=uspace", it is possible to use gdb, including for debugging hardware drivers.  However, realtime guarantees are lost when using a debugger on rtapi_app.  With older versions, the same instructions apply for "--enable-simulator", except that hardware drivers are not built so they are not debuggable.
+When <nowiki>LinuxCNC</nowiki> 2.7+ is built "--with-realtime=uspace", it is possible to use gdb, including for debugging hardware drivers.  However, realtime guarantees are lost when using a debugger on rtapi_app.  With older versions, the same instructions apply for "--enable-simulator", except that hardware drivers are not built so they are not debuggable.
 
 First, (re)build linuxcnc:
     % ./configure --with-realtime=uspace; make
