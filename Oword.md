@@ -5,7 +5,7 @@ This page will become a comprehensive reference page for <nowiki>LinuxCNC</nowik
 ## # Introduction
 The O word was devised by Ken Lerman as a way to implement several branching routines into the <nowiki>LinuxCNC</nowiki> interpreter.  By using the O word a gcode programmer can build subroutines, loops, and conditionals while taking advantage of the interpreter's use of variables and computation. 
 <br>
-The canonical documentation for O-words is in the <nowiki>LinuxCNC</nowiki> documentation:  [http://linuxcnc.org/docs/html/gcode/main/#SECTION00500000000000000000].  As clarifications and documentation improvements made on this page are incorporated in the official documentation, they should be removed from this page.
+The canonical documentation for O-words is in the <nowiki>LinuxCNC</nowiki> documentation: [http://linuxcnc.org/docs/html/gcode/o-code.html](http://linuxcnc.org/docs/html/gcode/o-code.html).  As clarifications and documentation improvements made on this page are incorporated in the official documentation, they should be removed from this page.
 ## # Notes
 
 * Each of these control blocks begins with an Onnnnn word.  That makes easier for the parser to know what it is doing and isn't a problem for the user.  I have to admit, though, that writing "callsub Onnnnn" seems more natural than writing "Onnnnn callsub".
