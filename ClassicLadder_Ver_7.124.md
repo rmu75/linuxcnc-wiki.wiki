@@ -1,7 +1,7 @@
 # Classicladder Ver 7.124 documentation
 # While under development version
 <toc><br><br>
-This page was considered current as of Jan of 2009.The most current docs are in the linuxcnc manual now <br>
+This page was considered current as of Jan of 2009.The most current docs are in the <nowiki>LinuxCNC</nowiki> manual now <br>
 This page documents the features and workings of [ClassicLadder ver 7.124](ClassicLadder_ver_7.124.html) available in 2.3 <br>
 For info about the earlier release click here (version 7.100) -> [ClassicLadder<br>](ClassicLadder<br>.html)
 <br>
