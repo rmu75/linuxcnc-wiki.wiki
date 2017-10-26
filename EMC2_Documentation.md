@@ -1,1 +1,1 @@
-Moved to [http://linuxcnc.org/docview/](http://linuxcnc.org/docview/)
+Moved to [http://linuxcnc.org/docs/](http://linuxcnc.org/docs/)
