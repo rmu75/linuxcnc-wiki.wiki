@@ -1,6 +1,6 @@
-# LinuxCNC 2.5.x with Ubuntu 10.4 inside a virtualbox
+# <nowiki>LinuxCNC</nowiki> 2.5.x with Ubuntu 10.4 inside a virtualbox
 
-This is just a hint für using Virtualbox 4.x and Ubuntu 10.4 with <b>Virtualbox guest additions</b>.
+This is just a hint for using Virtualbox 4.x and Ubuntu 10.4 with <b>Virtualbox guest additions</b>.
 
 For Ubuntu 10.4 it is required to load the guest additions different and not from the 
 
