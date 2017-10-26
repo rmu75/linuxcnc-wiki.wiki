@@ -1,4 +1,4 @@
-* This is for EMC V2.3 and you must see [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UPDATING](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UPDATING) prior to trying to use this with a later version of LinuxCNC.
+* This is for EMC V2.3 and you must see [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UPDATING](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?UPDATING) prior to trying to use this with a later version of <nowiki>LinuxCNC</nowiki>.
 
 
 This is the starting of simple documentation for a 5 axes gantry configuration machine.
