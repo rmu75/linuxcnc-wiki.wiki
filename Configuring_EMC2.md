@@ -1,3 +1,9 @@
+Marked for Deletion Oct 2017. <br>
+Replaced by [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Configuring_LinuxCNC](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Configuring_LinuxCNC) <br>
+Super-administrator please delete this entry anytime after Dec 31, 2017. Thanks! <br>
+<br>
+<br>
+
 ## Configuring EMC2
 
 * First copy one of the sample config directories from /etc/emc2/sample-configs/ to ~/emc2/configs/ or follow the instructions under [CustomizingConfigsOnUbuntu](CustomizingConfigsOnUbuntu.html)
