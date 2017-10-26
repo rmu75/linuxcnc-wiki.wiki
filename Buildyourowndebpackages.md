@@ -1,7 +1,7 @@
 # How to build your own .deb packages
 
 
-I sometimes need to change something in the source code of linuxcnc to make it fit for some special purpose that I find I need.
+I sometimes need to change something in the source code of <nowiki>LinuxCNC</nowiki> to make it fit for some special purpose that I find I need.
 
 Remembering the changes made and reproducibly being able to apply them even after years can get tricky. After all, forgetting little details in only human.
 
@@ -16,7 +16,7 @@ First get the source from git to the directory linuxcnc-mydevel
     git branch --track v2.5_branch origin/v2.5_branch
     git checkout v2.5_branch
 
-Then edit the source, try out your stuff, compile and run linuxcnc in-place until your are satisfied with your changes and everything works.
+Then edit the source, try out your stuff, compile and run <nowiki>LinuxCNC</nowiki> in-place until your are satisfied with your changes and everything works.
 
 Then write something useful into the changelog
     dch
