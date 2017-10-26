@@ -16,12 +16,12 @@ TODO
 
 # Step #2: install the modified camview-emc
 
-* Add the following files to your LinuxCNC configuration directory
+* Add the following files to your <nowiki>LinuxCNC</nowiki> configuration directory
 * * upload:cam.ui
 * * upload:camview-emc-f1oat.py 
 * * upload:camview.cfg
 
-# Step #3: integrate with your LinuxCNC GUI
+# Step #3: integrate with your <nowiki>LinuxCNC</nowiki> GUI
 
 * Gmoccapy integration
 :Add the following lines in your .ini file
