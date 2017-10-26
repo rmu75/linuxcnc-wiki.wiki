@@ -3,7 +3,7 @@
 
 ## # About this page
 ### # Purpose
-This page is a place for users to contribute HAL components and other LinuxCNC/HAL-related information in the hope that they will be useful to others.
+This page is a place for users to contribute HAL components and other <nowiki>LinuxCNC</nowiki>/HAL-related information in the hope that they will be useful to others.
 See also: [ContributedHalFiles](ContributedHalFiles.html)
 
 ### # How to add your component
@@ -18,22 +18,22 @@ First, install the <tt>linuxcnc-dev</tt> (sudo apt-get install linuxcnc-dev) and
 <tt>chmod 755 component.py && sudo cp component.py /usr/local/bin/component</tt>
 
 * Userspace component ending in .comp or .c:
-* *LinuxCNC versions 2.6.n and earlier:
+* *<nowiki>LinuxCNC</nowiki> versions 2.6.n and earlier:
 * *<tt>sudo comp --install --userspace component.comp</tt>
-* *LinuxCNC versions 2.7.0 onwards
+* *<nowiki>LinuxCNC</nowiki> versions 2.7.0 onwards
 * *<tt>sudo halcompile --install --userspace component.comp</tt>
 * Realtime component ending in .comp or .c (including kinematics files)
-* *LinuxCNC versions 2.6.n and earlier:
+* *<nowiki>LinuxCNC</nowiki> versions 2.6.n and earlier:
 * *<tt>sudo comp --install component.comp</tt>
-* *LinuxCNC versions 2.7.0 onwards:
+* *<nowiki>LinuxCNC</nowiki> versions 2.7.0 onwards:
 * *<tt>sudo halcompile --install component.comp</tt> (versions 2.7 and later)
 ### # Legal
-Clearly label each submission with its license.  Submissions hosted on linuxcnc.org must be as free or freer than emc2.  This means approximately that they have a license accepted under the [Debian Free Software Guidelines](http://en.wikipedia.org/wiki/Debian_Free_Software_Guidelines).  GPL and LGPL are two examples of permitted licenses.  "Free For Noncommercial Use" is an example of a non-permitted license.
+Clearly label each submission with its license.  Submissions hosted on linuxcnc.org must be as free or freer than </nowiki>LinuxCNC</nowiki>.  This means approximately that they have a license accepted under the [Debian Free Software Guidelines](http://en.wikipedia.org/wiki/Debian_Free_Software_Guidelines).  GPL and LGPL are two examples of permitted licenses.  "Free For Noncommercial Use" is an example of a non-permitted license.
 
 * For all types of file, include the standard license block indicated by the license being used.
 * For ".c" components, also specify <tt>MODULE_LICENSE("...");</tt>.
-* For ".comp" components compatible with EMC2.1 and later, also specify <tt>MODULE_LICENSE("...");</tt>.
-* For ".comp" components compatible with EMC2.2 and later, also specify <tt>license "...";</tt>
+* For ".comp" components compatible with <nowiki>LinuxCNC</nowiki> (EMC2.1 and later), also specify <tt>MODULE_LICENSE("...");</tt>.
+* For ".comp" components compatible with <nowiki>LinuxCNC</nowiki> (EMC2.2 and later), also specify <tt>license "...";</tt>
 ## # User Contributed Components
 ### # Realtime Components
 ## # Hardware Drivers
