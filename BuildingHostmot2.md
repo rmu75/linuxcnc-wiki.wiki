@@ -71,7 +71,7 @@ If you don't like the debs, Here's an article on building ghdl from source: [Ins
 To be continued...
 
 OK, I was able to install ghdl (on Mint 18.2) using the above deb, but I had to first install dependencies gnat-4.8(>=4.8.2) and libgnat-4.8(>=4.8.2). 
-I used the amd64 versions (on my main desktop, not running realtime LinuxCNC), but here they all are: 
+I used the amd64 versions (on my main desktop, not running realtime <nowiki>LinuxCNC</nowiki>), but here they all are: 
     [http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/gnat-4.8_4.8.2-8ubuntu3_amd64.deb](http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/gnat-4.8_4.8.2-8ubuntu3_amd64.deb)
     [http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/libgnat-4.8_4.8.2-8ubuntu3_amd64.deb](http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/libgnat-4.8_4.8.2-8ubuntu3_amd64.deb)
     [http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/gnat-4.8-base_4.8.2-8ubuntu3_i386.deb](http://mirrors.kernel.org/ubuntu/pool/universe/g/gnat-4.8/gnat-4.8-base_4.8.2-8ubuntu3_i386.deb)
