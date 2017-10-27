@@ -2,7 +2,7 @@
 
 While an axis is in motion, <nowiki>LinuxCNC</nowiki> sends commands for the current position.  We call this the commanded position.  It is where the axis is supposed to be.  Whenever a drive receives a velocity command it takes time for it to get up to that velocity and move to the commanded position.  The difference between commanded and actual is following error.  Commanded and actual position ought to be the same for an ideal machine.  Inertia and such get in the way and add to following error.
 
-<nowiki>LinuxCNCC</nowiki> checks to see whether the commanded position is within range of the actual position. If this error is out of range, you get an error message something like:
+<nowiki>LinuxCNC</nowiki> checks to see whether the commanded position is within range of the actual position. If this error is out of range, you get an error message something like:
 
 <tt> Joint 0 following error. </tt>
 
