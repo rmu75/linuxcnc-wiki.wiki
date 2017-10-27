@@ -5,7 +5,7 @@
 ## # Overview
 Hello from the [Ann Arbor Mech Shop](http://www.a2mechshop.com/)!
 
-This page documents an example of a working servo motor based gantry plasma machine with a torch height controller (THC).  Linuxcnc version 2.5.0pre2 is used as control software and Gladevcp is used for the THC controls and other user interface buttons in Axis.  All configuration files are included in this document, and are the actual, working files.  The goal is to share information and lessons learned in the hope that it will save other users time and tribulation.
+This page documents an example of a working servo motor based gantry plasma machine with a torch height controller (THC).  <nowiki>LinuxCNC</nowiki> version 2.5.0pre2 is used as control software and Gladevcp is used for the THC controls and other user interface buttons in Axis.  All configuration files are included in this document, and are the actual, working files.  The goal is to share information and lessons learned in the hope that it will save other users time and tribulation.
 
 There are several defining aspects to this machine setup:
 
