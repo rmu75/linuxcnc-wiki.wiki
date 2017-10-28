@@ -3,12 +3,16 @@
 <toc><br><br>
 
 
-## # Axis .axisrc File Settings.
+## # Axis / Gremlin Preview
 
 To display a rear tool lathe in Axis, add BACK_TOOL_LATHE = 1 to your DISPLAY section in the ini file.
 
 ## # <nowiki>LinuxCNC</nowiki> Tool Orientations & Arcs
  
+When Lathe was first implemented on LinuxCNC the tool orientations were implemented from a Fanuc diagram. But it was not realised that the 
+diagram was for a back-toolpost lathe. Unfortunately this means that the LinuxCNC orientations are mirrored relative to Fanuc (and most other
+lathes) This is unfortunate but hard to fix without breaking existing configs. As it only requires tool-table changes and has no effect on G-code
+it probably isn't a major issue. 
 
 Information on rear/back tool display in <nowiki>LinuxCNC</nowiki>
 
