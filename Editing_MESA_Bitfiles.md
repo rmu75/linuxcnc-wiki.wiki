@@ -13,7 +13,7 @@ Open terminal and type <b>sudo su</b> to run as root.
 Navigate to the directory <b><nowiki>/opt/Xilinx/14.5/ISE_DS</nowiki></b> or where you installed Xilinx Design Suite.
 
 Type in: <b>source settings32.sh</b> which came with the Design Suite to set up the environment.
-Launch the program from the terminal by typing: ise 
+Launch the program from the terminal by typing: <b>ise</b> 
 The Application should launch.
 
 ## Things to know
