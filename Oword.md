@@ -487,6 +487,7 @@ m2
 As of 17 Mar 2014, gearcap round over (when it fits)
 As of 20 Mar 2014, fixed cw bug symmetry,gt->ge
 As of 29 Mar 2014, fixed interference ginc->cap
+AS of 11 Jan 2018, new version of this coming soon
 
 <pre>
 %
@@ -507,6 +508,7 @@ As of 29 Mar 2014, fixed interference ginc->cap
 (Joseph Peitz 2014, MAR8, added roundover to toothtop, {and cutterdiam/3} )
 (Joseph Peitz 2014, MAR28, fixed ginc interference with roundover)
 (email: joseph.peitz@makeitlabs.com)
+11 Jan 2018 Note, new version of this program coming soon.
 
 o413 sub
 (this subroutine draws one whole gear tooth with cap if it fits and one gap)
