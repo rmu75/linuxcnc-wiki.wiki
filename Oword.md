@@ -506,6 +506,7 @@ AS of 14 Jan 2018, bug fixes, added spokes
 (Joseph Peitz 2014, MAR28, fixed ginc interference with roundover)
 (email: joseph.peitz@makeitlabs.com)
 (2018 JAN 14 fixed bugs, added spokes)
+(2018 Feb 9 added hub support)
 
 (this method is not particularly good for making gears:)
 (1. chips collect in the trough leaves a rough finish)
@@ -514,11 +515,93 @@ AS of 14 Jan 2018, bug fixes, added spokes
 (    in  T6061 aluminum, .134 thick plate, 5/64 endmill)
 (4. ...and probably still some bugs....)
 
-(subroutine: draws one whole gear tooth with no gap)
+o621 sub
+(draw pie shape quadrants over the gear leaving "spokes" in between)
+(makes pointy pieces or round ended pieces)
+(compensation to be made by adjusting spokelength and/or thick)
+(the third parameter controls spoke length)
+(parms: xloc,yloc,baseradius,scutdiam,numspokes,spokethick,spoketaper,extrahub,ginc)
+#<xloc> = #1
+#<yloc> = #2
+#<sradius>=#3
+#<scutdiam>=#4
+#<numspokes> =  #5 (2 < numspokes < 17 w thickness below, if you need more spokes,they'll have to be thinner) 
+#<spokethick> = [#6 +#<scutdiam>/2]
+#<spoketaper>=#7
+#<extrahub>=#8 (this one is +,-, or zero)
+#<sginc>=#9
+#<spassesneeded>=#10
+#<scuttingfeed>= #11
+#<scuttingdepth>= #12
+(#<spokethick> is half of the thickness passed in)
+#<innie> = 0 (fillet position???)
+o622 if [#<extrahub> lt 0]
+#<innie>= 1
+#<extrahub> = [-#<extrahub>]
+o622 endif
+(this routine compensates spoke length, might need to change it)
+#<spokelength> =[SQRT[ [#<sradius>-#<scutdiam>/2]-#<spokethick>]**2 +[#<spokethick>]**2](#<sradius>-#<scutdiam>/2]-#<spokethick>]**2_+[#<spokethick>]**2.html) (relative to gear center)
+#<quadrantsize> = [360/#<numspokes>]
+#<firstorigin> = [#<quadrantsize>/2]
+#<originlength> = [SQRT[#<spokethick>+#<spoketaper>]**2+[[#<spokethick>+#<spoketaper>]/tan[#<firstorigin>](#<spokethick>+#<spoketaper>]**2+[[#<spokethick>+#<spoketaper>]/tan[#<firstorigin>.html)**2]] (relative to gear center)
+#<currentquadrant> = #<quadrantsize>
+#<firstcut>= [atan[#<spokethick>]/[#<spokelength>]]
+o612 if [#<extrahub> ne 0]
+#<originlength> = [SQRT[#<spokethick>+#<spoketaper>+#<extrahub>]**2+[#<spokethick>+#<extrahub>]**2](#<spokethick>+#<spoketaper>+#<extrahub>]**2+[#<spokethick>+#<extrahub>]**2.html) (relative to gear center)
+#<spokelength> = [#<spokelength> - #<extrahub>]
+#<firstorigin> = [atan [#<spokethick>+#<spoketaper>]/[#<originlength>]]
+#<secondorigin> = [#<currentquadrant> - #<firstorigin>]
+#<hereiamx>= [#<xloc>+cos[#<firstorigin>]*[#<originlength>]]
+#<hereiamy>= [#<yloc>+sin[#<firstorigin>]*[#<originlength>]]
+#<hereiamchord>= [SQRT[[#<xloc>+cos[#<secondorigin>]*[#<originlength>]([#<xloc>+cos[#<secondorigin>]*[#<originlength>.html)-#<hereiamx>]**2 +[#<yloc>+sin[#<secondorigin>]*[#<originlength>](#<yloc>+sin[#<secondorigin>]*[#<originlength>.html)-#<hereiamy>]**2]]
+#<hereiamangle>=[[+#<secondorigin>-#<firstorigin>]/2] 
+#<ray>= [#<hereiamchord>/[2*tan[#<hereiamangle>]]]
+#<chordangle>= atan[#<yloc>+[sin[#<secondorigin>]]*#<originlength>-#<hereiamy>]/[#<xloc>+[cos[#<secondorigin>]]*#<originlength>-#<hereiamx>]
+#<sideangle>= atan[#<yloc>+[sin[#<firstcut>]]*#<spokelength>-#<hereiamy>]/[#<xloc>+[cos[#<firstcut>]]*#<spokelength>-#<hereiamx>]
+o613 if [#<sideangle> gt 360]
+  #<sideangle> = [#<sideangle>- 360]
+o613 endif
+#<sideangle>= [#<sideangle> + 90]
+#<chordangle> = [#<chordangle> - #<sideangle>](#<chordangle>_-_#<sideangle>.html)
+#<ray>= [#<ray> + [#<hereiamchord>/2]*[tan[#<chordangle>]]]
+o612 else
+#<secondorigin> = #<firstorigin>
+o612 endif
+#<secondcut>= [#<currentquadrant>-#<firstcut>]
+(begin drawing  pie pieces here)
+o610 while [#<currentquadrant> lt [360+#<quadrantsize>]]
+g0 f100 x[#<xloc>+cos[#<firstorigin>+#<sginc>]*[#<originlength>]] y[#<yloc>+sin[#<firstorigin>+#<sginc>]*[#<originlength>]]
+    #302 = 0
+o405 while  [#302 lt #<spassesneeded>]
+    #302 = [#302 + 1]
+g1 f#<scuttingfeed> z[0.0 - #302*#<scuttingdepth>] (plunge)
+g1 x[#<xloc>+cos[#<firstcut>+#<sginc>]*#<spokelength>] y[#<yloc>+sin[#<firstcut>+#<sginc>]*#<spokelength>]
+g3 x[#<xloc>+cos[#<secondcut>+#<sginc>]*#<spokelength>] y[#<yloc>+sin[#<secondcut>+#<sginc>]*#<spokelength>] i [#<xloc>] j [#<yloc>]
+g1 x[#<xloc>+cos[#<secondorigin>+#<sginc>]*[#<originlength>]] y[#<yloc>+sin[#<secondorigin>+#<sginc>]*[#<originlength>]]
+o611 if [#<extrahub> ne 0]
+#<hereiamx>= [#<xloc>+cos[#<firstorigin>+#<sginc>]*[#<originlength>]]
+#<hereiamy>= [#<yloc>+sin[#<firstorigin>+#<sginc>]*[#<originlength>]]
+o623 if [#<innie> eq 1]
+g3 x[#<hereiamx>] y[#<hereiamy>] i [#<xloc>+#<ray>*[cos[#<hereiamangle>+#<firstorigin>+#<sginc>]]] j [#<yloc>+#<ray>*[sin[#<hereiamangle>+#<firstorigin>+#<sginc>]]]
+o623 else
+g2 x[#<hereiamx>] y[#<hereiamy>] i [#<xloc>] j [#<yloc>]
+o623 endif
+o611 endif
+o405 endwhile
+g0 f100 z0.25 
+#<currentquadrant> = [#<currentquadrant> + #<quadrantsize>]
+#<firstorigin> = [#<firstorigin> + #<quadrantsize>]
+#<secondorigin> = [#<secondorigin> + #<quadrantsize>]
+#<firstcut>= [#<firstcut> + #<quadrantsize>]
+#<secondcut>= [#<secondcut> + #<quadrantsize>]
+o610 endwhile (end making pie shapes spokes)
+o621 endsub
+
 o413 sub
 (parameters: 1st x,2nd is y third is baseradius 4th is compass)
 (5th is pitch 6th is numberteeth,7=diametralpitch, 9 is pangle)
-    #10 = 0.018 (This should be zero, its an approximation)
+(this routine cuts teeth and the gully between teeth)
+    #10 = [1*#<_precision>] (This should be zero, its an approximation)
     #18 = 0.0 (This is used to track surface samples)
     #20 = 0.0
     #<inva>= 0.0
@@ -543,16 +626,19 @@ o515 endif
    o510 if [SQRT[[#12]**2+[#13]**2](SQRT[[#12]**2+[#13]**2.html)lt[#3+#<_raddendum>]]
      #20=[#20+1]
      #<inva> = [atan[#13]/[#12](atan[#13]/[#12.html)]
+     #<native> = #10 (native has the last value of inva before we flip)
    o510 endif
-   #<native> = [atan[#13]/[#12]]
-    o511 if[#<native> gt [360/[2.0*#6](360/[2.0*#6.html)]]
-    o512 if [#<_incangle> eq 0]
-     (DEBUGprogram error,can't fit full teeth:bad pressure angle?)
-    o512 endif
-    o511 endif
     o1001 endwhile
+   #10 = [#10 - #<_precision>] 
   o402 if [#<_incangle> eq 0](#<_incangle>_eq_0.html)
+   #22 = [#<native> - #<_precision>]
+   #80 = [[#22]/57.2957779] (degrees and radians!!!)
+   #12 = [#3*[cos[#22] + #80*sin[#22]]](involute equations)
+   #13 = [#3*[sin[#22] - #80*cos[#22]]]
+   #<native> = [atan[#13]/[#12](atan[#13]/[#12.html)]
+   #<_endangle> = [360.0/[2.0*#6](360.0/[2.0*#6.html)+2.0*#<native>+#<_fudgewccw>]
      #<_incangle> = [360.0/[2.0*#6](360.0/[2.0*#6.html)+2.0*#<inva>]
+     #<_endangle> = [360.0/[2.0*#6](360.0/[2.0*#6.html)+2.0*#<inva>+#<_fudgewccw>]
      o403 if [#<_incangle>]gt[360.0/#6](#<_incangle>]gt[360.0/#6.html)
        (#<_incangle> = [[360.0/#6] -#<inva>] I dunno what to do here yet)
      o403 endif
@@ -561,7 +647,7 @@ o515 endif
   o402 endif
   #<_gsamples> = #18
   #20 = 0
-  o2003 while [#10 gt 0.018] (a small flat spot)
+  o2003 while [#10 ge [1*#<_precision>]] (a small flat spot)
    #80 = [[#10]/57.2957779]
    #12 = [#3*[cos[#10] + #80*sin[#10]]]
    #13 = [#3*[-sin[#10] + #80*cos[#10]]]
@@ -571,10 +657,9 @@ o515 endif
    g1 x#14 y#15
    #10 = [#10 - #<_precision>] 
     o2003 endwhile
-   #14 = [#3*cos[+#4+#<_incangle>] + #1]
-   #15 = [#3*sin[+#4+#<_incangle>] + #2]
-   g1 x#14 y#15
-     #<_endangle> = [#<_incangle>]
+   ;#14 = [#3*cos[+#4+#<_incangle>] + #1]
+   ;#15 = [#3*sin[+#4+#<_incangle>] + #2]
+   ;g1 x#14 y#15
      #<_chkangle> = [#<_endangle>-2.0*#<inva>]
      o404 if [#<_printflag> eq 1.0]
 #23 = [2*#<_raddendum>+#<_fudgeh>]
@@ -583,10 +668,21 @@ o515 endif
 #26 = [#<_chkangle>-#<_fudgewc>]
 #21 = [2.0*[#3+#<_raddendum>]*sin[#26/2.0]]
 #22 = [2.0*#3*sin[#25/2.0]]
-;(DEBUG, base angle=#25degrees,pitch angle=#26degrees,base-thickness=#22",pitch-thick=#21",addendum=#<_raddendum>",tooth above baseradius=#23",diametral pitch=#24,#<_gsamples>samples )
+(DEBUG, base angle=#25degrees,pitch angle=#26degrees,base-thickness=#22",pitch-thick=#21",addendum=#<_raddendum>",tooth above baseradius=#23",diametral pitch=#24,#<_gsamples>samples )
      #<_printflag> = 0.0
      o404 endif
     #34 = #3 (return the value for baseradius)
+
+(cut gully here)
+#<segangle> = [360.0/[#6]] (wholesegment)
+#32 = [#4+#<segangle>+#<_fudgewc>]
+#33 = [#32-[#<segangle>-#<_endangle>+#<_fudgewc>]/2.0](#<segangle>-#<_endangle>+#<_fudgewc>]/2.0.html)
+;#22 = [#3/[cos[#32-#33]/2](#32-#33]/2.html)](theoretical but next line works better)
+#22 = [#3 - 4.0* #3*[sin[#<segangle>/8]]**2]
+;(DEBUG, endangle is #<_endangle>, #<compass_point>,#32,#33,#99)
+g2 x[#1+[#3*cos[#32]]] y[#2+[#3*sin[#32]]] i [#1 +[#22 *cos[#33]]] j[#2 +[#22*sin[#33]]]
+;g2 i [#1 +[#22 *cos[#33]]] j[#2 +[#22*sin[#33]]]
+;g1 x[#1 +[#3*cos[#32]]] y[#2+[#3*sin[#32]]]
 o413 endsub
 
 o414 sub
@@ -618,14 +714,18 @@ g0 x0 y0
 ;(debug, cutter is zeroed, press pause button to proceed)
 ;m0
 
-#<ginc> = +03.0  (degree of rotation of both gears, change this to )
-o800 while [#<ginc> lt 4]
+#<ginc> = +6.0  (degree of rotation of both gears, change this to )
+o800 while [#<ginc> lt +7]
 (gear parameters:)
 #<pressangle> = 20.0000
-#<baseradius> = 1.10000
-#<numberteeth> = 24 (this must be a even number, sorry)
+#<baseradius> = 1.10000 (3.50 works with 60t 5/64 cutter & .002 fudges)
+;#<baseradius> = 2.45000 (2.45 works with 4/64 cutter with new fix & .002 fudges)
+;#<baseradius> = 2.60000 (2.6 works with 4/64 cutter with new fix)
+;#<baseradius> = 3.30000 (1.9 is smallest with 60 teeth and 14.5 and 5/64)
+(3.3 with fudgeh of .025 with 60 teeth and 5/64th mill precision .6)
+#<numberteeth> = 30 (this must be a even number, sorry)
 #<ratio> = [2] (first gear teeth / second gear teeth)
-#<_fudgeh> = +0.000 (adjust top, must be less than addendum inches)
+#<_fudgeh> = -0.025 (adjust top, must be less than addendum inches)
 #<_fudgewc> = [+atan [.001]/[#<baseradius>]] (adjust the clockwise gear face width degrees expressed as the inches offset a the base)
 #<_fudgewccw> = [-atan [.001]/[#<baseradius>]] (adjust the ccw gear face width degrees)
 #<gearcenterx> = 1.00 (co-ordinates of gear center)
@@ -637,14 +737,14 @@ o800 while [#<ginc> lt 4]
 #<_chkangle> = 0  (must be zero, used for measuring the tooth)
 #<_endangle> = 0  (must be zero)
 #<_incangle> = 0  (must be zero)
-#<_precision> = 0.100 (adjust accuracy,.01 and .001 take long)
+#<_precision> = 0.1 (adjust accuracy,.01 and .001 take long)
 #<_printflag> = 1.0 (1 sez print gear specifics, 0 sez don't)
 (machine parameters:)
 #<cutterdiam> = [5.0/64.0] (a 5/64 diameter endmill)
 #<centerholediam> = [0.172 -  #<cutterdiam>] (A center hole)
 #<passesneeded> = 2.0
 #<cuttingdepth> = 0.01 
-#<cuttingfeed> = 01.0  (5/64 endmills last much longer with this)
+;#<cuttingfeed> = 01.0  (5/64 endmills last much longer with this)
 #<cuttingfeed> = 100.0  (for cutting air)
 
 (cut a center hole here without cutter comp)
@@ -660,35 +760,7 @@ o100 endwhile
 g0 f100 z 0.25
 
 (draw pie shape quadrants over the gear leaving "spokes" in between)
-(compensation to be made by adjusting spokelength and/or thick)
-#<numspokes> = 7 (2 < numspokes < 17 w thickness below, if you need more spokes,they'll have to be thinner) 
-#<spokethick> = [[#<baseradius>+#<cutterdiam>/2] / 18] (half of the thichness)
-#<spokelength> =[SQRT[ [#<baseradius>-#<cutterdiam>/2]-2*#<spokethick>]**2 +[#<spokethick>]**2](#<baseradius>-#<cutterdiam>/2]-2*#<spokethick>]**2_+[#<spokethick>]**2.html) (relative to gear center)
-#<quadrantsize> = [360/#<numspokes>]
-#<firstorigin> = [360/[2*#<numspokes>]]
-#<originlength> = [SQRT[#<spokethick>]**2+[#<spokethick>/tan[#<firstorigin>](#<spokethick>]**2+[#<spokethick>/tan[#<firstorigin>.html)**2]] (relative to gear center)
-#<currentquadrant> = #<quadrantsize>
-#<firstcut>= [atan[#<spokethick>]/[#<spokelength>]]
-#<secondcut>= [#<currentquadrant>-#<firstcut>]
-#<spoketaper> = [3.0*#<cutterdiam>] (adds thickness at the center)
-o610 while [#<currentquadrant> lt [360+#<quadrantsize>]]
-g0 f100 x[#<gearcenterx>+cos[#<firstorigin>+#<ginc>]*[#<originlength>+#<spoketaper>]] y[#<gearcentery>+sin[#<firstorigin>+#<ginc>]*[#<originlength>+#<spoketaper>]]
-    #302 = 0
-o405 while  [#302 lt #<passesneeded>]
-    #302 = [#302 + 1]
-g1 f#<cuttingfeed> z[0.0 - #302*#<cuttingdepth>] (plunge)
-g1 x[#<gearcenterx>+cos[#<firstcut>+#<ginc>]*#<spokelength>] y[#<gearcentery>+sin[#<firstcut>+#<ginc>]*#<spokelength>]
-g3 x[#<gearcenterx>+cos[#<secondcut>+#<ginc>]*#<spokelength>] y[#<gearcentery>+sin[#<secondcut>+#<ginc>]*#<spokelength>] i [#<gearcenterx>] j [#<gearcentery>]
-g1 x[#<gearcenterx>+cos[#<firstorigin>+#<ginc>]*[#<originlength>+#<spoketaper>]] y[#<gearcentery>+sin[#<firstorigin>+#<ginc>]*[#<originlength>+#<spoketaper>]]
-;g3 x[#<gearcenterx>+cos[#<secondcut>+#<ginc>]*[#<originlength>+#<cutterdiam>]] y[#<gearcentery>+sin[#<secondcut>+#<ginc>]*[#<originlength>+#<cutterdiam>]] i [#<gearcenterx>] j [#<gearcentery>]
-o405 endwhile
-g0 f100 z0.25 
-#<currentquadrant> = [#<currentquadrant> + #<quadrantsize>]
-#<firstorigin> = [#<firstorigin> + #<quadrantsize>]
-#<firstcut>= [#<firstcut> + #<quadrantsize>]
-#<secondcut>= [#<secondcut> + #<quadrantsize>]
-o610 endwhile (end making pie shapes spokes)
-
+o621 call [#<gearcenterx>][#<gearcentery>][#<baseradius>+#<cutterdiam>][#<cutterdiam>][6][[#<baseradius>+#<cutterdiam>]/16][0.5*#<cutterdiam>][-1/6*#<baseradius>][#<ginc>][#<passesneeded>][#<cuttingfeed>][#<cuttingdepth>]
 (before milling a real gear)
 ;g42.1 D [#<cutterdiam>]  (uncomment this cutter comp line)
 g0 f100 x[#<gearcenterx>+#<baseradius>*cos[+#<ginc>+#<_fudgewc>]] y [#<gearcentery> + #<baseradius>*sin[+#<ginc>+#<_fudgewc>]]
@@ -697,24 +769,18 @@ o301 while  [#302 lt #<passesneeded>]
     #302 = [#302 + 1]
 g1 f#<cuttingfeed> z [0.0 - #302*#<cuttingdepth>] (plunge)
 #<compass_point> = [0.0 + #<ginc>]
-o3001 while [#<compass_point> lt [360.0 +#<ginc>]]
+#<endturn> = [#<compass_point> + 360]
+o3001 while [#<compass_point> lt [360.0 +#<endturn>]]
 (cut first tooth here, lots of unused parameters here, sorry)
 o413 call [#<gearcenterx>][#<gearcentery>][#<baseradius>][#<compass_point>][#<pitchradius>-#<_raddendum>][#<numberteeth>][0][0] [#<pressangle>]
 #<pitchradius> = [#<baseradius> + #<_raddendum>]
-(cut gullet here)
-#<segangle> = [360.0/[#<numberteeth>]] (wholesegment)
-#32 = [#<compass_point>+#<segangle>+#<_fudgewc>]
-#33 = [#32-[#<segangle>-#<_endangle>+#<_fudgewc>]/2.0]
-#22 = [#<baseradius> - 2*#<baseradius>*[sin[#<segangle>/8]]**2] (new gullet center)
-g2 x[#<gearcenterx>+[#<baseradius>*cos[#32]]] y[#<gearcentery>+[#<baseradius>*sin[#32]]] i [#<gearcenterx> +[#22 *cos[#33]]] j[#<gearcentery> +[#22*sin[#33]]]
-#<compass_point> = [#<compass_point>+[360.0/[#<numberteeth>]]]
+#<compass_point> = [#<compass_point>+360.0/#<numberteeth>]
 o3001 endwhile
 o301 endwhile
 #21 = [SQRT[#22*[cos[#33] -cos[#32](#22*[cos[#33]_-cos[#32.html)]**2+[#22*[sin[#33]-sin[#32](#22*[sin[#33]-sin[#32.html)]**2]]]
-(DEBUG, 1st gullet radius is: #21)
+;(DEBUG, 1st gullet radius is: #21)
 g0 f100 z 0.25
 g40 (turn off compensation after cutting/comping one gear)
-g0 x0 y0
 (draw a reference circle above the part at the pitch radius)
 g0 f100 x [#<gearcenterx>-#<baseradius>-#<_raddendum>] y[#<gearcentery>]
 g2 f100 i [#<gearcenterx>] j [#<gearcentery>]
@@ -724,15 +790,14 @@ g2 f100 i [#<gearcenterx>] j [#<gearcentery>]
 #<numberteeth>= [#<numberteeth>/#<ratio>]
 #<centerholediam> = [0.172 - #<cutterdiam>] (A center hole)
 #<naddendum>=[#<baseradius>*[1/cos[#<pressangle>]-1]]
-(DEBUG, naddendum is #<naddendum>)
+;(DEBUG, naddendum is #<naddendum>)
 (pitch radius is for the old gear, baseradius is new)
 #<daddendum> = [ABS[#<_raddendum> - #<naddendum>]]
-;#<gearcenterx> = [#<gearcenterx>+[#<pitchradius>/#<ratio>]+#<pitchradius>+[#<_raddendum>-#<naddendum>]+ 0.0*#<cutterdiam>] (comp offset)
-#<gearcenterx> = [#<gearcenterx>+[#<pitchradius>/#<ratio>]+#<pitchradius>+[#<daddendum>]+ 0.0*#<cutterdiam>] (comp offset)
+#<gearcenterx> = [#<gearcenterx>+[#<pitchradius>/#<ratio>]+#<pitchradius>+[#<daddendum>/2]+ 0.0*#<cutterdiam>] (comp offset)
 (second gear,more fudge)
-#<_fudgewc> = [+atan[.001]/[#<baseradius>]]
+#<_fudgewc> = [+atan[.003]/[#<baseradius>]]
 #<_fudgewccw> = [-atan[.001]/[#<baseradius>]]
-#<_fudgeh> = #<cutterdiam>
+#<_fudgeh> = 0
 #<_printflag> = 0.0
 #<offsetangle> = 0
 o201 if [#<offsetangle> eq 0] (call with compass zero to mesh the zeroth gear of the first gear with the 180degreeth cog of the second)
@@ -754,6 +819,8 @@ o200 while  [#302 lt #<passesneeded>]
     g2 x[#<gearcenterx>-#<centerholediam>/2]y#<gearcentery> i [#<gearcenterx>] j [#<gearcentery>]
 o200 endwhile
 g0 f100 z 0.25
+(draw pie shape quadrants over the 2nd gear leaving "spokes" in between)
+o621 call [#<gearcenterx>][#<gearcentery>][#<baseradius>+#<cutterdiam>][#<cutterdiam>][3][[#<baseradius>+#<cutterdiam>]/6][0*#<cutterdiam>][+1/9*#<baseradius>][-#<ginc>][#<passesneeded>][#<cuttingfeed>][#<cuttingdepth>]
 ;g42.1 D [#<cutterdiam>]  (uncomment this cutter comp line 2nd gear cogs)
 g0 x[#<gearcenterx>] y[#<gearcentery>]
 #302 = 0
@@ -765,19 +832,15 @@ g0 x[#<gearcenterx>+#<baseradius>*cos[#<compass_point>+#<_fudgewc>]] y[#<gearcen
 o401 while  [#302 lt #<passesneeded>]
     #302 = [#302 + 1]
 #<compass_point> = [180.0+#<offsetangle>-#<ginc>*#<ratio>]
+#<endturn> = [#<compass_point> + 360]
 g1 f[#<cuttingfeed>] z[0.0 - #302*#<cuttingdepth>] (plunge)
-o4001 while [#<compass_point> lt [540.0-360/#<numberteeth>]]
+o4001 while [#<compass_point> lt #<endturn>]
 o413 call [#<gearcenterx>][#<gearcentery>][#<baseradius>][#<compass_point>][#<pitchradius>-#<_raddendum>][#<numberteeth>][0][#<pitchradius>+#<_raddendum>] [#<pressangle>]
-#<segangle> = [360.0/[#<numberteeth>]] (wholesegment)
-#32 = [#<compass_point>+#<segangle>+#<_fudgewc>]
-#33 = [#32-[#<segangle>-#<_endangle>+#<_fudgewc>]/2.0]
-#22 = [#<baseradius> - 2*#<baseradius>*[sin[#<segangle>/8]]**2] (new gullet center)
-g2 x[#<gearcenterx>+[#<baseradius>*cos[#32]]] y[#<gearcentery>+[#<baseradius>*sin[#32]]] i [#<gearcenterx> +[#22 *cos[#33]]] j[#<gearcentery> +[#22*sin[#33]]]
 #<compass_point> = [#<compass_point>+[360.0/[#<numberteeth>]]]
 o4001 endwhile
 o401 endwhile
 #21 = [SQRT[#22*[cos[#33] -cos[#32](#22*[cos[#33]_-cos[#32.html)]**2+[#22*[sin[#33]-sin[#32](#22*[sin[#33]-sin[#32.html)]**2]]]
-(DEBUG, 2nd gullet radius is: #21)
+;(DEBUG, 2nd gullet radius is: #21)
 g40
 g0 f100 z 0.25
 (draw a reference circle above the part at the pitch radius)
@@ -789,6 +852,7 @@ o800 endwhile
 g0 x0 y0
 m2
 %
+
 
 
 
