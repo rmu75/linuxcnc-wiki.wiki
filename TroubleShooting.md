@@ -1,7 +1,7 @@
 ## Troubleshooting
 <toc>
 
-## # LinuxCNC doesn't run - wrong kernel
+## # <nowiki>LinuxCNC</nowiki> doesn't run - wrong kernel
 Error messages like this:
 <pre>
 ....
@@ -14,7 +14,7 @@ insmod: can't read
 This error means the wrong kernel has been booted (in this case 2.6.24-19-generic).
 Always make sure you have a rtai patched kernel selected at boot time (2.6.32-122-rtai for Lucid/10.04, 2.6.24-16-rtai for Hardy/8.04, 2.6.15-magma for Dapper/6.06).
 
-## # LinuxCNC doesn't run - missing lapic
+## # <nowiki>LinuxCNC</nowiki> doesn't run - missing lapic
 This happens most usually on Ubuntu Lucid/10.04. Error messages like this:
 <pre>
 ....
@@ -47,7 +47,7 @@ GRUB_CMDLINE_LINUX_DEFAULT="quiet splash lapic"
 afterwards run "sudo update-grub" and restart.
 
 ## # Checking the [RealTime](RealTime.html) subsystem
-LinuxCNC uses a [RealTime](RealTime.html) operating system in order to ensure precise timing of i/o signals and trajectory calculations.
+<nowiki>LinuxCNC</nowiki> uses a [RealTime](RealTime.html) operating system in order to ensure precise timing of i/o signals and trajectory calculations.
 Error messages like one of the following may indicate that the realtime operating system is unreachable:
 <pre>
 Can't write to /dev/rtai_shm - aborting
@@ -56,12 +56,12 @@ ERROR: Could not load 'rtapi'
 insmod: error inserting '/lib/modules/2.6.12.6-magma/rtai/rtai_up.ko': 
 -1 Operation not permitted
 </pre>
-A script is provided with LinuxCNC to load and unload all the realtime modules, and is much quicker for troubleshooting than starting and stopping all of them individually. To use it, type:
+A script is provided with <nowiki>LinuxCNC</nowiki> to load and unload all the realtime modules, and is much quicker for troubleshooting than starting and stopping all of them individually. To use it, type:
 <pre> /etc/init.d/realtime </pre>
 
 ### # RT device files
 
-There are several device files required for Linux applications such as LinuxCNC to talk to the [RealTime](RealTime.html) OS. These device files have a reputation for getting deleted by udev. Make sure that these files exist:
+There are several device files required for Linux applications such as <nowiki>LinuxCNC</nowiki> to talk to the [RealTime](RealTime.html) OS. These device files have a reputation for getting deleted by udev. Make sure that these files exist:
 <pre>
 ubuntu:$ ls -l /dev/rt*
 lrwxrwxrwx  1 root root 8 2006-05-23 23:34 /dev/rtai_shm -> RTAI_SHM
@@ -90,12 +90,12 @@ If these files do not exist, you can create them, for example:
 sudo mknod /dev/RTAI_SHM c 10, 254; 
 
 ## # Unexpected realtime delay; check dmesg for details
-Starting in LinuxCNC (then EMC2) version 2.0.4, the number of CPU cycles between invocations of the real-time motion thread is tracked.  If you see this message, it usually indicates that some element of your hardware is incompatible with the real-time software.  See the next section for more information about possible causes and remedies.
+Starting in <nowiki>LinuxCNC</nowiki> (then EMC2) version 2.0.4, the number of CPU cycles between invocations of the real-time motion thread is tracked.  If you see this message, it usually indicates that some element of your hardware is incompatible with the real-time software.  See the next section for more information about possible causes and remedies.
 
 ### # RTAI Latency test
 
 To specifically test the operation of the [RealTime](RealTime.html) kernel, use the kernel latency test supplied with RTAI. <br>
-DO NOT TRY TO RUN LinuxCNC WHILE THE TEST IS RUNNING<br>
+DO NOT TRY TO RUN <nowiki>LinuxCNC</nowiki> WHILE THE TEST IS RUNNING<br>
 
 For newer versions there is a graphical latency test and you can just click to start it, 
 but on Ubuntu Dapper/6.06 this is accomplished by doing this: 
@@ -193,10 +193,10 @@ but be sure to check it for acceptable performance on the latency test.
 
 If you see part of the Axis tool path display missing, or just plain weird, 
 or if the mouse cursor is a blob, or even if the whole machine freezes while showing video problems, 
-you may be seeing the effects of incompatibility between your display driver and LinuxCNC. 
+you may be seeing the effects of incompatibility between your display driver and <nowiki>LinuxCNC</nowiki>. 
 
 There are two possible solutions. 
-Either edit the xorg.conf file to use the generic slow but reliable Vesa driver (LinuxCNC is not graphics intensive, this won't matter), 
+Either edit the xorg.conf file to use the generic slow but reliable Vesa driver (<nowiki>LinuxCNC</nowiki> is not graphics intensive, this won't matter), 
 or an alternative software-only OpenGL driver (see Installing Software-based OpenGL, below.)
 
 ### # Using Vesa Drivers
@@ -299,7 +299,7 @@ sudo apt-get install libgl1-mesa-swx11
 
 ## # Also take note of hardware that isn't plugged in all the time...
 There have been issues with usb key chain drives not playing well.  
-Recent versions of LinuxCNC do latency tests on the fly, which will help in finding uncooperative hardware. 
+Recent versions of <nowiki>LinuxCNC</nowiki> do latency tests on the fly, which will help in finding uncooperative hardware. 
 
 ## # Some Intel boards have issues with the SMI (System Management Interrupt).
 The way to address this is described in [FixingSMIIssues](FixingSMIIssues.html).
@@ -363,14 +363,14 @@ The user was able to solve the problem by setting "Plug-N-Play OS" in the BIOS s
 Googling finds that "NO" is probably the correct answer to that BIOS question anyway, see [this](http://tldp.org/HOWTO/Plug-and-Play-HOWTO-3.html). 
 
 ## # Printing to parallel-port printers does not work
-By default, the LinuxCNC/EMC2 package for Ubuntu disables the linux parport driver entirely, 
-because the linux parport driver interferes with LinuxCNC/EMC2 hardware drivers that use the parallel port.
+By default, the <nowiki>LinuxCNC<nowiki>/EMC2 package for Ubuntu disables the linux parport driver entirely, 
+because the linux parport driver interferes with <nowiki>LinuxCNC</nowiki>/EMC2 hardware drivers that use the parallel port.
 
-To reenable the linux parport driver and disable LinuxCNC/EMC2 hardware drivers that use the parallel port, 
+To re-enable the linux parport driver and disable <nowiki>LinuxCNC</nowiki>/EMC2 hardware drivers that use the parallel port, 
 remove the line "install parport_pc /bin/true" from the file /etc/modprobe.d/emc2 , 
 and reboot or otherwise cause the parport-related linux kernel modules to be loaded.
 
-If your system has multiple parallel ports, you can also use some for linux and the others for LinuxCNC/EMC2. 
+If your system has multiple parallel ports, you can also use some for linux and the others for <nowiki>LinuxCNC</nowiki>/EMC2. 
 In this case, remove the "install" line as above and add an "options parport_pc" line to /etc/modprobe.d/emc2 
 which gives the correct I/O addres(es) for the ports to be used by Linux.  
 For the format of the options line, see the [linux kernel documentation](http://git.kernel.org/?p=linux/kernel/git/stable/linux-2.6.16.y.git;a=blob;f=Documentation/parport.txt;h=93a7ceef398d3841c95cb7e0fe17709511892f08;hb=765157b1bb052f9dba3e0ba7820a9b3df1177a17).
