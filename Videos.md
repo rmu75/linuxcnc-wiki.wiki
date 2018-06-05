@@ -108,6 +108,8 @@
 # Klemen Dovrtel's hot wire foam cutting machine 
 ## simple cut [http://www.youtube.com/watch?v=PVuPHD1LpL8](http://www.youtube.com/watch?v=PVuPHD1LpL8)
 ## rapid positioning [http://www.youtube.com/watch?v=-3QKOnt6SsU](http://www.youtube.com/watch?v=-3QKOnt6SsU)
+# rcKeith's 4 axis hot wire machine
+## Cutting foam wings [https://youtu.be/BbFNQtgyFIg](https://youtu.be/BbFNQtgyFIg)
 ## # Robots and other special kinematics machines
 # Martin Priess' Robot - 6dof puma-type articulated robot
 ## [vid1](http://www.youtube.com/watch?v=AoOWi1r6-Eo)
