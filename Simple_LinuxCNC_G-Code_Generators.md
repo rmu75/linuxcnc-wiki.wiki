@@ -222,9 +222,10 @@ This program seems to work pretty well with DXF files from QCAD.
 
 * * This is a generator for a Airfoil data it has 1550 Airfoil Wing Profile Data in stock
 Download from here 1MB ZIP:
-:http://foengarage.de/airfoil_generator_2012.zip
+:http://www.heimwerkermarkt-tretter.de/airfoil.zip
 
 * * it uses Tkinter Time PIL -> [StartFile](StartFile.html) 0_xyuv_Gcodegenerator.py
+* * YOU need Python-Pil to be instalt to get it working
 * *![airfoil_genaerator.jpg]({{ site.baseurl }}/images/airfoil_genaerator.jpg)
 * ** Written by Sammel Lothar Germany
  
