@@ -5,7 +5,12 @@
 ----
 ( ''preliminary, pasted in document 14 sep and will edit over next few days'' )<br>
 <br>
-
+<br>
+upload:bcm2835.h<br>
+upload:cpuinfo.h<br>
+upload:hal_gpio.c<br>
+upload:Makefile<br>
+<br>
 '''The result of these instructions:'''
   is a very small , cheap cnc controller.
   is a stabile, error free , low f-error, high uptime ( >2 weeks as of 14 sep 2018)
