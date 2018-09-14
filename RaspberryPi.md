@@ -67,4 +67,4 @@ This section should describe what kernels can be used on the Raspberry Pi and li
 
 Sorry but I have erased most of this section as I have heard that rpi touchscreen will be developed by the rpi foundation for release within 6 months and will be far cheaper than any alternative, as I doubt linuxcnc will be suitable for real world use before the touchscreen is released it seems pointless considering anything other than the official touchscreen. 
 
-RPi3BPreemptRT  14sep2018
+[RPi3BPreemptRT](RPi3BPreemptRT.html)  14sep2018
