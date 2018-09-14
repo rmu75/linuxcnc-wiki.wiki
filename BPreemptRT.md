@@ -98,18 +98,18 @@ one missed step will yield a wasted day!
     
     Issue this command on the HOST system ( you dont have a useable RPI yet )
   
-  wget [https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip)
+  <tt> ''' wget [https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip) ''' </tt>
 
     check the downloaded file
 	
-  sha256sum 2017-07-05-raspbian-jessie.zip
+    <tt> ''' sha256sum 2017-07-05-raspbian-jessie.zip ''' </tt>
 
     compare the result with the sum given on the same web page where you got the .zip
 	it _has_ to match, else repeat until success
 	
     decompress the file
   
-  7z e 2017-07-05-raspbian-jessie.zip
+  <tt> ''' 7z e 2017-07-05-raspbian-jessie.zip ''' </tt>
 
     you want to see  
 	"""
@@ -121,29 +121,27 @@ one missed step will yield a wasted day!
 	
     now copy the extracted .img file to an sd card
     
-    *********************************************************************************
-    The command used next is very powerful and can wipe your main drive if miss-used
-      it WILL wipe everything off the SD card as it writes the new information
-    *********************************************************************************    
+----
+'''The command used next is very powerful and can wipe your main drive if miss-used'''
+'''it WILL wipe everything off the SD card as it writes the new information'''
+----
 
     the _exact_ command I use is _NOT_ the command you need to use.
     
     you need to know how to use dd or you can wipe your main harddrive.
-    *********************************************************************************
-                       Understand? if not DO NOT PROCEED
-    *********************************************************************************
+----
+''' Understand? if not DO NOT PROCEED '''
+----
      
     my command was
     
-  dd if=2017-07-05-raspbian-jessie.img of=/dev/sdc bs=1M 
+  <tt> ''' dd if=2017-07-05-raspbian-jessie.img of=/dev/sdc bs=1M ''' </tt>
 
     This command takes a _long_ time and has _NO_ visual feedback
     It wil be nerve racking for the newbies, it will be coffee time for the wizards.
 
 
-    *********************************************************************************
-    ------------------------NOW YOUHAVE A BOOTABLE SD CARD -------------------------
-    *********************************************************************************
+---- ''' NOW YOUHAVE A BOOTABLE SD CARD ''' ----
     
     Unplug everything connected to the Pi.
     Plug in the usb keyboard and mouse.
@@ -162,7 +160,7 @@ so, just FYI
     your password ( unneeded ) is 'raspberry'
 
 open a terminal by clicking on the icon 
-run  'raspi-config'
+run  <tt> ''' raspi-config''' </tt>
 
 This program will let you configure your pi.
 I make some changes and expect them for the rest of this recipe.
@@ -170,51 +168,52 @@ I make some changes and expect them for the rest of this recipe.
 your country and personal preferences apply
 
 Using raspi-config, I change these informations
-    user password    								
+<tt> ''' user password ''' </tt>
       use whatever you like, but remember it, you wont get back in without it
       the username will remain 'pi'
       
-    boot options  | desktop/clI | text console require login
+<tt> '''  boot options  | desktop/clI | text console require login ''' </tt>
       this removes the guI , I wont be using it later
       
-    boot options | splash screen | NO 					
+<tt> ''' boot options | splash screen | NO 					 ''' </tt>
       else messy screen from graphic getting text written over it
       
-    localisation | locale | remove mark on en_GB add en_US UTF-8 UTF-8
+<tt> ''' localisation | locale | remove mark on en_GB add en_US UTF-8 UTF-8 ''' </tt>
       I chose en_US.UTF-8, you choose whatever is apropo
       
-    localisation | time zone | asia bangkok  								
+<tt> '''  localisation | time zone | asia bangkok ''' </tt>
      I doubt this is your choice
      
-    localisation | keyboard layout | generic 105key intl
+<tt> '''  localisation | keyboard layout | generic 105key intl ''' </tt>
      other
      English (US)
      Englishv(US)	yes twice
      No ALtGR key
      No compose key
      use ^AltBS to kill X?  No
-    interface options | SSH enable 
+<tt> '''  interface options | SSH enable ''' </tt>
      YES
-    Advanced options | Expand filesystem 
+<tt> '''  Advanced options | Expand filesystem ''' </tt>
      YES 
      you get a message "Root partition has been resized, will be enlarged on next reboot'
-<FINISH>
+<tt> '''  <FINISH> ''' </tt>
 you get another message "reboot now?"
-<yes>
+<tt> '''  <yes> ''' </tt>
 
   The system will reboot,
   The screen will be all text
   The change for 'no splash' seems to fail for me, 
     so I just repeat that step and it works
 
-
+<tt> ''' 
 login: pi
 Password: whatyousaid
 pi@raspberrypi: $  
+''' </tt>
 
   OK, that was just a test boot, now get a clean shutdown before try using ssh
 
-sudo halt -n
+<tt> ''' sudo halt -n ''' </tt>
 
   NB: __ALWAYS__ shutdown clean, dont pull the power cord or kill the outlet
 
@@ -239,7 +238,7 @@ find out the IP addess of the PI ( I use 'ping' )
 
 now ssh into the pI from the external system
 
-$ sudo ssh pi@192.168.1.2
+<tt> ''' sudo ssh pi@192.168.1.2''' </tt>
 
 if you get
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
@@ -252,11 +251,11 @@ IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!
  
     then you get / or you get 
  
-$ sudo ssh pi@192.168.1.2
+<tt> '''  sudo ssh pi@192.168.1.2 ''' </tt>
   The authenticity of host '192.168.1.2 (192.168.1.2)' can't be established.
   ...
   Are you sure you want to continue connecting (yes/no)? 
-say yes
+say <tt> ''' yes''' </tt>
   ...
   Warning: Permanently added '192.168.1.2' (ECDSA) to the list of known hosts.
   pi@192.168.1.2's password: 
@@ -274,32 +273,33 @@ ok you're now ssh'd into the pi
   later, after we add the RT PREEMPT kernel, you'll see it change  
   so its good to see a before & after report
   
-$ uname -a
+<tt> ''' uname -a''' </tt>
 Linux raspberrypI 4.9.35-v7+ #1014 SMP FrI Jun 30 14:47:43 BST 2017 armv7l GNU/Linux
 
 later, you'll also see these words 'PREEMPT RT'
 
                 
-* ********************************************************************************************************
----------- YOU NOW HAVE A HEADLESS PI AND CAN WORK FROM YOUR COMFY BIG COMPUTER AND SCREEN---------------
-
-* ********************************************************************************************************
+---- ''' YOU NOW HAVE A HEADLESS PI AND CAN WORK FROM YOUR COMFY BIG COMPUTER AND SCREEN ''' ----
 
 	there are images that you can use 
 	BUT 
 	unless you BUILD it you dont have the tools or the sources for other , later purposes
 	so get dirty, build it
-	
-sudo apt-get update
-sudo apt-get install git bc mc libncurses5-dev
-git clone --depth=1 [https://github.com/raspberrypi/linux](https://github.com/raspberrypi/linux) -b rpi-4.14.y-rt
+
+<tt> ''' 	
+sudo apt-get update <br>
+sudo apt-get install git bc mc libncurses5-dev <br>
+git clone --depth=1 [https://github.com/raspberrypi/linux](https://github.com/raspberrypi/linux) -b rpi-4.14.y-rt >br>
+''' </tt>
     here i'm getting a specific branch,its the ONLY  realtime branch available on Raspbian (so far)
 
 
-cd linux
-KERNEL=kernel7
-make bcm2709_defconfig
-make menuconfig
+<tt> ''' 
+cd linux<br>
+KERNEL=kernel7<br>
+make bcm2709_defconfig<br>
+make menuconfig<br>
+''' </tt>
         navigate to Kernel features | Preemption Model | mark   FULLY PREEMPTABLE KERNEL RT    by <SELECT>
 	 <exit>
 	 <exit>
