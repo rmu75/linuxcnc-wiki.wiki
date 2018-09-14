@@ -1,5 +1,7 @@
 ## Raspberry Pi running linuxcnc
-
+14Sep2018 news [RPi3BPreemptRT](RPi3BPreemptRT.html) prev version preserved for author
+<br>
+<br>
 Okay brief revision and I hope a better overview of current state.
 
 Raspberry Pi will run linuxcnc but there are many problems still to overcome, I think maybe raspberry pi could be better in some respects than the beagleboneblack, but still too early to tell for certain.
