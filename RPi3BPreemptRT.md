@@ -4,8 +4,10 @@
 # '''with raspbian debian jessie rpi3b rtpreempt linuxcnc hal_gpio<br>'''
 ----
 ( ''preliminary, pasted in document 14 sep and will edit over next few days'' )<br>
+( '' these notes have been tested on 2 blank SD cards to verify recipe '' )<br>
+( '' even so, use at your own risk, "be careful out there" '')<br>
 <br>
-<br>
+<br> files used: please backup your versions before copying<br>
 upload:bcm2835.h<br>
 upload:cpuinfo.h<br>
 upload:hal_gpio.c<br>
