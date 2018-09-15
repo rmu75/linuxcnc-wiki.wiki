@@ -12,11 +12,13 @@ upload:bcm2835.h<br>
 upload:cpuinfo.h<br>
 upload:hal_gpio.c<br>
 upload:Makefile<br>
+instructions below <br>
+
 <br>
 '''The result of these instructions:'''
-  is a very small , cheap cnc controller.
-  is a stabile, error free , low f-error, high uptime ( >2 weeks as of 14 sep 2018)
-  is a pretty slow maxVelocity of 225mm/min. 
+  a very small , cheap cnc controller.
+  that is stabile, error free , low f-error, high uptime ( >2 weeks as of 14 sep 2018)
+  but, has a very low maxVelocity of 225mm/min. 
     (This effort is a trial,  and speed hopefully comes later )
 
 '''The result will have:'''
@@ -81,44 +83,44 @@ one missed step will yield a wasted day!
 ----
 # '''                        Outline of steps:'''
 ----
-# '''Get Base Linux operating system''' I used a pre-built image of Raspian ( begat from Debian Jessie )
+# '''Get Base Linux operating system''' I used a pre-built desktop image of Raspbian
 # '''Build Realtime kernel''' I built RT-Preempt on top of the Raspbian
-# '''Build LinuxCNC''' I built this on top of the rest, it will be a RIP install with all the innards easily findable
-# ''' Add hal_gpio software module''' I use a prebuilt module , copied into ????
+# '''Build LinuxCNC''' I built a [RinInPlace](RinInPlace.html) installation on top of the above
+# ''' Add hal_gpio software module''' I build the module with a revised Makefile, 2 header files , and one C source file
 
 
 ----
 '''1) Base Linux operating system:'''
 ----
-  I used a Raspbian Debian Jessie Full Desktop image, 
-    This avoids building Xwindows et al.
-    some web rumors say stretch has mem leaks.
+   I used a Raspbian Debian Jessie Full Desktop image, 
+     This avoids building Xwindows et al.
+     some web rumors say stretch has mem leaks.
     
-    I did not try stretch or 'pure' debian for arm.
-    This is a "maze of twisty little passages" 
-    I do not know all the routes to success.
-    I offer you this one route :-)
+     I did not try stretch or 'pure' debian for arm.
+     This is a "maze of twisty little passages" 
+     I do not know all the routes to success.
+     I offer you this one route :-)
 
 
-    create a directory for this project. 
-    cd into it
+   create a directory for this project. 
+   cd into it
     
-    Issue this command on the HOST system ( you dont have a useable RPI yet )
+   Issue this command on the HOST system ( you dont have a useable RPI yet )
   
   <tt> ''' wget [https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip) ''' </tt>
 
-    check the downloaded file
+   check the downloaded file
 	
-    <tt> ''' sha256sum 2017-07-05-raspbian-jessie.zip ''' </tt>
+  <tt> ''' sha256sum 2017-07-05-raspbian-jessie.zip ''' </tt>
 
-    compare the result with the sum given on the same web page where you got the .zip
-	it _has_ to match, else repeat until success
+   compare the result with the sum given on the same web page where you got the .zip
+     it _has_ to match, else repeat until success
 	
-    decompress the file
+   decompress the file
   
   <tt> ''' 7z e 2017-07-05-raspbian-jessie.zip ''' </tt>
 
-    you want to see  
+   you want to see  
 	"""
 	 Everything is Ok
 
@@ -126,7 +128,7 @@ one missed step will yield a wasted day!
 	 Compressed: 1656816607
     """
 	
-    now copy the extracted .img file to an sd card
+    now use dd to copy the extracted .img file to an sd card
     
 ----
 '''The command used next is very powerful and can wipe your main drive if miss-used'''
@@ -137,7 +139,7 @@ one missed step will yield a wasted day!
     
     you need to know how to use dd or you can wipe your main harddrive.
 ----
-''' Understand? if not DO NOT PROCEED '''
+''' If you do not understand, then DO NOT PROCEED '''
 ----
      
     my command was
@@ -148,31 +150,34 @@ one missed step will yield a wasted day!
     It wil be nerve racking for the newbies, it will be coffee time for the wizards.
 
 
----- ''' NOW YOUHAVE A BOOTABLE SD CARD ''' ----
+---- ''' NOW YOU HAVE A BOOTABLE SD CARD ''' ----
     
+    Next do a initial booting of the SD card and do some minor configurations.
+
     Unplug everything connected to the Pi.
     Plug in the usb keyboard and mouse.
     Plug in both HDMI cable ends.
     Plug in ETH cable to local Lan.
 
-boot it and log in on the PI using  the connected keyboard (usb) mouse (usb)  and monitor (hdmi)
+boot it and log in on the PI using  the connected keyboard (usb) mouse (usb)  and monitor (hdmi)<br>
 it takes almost a full minute ( seems very long )
 
 I do the initial bootup right on the Pi, I think it is simpler.
 I use a program found on the PI called 'raspi-config'.
 
 You will be automatically logged in as user 'pi' 
-so, just FYI
+
     you will be able to use sudo if neccesary
     your password ( unneeded ) is 'raspberry'
+
+---- ''' CONFIGURE SOME BASIC SETTINGS ''' ----
 
 open a terminal by clicking on the icon 
 run  <tt> ''' raspi-config''' </tt>
 
 This program will let you configure your pi.
 I make some changes and expect them for the rest of this recipe.
-
-your country and personal preferences apply
+Please use your own informations and preferences/
 
 Using raspi-config, I change these informations
 <tt> ''' user password ''' </tt>
@@ -218,6 +223,8 @@ Password: whatyousaid
 pi@raspberrypi: $  
 ''' </tt>
 
+---- ''' Get used to doing clean shutdowns to protect the Pi and SD card ''' ----
+
   OK, that was just a test boot, now get a clean shutdown before try using ssh
 
 <tt> ''' sudo halt -n ''' </tt>
@@ -231,6 +238,8 @@ now wait, this is practice on how to shutdown the PI and not harm it or the SD c
   then wait some more, at least 30 seconds after last green led flash.
   the red led will stay on, that just means the power supply is on and plugged in.
   NOW turn off the power supply and wait another 30 seconds after the red led is off.
+
+---- ''' First remote login after clean shutdown, Pi is powered off and is already prepared for remote use ''' ----
 
 plug in an ethernet cable from your router to the pi
 
@@ -247,17 +256,22 @@ now ssh into the pI from the external system
 
 <tt> ''' sudo ssh pi@192.168.1.2''' </tt>
 
-if you get
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!
-...
+if you get<br>
+<br>
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@<br>
+@    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @<br>
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@<br>
+IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!<br>
+<br>
+    this means that the pi is at an address that _was_ known to belong to a different computer
+    and we need to tell the system that its ok.
+    these are not the droids you seek, so
 
     just delete the /root/.ssh/known_hosts  file
- 
-    then you get / or you get 
- 
+
+    then you should get OR you had no problem and already got...
+    a sort of 'virgin found' message<br>
+
 <tt> '''  sudo ssh pi@192.168.1.2 ''' </tt>
   The authenticity of host '192.168.1.2 (192.168.1.2)' can't be established.
   ...
@@ -280,23 +294,22 @@ ok you're now ssh'd into the pi
   later, after we add the RT PREEMPT kernel, you'll see it change  
   so its good to see a before & after report
   
-<tt> ''' uname -a''' </tt>
-Linux raspberrypI 4.9.35-v7+ #1014 SMP FrI Jun 30 14:47:43 BST 2017 armv7l GNU/Linux
+<tt> ''' uname -a''' </tt><br>
+'''<nowiki>Linux raspberrypI 4.9.35-v7+ #1014 SMP FrI Jun 30 14:47:43 BST 2017 armv7l GNU/Linux</nowiki>'''
 
 later, you'll also see these words 'PREEMPT RT'
 
                 
----- ''' YOU NOW HAVE A HEADLESS PI AND CAN WORK FROM YOUR COMFY BIG COMPUTER AND SCREEN ''' ----
+---- ''' YOU NOW HAVE A HEADLESS PI AND CAN WORK FROM YOUR BIG COMFY COMPUTER AND SCREEN ''' ----
 
 	there are images that you can use 
 	BUT 
 	unless you BUILD it you dont have the tools or the sources for other , later purposes
 	so get dirty, build it
 
-<tt> ''' 	
-sudo apt-get update <br>
-sudo apt-get install git bc mc libncurses5-dev <br>
-git clone --depth=1 [https://github.com/raspberrypi/linux](https://github.com/raspberrypi/linux) -b rpi-4.14.y-rt >br>
+<tt> ''' sudo apt-get update''' </tt> <br>
+<tt> ''' sudo apt-get install git bc mc libncurses5-dev ''' </tt><br>
+<tt> ''' git clone --depth=1 [https://github.com/raspberrypi/linux](https://github.com/raspberrypi/linux) -b rpi-4.14.y-rt''' </tt> <br>
 ''' </tt>
     here i'm getting a specific branch,its the ONLY  realtime branch available on Raspbian (so far)
 
@@ -327,19 +340,14 @@ sudo reboot -n
 
 ssh in 
 then check that youhave an RT kernel running with
-$ uname -a
-Linux raspberrypI 4.14.66-rt40-v7+ #1 SMP PREEMPT RT Sat Sep 1 16:17:01 +07 2018 armv7l GNU/Linux
+$ uname -a<br>
+Linux raspberrypI 4.14.66-rt40-v7+ #1 SMP PREEMPT RT Sat Sep 1 16:17:01 +07 2018 armv7l GNU/Linux<br>
     YAY It says PREEMPT RT (your version numbers may vary )
 
-* ********************************************************************************************************
---------------- YOU NOW HAVE A RASPIAN DEBIAN JESSIE WITH RT-PREEMP KERNEL-------------
+---- ''' YOU NOW HAVE A RASPIAN DEBIAN JESSIE WITH RT-PREEMP KERNEL ''' ----
 
-* ********************************************************************************************************
 
-* ********************************************************************************************************
-				Now Build LinuxCNC
-
-* ********************************************************************************************************
+---- '''Now Build <nowiki>LinuxCNC</nowiki> ''' ----
 
   cd
   git clone git://github.com/linuxcnc/linuxcnc.git linuxcnc-dev												DONE	
