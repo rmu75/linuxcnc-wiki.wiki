@@ -84,8 +84,8 @@ with LOTS of time to get distracted and you may go watching videos or surfing th
 one missed step will yield a wasted day!
 <br>
 <br>
-----
-[#outlineofsteps] 
+[#outlineofsteps]
+---- 
 # '''                        Outline of steps:'''
 ----
 # '''Get Base Linux operating system''' I used a pre-built desktop image of Raspbian
