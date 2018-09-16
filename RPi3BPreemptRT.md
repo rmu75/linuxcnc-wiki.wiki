@@ -126,13 +126,17 @@ I used a Raspbian Debian Jessie Full Desktop image,
 create a directory for this project. 
 cd into it
     
-Issue this command on the HOST system ( you dont have a useable RPI yet )
-<tt> ''' wget [https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip) ''' </tt>
-check the downloaded file
+Issue this command on the HOST system ( you dont have a useable RPI yet )<br>
+<tt> ''' wget [https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip) ''' </tt><br>
+<br>
+check the downloaded file<br>
 <tt> ''' sha256sum 2017-07-05-raspbian-jessie.zip ''' </tt><br>
+<br>
 you should see<br>
 '''455cb85fb54c73bad07bd3a44db67755912579cd84ecbd42e2ab49565206b65e  2017-07-05-raspbian-jessie.zip'''<br>
+<br>
 :::     it _has_ to match, else repeat until success
+<br>
 decompress the file
 <tt> ''' 7z e 2017-07-05-raspbian-jessie.zip ''' </tt>
    you want to see  <br>
@@ -142,6 +146,7 @@ decompress the file
 	 Size:       4661483821
 	 Compressed: 1656816607
 </pre>
+<br>
 now use dd to copy the extracted .img file to an sd card
     
 ----
@@ -482,7 +487,7 @@ Open a new terminal and say the following everytime you use LinuxCNC or Hal etc<
 * HEY there's a DOT there , by itself, at the beginning of this command
 * ( its geekish shorthand for 'source' )
 <br>  
----- now test what you built ----
+---- ''' Test what you have built ''' ----
 <tt> '''  runtests ''' </tt><br>
 <br> 
 during the tests you will see what APPEARS to be a fail<br>
@@ -494,10 +499,7 @@ its a test that makes sure something fails and you get a message saying that fai
 
 ---- ''' YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM ''' ----
 
-* ********************************************************************************************************
-	Improve the latency and Test the latency
-
-* ********************************************************************************************************
+---- ''' Improve the latency and Test the latency ''' ----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 do a clean shutdown
@@ -531,10 +533,7 @@ Let this run overnight or a day or so, I did :-)
 I expect you will see the largest reported latency to be near 70 uSec
 
 
-* ********************************************************************************************************
-- YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM WITH GOOD ENOUGH LATECY FOR SOFTWARE STEPPING-
-
-* ********************************************************************************************************
+---- ''' YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM WITH GOOD ENOUGH LATECY FOR SOFTWARE STEPPING ''' ----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 take out the garbage, put out the cat ( yakety yak, dont talk back)!
@@ -549,53 +548,35 @@ DONT clear the linuxcnc-dev dir.. you need that to run linuxcnc ( and remember t
 
 [#buildhalgpio]
 
-* ********************************************************************************************************
----- ADD THE MAGIC hal_gpio module TO DRIVE REAL MOTORS, READ LIMITS, AND RULE THE WORLD PINKY ----
-
-* ********************************************************************************************************
+---- ''' ADD THE MAGIC hal_gpio module TO DRIVE REAL MOTORS, READ LIMITS, AND RULE THE WORLD PINKY ''' ----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 
-<br> files used: please backup your versions before copying<br>
+<br> 
+get these 4 files: please backup your versions before copying<br>
 upload:bcm2835.h<br>
 upload:cpuinfo.h<br>
 upload:hal_gpio.c<br>
 upload:Makefile<br>
 <br>
 
-add the hal_gpio written by Michael Halberer, modified by KL Chin
-
-    NEED A PLACE FOT SOURCE AND MODULE, NEED TO BUILD AS NEWER OTHER FILES WILL MAKE PRECOMPILED USELESS SOON
-
-get these 3 files:
-bcm2835.h  from MK or bcm2835.tgz
-cpuinfo.h   from MK
-hal_gpio.c   from KL Chin or me  
-
-copy the 3 files to linuxcnc-dev/src/hal/drivers
+copy bcm2835.h , cpuinfo.h and hal_gpio.c files to linuxcnc-dev/src/hal/drivers
 set owner pi:pi
 set permissions  rwxr-wr-w
 
-getthe new Makefile from ...
 copy new Makefile to linuxcnc-dev/src/
-  this Makefile has rules to compile and link hal_gpio.c
+:this Makefile has rules to compile and link hal_gpio.c
 
 execute:
-  make modules
+'''  make modules'''
 
 done!
 
-* ********************************************************************************************************
------------------ YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM WITH hal_gpio ---------------
-
-* ********************************************************************************************************
+---- ''' YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM WITH hal_gpio ''' ----
 
 [#iniandhal]
 
-* ********************************************************************************************************
-		Create your .ini and .hal files
-
-* ********************************************************************************************************
+---- ''' Create your .ini and .hal files '''' ----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 You can edit your .inI file similar to what I did to get similar results
@@ -632,10 +613,7 @@ it aint fast
 but 
 it dont crash neither.
 
-* ********************************************************************************************************
-	All done, you have a realtime cnc control, you are now officially dangerous
-
-* ********************************************************************************************************
+---- ''' All done, you have a realtime cnc control, you are now officially dangerous ''' ----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 
@@ -659,6 +637,7 @@ TODO:
 
 
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+
 || || Sable 2015|| ||
 || fairly stiff || [http://wiki.linuxcnc.org/uploads/sableFront.png](http://wiki.linuxcnc.org/uploads/sableFront.png) || comparitively cheap ||
 || [http://wiki.linuxcnc.org/uploads/SableIsometric.png](http://wiki.linuxcnc.org/uploads/SableIsometric.png) || 1.5mm pitch screw || [http://wiki.linuxcnc.org/uploads/SableRear.png](http://wiki.linuxcnc.org/uploads/SableRear.png) ||
