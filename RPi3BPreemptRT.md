@@ -1,12 +1,12 @@
 14 sep 2018 tjtr33 <br>
-[#top]
-----
-# '''How to build a Raspberry Pi CNC control'''
-# '''with raspbian debian jessie rpi3b rtpreempt linuxcnc hal_gpio<br>'''
-----
 ( ''preliminary, pasted in document 14 sep and will edit over next few days'' )<br>
 ( '' these notes have been tested on 2 blank SD cards to verify recipe '' )<br>
 ( '' even so, use at your own risk, "be careful out there" '')<br>
+[#top]
+----
+# '''How to build a Raspberry Pi CNC control'''
+# '''with Raspbian Debian Jessie RP3B RT Preempt LinuxCNC hal_gpio<br>'''
+----
 <br>
 Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outline]
 
@@ -98,7 +98,7 @@ back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 [#getbaseimage]
 
 ----
-'''1) Get Base Linux operating system:'''
+# ''' 1) Get Base Linux operating system: '''
 ----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
