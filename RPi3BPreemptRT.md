@@ -7,7 +7,7 @@
 ( '' these notes have been tested on 2 blank SD cards to verify recipe '' )<br>
 ( '' even so, use at your own risk, "be careful out there" '')<br>
 <br>
-[ [OutlineOfSteps](OutlineOfSteps.html) ] [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outlineofsteps](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outlineofsteps)
+[OutlineOfSteps] -- [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outlineofsteps](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outlineofsteps) 
 <br>
 
 <br> files used: please backup your versions before copying<br>
