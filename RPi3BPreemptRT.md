@@ -7,7 +7,9 @@
 ( '' these notes have been tested on 2 blank SD cards to verify recipe '' )<br>
 ( '' even so, use at your own risk, "be careful out there" '')<br>
 <br>
-test jump to anchor  [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#snk1](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#snk1)
+[outline of steps] [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outlineofsteps](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outlineofsteps)
+<br>
+
 <br> files used: please backup your versions before copying<br>
 upload:bcm2835.h<br>
 upload:cpuinfo.h<br>
@@ -16,7 +18,7 @@ upload:Makefile<br>
 instructions below <br>
 
 <br>
-[#snk1]
+
 '''The result of these instructions:'''
   a very small , cheap cnc controller.
   that is stabile, error free , low f-error, high uptime ( >2 weeks as of 14 sep 2018)
@@ -83,6 +85,7 @@ one missed step will yield a wasted day!
 <br>
 <br>
 ----
+[#outlineofsteps] 
 # '''                        Outline of steps:'''
 ----
 # '''Get Base Linux operating system''' I used a pre-built desktop image of Raspbian
