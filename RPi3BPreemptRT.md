@@ -8,6 +8,8 @@
 # '''with Raspbian Debian Jessie RP3B RT Preempt LinuxCNC hal_gpio<br>'''
 ----
 <br>
+|| as seen running on my workbench || [http://wiki.linuxcnc.org/uploads/RPi3B-forLCNC-overall.png](http://wiki.linuxcnc.org/uploads/RPi3B-forLCNC-overall.png) || 16 September 2018 ||
+<br>
 Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outline]
 
 * Get Linux .img for SD card  [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#getbaseimage]
@@ -19,44 +21,52 @@ Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outlin
 <br>
 
 '''The result of these instructions:'''
-  a very small , cheap cnc controller.
-  that is stabile, error free , low f-error, high uptime ( >2 weeks as of 14 sep 2018)
-  but, has a very low maxVelocity of 225mm/min. 
-    (This effort is a trial,  and speed hopefully comes later )
+
+*  a very small , cheap cnc controller.
+*  featuring stability, free from Realtime errors, low f-error, high uptime
+*  but, havong a very low maxVelocity of 225mm/min on my odd hardware
+
+'''    (This effort is a trial,  and speed hopefully comes later )'''
 
 '''The result will have:'''
-  Raspbian Debian Jessie OS
-     you can use debian repositories
-  RT-Preempt kernel
-     it's deterministic, you get responses on time
-  LinuxcCNC
-     you get a world of control system and a community of users and most importantly, developers
-  hal_gpio module to control hardware using [RaspberryPi](RaspberryPi.html) gpio lines
-     you get lots of i/o, individually programmable direction, with very low cost interfacing
+
+*  Raspbian Debian Jessie OS
+* *     you can use debian repositories
+*  RT-Preempt kernel
+* *     it's deterministic, you get responses on time
+*  LinuxcCNC
+* *     you get a world of control system and a community of users and most importantly, developers
+*  hal_gpio module to control hardware using [RaspberryPi](RaspberryPi.html) gpio lines
+* *     you get lots of i/o, individually programmable direction, with very low cost interfacing
    
 '''The hardware used:'''
-    Raspberry PI 3B with official power supply
-    SD card ( 10x rated )
-    Host computer capable of 'ssh -x' into the RPi3B ( I run 'headless')
-    Ethernet cable connection to working LAN router.
-    external 5V power Supply for I/O
-    3.3V to 5V bidirectional i/o modules
- 
-    for initial bootups only:
-   HDMI monitor and cable
-   usb keyboard and mouse ( I used logitech wireless dongle in single usb port )
 
-My own system added these components:
-    Gecko G540 4 axis stepper driver
-    Sable 2015 minI mill
-    Palm router for spindle
-    SSR for Spindle power
- 
+* Raspberry PI 3B with official power supply
+* SD card ( 10x rated )
+* Host computer capable of 'ssh -x' into the RPi3B ( I run 'headless')
+* Ethernet cable connection to working LAN router.
+* external 5V power Supply for I/O
+* 3.3V to 5V bidirectional i/o modules
+* cheapo breadboard ( beware of bad connections ! )
+
+* for initial bootups only:
+* *   HDMI monitor and cable
+* *   usb keyboard and mouse ( I used logitech wireless dongle in single usb port )
+
+    [http://wiki.linuxcnc.org/uploads/RPi3B-forLCNC.png](http://wiki.linuxcnc.org/uploads/RPi3B-forLCNC.png)
+
+* My own system added these components:
+* * Gecko G540 4 axis stepper driver
+* * Sable 2015 minI mill
+* * Palm router for spindle
+* * hockey puck SSR for Spindle power
+
 '''The good:'''
-    It's cheap ( in context of cnc controls )
-    It's realtime
-    It's extensible
-    It's tiny , like a wallet or cell phone or pack of cigarretes ( pick your analogy )
+
+* It's cheap ( in context of cnc controls )
+* It's realtime
+* It's extensible
+* It's tiny
 
 '''The bad:'''
     It has a low step rate, 
@@ -655,3 +665,13 @@ TODO:
 
 
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+|| || Sable 2015|| ||
+|| fairly stiff || [http://wiki.linuxcnc.org/uploads/sableFront.png](http://wiki.linuxcnc.org/uploads/sableFront.png) || comparitively cheap ||
+|| [http://wiki.linuxcnc.org/uploads/SableIsometric.png](http://wiki.linuxcnc.org/uploads/SableIsometric.png) || 1.5mm pitch screw || [http://wiki.linuxcnc.org/uploads/SableRear.png](http://wiki.linuxcnc.org/uploads/SableRear.png) ||
+|| tiny workvolume || [http://wiki.linuxcnc.org/uploads/SableSide.png](http://wiki.linuxcnc.org/uploads/SableSide.png) || fun for me ||
+|| G540, AC entry  || [http://wiki.linuxcnc.org/uploads/GeckoRear.png](http://wiki.linuxcnc.org/uploads/GeckoRear.png) || 48V Kelling|| 
+
+
+[http://wiki.linuxcnc.org/uploads/BreadboardedControl.png](http://wiki.linuxcnc.org/uploads/BreadboardedControl.png)
+
+[http://wiki.linuxcnc.org/uploads/RPi-Bob-DB25onCardboard.png](http://wiki.linuxcnc.org/uploads/RPi-Bob-DB25onCardboard.png)
