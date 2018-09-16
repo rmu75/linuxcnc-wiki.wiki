@@ -101,7 +101,7 @@ one missed step will yield a wasted day!
 # '''Build LinuxCNC''' I built a [RinInPlace](RinInPlace.html) installation on top of the above [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildlcnc]
 # '''Build hal_gpio software module''' I build the module with a revised Makefile, 2 header files , and one C source file [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildhalgpio]
 # '''Create .ini and .hal files ''' Get to know your hardware and tell LinuxCNC about using it [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#iniandhal]
-back to top make [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 
 [#getbaseimage]
@@ -109,6 +109,8 @@ back to top make [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 ----
 '''1) Base Linux operating system:'''
 ----
+back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+
    I used a Raspbian Debian Jessie Full Desktop image, 
      This avoids building Xwindows et al.
      some web rumors say stretch has mem leaks.
@@ -325,6 +327,8 @@ you can remove from the Pi:<br>
 [#beginbuildrtpreempt]
 
 ---- '''Begin Building RT Preempt Kernel ''' ----
+back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+
 there are images that you can use 
 BUT 
 unless you BUILD it you dont have the tools or the sources for other , later purposes
@@ -375,6 +379,7 @@ Linux raspberrypI 4.14.66-rt40-v7+ #1 SMP PREEMPT RT Sat Sep 1 16:17:01 +07 2018
 [#beginbuildlcnc]
 
 ---- '''Now Build <nowiki>LinuxCNC</nowiki> ''' ----
+back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 <tt> '''   cd ''' </tt>  <br>
 <tt> '''   git clone git://github.com/linuxcnc/linuxcnc.git linuxcnc-dev ''' </tt>  <br>
@@ -498,6 +503,7 @@ its a test that makes sure something fails and you get a message saying that fai
 	Improve the latency and Test the latency
 
 * ********************************************************************************************************
+back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 do a clean shutdown
 then bring it all back up and from the HOST
@@ -534,6 +540,7 @@ I expect you will see the largest reported latency to be near 70 uSec
 - YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM WITH GOOD ENOUGH LATECY FOR SOFTWARE STEPPING-
 
 * ********************************************************************************************************
+back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 take out the garbage, put out the cat ( yakety yak, dont talk back)!
 
@@ -548,9 +555,10 @@ DONT clear the linuxcnc-dev dir.. you need that to run linuxcnc ( and remember t
 [#buildhalgpio]
 
 * ********************************************************************************************************
---------- ADD THE MAGIC hal_gpio module TO DRIVE REAL MOTORS, READ LIMITS, AND RULE THE WORLD PINKY -----
+---- ADD THE MAGIC hal_gpio module TO DRIVE REAL MOTORS, READ LIMITS, AND RULE THE WORLD PINKY ----
 
 * ********************************************************************************************************
+back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 
 add the hal_gpio from Michael Halberer, modified by KL Chin
@@ -586,6 +594,8 @@ done!
 		Create your .ini and .hal files
 
 * ********************************************************************************************************
+back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+
 You can edit your .inI file similar to what I did to get similar results
 
 [EMC_MOT]
@@ -624,6 +634,7 @@ it dont crash neither.
 	All done, you have a realtime cnc control, you are now officially dangerous
 
 * ********************************************************************************************************
+back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 
 here is some more info
@@ -645,3 +656,4 @@ TODO:
    Without this, your step rate is halfed! so it is a _very_ good thing to have
 
 
+back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
