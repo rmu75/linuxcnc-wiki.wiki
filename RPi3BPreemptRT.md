@@ -10,11 +10,11 @@
 <br>
 Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outline]
 
-* get img [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#getbaseimage]
-* build realtime kernel [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildrealtimekernel]
-* build lcnc [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildlcnc]
-* build hal_gpio [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildhalgpio]
-* make .ini * .hal using hal_gpio [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#iniandhal]
+* Get Linux .img for SD card  [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#getbaseimage]
+* Build realtime kernel [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildrealtimekernel]
+* Build lcnc [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildlcnc]
+* Build hal_gpio [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildhalgpio]
+* Create .ini & .hal using hal_gpio [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#iniandhal]
 
 <br>
 
