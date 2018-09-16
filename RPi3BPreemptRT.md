@@ -249,7 +249,7 @@ when you get login on the terminal screen, just let it sit there
 
 on another computer (the HOST) , with a connection to your lan, ssh into the Pi
 
-find out the IP address of the HOST (not Pi) computer ( I use 'sudo ifconfig')
+find out the IP address of the HOST (not Pi) computer ( I use 'sudo ifconfig')<br>
 find out the IP addess of the PI ( I use 'ping' )
 
 now ssh into the pI from the external system
@@ -272,7 +272,6 @@ IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!<br>
     then you should get OR you had no problem and already got...
     a sort of 'virgin found' message<br>
 
-<tt> '''  sudo ssh pi@192.168.1.2 ''' </tt>
   The authenticity of host '192.168.1.2 (192.168.1.2)' can't be established.
   ...
   Are you sure you want to continue connecting (yes/no)? 
@@ -283,60 +282,68 @@ say <tt> ''' yes''' </tt>
 
 enter PI's password here
 
-  ...
-  pi@raspberrypi:~ $ 
 
+  pi@raspberrypi:~ $ <pi's_password>
 
-
-ok you're now ssh'd into the pi
+----'''ok you're now ssh'd into the pi''' ----
 
   lets check what the PI is running,
-  later, after we add the RT PREEMPT kernel, you'll see it change  
-  so its good to see a before & after report
-  
 <tt> ''' uname -a''' </tt><br>
 '''<nowiki>Linux raspberrypI 4.9.35-v7+ #1014 SMP FrI Jun 30 14:47:43 BST 2017 armv7l GNU/Linux</nowiki>'''
-
-later, you'll also see these words 'PREEMPT RT'
+  later, after we add the RT PREEMPT kernel, you'll see it change  
+  so its good to see a before & after report
+  later, you'll also see these words 'PREEMPT RT'
 
                 
 ---- ''' YOU NOW HAVE A HEADLESS PI AND CAN WORK FROM YOUR BIG COMFY COMPUTER AND SCREEN ''' ----
 
-	there are images that you can use 
-	BUT 
-	unless you BUILD it you dont have the tools or the sources for other , later purposes
-	so get dirty, build it
+After a proper shutdown,<br>
+you can remove from the Pi:<br>
+
+* monitor, 
+* hdmi cable,
+* keyboard
+* mouse
+
+---- '''Begin Building RT Preempt Kernel ''' ----
+there are images that you can use 
+BUT 
+unless you BUILD it you dont have the tools or the sources for other , later purposes
+so get dirty, build it
 
 <tt> ''' sudo apt-get update''' </tt> <br>
 <tt> ''' sudo apt-get install git bc mc libncurses5-dev ''' </tt><br>
 <tt> ''' git clone --depth=1 [https://github.com/raspberrypi/linux](https://github.com/raspberrypi/linux) -b rpi-4.14.y-rt''' </tt> <br>
-''' </tt>
-    here i'm getting a specific branch,its the ONLY  realtime branch available on Raspbian (so far)
+
+here i'm getting a specific branch, the ONLY realtime branch available on Raspbian (so far)
 
 
-<tt> ''' 
-cd linux<br>
-KERNEL=kernel7<br>
-make bcm2709_defconfig<br>
-make menuconfig<br>
-''' </tt>
-        navigate to Kernel features | Preemption Model | mark   FULLY PREEMPTABLE KERNEL RT    by <SELECT>
-	 <exit>
-	 <exit>
-			this makes sure Fully Preemptble Kernel(RT) is chosen 
-            (mine was ALREADY set, but its good to check )
+<tt> ''' cd linux ''' </tt><br>
+<tt> ''' KERNEL=kernel7 ''' </tt><br>
+<tt> ''' make bcm2709_defconfig ''' </tt> <br>
+<tt> ''' make menuconfig ''' </tt><br>
+
+during the 'make menuconfig' you'll get an old school text gui ( a tui )
+navigate to 
+<tt> '''Kernel features | Preemption Model | mark   FULLY PREEMPTABLE KERNEL RT '''</tt>
+<tt> '''	 <exit> ''' </tt>
+<tt> '''	 <exit> ''' </tt>
+this step makes sure Fully Preemptble Kernel(RT) is chosen 
+(mine was ALREADY set, but its good to check )
 			
-make -j4 zImage modules dtbs
-    this takes under 2 hrs (it all being done ON the Pi)
+<tt> ''' make -j4 zImage modules dtbs ''' </tt>
+this takes under 2 hrs (it all being done ON the Pi)
 
-sudo make modules_install
-	I wasted DAYS here because it failed with my typo 'sudo make modules install'  I had no underscore!
-sudo cp arch/arm/boot/dts/*.dtb /boot/
-sudo cp arch/arm/boot/dts/overlays/*.dtb* /boot/overlays/
-sudo cp arch/arm/boot/dts/overlays/README /boot/overlays/
-
-sudo cp arch/arm/boot/zImage /boot/$KERNEL.img
-sudo reboot -n
+<tt> ''' sudo make modules_install ''' </tt>
+I wasted DAYS here because it failed with my typo 'sudo make modules install'  I had no underscore!
+when you get HERE you have built the new RT Prempt Kernel, YAY!
+---- ''' Install the RT PREEMPT Kernel ''' ----
+<tt> ''' sudo cp arch/arm/boot/dts/*.dtb /boot/  ''' </tt> <br>
+<tt> ''' sudo cp arch/arm/boot/dts/overlays/*.dtb* /boot/overlays/  ''' </tt>  <br>
+<tt> ''' sudo cp arch/arm/boot/dts/overlays/README /boot/overlays/  ''' </tt>  <br>
+<tt> ''' sudo cp arch/arm/boot/zImage /boot/$KERNEL.img  ''' </tt>  <br>
+<br>
+<tt> ''' sudo reboot -n  ''' </tt>  <br>
 
 ssh in 
 then check that youhave an RT kernel running with
@@ -344,129 +351,128 @@ $ uname -a<br>
 Linux raspberrypI 4.14.66-rt40-v7+ #1 SMP PREEMPT RT Sat Sep 1 16:17:01 +07 2018 armv7l GNU/Linux<br>
     YAY It says PREEMPT RT (your version numbers may vary )
 
----- ''' YOU NOW HAVE A RASPIAN DEBIAN JESSIE WITH RT-PREEMP KERNEL ''' ----
+---- ''' YOU NOW HAVE RASPIAN DEBIAN JESSIE WITH RT-PREEMPT KERNEL ''' ----
 
 
 ---- '''Now Build <nowiki>LinuxCNC</nowiki> ''' ----
 
-  cd
-  git clone git://github.com/linuxcnc/linuxcnc.git linuxcnc-dev												DONE	
-  sudo apt-get install dpkg-dev																		DONE ( already had it )
+<tt> '''   cd ''' </tt>  <br>
+<tt> '''   git clone git://github.com/linuxcnc/linuxcnc.git linuxcnc-dev ''' </tt>  <br>
+<tt> '''   sudo apt-get install dpkg-dev ''' </tt>  <br>
 
 now find the dependancies ( most of them, )
-  cd linuxcnc-dev/debian
-  ./configure uspace
-  cd ..
+<tt> '''   cd linuxcnc-dev/debian ''' </tt>  <br>
+<tt> '''   ./configure uspace ''' </tt>  <br>
+<tt> '''   cd .. ''' </tt>  <br>
+<br>
+<tt> '''   dpkg-checkbuilddeps ''' </tt>  <br>
 
-  dpkg-checkbuilddeps
-	this cmd will report MOST ofthe missing dependancies for linuxcnc, we'll get remaining few later
-	from the list it returns, build a cmd line to apt-get them
+the next cmd will report MOST ofthe missing dependancies for linuxcnc, we'll get the remaining few later<br>
+You need to build a shopping list from the result of the command, <br>
 
-it reports:
-pi@raspberrypi:~/linuxcnc-dev $ dpkg-checkbuilddeps
-dpkg-checkbuilddeps: Unmet build dependencies: debhelper (>= 6) tcl8.6-dev tk8.6-dev libreadline-gplv2-dev asciidoc (>= 8.5) dblatex (>= 0.2.12) \
-    docbook-xsl dvipng ghostscript graphviz groff imagemagick inkscape python-lxml source-highlight texlive-extra-utils texlive-font-utils texlive-fonts-recommended \
-    texlive-lang-cyrillic texlive-lang-french texlive-lang-german texlive-lang-polish texlive-lang-spanish texlive-latex-recommended w3c-linkchecker xsltproc python-dev \
-    libxmu-dev libglu1-mesa-dev libgl1-mesa-dev | libgl1-mesa-swx11-dev libgtk2.0-dev gettext intltool libboost-python-dev yapps2
+the command returns something like this:<br>
+pi@raspberrypi:~/linuxcnc-dev $ <tt>'''dpkg-checkbuilddeps'''</tt><br>
+<tt> ''' dpkg-checkbuilddeps: Unmet build dependencies: debhelper (>= 6) tcl8.6-dev tk8.6-dev libreadline-gplv2-dev asciidoc (>= 8.5) dblatex (>= 0.2.12) \ '''</tt><br>
+<tt> '''    docbook-xsl dvipng ghostscript graphviz groff imagemagick inkscape python-lxml source-highlight texlive-extra-utils texlive-font-utils texlive-fonts-recommended \ ''' </tt><br>
+<tt> '''    texlive-lang-cyrillic texlive-lang-french texlive-lang-german texlive-lang-polish texlive-lang-spanish texlive-latex-recommended w3c-linkchecker xsltproc python-dev \ ''' </tt><br>
+<tt> '''    libxmu-dev libglu1-mesa-dev libgl1-mesa-dev | libgl1-mesa-swx11-dev libgtk2.0-dev gettext intltool libboost-python-dev yapps2 ''' </tt> <br>
 
-then get these deps ( from the report, remove the versions, and pick one mesa )
-I copied the output of dpkg-checkbuilddeps and turned it into an apt-get command _like_ this:
+then get these deps ( from the report, remove the versions, and pick one mesa )<br>
+I copied the output of dpkg-checkbuilddeps and turned it into an apt-get command _like_ this:<br>
 
-  sudo apt-get install debhelper tcl8.6-dev tk8.6-dev libreadline-gplv2-dev asciidoc dblatex docbook-xsl dvipng ghostscript graphviz groff \
-  imagemagick inkscape python-lxml source-highlight texlive-extra-utils texlive-font-utils texlive-fonts-recommended texlive-lang-cyrillic \
-  texlive-lang-french texlive-lang-german texlive-lang-polish texlive-lang-spanish texlive-latex-recommended w3c-linkchecker xsltproc \
-  python-dev libxmu-dev libglu1-mesa-dev libgl1-mesa-dev libgtk2.0-dev gettext intltool libboost-python-dev yapps2
+<tt> '''  sudo apt-get install debhelper tcl8.6-dev tk8.6-dev libreadline-gplv2-dev asciidoc dblatex docbook-xsl dvipng ghostscript graphviz groff \ ''' </tt><br>
+<tt> '''  imagemagick inkscape python-lxml source-highlight texlive-extra-utils texlive-font-utils texlive-fonts-recommended texlive-lang-cyrillic \ ''' </tt> <br>
+<tt> '''  texlive-lang-french texlive-lang-german texlive-lang-polish texlive-lang-spanish texlive-latex-recommended w3c-linkchecker xsltproc \ ''' </tt><br>
+<tt> '''  python-dev libxmu-dev libglu1-mesa-dev libgl1-mesa-dev libgtk2.0-dev gettext intltool libboost-python-dev yapps2 ''' </tt> <br>
 
-some sites may fail, its a LONG list and the interweb can be flaky
-If your attempt failes, just keep trying till it succeeds, same command, doggedly.
-I had to run it up to 3 times to succeed
+some sites may fail, its a LONG list and the interweb can be flaky<br>
+If your attempt fails, just doggedly keep trying till it succeeds,<br> 
+use the same command, so its in your history, available using the UP arrow key <br>
+<br>
+I had to run it up to 3 times to succeed<br>
 
-these files will take a long time to get ( depends on interweb )
-and a VERY long time to install ( maybe 1 1/2 hours )
+these files may take a long time to get ( depends on interweb )<br>
+and will take a VERY long time to install ( maybe 1 1/2 hours )<br>
+<br>
+if its quick, then its wrong !<br>
+<br>
+after a VERY long time you will get an annoying error<br>
+<br>
+<tt> ''' Errors were encountered while processing: ''' </tt><br>
+<tt> '''  w3c-markup-validator ''' </tt> <br>
+<tt> ''' E: Sub-process /usr/bin/dpkg returned an error code (1) ''' </tt><br>
+<br>
+I dont know how to avoid this error,<br> 
+I do know how to fix it.<br>
+<br>
+The problem is that there is a file in the apr-get download, that refers to a bad path<br>
+That file needs editing and you dont have the file until midway thru the install!<br>
+( bite bullet here )<br>
+so,<br>
+Here's how to edit it<br>
+the offending file is <tt>'''/var/lib/dpkg/info/w3c-markup-validator.postinst'''</tt><br>
+change the stanza that MOSTLY looks like this to EXACTLY THIS 
+<tt> ''' if [ ! -s /etc/$server/conf.d/w3c-markup-validator.conf ]; then ''' </tt><br>
+<tt> '''    ln -s /etc/w3c/httpd.conf   \ ''' </tt><br>
+<tt> '''    /etc/$server/conf-enabled/w3c-markup-validator.conf ''' </tt> <br>
+<tt> ''' fi ''' </tt> <br>
+<br>
+( you are changing the 3rd line of this stanza FROM "conf.d" TO "conf-enabled" )<br>
+<br>
+run the apt-get command AGAIN...<br>
+<br>
+now you will get ANOTHER message that requires some attention, its simple though...<br>
+<tt> ''' Enabling module include. '''</tt><br>
+<tt> ''' To activate the new configuration, you need to run: ''' </tt> <br>
+<tt> '''  service apache2 restart ''' </tt><br>
+<tt> ''' Enabling module rewrite. ''' </tt><br>
+<tt> ''' To activate the new configuration, you need to run: ''' </tt> <br>
+<tt> '''  service apache2 restart ''' </tt><br>
+<br>
+ok, you type:<br>
+<tt> '''  sudo  service apache2 restart ''' </tt><br>
+<br>
 
-if its quick, then its wrong !
+next, you need a few more missed deps ( yes STILL missing some )<br>
+<tt> ''' sudo apt-get install bwidget libtk-img tclx autoconf ''' </tt><br>
+<br>
+NOW you finally have all the deps (afaict)<br>
+<nowiki>---- ''' Build LinuxCNC ''' ----</nowiki>
 
-    after a VERY long time you will get an annoying error
-    """
-    Errors were encountered while processing:
-    w3c-markup-validator
-    E: Sub-process /usr/bin/dpkg returned an error code (1)
-    """
+<tt> '''  cd ''' </tt><br>
+<tt> '''  cd linuxcnc-dev/src ''' </tt><br>
+<tt> '''  ./autogen.sh ''' </tt><br>
+<tt> '''  ./configure --with-realtime=uspace ''' </tt><br>
+<tt> '''  make ''' </tt><br>
+<br>
+for me, the 'make' took just over 1/2 hour<br>
+<br>
+<tt> '''  sudo make setuid ''' </tt><br>
+>br>
+OK, LinuxCNC is built, and set up for user permissiopns, now we can test it----<br>
 
-I dont know how to avoid it, 
-I do know how to fix it.
-There's a file that needs editing and you dont have it until midway thru the install!
+NOTE: We built this as a RIP ( run-in-place ),<br>
+Get used to this litany of commands.<br>
+Open a new terminal and say the following everytime you use LinuxCNC or Hal etc<br>
+<br>
+<tt> '''  cd ''' </tt><br>
+<tt> '''  cd linuxcnc-dev/ ''' </tt><br>
+<tt> '''  . scripts/rip-environment ''' </tt><br>
 
-so,
-edit it now and run the apt-get command AGAIN...
+* HEY there's a DOT there , by itself, at the beginning of this command
+* ( its geekish shorthand for 'source' )
+<br>  
+---- now test what you built ----
+<tt> '''  runtests ''' </tt><br>
+<br> 
+during the tests you will see what APPEARS to be a fail<br>
+its NOT A FAIL.<br>
+its a test that makes sure something fails and you get a message saying that fail happened<br>
+( oh the terrors of negative logic )<br>
+<br>
+'''by golly I think we have it ollie''
 
-Here's how to edit it
-  edit /var/lib/dpkg/info/w3c-markup-validator.postinst
-  change the stanza that MOSTLY looks like this to EXACTLY THIS 
-"""
-        if [ ! -s /etc/$server/conf.d/w3c-markup-validator.conf ]; then
-            ln -s /etc/w3c/httpd.conf   \
-                    /etc/$server/conf-enabled/w3c-markup-validator.conf
-        fi
-"""
-( you're changing the 3rd line of this stanza FROM "conf.d" TO "conf-enabled" )
-
-run the apt-get command AGAIN...
-
-now you will get ANOTHER message that requires some attention, its simple though...
-"""
-Enabling module include.
-To activate the new configuration, you need to run:
-  service apache2 restart
-Enabling module rewrite.
-To activate the new configuration, you need to run:
-  service apache2 restart
-"""
-well, you need to run
-  sudo  service apache2 restart
-
-next, you need a few more missed deps ( yes STILL missing some )
-  sudo apt-get install bwidget libtk-img tclx autoconf
- 
-NOW you finally have all the deps (afaict)
-so build it,,,
-
-  cd																		
-  cd linuxcnc-dev/src
-
-  ./autogen.sh
-  
-  ./configure --with-realtime=uspace
-  
-  make
-					this took just over 1/2 hour
-  sudo make setuid
-  
-  ----ok its built, now test it----
-  ---- we built this as a RIP ( run-in-place ), so get used to this litany of commands. Say the magic everytime you use LinuxCNC or Hal etc ---
-  
-  cd
-  cd linuxcnc-dev/
-  . scripts/rip-environment
-			HEY there's a DOT there , by itself, at the beginning of this command
-			( its geekish shorthand for 'source' )
-  --- end of memorized litany ----
-  
-  
-  --- now test what you built ----
-  runtests
-  
-
-during the tests you will see what appears to be a fail
-its not a fail its a test that makes sure something fails and you get a message saying that fail happened
-( oh the terrors of negative logic )
-
-by golly I think we have it ollie
-
-* ********************************************************************************************************
---------------- YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM --------------------------
-
-* ********************************************************************************************************
+---- ''' YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM ''' ----
 
 * ********************************************************************************************************
 	Improve the latency and Test the latency
