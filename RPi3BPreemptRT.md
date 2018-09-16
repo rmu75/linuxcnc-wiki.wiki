@@ -88,7 +88,7 @@ one missed step will yield a wasted day!
 # '''                        Outline of steps:'''
 ----
 # '''Get Base Linux operating system''' I used a pre-built desktop image of Raspbian [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#getbaseimage]
-# '''Build Realtime kernel''' I built RT-Preempt on top of the Raspbian [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildrtpreempt]
+# '''Build Realtime kernel''' I built RT-Preempt on top of the Raspbian [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildrealtimekernel]
 # '''Build LinuxCNC''' I built a Run In Place installation on top of the above [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildlcnc]
 # '''Build hal_gpio software module''' I build the module with a revised Makefile, 2 header files , and one C source file [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildhalgpio]
 # '''Create .ini and .hal files ''' Get to know your hardware and tell LinuxCNC about using it [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#iniandhal]
@@ -315,7 +315,7 @@ you can remove from the Pi:<br>
 * keyboard
 * mouse
 
-[#beginbuildrtpreempt]
+[#buildrealtimekernel]
 
 ---- '''Build Realtime Kernel ''' ----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
