@@ -7,7 +7,14 @@
 ( '' these notes have been tested on 2 blank SD cards to verify recipe '' )<br>
 ( '' even so, use at your own risk, "be careful out there" '')<br>
 <br>
-[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outline]
+Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outline]
+
+* get img [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#getbaseimage]
+* build rt kernel [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildrtpreempt]
+* build lcnc [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildlcnc]
+* build hal_gpio [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildhalgpio]
+* make .ini * .hal using hal_gpio [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#iniandhal]
+
 <br>
 
 <br> files used: please backup your versions before copying<br>
@@ -93,6 +100,8 @@ one missed step will yield a wasted day!
 # '''Build LinuxCNC''' I built a [RinInPlace](RinInPlace.html) installation on top of the above
 # ''' Add hal_gpio software module''' I build the module with a revised Makefile, 2 header files , and one C source file
 
+
+[#getbaseimage]
 
 ----
 '''1) Base Linux operating system:'''
@@ -310,6 +319,8 @@ you can remove from the Pi:<br>
 * keyboard
 * mouse
 
+[#beginbuildrtpreempt]
+
 ---- '''Begin Building RT Preempt Kernel ''' ----
 there are images that you can use 
 BUT 
@@ -358,6 +369,7 @@ Linux raspberrypI 4.14.66-rt40-v7+ #1 SMP PREEMPT RT Sat Sep 1 16:17:01 +07 2018
 
 ---- ''' YOU NOW HAVE RASPIAN DEBIAN JESSIE WITH RT-PREEMPT KERNEL ''' ----
 
+[#beginbuildlcnc]
 
 ---- '''Now Build <nowiki>LinuxCNC</nowiki> ''' ----
 
@@ -530,6 +542,7 @@ you can clean the 'linux' dir also, it was used to build the RT PREEMP kernel, t
 
 DONT clear the linuxcnc-dev dir.. you need that to run linuxcnc ( and remember the litany! )
 
+[#buildhalgpio]
 
 * ********************************************************************************************************
 --------- ADD THE MAGIC hal_gpio module TO DRIVE REAL MOTORS, READ LIMITS, AND RULE THE WORLD PINKY -----
@@ -564,6 +577,7 @@ done!
 
 * ********************************************************************************************************
 
+[#iniandhal]
 
 * ********************************************************************************************************
 		Create your .ini and .hal files
