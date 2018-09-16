@@ -69,19 +69,20 @@ Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outlin
 * It's tiny
 
 '''The bad:'''
-    It has a low step rate, 
-   My particular system has a teeny stepsize of 0.00075mm due to several contstarints.
-   The PI, as configured here, has a maximum 10000 _changes_ per second
-   One _change _ is used to turn a 'step command on, and another _change_ to turn it off
-     since a step needs one on and one off, I got a step rate of 5000 steps per second
+
+* It has a low step rate, 
+* *   My particular system has a teeny stepsize of 0.00075mm due to several contstarints.
+* *   The PI, as configured here, has a maximum 10000 _changes_ per second
+* *   One _change _ is used to turn a 'step command on, and another _change_ to turn it off
+* *     since a step needs one on and one off, I got a step rate of 5000 steps per second
      
-   5000 stepspersecond * 0.00075mmPerStep = 3.75mm per second 
-   3.75 * 60seconds = 225mm/minute
-   SLOW!  but this effort is a practice run before trying speedups ( dbl step and PICnc )
+* *   5000 stepspersecond * 0.00075mmPerStep = 3.75mm per second 
+* *   3.75 * 60seconds = 225mm/minute
+* *   SLOW!  but this effort is a practice run before trying speedups ( dbl step and PICnc )
    
-    one more bad thing:
-   I run headless, and if the 'main' computer turns off, I dont know how to reconnect to the still running RPi
-   (happened twice in 3 weeks, the Pi kept running though! (big cap?) )
+* ** one more bad thing:
+* **   I run headless, and if the 'main' computer turns off, I dont know how to reconnect to the still running RPi
+* **   (that happened twice in 3 weeks, the Pi kept running though! maybe it has a big cap? )
    
 '''Implementation notes:'''
     All software compilation done on the Pi
@@ -112,43 +113,36 @@ back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 ----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
-   I used a Raspbian Debian Jessie Full Desktop image, 
-     This avoids building Xwindows et al.
-     some web rumors say stretch has mem leaks.
+I used a Raspbian Debian Jessie Full Desktop image, 
+:This avoids building Xwindows et al.
+:some web rumors say stretch has mem leaks.
     
-     I did not try stretch or 'pure' debian for arm.
-     This is a "maze of twisty little passages" 
-     I do not know all the routes to success.
-     I offer you this one route :-)
+:I did not try stretch or 'pure' debian for arm.
+:This is a "maze of twisty little passages" 
+:I do not know all the routes to success.
+:I offer you this one route :-)
 
 
-   create a directory for this project. 
-   cd into it
+create a directory for this project. 
+cd into it
     
-   Issue this command on the HOST system ( you dont have a useable RPI yet )
-  
-  <tt> ''' wget [https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip) ''' </tt>
-
-   check the downloaded file
-	
-  <tt> ''' sha256sum 2017-07-05-raspbian-jessie.zip ''' </tt>
-
-   compare the result with the sum given on the same web page where you got the .zip
-     it _has_ to match, else repeat until success
-	
-   decompress the file
-  
-  <tt> ''' 7z e 2017-07-05-raspbian-jessie.zip ''' </tt>
-
-   you want to see  
-	"""
+Issue this command on the HOST system ( you dont have a useable RPI yet )
+<tt> ''' wget [https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip](https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip) ''' </tt>
+check the downloaded file
+<tt> ''' sha256sum 2017-07-05-raspbian-jessie.zip ''' </tt><br>
+you should see<br>
+'''455cb85fb54c73bad07bd3a44db67755912579cd84ecbd42e2ab49565206b65e  2017-07-05-raspbian-jessie.zip'''<br>
+:::     it _has_ to match, else repeat until success
+decompress the file
+<tt> ''' 7z e 2017-07-05-raspbian-jessie.zip ''' </tt>
+   you want to see  <br>
+<pre>
 	 Everything is Ok
 
 	 Size:       4661483821
 	 Compressed: 1656816607
-    """
-	
-    now use dd to copy the extracted .img file to an sd card
+</pre>
+now use dd to copy the extracted .img file to an sd card
     
 ----
 '''The command used next is very powerful and can wipe your main drive if miss-used'''
