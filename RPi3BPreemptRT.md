@@ -8,7 +8,8 @@
 # '''with Raspbian Debian Jessie RP3B RT Preempt LinuxCNC hal_gpio<br>'''
 ----
 <br>
-|| as seen running on my workbench || [http://wiki.linuxcnc.org/uploads/RPi3B-forLCNC-overall.png](http://wiki.linuxcnc.org/uploads/RPi3B-forLCNC-overall.png) || 16 September 2018 ||
+|| running on workbench || [http://wiki.linuxcnc.org/uploads/RPi3B-forLCNC-overall.png](http://wiki.linuxcnc.org/uploads/RPi3B-forLCNC-overall.png) || 16 September 2018 ||
+|| || [https://youtu.be/rR3eeQyH5zY](https://youtu.be/rR3eeQyH5zY) || ||
 <br>
 jump to   Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outline]
 <br>
