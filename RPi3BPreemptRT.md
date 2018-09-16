@@ -7,7 +7,7 @@
 ( '' these notes have been tested on 2 blank SD cards to verify recipe '' )<br>
 ( '' even so, use at your own risk, "be careful out there" '')<br>
 <br>
-[http://wiki.linuxcnc/org/](http://wiki.linuxcnc/org/)
+test jump to anchor  [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#snk1](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#snk1)
 <br> files used: please backup your versions before copying<br>
 upload:bcm2835.h<br>
 upload:cpuinfo.h<br>
