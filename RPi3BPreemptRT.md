@@ -7,6 +7,7 @@
 ( '' these notes have been tested on 2 blank SD cards to verify recipe '' )<br>
 ( '' even so, use at your own risk, "be careful out there" '')<br>
 <br>
+[http://wiki.linuxcnc/org/](http://wiki.linuxcnc/org/)
 <br> files used: please backup your versions before copying<br>
 upload:bcm2835.h<br>
 upload:cpuinfo.h<br>
@@ -15,6 +16,7 @@ upload:Makefile<br>
 instructions below <br>
 
 <br>
+[#snk1]
 '''The result of these instructions:'''
   a very small , cheap cnc controller.
   that is stabile, error free , low f-error, high uptime ( >2 weeks as of 14 sep 2018)
