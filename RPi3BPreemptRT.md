@@ -7,6 +7,7 @@
 ( '' these notes have been tested on 2 blank SD cards to verify recipe '' )<br>
 ( '' even so, use at your own risk, "be careful out there" '')<br>
 <br>
+[#top]
 Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outline]
 
 * get img [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#getbaseimage]
@@ -95,10 +96,12 @@ one missed step will yield a wasted day!
 ---- 
 # '''                        Outline of steps:'''
 ----
-# '''Get Base Linux operating system''' I used a pre-built desktop image of Raspbian
-# '''Build Realtime kernel''' I built RT-Preempt on top of the Raspbian
-# '''Build LinuxCNC''' I built a [RinInPlace](RinInPlace.html) installation on top of the above
-# ''' Add hal_gpio software module''' I build the module with a revised Makefile, 2 header files , and one C source file
+# '''Get Base Linux operating system''' I used a pre-built desktop image of Raspbian [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#getbaseimage]
+# '''Build Realtime kernel''' I built RT-Preempt on top of the Raspbian [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildrtpreempt]
+# '''Build LinuxCNC''' I built a [RinInPlace](RinInPlace.html) installation on top of the above [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildlcnc]
+# '''Build hal_gpio software module''' I build the module with a revised Makefile, 2 header files , and one C source file [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildhalgpio]
+# '''Create .ini and .hal files ''' Get to know your hardware and tell LinuxCNC about using it [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#iniandhal]
+back to top make [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 
 [#getbaseimage]
