@@ -18,15 +18,6 @@ Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outlin
 
 <br>
 
-<br> files used: please backup your versions before copying<br>
-upload:bcm2835.h<br>
-upload:cpuinfo.h<br>
-upload:hal_gpio.c<br>
-upload:Makefile<br>
-instructions below <br>
-
-<br>
-
 '''The result of these instructions:'''
   a very small , cheap cnc controller.
   that is stabile, error free , low f-error, high uptime ( >2 weeks as of 14 sep 2018)
@@ -98,7 +89,7 @@ one missed step will yield a wasted day!
 ----
 # '''Get Base Linux operating system''' I used a pre-built desktop image of Raspbian [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#getbaseimage]
 # '''Build Realtime kernel''' I built RT-Preempt on top of the Raspbian [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildrtpreempt]
-# '''Build LinuxCNC''' I built a [RinInPlace](RinInPlace.html) installation on top of the above [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildlcnc]
+# '''Build LinuxCNC''' I built a Run In Place installation on top of the above [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildlcnc]
 # '''Build hal_gpio software module''' I build the module with a revised Makefile, 2 header files , and one C source file [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildhalgpio]
 # '''Create .ini and .hal files ''' Get to know your hardware and tell LinuxCNC about using it [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#iniandhal]
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
@@ -107,7 +98,7 @@ back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 [#getbaseimage]
 
 ----
-'''1) Base Linux operating system:'''
+'''1) Get Base Linux operating system:'''
 ----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
@@ -326,7 +317,7 @@ you can remove from the Pi:<br>
 
 [#beginbuildrtpreempt]
 
----- '''Begin Building RT Preempt Kernel ''' ----
+---- '''Build Realtime Kernel ''' ----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 there are images that you can use 
@@ -561,7 +552,14 @@ DONT clear the linuxcnc-dev dir.. you need that to run linuxcnc ( and remember t
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 
-add the hal_gpio from Michael Halberer, modified by KL Chin
+<br> files used: please backup your versions before copying<br>
+upload:bcm2835.h<br>
+upload:cpuinfo.h<br>
+upload:hal_gpio.c<br>
+upload:Makefile<br>
+<br>
+
+add the hal_gpio written by Michael Halberer, modified by KL Chin
 
     NEED A PLACE FOT SOURCE AND MODULE, NEED TO BUILD AS NEWER OTHER FILES WILL MAKE PRECOMPILED USELESS SOON
 
