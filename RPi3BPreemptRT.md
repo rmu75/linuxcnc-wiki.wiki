@@ -10,14 +10,7 @@
 <br>
 || as seen running on my workbench || [http://wiki.linuxcnc.org/uploads/RPi3B-forLCNC-overall.png](http://wiki.linuxcnc.org/uploads/RPi3B-forLCNC-overall.png) || 16 September 2018 ||
 <br>
-Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outline]
-
-* Get Linux .img for SD card  [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#getbaseimage]
-* Build realtime kernel [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildrealtimekernel]
-* Build lcnc [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildlcnc]
-* Build hal_gpio [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildhalgpio]
-* Create .ini & .hal using hal_gpio [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#iniandhal]
-
+jump to   Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outline]
 <br>
 
 '''The result of these instructions:'''
@@ -47,7 +40,7 @@ Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outlin
 * Ethernet cable connection to working LAN router.
 * external 5V power Supply for I/O
 * 3.3V to 5V bidirectional i/o modules
-* cheapo breadboard ( beware of bad connections ! )
+* breakout cable and breadboard ( beware of bad connections ! )
 
 * for initial bootups only:
 * *   HDMI monitor and cable
@@ -98,11 +91,16 @@ one missed step will yield a wasted day!
 ---- 
 # '''                        Outline of steps:'''
 ----
-# '''Get Base Linux operating system''' I used a pre-built desktop image of Raspbian [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#getbaseimage]
-# '''Build Realtime kernel''' I built RT-Preempt on top of the Raspbian [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildrealtimekernel]
-# '''Build LinuxCNC''' I built a Run In Place installation on top of the above [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildlcnc]
-# '''Build hal_gpio software module''' I build the module with a revised Makefile, 2 header files , and one C source file [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildhalgpio]
-# '''Create .ini and .hal files ''' Get to know your hardware and tell LinuxCNC about using it [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#iniandhal]
+# '''Get Base Linux operating system''' [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#getbaseimage]
+## I used a pre-built desktop image of Raspbian 
+# '''Build Realtime kernel''' [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildrealtimekernel]
+## I built RT-Preempt on top of the Raspbian 
+# '''Build LinuxCNC''' [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#beginbuildlcnc]
+## I built a Run In Place installation on top of the above 
+# '''Build hal_gpio software module''' [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#buildhalgpio]
+## I built the module with a revised Makefile, 2 header files , and one C source file 
+# '''Create .ini and .hal files ''' [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#iniandhal]
+## Get to know your hardware and tell LinuxCNC about using it 
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 
@@ -137,7 +135,7 @@ you should see<br>
 <br>
 :::     it _has_ to match, else repeat until success
 <br>
-decompress the file
+decompress the file<br>
 <tt> ''' 7z e 2017-07-05-raspbian-jessie.zip ''' </tt>
    you want to see  <br>
 <pre>
@@ -169,7 +167,9 @@ now use dd to copy the extracted .img file to an sd card
     It wil be nerve racking for the newbies, it will be coffee time for the wizards.
 
 
----- ''' NOW YOU HAVE A BOOTABLE SD CARD ''' ----
+----
+# ''' milestone NOW YOU HAVE A BOOTABLE SD CARD '''
+----
     
     Next do a initial booting of the SD card and do some minor configurations.
 
@@ -191,27 +191,26 @@ You will be automatically logged in as user 'pi'
 
 ---- ''' CONFIGURE SOME BASIC SETTINGS ''' ----
 
-open a terminal by clicking on the icon 
-run  <tt> ''' raspi-config''' </tt>
+Run the raspi-config program. <br>
+<tt> ''' raspi-config''' </tt>
 
-This program will let you configure your pi.
-I make some changes and expect them for the rest of this recipe.
-Please use your own informations and preferences/
+This program is an easy way to configure your Pi.<br>
+Please use your own informations and preferences<br>
 
-Using raspi-config, I change these informations
+Using raspi-config, I change these informations<br>
 <tt> ''' user password ''' </tt>
       use whatever you like, but remember it, you wont get back in without it
       the username will remain 'pi'
       
 <tt> '''  boot options  | desktop/clI | text console require login ''' </tt>
-      this removes the guI , I wont be using it later
+      this removes the automatic entry to the desktop guI , I wont be using it later
       
 <tt> ''' boot options | splash screen | NO 					 ''' </tt>
       else messy screen from graphic getting text written over it
       
 <tt> ''' localisation | locale | remove mark on en_GB add en_US UTF-8 UTF-8 ''' </tt>
-      I chose en_US.UTF-8, you choose whatever is apropo
-      
+      I chose en_US.UTF-8, you choose what you need
+
 <tt> '''  localisation | time zone | asia bangkok ''' </tt>
      I doubt this is your choice
      
@@ -222,13 +221,17 @@ Using raspi-config, I change these informations
      No ALtGR key
      No compose key
      use ^AltBS to kill X?  No
+
 <tt> '''  interface options | SSH enable ''' </tt>
      YES
+
 <tt> '''  Advanced options | Expand filesystem ''' </tt>
      YES 
      you get a message "Root partition has been resized, will be enlarged on next reboot'
-<tt> '''  <FINISH> ''' </tt>
-you get another message "reboot now?"
+
+<tt> '''  <FINISH> ''' </tt><br>
+
+you get one more message "reboot now?"<br>
 <tt> '''  <yes> ''' </tt>
 
   The system will reboot,
@@ -236,11 +239,10 @@ you get another message "reboot now?"
   The change for 'no splash' seems to fail for me, 
     so I just repeat that step and it works
 
-<tt> ''' 
-login: pi
-Password: whatyousaid
-pi@raspberrypi: $  
-''' </tt>
+<tt> ''' login: pi ''' </tt><br>
+<tt> ''' Password: whatyousaid ''' </tt><br>
+<tt> ''' pi@raspberrypi: $  ''' </tt><br>
+
 
 ---- ''' Get used to doing clean shutdowns to protect the Pi and SD card ''' ----
 
@@ -250,28 +252,28 @@ pi@raspberrypi: $
 
   NB: __ALWAYS__ shutdown clean, dont pull the power cord or kill the outlet
 
-now wait, this is practice on how to shutdown the PI and not harm it or the SD card.   
+now '''wait''', this is practice on how to shutdown the PI and not harm it or the SD card.   
   the screen will blank.
-  wait longer for no green led flashes.
-  wait for another green led hiccup
-  then wait some more, at least 30 seconds after last green led flash.
+  '''wait''' longer for no green led flashes.
+  '''wait''' for another green led hiccup
+  then '''wait some more''', at least 30 seconds after last green led flash.
   the red led will stay on, that just means the power supply is on and plugged in.
-  NOW turn off the power supply and wait another 30 seconds after the red led is off.
+  '''NOW turn off the power supply''' and wait another 30 seconds after the red led is off.
 
 ---- ''' First remote login after clean shutdown, Pi is powered off and is already prepared for remote use ''' ----
 
-plug in an ethernet cable from your router to the pi
+Plug in an ethernet cable from your router to the pi
 
-power the PI back on ( it still has monitor keyboard and mouse )
+Power the PI back on ( it still has monitor keyboard and mouse )
 and wait  
-when you get login on the terminal screen, just let it sit there
+When you get login on the terminal screen, just let it sit there
 
-on another computer (the HOST) , with a connection to your lan, ssh into the Pi
+SSH into the Pi from another computer (the HOST) connected to your lan.
 
-find out the IP address of the HOST (not Pi) computer ( I use 'sudo ifconfig')<br>
-find out the IP addess of the PI ( I use 'ping' )
+Find the IP address of the HOST (not Pi) computer ( I use 'sudo ifconfig')<br>
+Find the IP addess of the PI ( I use 'ping' )
 
-now ssh into the pI from the external system
+Now SSH into the Pi from the HOST.<br>
 
 <tt> ''' sudo ssh pi@192.168.1.2''' </tt>
 
@@ -284,25 +286,30 @@ IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!<br>
 <br>
     this means that the pi is at an address that _was_ known to belong to a different computer
     and we need to tell the system that its ok.
-    these are not the droids you seek, so
+    (these are not the droids you seek)
+    so, just delete the /root/.ssh/known_hosts  file
 
-    just delete the /root/.ssh/known_hosts  file
+    then you should get the following message
+OR 
+    you had no problem and already got the following message.<br>
 
-    then you should get OR you had no problem and already got...
-    a sort of 'virgin found' message<br>
+    (a sort of 'virgin found' message)<br>
 
-  The authenticity of host '192.168.1.2 (192.168.1.2)' can't be established.
-  ...
-  Are you sure you want to continue connecting (yes/no)? 
+'''  The authenticity of host '192.168.1.2 (192.168.1.2)' can't be established. '''
+'''  ... '''
+'''  Are you sure you want to continue connecting (yes/no)? '''<br>
+
 say <tt> ''' yes''' </tt>
-  ...
-  Warning: Permanently added '192.168.1.2' (ECDSA) to the list of known hosts.
-  pi@192.168.1.2's password: 
+
+the the system will add the new address to its allowed list after challenging you for the password of user 'pi'<br>
+
+'''  ... '''
+'''  Warning: Permanently added '192.168.1.2' (ECDSA) to the list of known hosts. '''
+'''  pi@192.168.1.2's password: '''
 
 enter PI's password here
 
-
-  pi@raspberrypi:~ $ <pi's_password>
+'''  pi@raspberrypi:~ $ <pi's_password> '''
 
 ----'''ok you're now ssh'd into the pi''' ----
 
@@ -314,7 +321,9 @@ enter PI's password here
   later, you'll also see these words 'PREEMPT RT'
 
                 
----- ''' YOU NOW HAVE A HEADLESS PI AND CAN WORK FROM YOUR BIG COMFY COMPUTER AND SCREEN ''' ----
+---- 
+# ''' milestone   YOU NOW HAVE A HEADLESS PI AND CAN WORK FROM YOUR BIG COMFY COMPUTER AND SCREEN '''
+----
 
 After a proper shutdown,<br>
 you can remove from the Pi:<br>
@@ -374,7 +383,9 @@ $ uname -a<br>
 Linux raspberrypI 4.14.66-rt40-v7+ #1 SMP PREEMPT RT Sat Sep 1 16:17:01 +07 2018 armv7l GNU/Linux<br>
     YAY It says PREEMPT RT (your version numbers may vary )
 
----- ''' YOU NOW HAVE RASPIAN DEBIAN JESSIE WITH RT-PREEMPT KERNEL ''' ----
+----
+# '''  milestone YOU NOW HAVE RASPIAN DEBIAN JESSIE WITH RT-PREEMPT KERNEL '''
+----
 
 [#beginbuildlcnc]
 
@@ -497,7 +508,9 @@ its a test that makes sure something fails and you get a message saying that fai
 <br>
 '''by golly I think we have it ollie''
 
----- ''' YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM ''' ----
+---- 
+# '''  milestone YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM '''
+----
 
 ---- ''' Improve the latency and Test the latency ''' ----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
@@ -532,9 +545,7 @@ Once it is running, you can open 4 glxgears ( theres a button )
 Let this run overnight or a day or so, I did :-)
 I expect you will see the largest reported latency to be near 70 uSec
 
-
----- ''' YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM WITH GOOD ENOUGH LATECY FOR SOFTWARE STEPPING ''' ----
-back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+---- ''' Clean up , its a mess in here!''' ----
 
 take out the garbage, put out the cat ( yakety yak, dont talk back)!
 
@@ -572,7 +583,9 @@ execute:
 
 done!
 
----- ''' YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM WITH hal_gpio ''' ----
+---- 
+# '''  milestone YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM WITH hal_gpio '''
+----
 
 [#iniandhal]
 
@@ -613,7 +626,9 @@ it aint fast
 but 
 it dont crash neither.
 
----- ''' All done, you have a realtime cnc control, you are now officially dangerous ''' ----
+---- 
+# ''' milestone All done, you have a realtime cnc control, you are now officially dangerous '''
+----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 
