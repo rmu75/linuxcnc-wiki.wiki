@@ -36,11 +36,11 @@ jump to   Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemp
 '''The hardware used:'''
 
 * Raspberry PI 3B with official power supply
-* SD card ( 10x rated )
+* SD card ( 10x rated ) similar to
 * Host computer capable of 'ssh -x' into the RPi3B ( I run 'headless')
 * Ethernet cable connection to working LAN router.
 * external 5V power Supply for I/O
-* 3.3V to 5V bidirectional i/o modules
+* 3.3V to 5V bidirectional
 * breakout cable and breadboard ( beware of bad connections ! )
 
 * for initial bootups only:
@@ -664,3 +664,9 @@ back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 [http://wiki.linuxcnc.org/uploads/BreadboardedControl.png](http://wiki.linuxcnc.org/uploads/BreadboardedControl.png)
 
 [http://wiki.linuxcnc.org/uploads/RPi-Bob-DB25onCardboard.png](http://wiki.linuxcnc.org/uploads/RPi-Bob-DB25onCardboard.png)
+
+parts suppliers ( not an endorsement )
+Raspberry PI 3B with official power supply [https://www.raspberrypi.org/products/raspberry-pi-3-model-b/](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
+SD card ( 10x rated ) similar to [https://www.sparkfun.com/products/14832](https://www.sparkfun.com/products/14832)
+3.3V to 5V bidirectional i/o modules similar to [https://www.sparkfun.com/products/12009](https://www.sparkfun.com/products/12009)
+Gecko G540 4 axis stepper driver  [https://www.geckodrive.com/g540.html](https://www.geckodrive.com/g540.html)
