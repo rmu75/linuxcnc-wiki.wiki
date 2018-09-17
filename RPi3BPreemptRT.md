@@ -647,12 +647,14 @@ it aint fast
 but 
 it dont crash neither.
 
-Just for the examples, here are my .ini and .hal files.<br>
+Just as examples, here are my .ini and .hal files.<br>
 [http://wiki.linuxcnc.org/uploads/Geck0-540B3-5-rpi3b-225vel.ini<br>](http://wiki.linuxcnc.org/uploads/Geck0-540B3-5-rpi3b-225vel.ini<br>)
 [http://wiki.linuxcnc.org/uploads/Gecko_540B3-4-rpi3b-2250vel.hal<br>](http://wiki.linuxcnc.org/uploads/Gecko_540B3-4-rpi3b-2250vel.hal<br>)
 <br>
 I Almost forgot, but making the masks up for hal_gpio is tough!<br>
 I need to write up how to do that or get permissions to use a spreadsheet I saw.<br>
+There are some notes in the above .hal file.<br>
+You can have uo to 26 i/o pins, or 22 with SPI or less with serial ports or ( theres a lot of ways to use pins on the Pi )<br>
 
 ---- 
 # ''' milestone All done, you have a realtime cnc control, you are now officially dangerous '''
@@ -678,7 +680,11 @@ TODO:
    could produce a high AND a low ( the stepgen module has a kind of soft one-shot timer )
    Without this, your step rate is halfed! so it is a _very_ good thing to have
 
+    Test TB6560 with [FullStep](FullStep.html) to get 10x faster than G540 ( and 10x coarser ).
 
+    Get rid of breadboard and make circuit board. Breadboards have terrible connections!
+
+ 
 back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
 
 || || Sable 2015|| ||
