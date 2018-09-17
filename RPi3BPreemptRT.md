@@ -354,10 +354,10 @@ If you wish, leave them attached ( I needed the desk space, and am comfortable r
 ----
 back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
 
-there are images that you can use 
-BUT 
-unless you BUILD it you dont have the tools or the sources for other , later purposes
-so get dirty, build it
+there are images that you can use <br>
+BUT  <br>
+unless you BUILD it you dont have the tools or the sources for other , later purposes <br>
+so get dirty, build it <br>
 
 <tt> ''' sudo apt-get update''' </tt> <br>
 <tt> ''' sudo apt-get install git bc mc libncurses5-dev ''' </tt><br>
@@ -371,20 +371,21 @@ here i'm getting a specific branch, the ONLY realtime branch available on Raspbi
 <tt> ''' make bcm2709_defconfig ''' </tt> <br>
 <tt> ''' make menuconfig ''' </tt><br>
 
-during the 'make menuconfig' you'll get an old school text gui ( a tui )
-navigate to 
-<tt> '''Kernel features | Preemption Model | mark   FULLY PREEMPTABLE KERNEL RT '''</tt>
-<tt> '''	 <exit> ''' </tt>
-<tt> '''	 <exit> ''' </tt>
-this step makes sure Fully Preemptble Kernel(RT) is chosen 
-(mine was ALREADY set, but its good to check )
+during the 'make menuconfig' you'll get an old school text gui ( a tui ) <br>
+navigate to  <br>
+<tt> '''Kernel features | Preemption Model | mark   FULLY PREEMPTABLE KERNEL RT '''</tt> <br>
+<tt> '''	 <exit> ''' </tt> <br>
+<tt> '''	 <exit> ''' </tt> <br>
+this step makes sure Fully Preemptble Kernel(RT) is chosen  <br>
+(mine was ALREADY set, but its good to check ) <br>
 			
 <tt> ''' make -j4 zImage modules dtbs ''' </tt>
 this takes under 2 hrs (it all being done ON the Pi)
 
-<tt> ''' sudo make modules_install ''' </tt>
-I wasted DAYS here because it failed with my typo 'sudo make modules install'  I had no underscore!
-when you get HERE you have built the new RT Prempt Kernel, YAY!
+<tt> ''' sudo make modules_install ''' </tt> <br>
+I wasted DAYS here because it failed with my typo 'sudo make modules install'  I had no underscore! <br>
+when you get HERE you have built the new RT Prempt Kernel, YAY! <br>
+
 ---- ''' Install the RT PREEMPT Kernel ''' ----
 <tt> ''' sudo cp arch/arm/boot/dts/*.dtb /boot/  ''' </tt> <br>
 <tt> ''' sudo cp arch/arm/boot/dts/overlays/*.dtb* /boot/overlays/  ''' </tt>  <br>
