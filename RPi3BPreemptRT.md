@@ -54,7 +54,7 @@ jump to   Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemp
 * * Sable 2015 minI mill
 * * Palm router for spindle
 * * hockey puck SSR for Spindle power
-possible sources [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#bom]>br>
+possible sources [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#bom]<br>
 <br>
 '''The good:'''
 
