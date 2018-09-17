@@ -18,9 +18,8 @@ jump to   Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemp
 
 *  a very small , cheap cnc controller.
 *  featuring stability, free from Realtime errors, low f-error, high uptime
-*  but, having a very low maxVelocity of 225mm/min on my odd hardware
-
-'''    (This effort is a trial,  and speed hopefully comes later )'''
+*  but, having a maximum 5000 steps / Second
+* * I hope to get more with future changes
 
 '''The result will have:'''
 
@@ -30,17 +29,17 @@ jump to   Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemp
 * *     it's deterministic, you get responses on time
 *  LinuxcCNC
 * *     you get a world of control system and a community of users and most importantly, developers
-*  hal_gpio module to control hardware using [RaspberryPi](RaspberryPi.html) gpio lines
+*  hal_gpio module to control hardware using Raspberry Pi gpio lines
 * *     you get lots of i/o, individually programmable direction, with very low cost interfacing
    
 '''The hardware used:'''
 
 * Raspberry PI 3B with official power supply
-* SD card ( 10x rated ) similar to
+* SD card ( 10x rated )
 * Host computer capable of 'ssh -x' into the RPi3B ( I run 'headless')
-* Ethernet cable connection to working LAN router.
+* Ethernet cable connection to LAN.
 * external 5V power Supply for I/O
-* 3.3V to 5V bidirectional
+* 3.3V to 5V bidirectional modules
 * breakout cable and breadboard ( beware of bad connections ! )
 
 * for initial bootups only:
@@ -66,15 +65,19 @@ possible sources [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#bom]<b
 '''The bad:'''
 
 * It has a low step rate, 
-* *   My particular system has a teeny stepsize of 0.00075mm due to several contstarints.
+* *   My particular system has a teeny stepsize of 0.00075mm due to several contstraints.
+* **   ( a 1/5mm pitch screw and a 10x microstepping Gecko G540 )
 * *   The PI, as configured here, has a maximum 10000 _changes_ per second
 * *   One _change _ is used to turn a 'step command on, and another _change_ to turn it off
 * *     since a step needs one on and one off, I got a step rate of 5000 steps per second
      
-* *   5000 stepspersecond * 0.00075mmPerStep = 3.75mm per second 
+* *   5000 stepspersecond * 0.00075mm / Step = 3.75mm per second 
 * *   3.75 * 60seconds = 225mm/minute
 * *   SLOW!  but this effort is a practice run before trying speedups ( dbl step and PICnc )
-   
+* *   BUT
+* *   If I remove the G540 from the equation, and use my old TB6560 drivers with Full Step,
+* *   Then I can get 37.5 mm / sec   or   2250 mm / min , not too bad .
+
 * ** one more bad thing:
 * **   I run headless, and if the 'main' computer turns off, I dont know how to reconnect to the still running RPi
 * **   (that happened twice in 3 weeks, the Pi kept running though! maybe it has a big cap? )
@@ -123,7 +126,7 @@ I used a Raspbian Debian Jessie Full Desktop image,
 :I offer you this one route :-)
 
 
-create a directory for this project. 
+create a directory for this project. <br>
 cd into it
     
 Issue this command on the HOST system ( you dont have a useable RPI yet )<br>
@@ -135,7 +138,7 @@ check the downloaded file<br>
 you should see<br>
 '''455cb85fb54c73bad07bd3a44db67755912579cd84ecbd42e2ab49565206b65e  2017-07-05-raspbian-jessie.zip'''<br>
 <br>
-:::     it _has_ to match, else repeat until success
+:::     it _has_ to match, else repeat download and checking until you succeed 
 <br>
 decompress the file<br>
 <tt> ''' 7z e 2017-07-05-raspbian-jessie.zip ''' </tt>
@@ -179,14 +182,16 @@ Next, do a initial booting of the SD card and do some minor configurations.
 * Plug in the usb keyboard and mouse.
 * Plug in both HDMI cable ends.
 * Plug in ETH cable to local Lan.
+* Plug the SD card into the Pi
 
-Boot the Pi, <br>
+Boot the Pi by turning on the power, <br>
+Turn on the monitor likewise.<br>
 Log in _on_ the PI.<br>
 ( using  the connected keyboard (usb) mouse (usb)  and monitor (hdmi) )<br>
 It takes almost a full minute ( seems very long )
 
 I do the initial bootup right on the Pi,<br>
-    I think it is simpler.<br>
+    I think it is simple and it works.<br>
 
 You will be automatically logged in as user 'pi' 
 
@@ -282,7 +287,7 @@ Find the IP addess of the PI ( I use 'ping' )
 
 Now SSH into the Pi from the HOST.<br>
 
-<tt> ''' sudo ssh pi@192.168.1.2''' </tt>
+example <tt> ''' sudo ssh pi@192.168.1.2''' </tt>
 
 if you get<br>
 <br>
@@ -294,7 +299,7 @@ if you get<br>
     this means that the pi is at an address that _was_ known to belong to a different computer
     and we need to tell the system that its ok.
     (these are not the droids you seek)
-    so, just delete the /root/.ssh/known_hosts  file
+    so, just delete the file   /root/.ssh/known_hosts
 
     then you should get the following message
 OR 
@@ -339,7 +344,9 @@ you can remove from the Pi:<br>
 * hdmi cable,
 * keyboard
 * mouse
-
+<br> 
+You can remov ethat stuff because we will SSH into the Pi from now on.<br>
+If you wish, leave them attached ( I needed the desk space, and am comfortable runnning the Pi 'headless' ) <br>
 [#buildrealtimekernel]
 
 ----
