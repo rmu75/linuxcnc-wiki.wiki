@@ -395,9 +395,9 @@ when you get HERE you have built the new RT Prempt Kernel, YAY! <br>
 <tt> ''' sudo reboot -n  ''' </tt>  <br>
 
 ssh in 
-then check that youhave an RT kernel running with
-$ uname -a<br>
-Linux raspberrypI 4.14.66-rt40-v7+ #1 SMP PREEMPT RT Sat Sep 1 16:17:01 +07 2018 armv7l GNU/Linux<br>
+then check that youhave an RT kernel running with <br>
+''' $ uname -a '''<br> 
+''' Linux raspberrypI 4.14.66-rt40-v7+ #1 SMP PREEMPT RT Sat Sep 1 16:17:01 +07 2018 armv7l <nowiki>GNU/Linux</nowiki> ''' <br>
     YAY It says PREEMPT RT (your version numbers may vary )
 
 ----
@@ -415,7 +415,7 @@ back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline
 <tt> '''   git clone git://github.com/linuxcnc/linuxcnc.git linuxcnc-dev ''' </tt>  <br>
 <tt> '''   sudo apt-get install dpkg-dev ''' </tt>  <br>
 
-now find the dependancies ( most of them, )
+now find the dependancies ( most of them, ) <br>
 <tt> '''   cd linuxcnc-dev/debian ''' </tt>  <br>
 <tt> '''   ./configure uspace ''' </tt>  <br>
 <tt> '''   cd .. ''' </tt>  <br>
@@ -466,7 +466,7 @@ That file needs editing and you dont have the file until midway thru the install
 so,<br>
 Here's how to edit it<br>
 the offending file is <tt>'''/var/lib/dpkg/info/w3c-markup-validator.postinst'''</tt><br>
-change the stanza that MOSTLY looks like this to EXACTLY THIS 
+change the stanza that MOSTLY looks like this to EXACTLY THIS <br>
 <tt> ''' if [ ! -s /etc/$server/conf.d/w3c-markup-validator.conf ]; then ''' </tt><br>
 <tt> '''    ln -s /etc/w3c/httpd.conf   \ ''' </tt><br>
 <tt> '''    /etc/$server/conf-enabled/w3c-markup-validator.conf ''' </tt> <br>
@@ -492,7 +492,9 @@ next, you need a few more missed deps ( yes STILL missing some )<br>
 <tt> ''' sudo apt-get install bwidget libtk-img tclx autoconf ''' </tt><br>
 <br>
 NOW you finally have all the deps (afaict)<br>
-<nowiki>---- ''' Build LinuxCNC ''' ----</nowiki>
+---- 
+''' Build <nowiki>LinuxCNC </nowiki>''' 
+----
 
 <tt> '''  cd ''' </tt><br>
 <tt> '''  cd linuxcnc-dev/src ''' </tt><br>
@@ -503,8 +505,8 @@ NOW you finally have all the deps (afaict)<br>
 for me, the 'make' took just over 1/2 hour<br>
 <br>
 <tt> '''  sudo make setuid ''' </tt><br>
->br>
-OK, LinuxCNC is built, and set up for user permissiopns, now we can test it----<br>
+<br>
+OK, LinuxCNC is built, and set up for user permissions, now we can test it.<br>
 
 NOTE: We built this as a RIP ( run-in-place ),<br>
 Get used to this litany of commands.<br>
@@ -518,14 +520,14 @@ Open a new terminal and say the following everytime you use LinuxCNC or Hal etc<
 * ( its geekish shorthand for 'source' )
 <br>  
 ---- ''' Test what you have built ''' ----
-<tt> '''  runtests ''' </tt><br>
+<tt> ''' scripts/runstests ''' </tt> <br>
 <br> 
 during the tests you will see what APPEARS to be a fail<br>
 its NOT A FAIL.<br>
 its a test that makes sure something fails and you get a message saying that fail happened<br>
 ( oh the terrors of negative logic )<br>
 <br>
-'''by golly I think we have it ollie''
+''by golly I think we have it ollie''
 
 ---- 
 # '''  milestone YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM '''
@@ -567,11 +569,13 @@ I expect you will see the largest reported latency to be near 70 uSec.
 ''' Clean up , its a mess in here!''' 
 ----
 take out the garbage, put out the cat ( yakety yak, dont talk back)! <br>
-'''  sudo apt-get clean '''
-This gets rid of .deb files in your apt cache, they are un-needed now.
+'''  sudo apt-get clean '''<br>
+This gets rid of .deb files in your apt cache, they are un-needed now.<br>
+<br>
 You can clean the 'linux' dir also,  <br>
 it was used to build the RT PREEMP kernel,  <br>
 but the goodies have been put away already. <br>
+<br>
 DONT clear the linuxcnc-dev dir. <br>
 You need that to run linuxcnc ( and remember the litany! )
 [#buildhalgpio]
