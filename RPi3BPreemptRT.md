@@ -337,7 +337,9 @@ you can remove from the Pi:<br>
 
 [#buildrealtimekernel]
 
----- '''Build Realtime Kernel ''' ----
+----
+# '''2 ) Build Realtime Kernel '''
+----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 there are images that you can use 
@@ -391,7 +393,9 @@ Linux raspberrypI 4.14.66-rt40-v7+ #1 SMP PREEMPT RT Sat Sep 1 16:17:01 +07 2018
 
 [#beginbuildlcnc]
 
----- '''Now Build <nowiki>LinuxCNC</nowiki> ''' ----
+---- 
+# ''' 3) Build <nowiki>LinuxCNC</nowiki> '''
+----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 <tt> '''   cd ''' </tt>  <br>
@@ -561,7 +565,9 @@ DONT clear the linuxcnc-dev dir.. you need that to run linuxcnc ( and remember t
 
 [#buildhalgpio]
 
----- ''' ADD THE MAGIC hal_gpio module TO DRIVE REAL MOTORS, READ LIMITS, AND RULE THE WORLD PINKY ''' ----
+---- 
+# ''' 4) ADD THE MAGIC hal_gpio module TO DRIVE REAL MOTORS, READ LIMITS, AND RULE THE WORLD PINKY '''
+----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 
@@ -591,7 +597,9 @@ done!
 
 [#iniandhal]
 
----- ''' Create your .ini and .hal files '''' ----
+---- 
+# ''' 5) Create your .ini and .hal files ''''
+----
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 You can edit your .inI file similar to what I did to get similar results
