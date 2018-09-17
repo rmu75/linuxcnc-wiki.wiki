@@ -264,7 +264,10 @@ now '''wait''', this is practice on how to shutdown the PI and not harm it or th
   the red led will stay on, that just means the power supply is on and plugged in.
   '''NOW turn off the power supply''' and wait another 30 seconds after the red led is off.
 
----- ''' First remote login after clean shutdown, Pi is powered off and is already prepared for remote use ''' ----
+----
+''' First remote login after clean shutdown, '''
+''' Pi is powered off and is already prepared for remote use ''' 
+----
 
 Plug in an ethernet cable from your router to the pi
 
@@ -283,10 +286,10 @@ Now SSH into the Pi from the HOST.<br>
 
 if you get<br>
 <br>
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@<br>
-@    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @<br>
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@<br>
-IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!<br>
+''' @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ ''' <br> 
+''' @    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @ ''' <br>
+''' @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ ''' <br>
+''' IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY! ''' <br>
 <br>
     this means that the pi is at an address that _was_ known to belong to a different computer
     and we need to tell the system that its ok.
@@ -523,56 +526,61 @@ its a test that makes sure something fails and you get a message saying that fai
 ---- ''' Improve the latency and Test the latency ''' ----
 back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
 
-do a clean shutdown
-then bring it all back up and from the HOST
-    sudo ssh -X pi@192.168.1.whatever
+do a clean shutdown <br>
+then bring it all back up and from the HOST <br>
+''' sudo ssh -X pi@192.168.1.'''whatever  <br>
    this will enable X forwarding and we can see the program window from the PI on the HOST screen.
-   you will still see just a test terminal output UNTIL we open an xwindows app on the PI.
-   
-now to improve latency before testing latency:
-add to cmdline.txt
-it was this:  
-    dwc_otg.lpm_enable=0 console=serial0,115200 console=tty1 root=PARTUUID=0358fc90-02 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait 
- 
-I added to end of the line :  
-  quiet splash lapic noxsave acpi_osi= isolcpus=2,3 idle=poll acpi_irq_nobalance noirqbalance vmalloc=32MB clocksource=acpi_pm
+   you will still see just a text terminal output UNTIL we open an xwindows app on the PI.
 
+now to improve latency before testing latency: <br>
+add to cmdline.txt <br>
+it _was_ this: <br>  
+<br>
+''' dwc_otg.lpm_enable=0 console=serial0,115200 console=tty1 root=PARTUUID=0358fc90-02 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait ''' <br>
+I added to end of the line :  <br> 
+'''  quiet splash lapic noxsave acpi_osi= isolcpus=2,3 idle=poll acpi_irq_nobalance noirqbalance vmalloc=32MB clocksource=acpi_pm ''' <br>
 ( this 'improve latency'  is from notes at [https://groups.google.com/forum/#!msg/machinekit/t2eCs09EvrU/r4Ta5GtGDgAJ](https://groups.google.com/forum/#!msg/machinekit/t2eCs09EvrU/r4Ta5GtGDgAJ)  a discussion of rpI rtpreempt and machinekit)
 
 
 for testing the realtimey-ness of your new system, you need more
 
-sudo apt-get install mesa-utils
-  this is for glxgears , used in latency testing to load the cpu
-run 
-  latency-histogram --base 100000 --servo 1000000
+''' sudo apt-get install mesa-utils ''' <br>
+  this is for glxgears , used in latency testing to load the cpu <br>
+run <br>
+'''  latency-histogram --base 100000 --servo 1000000 ''' <br>
+<br>
+( a base thread is important for parport type stepping systems using 'double-step', <br>
+  we may NOT need it but I plan on implementing double step for hal_gpio ) <br>
 
+Once it is running, you can open 4 glxgears ( theres a button )<br<
 
-Once it is running, you can open 4 glxgears ( theres a button )
+Let this run overnight or a day or so, I did :-) <br>
+I expect you will see the largest reported latency to be near 70 uSec <br>
+    <br>
+---- 
+''' Clean up , its a mess in here!''' 
+----
+    <br>
+take out the garbage, put out the cat ( yakety yak, dont talk back)! <br>
+    <br>
+'''  sudo apt-get clean '''  <br>
+    <br>
+This gets rid of .deb files in your apt cache, they are un-needed now <br>
+    <br>
+You can clean the 'linux' dir also,  <br>
+it was used to build the RT PREEMP kernel,  <br>
+but the goodies have been put away already. <br>
+    <br>
 
-Let this run overnight or a day or so, I did :-)
-I expect you will see the largest reported latency to be near 70 uSec
-
----- ''' Clean up , its a mess in here!''' ----
-
-take out the garbage, put out the cat ( yakety yak, dont talk back)!
-
-  sudo apt-get clean
-
-This gets rid of .deb files in your apt cache, they are un-needed now
-
-you can clean the 'linux' dir also, it was used to build the RT PREEMP kernel, the goodies have been put away already
-
-DONT clear the linuxcnc-dev dir.. you need that to run linuxcnc ( and remember the litany! )
-
+DONT clear the linuxcnc-dev dir. <br>
+You need that to run linuxcnc ( and remember the litany! )  <br>
+    <br>
 [#buildhalgpio]
 
 ---- 
 # ''' 4) ADD THE MAGIC hal_gpio module TO DRIVE REAL MOTORS, READ LIMITS, AND RULE THE WORLD PINKY '''
 ----
-back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
-
-
+back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline] <br>
 <br> 
 get these 4 files: please backup your versions before copying<br>
 upload:bcm2835.h<br>
