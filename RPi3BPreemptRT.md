@@ -54,7 +54,8 @@ jump to   Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemp
 * * Sable 2015 minI mill
 * * Palm router for spindle
 * * hockey puck SSR for Spindle power
-possible sources [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#bom]
+possible sources [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#bom]>br>
+<br>
 '''The good:'''
 
 * It's cheap ( in context of cnc controls )
@@ -665,11 +666,19 @@ back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 
 [http://wiki.linuxcnc.org/uploads/RPi-Bob-DB25onCardboard.png](http://wiki.linuxcnc.org/uploads/RPi-Bob-DB25onCardboard.png)
 
-[#bom] parts suppliers ( not an endorsement )
-Raspberry PI 3B with official power supply [https://www.raspberrypi.org/products/raspberry-pi-3-model-b/](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
-SD card ( 10x rated ) similar to [https://www.sparkfun.com/products/14832](https://www.sparkfun.com/products/14832)
-3.3V to 5V bidirectional i/o modules similar to [https://www.sparkfun.com/products/12009](https://www.sparkfun.com/products/12009)
-Gecko G540 4 axis stepper driver  [https://www.geckodrive.com/g540.html](https://www.geckodrive.com/g540.html)
-Sable 2015 minI mill  [http://www.cnc-sable.nl/sable-2015-tafelfrees-p-21.html?language=en](http://www.cnc-sable.nl/sable-2015-tafelfrees-p-21.html?language=en)
-Palm router for spindle  similar to Makita cheap line [http://makitathailand.com/mt370trimmer](http://makitathailand.com/mt370trimmer)
-hockey puck SSR for Spindle power  similar to [http://www.crydom.com/en/products/panel-mount/](http://www.crydom.com/en/products/panel-mount/)
+[#bom] parts suppliers ( not an endorsement )<br>
+Raspberry PI 3B with official power supply [https://www.raspberrypi.org/products/raspberry-pi-3-model-b/<br>](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/<br>)
+SD card ( 10x rated ) similar to [https://www.sparkfun.com/products/14832<br>](https://www.sparkfun.com/products/14832<br>)
+3.3V to 5V bidirectional i/o modules similar to [https://www.sparkfun.com/products/12009<br>](https://www.sparkfun.com/products/12009<br>)
+Gecko G540 4 axis stepper driver  [https://www.geckodrive.com/g540.html<br>](https://www.geckodrive.com/g540.html<br>)
+    great drive, but the 10x microstepping is problematic in that it requires 10x higher Step rates<br>
+Sable 2015 minI mill  [http://www.cnc-sable.nl/sable-2015-tafelfrees-p-21.html?language=en<br>](http://www.cnc-sable.nl/sable-2015-tafelfrees-p-21.html?language=en<br>)
+    I bought mine direct from mfctr when I was working in Taiwan, great little desktop machine<br>
+    The 10mm dia 1.5mm pitych screws and round linear rails are ok<br>
+    The  stroke is short but the machine is pretty stiff.<br>
+Palm router for spindle  similar to Makita cheap line [http://makitathailand.com/mt370trimmer<br>](http://makitathailand.com/mt370trimmer<br>)
+    As cheap as you can get, i got one for about 14USD on sale<br>
+    The single oddball collet gives me .0053" tir,<br>
+    I will replace as soon as possible with an older German Overarm router with better collets and runout.<br>
+hockey puck SSR for Spindle power  similar to [http://www.crydom.com/en/products/panel-mount/<br>](http://www.crydom.com/en/products/panel-mount/<br>)
+ 
