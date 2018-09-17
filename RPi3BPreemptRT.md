@@ -667,6 +667,7 @@ back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 [http://wiki.linuxcnc.org/uploads/RPi-Bob-DB25onCardboard.png](http://wiki.linuxcnc.org/uploads/RPi-Bob-DB25onCardboard.png)
 
 [#bom] parts suppliers ( not an endorsement )<br>
+<br>
 Raspberry PI 3B with official power supply [https://www.raspberrypi.org/products/raspberry-pi-3-model-b/<br>](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/<br>)
 SD card ( 10x rated ) similar to [https://www.sparkfun.com/products/14832<br>](https://www.sparkfun.com/products/14832<br>)
 3.3V to 5V bidirectional i/o modules similar to [https://www.sparkfun.com/products/12009<br>](https://www.sparkfun.com/products/12009<br>)
@@ -681,4 +682,4 @@ Palm router for spindle  similar to Makita cheap line [http://makitathailand.com
     The single oddball collet gives me .0053" tir,<br>
     I will replace as soon as possible with an older German Overarm router with better collets and runout.<br>
 hockey puck SSR for Spindle power  similar to [http://www.crydom.com/en/products/panel-mount/<br>](http://www.crydom.com/en/products/panel-mount/<br>)
- 
+back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
