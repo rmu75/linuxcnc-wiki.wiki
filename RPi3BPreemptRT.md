@@ -601,7 +601,7 @@ The new Makefile has rules to compile and link hal_gpio.c.
 execute:
 '''  make modules'''
 
-done!
+done building stuff, begin using stuff :-) !
 ---- 
 # '''  milestone YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM WITH hal_gpio '''
 ----
