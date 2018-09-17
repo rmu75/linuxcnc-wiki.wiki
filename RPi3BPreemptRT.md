@@ -11,7 +11,7 @@
 || running on workbench || [http://wiki.linuxcnc.org/uploads/RPi3B-forLCNC-overall.png](http://wiki.linuxcnc.org/uploads/RPi3B-forLCNC-overall.png) || 16 September 2018 ||
 || || [https://youtu.be/rR3eeQyH5zY](https://youtu.be/rR3eeQyH5zY) || ||
 <br>
-jump to   Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#Outline]
+jump to   Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
 <br>
 
 '''The result of these instructions:'''
@@ -89,7 +89,7 @@ with LOTS of time to get distracted and you may go watching videos or surfing th
 one missed step will yield a wasted day!
 <br>
 <br>
-[#Outline]
+[#outline]
 ---- 
 # '''                        Outline of steps:'''
 ----
@@ -111,7 +111,7 @@ back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
 ----
 # ''' 1) Get Base Linux operating system: '''
 ----
-back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
 
 I used a Raspbian Debian Jessie Full Desktop image, 
 :This avoids building Xwindows et al.
@@ -340,7 +340,7 @@ you can remove from the Pi:<br>
 ----
 # '''2 ) Build Realtime Kernel '''
 ----
-back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
 
 there are images that you can use 
 BUT 
@@ -396,7 +396,7 @@ Linux raspberrypI 4.14.66-rt40-v7+ #1 SMP PREEMPT RT Sat Sep 1 16:17:01 +07 2018
 ---- 
 # ''' 3) Build <nowiki>LinuxCNC</nowiki> '''
 ----
-back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
 
 <tt> '''   cd ''' </tt>  <br>
 <tt> '''   git clone git://github.com/linuxcnc/linuxcnc.git linuxcnc-dev ''' </tt>  <br>
@@ -519,7 +519,7 @@ its a test that makes sure something fails and you get a message saying that fai
 ----
 
 ---- ''' Improve the latency and Test the latency ''' ----
-back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
 
 do a clean shutdown
 then bring it all back up and from the HOST
@@ -568,7 +568,7 @@ DONT clear the linuxcnc-dev dir.. you need that to run linuxcnc ( and remember t
 ---- 
 # ''' 4) ADD THE MAGIC hal_gpio module TO DRIVE REAL MOTORS, READ LIMITS, AND RULE THE WORLD PINKY '''
 ----
-back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
 
 
 <br> 
@@ -598,9 +598,9 @@ done!
 [#iniandhal]
 
 ---- 
-# ''' 5) Create your .ini and .hal files ''''
+# ''' 5) Create your .ini and .hal files '''
 ----
-back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
 
 You can edit your .inI file similar to what I did to get similar results
 
@@ -639,7 +639,7 @@ it dont crash neither.
 ---- 
 # ''' milestone All done, you have a realtime cnc control, you are now officially dangerous '''
 ----
-back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
 
 
 here is some more info
@@ -661,7 +661,7 @@ TODO:
    Without this, your step rate is halfed! so it is a _very_ good thing to have
 
 
-back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
 
 || || Sable 2015|| ||
 || fairly stiff || [http://wiki.linuxcnc.org/uploads/sableFront.png](http://wiki.linuxcnc.org/uploads/sableFront.png) || comparitively cheap ||
@@ -691,3 +691,5 @@ Palm router for spindle  similar to Makita cheap line [http://makitathailand.com
     I will replace as soon as possible with an older German Overarm router with better collets and runout.<br>
 hockey puck SSR for Spindle power  similar to [http://www.crydom.com/en/products/panel-mount/<br>](http://www.crydom.com/en/products/panel-mount/<br>)
 back to top [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#top]
+
+back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline]
