@@ -18,7 +18,7 @@ jump to   Outline of Steps [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemp
 
 *  a very small , cheap cnc controller.
 *  featuring stability, free from Realtime errors, low f-error, high uptime
-*  but, havong a very low maxVelocity of 225mm/min on my odd hardware
+*  but, having a very low maxVelocity of 225mm/min on my odd hardware
 
 '''    (This effort is a trial,  and speed hopefully comes later )'''
 
@@ -529,54 +529,44 @@ back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline
 do a clean shutdown <br>
 then bring it all back up and from the HOST <br>
 ''' sudo ssh -X pi@192.168.1.'''whatever  <br>
-   this will enable X forwarding and we can see the program window from the PI on the HOST screen.
-   you will still see just a text terminal output UNTIL we open an xwindows app on the PI.
+This will enable X forwarding and we can see the program window from the PI on the HOST screen.<br>
+You will still see just a text terminal output UNTIL we open an xwindows app on the PI.
 
-now to improve latency before testing latency: <br>
-add to cmdline.txt <br>
-it _was_ this: <br>  
-<br>
+Now to improve latency before testing latency: <br>
+Add to cmdline.txt <br>
+It _was_ this: <br>  
 ''' dwc_otg.lpm_enable=0 console=serial0,115200 console=tty1 root=PARTUUID=0358fc90-02 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait ''' <br>
 I added to end of the line :  <br> 
 '''  quiet splash lapic noxsave acpi_osi= isolcpus=2,3 idle=poll acpi_irq_nobalance noirqbalance vmalloc=32MB clocksource=acpi_pm ''' <br>
 ( this 'improve latency'  is from notes at [https://groups.google.com/forum/#!msg/machinekit/t2eCs09EvrU/r4Ta5GtGDgAJ](https://groups.google.com/forum/#!msg/machinekit/t2eCs09EvrU/r4Ta5GtGDgAJ)  a discussion of rpI rtpreempt and machinekit)
 
 
-for testing the realtimey-ness of your new system, you need more
-
+For testing the realtimey-ness of your new system, you need more.<br>
 ''' sudo apt-get install mesa-utils ''' <br>
-  this is for glxgears , used in latency testing to load the cpu <br>
+This is for glxgears , used in latency testing to load the cpu.<br>
 run <br>
 '''  latency-histogram --base 100000 --servo 1000000 ''' <br>
 <br>
-( a base thread is important for parport type stepping systems using 'double-step', <br>
-  we may NOT need it but I plan on implementing double step for hal_gpio ) <br>
+A base thread is important for parport type stepping systems using 'double-step'.<br>
+We may NOT need it but I plan on implementing double step for hal_gpio . <br>
 
-Once it is running, you can open 4 glxgears ( theres a button )<br<
-
+Once it is running, you can open 4 glxgears ( theres a button )<br>
 Let this run overnight or a day or so, I did :-) <br>
-I expect you will see the largest reported latency to be near 70 uSec <br>
-    <br>
+I expect you will see the largest reported latency to be near 70 uSec.
+[http://wiki.linuxcnc.org/uploads/card2-lathist-new1-final-85735secs-%2009042018%20-%2008:12:53%20AM.png](http://wiki.linuxcnc.org/uploads/card2-lathist-new1-final-85735secs-%2009042018%20-%2008:12:53%20AM.png)
+<br><br>
 ---- 
 ''' Clean up , its a mess in here!''' 
 ----
-    <br>
 take out the garbage, put out the cat ( yakety yak, dont talk back)! <br>
-    <br>
-'''  sudo apt-get clean '''  <br>
-    <br>
-This gets rid of .deb files in your apt cache, they are un-needed now <br>
-    <br>
+'''  sudo apt-get clean '''
+This gets rid of .deb files in your apt cache, they are un-needed now.
 You can clean the 'linux' dir also,  <br>
 it was used to build the RT PREEMP kernel,  <br>
 but the goodies have been put away already. <br>
-    <br>
-
 DONT clear the linuxcnc-dev dir. <br>
-You need that to run linuxcnc ( and remember the litany! )  <br>
-    <br>
+You need that to run linuxcnc ( and remember the litany! )
 [#buildhalgpio]
-
 ---- 
 # ''' 4) ADD THE MAGIC hal_gpio module TO DRIVE REAL MOTORS, READ LIMITS, AND RULE THE WORLD PINKY '''
 ----
@@ -594,13 +584,12 @@ set owner pi:pi
 set permissions  rwxr-wr-w
 
 copy new Makefile to linuxcnc-dev/src/
-:this Makefile has rules to compile and link hal_gpio.c
+The new Makefile has rules to compile and link hal_gpio.c.
 
 execute:
 '''  make modules'''
 
 done!
-
 ---- 
 # '''  milestone YOU NOW HAVE A RASPBIAN JESSIE RTPREEMPT LINUXCNC SYSTEM WITH hal_gpio '''
 ----
@@ -645,6 +634,13 @@ I can rotate 3D, zoom and pan without pain,
 it aint fast 
 but 
 it dont crash neither.
+
+Just for the examples, here are my .ini and .hal files.<br>
+[http://wiki.linuxcnc.org/uploads/Geck0-540B3-5-rpi3b-225vel.ini<br>](http://wiki.linuxcnc.org/uploads/Geck0-540B3-5-rpi3b-225vel.ini<br>)
+[http://wiki.linuxcnc.org/uploads/Gecko_540B3-4-rpi3b-2250vel.hal<br>](http://wiki.linuxcnc.org/uploads/Gecko_540B3-4-rpi3b-2250vel.hal<br>)
+<br>
+I Almost forgot, but making the masks up for hal_gpio is tough!<br>
+I need to write up how to do that or get permissions to use a spreadsheet I saw.<br>
 
 ---- 
 # ''' milestone All done, you have a realtime cnc control, you are now officially dangerous '''
