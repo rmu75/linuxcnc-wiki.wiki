@@ -173,18 +173,20 @@ now use dd to copy the extracted .img file to an sd card
 # ''' milestone NOW YOU HAVE A BOOTABLE SD CARD '''
 ----
     
-    Next do a initial booting of the SD card and do some minor configurations.
+Next, do a initial booting of the SD card and do some minor configurations.
 
-    Unplug everything connected to the Pi.
-    Plug in the usb keyboard and mouse.
-    Plug in both HDMI cable ends.
-    Plug in ETH cable to local Lan.
+* Unplug everything connected to the Pi.
+* Plug in the usb keyboard and mouse.
+* Plug in both HDMI cable ends.
+* Plug in ETH cable to local Lan.
 
-boot it and log in on the PI using  the connected keyboard (usb) mouse (usb)  and monitor (hdmi)<br>
-it takes almost a full minute ( seems very long )
+Boot the Pi, <br>
+Log in _on_ the PI.<br>
+( using  the connected keyboard (usb) mouse (usb)  and monitor (hdmi) )<br>
+It takes almost a full minute ( seems very long )
 
-I do the initial bootup right on the Pi, I think it is simpler.
-I use a program found on the PI called 'raspi-config'.
+I do the initial bootup right on the Pi,<br>
+    I think it is simpler.<br>
 
 You will be automatically logged in as user 'pi' 
 
