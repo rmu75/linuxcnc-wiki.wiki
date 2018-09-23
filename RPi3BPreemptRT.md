@@ -1,4 +1,5 @@
-14 sep 2018 tjtr33 <br>
+23 sep 2018 tjtr33 <br>
+( '' most edits complete. buildin g full step tb6560 hdwr now to increase max_Vel '' )<br>
 ( ''preliminary, pasted in document 14 sep and will edit over next few days'' )<br>
 ( '' these notes have been tested on 2 blank SD cards to verify recipe '' )<br>
 ( '' even so, use at your own risk, "be careful out there" '')<br>
