@@ -1,7 +1,7 @@
-23 sep 2018 tjtr33 <br>
-( '' most edits complete. buildin g full step tb6560 hdwr now to increase max_Vel '' )<br>
-( ''preliminary, pasted in document 14 sep and will edit over next few days'' )<br>
-( '' these notes have been tested on 2 blank SD cards to verify recipe '' )<br>
+24 sep 2018 tjtr33 <br>
+( '' add 84uS latency record, I think its _mostly harmless_ as i've not gotten lcnc rt errs '' )<br>
+( '' finishing TB6560 wiring to increase speed 10x with 0.0075mm stepsize  ~= .0003" '' )<br>
+( '' a final rerun of all on a new card before marking these not final '' )>br>
 ( '' even so, use at your own risk, "be careful out there" '')<br>
 [#top]
 ----
@@ -563,8 +563,14 @@ We may NOT need it but I plan on implementing double step for hal_gpio . <br>
 
 Once it is running, you can open 4 glxgears ( theres a button )<br>
 Let this run overnight or a day or so, I did :-) <br>
-I expect you will see the largest reported latency to be near 70 uSec.
-[http://wiki.linuxcnc.org/uploads/card2-lathist-new1-final-85735secs-%2009042018%20-%2008:12:53%20AM.png](http://wiki.linuxcnc.org/uploads/card2-lathist-new1-final-85735secs-%2009042018%20-%2008:12:53%20AM.png)
+I expect you will see the largest reported latency to be near 70 uSec.<br>
+typical screenshot<br>
+[http://wiki.linuxcnc.org/uploads/card2-lathist-new1-final-85735secs-%2009042018%20-%2008:12:53%20AM.png<br>](http://wiki.linuxcnc.org/uploads/card2-lathist-new1-final-85735secs-%2009042018%20-%2008:12:53%20AM.png<br>)
+<br>
+update 24sep2018 I saw one latency of 83uS during a 36hr test<br>
+[https://youtu.be/rLDXlPgqF6A<br>](https://youtu.be/rLDXlPgqF6A<br>)
+I have not seen any realtime errors in use of linuxcnc, <br>
+so one occurred when it didnt get detected( linuxcnc was not running )
 <br><br>
 ---- 
 ''' Clean up , its a mess in here!''' 
