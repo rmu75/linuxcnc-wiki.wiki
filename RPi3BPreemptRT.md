@@ -1,8 +1,14 @@
-24 sep 2018 tjtr33 <br>
+01 oct sep 2018 tjtr33 <br>
 ( '' add 84uS latency record, I think its _mostly harmless_ as i've not gotten lcnc rt errs '' )<br>
-( '' finishing TB6560 wiring to increase speed 10x with 0.0075mm stepsize  ~= .0003" '' )<br>
-( '' a final rerun of all on a new card before marking these not final '' )>br>
-( '' even so, use at your own risk, "be careful out there" '')<br>
+( '' ..... tried different drives to increase velocity ..... '' )<br>
+( '' ..... G540's 10x microstepping is 10x slower than cheap TB6560 Fullstep mode given same step rate ..... '' )<br>
+( '' Gecko 540 works well but 10x microstepping severly reduces top velocity '' )<br>
+( '' TB6560 drives were terrible at velocity > 750mm/min, lost steps even with suggested mods '' ) <br>
+( '' Now, waiting DRV8825 step[sticks in effort to use 1x microstepping to keep velocity high as possible '' ) <br>
+( '' Better, more commercial style drives will be used afterwards with some hardware step generator. '' )<br>
+<br>
+( '' Later, a final rerun of all on a new card before marking these notes final '' ) <br>
+( '' Use at your own risk, "be careful out there" '') <br>
 [#top]
 ----
 # '''How to build a Raspberry Pi CNC control'''
