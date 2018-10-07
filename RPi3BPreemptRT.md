@@ -1,4 +1,8 @@
-01 oct sep 2018 tjtr33 <br>
+07 oct sep 2018 tjtr33 <br>
+( '' programmed pic32mx150f128 tonight using openocd on rpi3B '' )<br>
+( '' image was picnc.hex for spi controlled hardware stepgen '')<br>
+( '' programming reported success but no test till OSHpark pcbs arrive '' )<br>
+<br>
 ( '' add 84uS latency record, I think its _mostly harmless_ as i've not gotten lcnc rt errs '' )<br>
 ( '' ..... tried different drives to increase velocity ..... '' )<br>
 ( '' ..... G540's 10x microstepping is 10x slower than cheap TB6560 Fullstep mode given same step rate ..... '' )<br>
