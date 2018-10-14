@@ -20,6 +20,8 @@ Below are links to some example configurations using VFD's with Modbus:<br>
 ### MVX9000
 [http://www.eaton.com/Electrical/USA/ProductsandServices/AutomationandControl/AdjustableFrequencyDrives/MVX/index.htm<br>](http://www.eaton.com/Electrical/USA/ProductsandServices/AutomationandControl/AdjustableFrequencyDrives/MVX/index.htm<br>)
 [http://www.wallacecompany.com/machine_shop/EMC2/mvx9000/](http://www.wallacecompany.com/machine_shop/EMC2/mvx9000/)
+### Parker AC10
+[VFD_Parker_AC10](VFD_Parker_AC10.html)
 ## Hardware Overview
 <html><img style="float:right" src="http://wiki.linuxcnc.org/uploads/vfdmodbusover.png"></html>
 Typically a VFD with a Modbus option will offer a half-duplex RS-485 port for use with a single twisted wire pair cable. The port may use an RJ11 or RJ45 connector, so a telephone or network cable may be used. On the PC end, the cable connects to an RS-485 to RS-232 adapter on a serial port. Most half-duplex adapters should work if the RS-232 RTS signal is used to control the send/receive mode of the adapter. The adapter I've used cost just under $5 and is powered by the serial port pins. For long cable runs, an adapter with external power connection may be better.
