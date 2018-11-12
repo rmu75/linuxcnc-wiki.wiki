@@ -1,3 +1,12 @@
+12 nov 2018 tjtr33<br>
+sorry,  putting out fires and travelling<br>
+repaired tek scope delaminated polarizing filters, and 3ph bridge on ebike bldc controller<br>
+but, got in pcbs for PICnc stepgen v3.1 from OSHPark(nice boards) <br>
+waiting parts order from rsonline, es.co.th, and thaieasyelec<br>
+added complication of mcp23s17(s) to study simple(?) SPI communication<br>
+it seems to me that the rpi3b has 2 SPI channels and lots of cheap i/o if a suitable driver existed<br>
+also need to solder smt devices to pcbs ( dan small stuff!)<br>
+<br>
 07 oct sep 2018 tjtr33 <br>
 ( '' programmed pic32mx150f128 tonight using openocd on rpi3B '' )<br>
 ( '' image was picnc.hex for spi controlled hardware stepgen '')<br>
