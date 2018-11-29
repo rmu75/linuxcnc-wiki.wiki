@@ -1,3 +1,10 @@
+27 nov 2018 got pcbs from OSHpark and parts from Singapore<br>
+couldnt wait for new soldering station so used tiny cheapo gun<br>
+its Hakko but still cheapo<br>
+pcb looks ok, ohms out ok so far with all SMT on it<br>
+see pix at bottom of page<br>
+TODONEXT more sockets then testing of SPI link<br>
+<br>
 12 nov 2018 tjtr33<br>
 sorry,  putting out fires and travelling<br>
 repaired tek scope delaminated polarizing filters, and 3ph bridge on ebike bldc controller<br>
@@ -717,7 +724,12 @@ back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline
 || fairly stiff || [http://wiki.linuxcnc.org/uploads/sableFront.png](http://wiki.linuxcnc.org/uploads/sableFront.png) || comparitively cheap ||
 || [http://wiki.linuxcnc.org/uploads/SableIsometric.png](http://wiki.linuxcnc.org/uploads/SableIsometric.png) || 1.5mm pitch screw || [http://wiki.linuxcnc.org/uploads/SableRear.png](http://wiki.linuxcnc.org/uploads/SableRear.png) ||
 || tiny workvolume || [http://wiki.linuxcnc.org/uploads/SableSide.png](http://wiki.linuxcnc.org/uploads/SableSide.png) || fun for me ||
-|| G540, AC entry  || [http://wiki.linuxcnc.org/uploads/GeckoRear.png](http://wiki.linuxcnc.org/uploads/GeckoRear.png) || 48V Kelling|| 
+|| G540, AC entry  || [http://wiki.linuxcnc.org/uploads/GeckoRear.png](http://wiki.linuxcnc.org/uploads/GeckoRear.png) || 48V Kelling||
+|| PICnc v2.1 top  || || ![picnc-v21-top.jpg]({{ site.baseurl }}/images/picnc-v21-top.jpg) ||
+|| ![picnc-v21-bot.jpg]({{ site.baseurl }}/images/picnc-v21-bot.jpg) || || PICnc v2.1 bot ||
+|| too dang small! || ![picnc-v21-detail.jpg]({{ site.baseurl }}/images/picnc-v21-detail.jpg) || too dang small! ||
+|| openocdprogrammer || ![OpenOCDpicProgrammer.jpg]({{ site.baseurl }}/images/OpenOCDpicProgrammer.jpg) || openocdprogrammer ||
+
 
 
 [http://wiki.linuxcnc.org/uploads/BreadboardedControl.png](http://wiki.linuxcnc.org/uploads/BreadboardedControl.png)
