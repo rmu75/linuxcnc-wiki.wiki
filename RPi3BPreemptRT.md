@@ -1,6 +1,15 @@
+07dec2018<br>
+pcbs for PICnc stepgen all built,<br>
+but fear set in and i decided to try out some cheap SPI hdwr before using them.<br>
+I built dual MCP23S17 boards on ETT protoboards<br>
+and they work sweet using a python lib for SPI comms<br>
+now i need to write a C driver for them, <br>
+then learn about SPI with Linuxcnc, thats all :-)<br>
+<br>
 27 nov 2018 got pcbs from OSHpark and parts from Singapore<br>
 couldnt wait for new soldering station so used tiny cheapo gun<br>
 its Hakko but still cheapo<br>
+update got new Hakko clone, nice to have temp regulation.<br>
 pcb looks ok, ohms out ok so far with all SMT on it<br>
 see pix at bottom of page<br>
 TODONEXT more sockets then testing of SPI link<br>
@@ -729,7 +738,7 @@ back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline
 || ![picnc-v21-bot.jpg]({{ site.baseurl }}/images/picnc-v21-bot.jpg) || || PICnc v2.1 bot ||
 || too dang small! || ![picnc-v21-detail.jpg]({{ site.baseurl }}/images/picnc-v21-detail.jpg) || too dang small! ||
 || openocdprogrammer || ![OpenOCDpicProgrammer.jpg]({{ site.baseurl }}/images/OpenOCDpicProgrammer.jpg) || openocdprogrammer ||
-
+|| dual MCP23S17 || ![DIY-MCP23S17-RPi-SPI.jpg]({{ site.baseurl }}/images/DIY-MCP23S17-RPi-SPI.jpg) || extra 32 io over SPI ||
 
 
 [http://wiki.linuxcnc.org/uploads/BreadboardedControl.png](http://wiki.linuxcnc.org/uploads/BreadboardedControl.png)
