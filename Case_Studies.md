@@ -25,6 +25,7 @@ Here are some examples of machines built using <nowiki>LinuxCNC</nowiki> as the 
 :: [Mike Gilsdorf's Smithy 622 Mini Mill (crashing)](http://www.backsidesmack.com/?p=3)
 
 :Lathes
+:: [Andy Pugh's Holbrook Minor conversion (in 9 articles)](http://bodgesoc.blogspot.com/2015/08/holbrook1.html)
 :: [Lerneaen Hydra's Emco compact 5 retrofit](http://www.lerneaenhydra.net/index.php?option=com_content&task=view&id=15&Itemid=28)
 :: [Kirk Wallace's Hardinge HNC with tool turret](http://www.wallacecompany.com/cnc_lathe/HNC/)
 :: [Robert Harpham's Hardinge Superslant Twin Turret Lathe conversion. ](http://www.linuxcnc.org/component/option,com_kunena/Itemid,20/func,view/catid,30/id,1025/lang,english/#1278)
