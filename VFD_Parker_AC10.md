@@ -2,7 +2,7 @@
 
 Here is just a quick summary:
 
-# You need LinuxCNC > 2.7.14 (e.g. the next release as of October 2018), the master branch or need to compile mb2hal yourself with the pull requests [#487](https://github.com/LinuxCNC/linuxcnc/pull/487) and [#489](https://github.com/LinuxCNC/linuxcnc/pull/487).
+# You need LinuxCNC > 2.7.14 (e.g. the next release as of October 2018), the master branch or need to compile mb2hal yourself with the pull requests [#487](https://github.com/LinuxCNC/linuxcnc/pull/487) and [#489](https://github.com/LinuxCNC/linuxcnc/pull/489).
 
 # Configure the AC10 so your spindle is working. Then set F203 to 10. Then you can control it via <nowiki>ModBus</nowiki>. Use register 0x2000 to start/stop and set direction, register 0x010d (F113) to set the speed and register 0x1000+ to read the current status (see manual for more information).
 
