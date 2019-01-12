@@ -10,7 +10,8 @@ Next, cleanup code and wiring <br>
 Dang these SCLK pulses are in the nanoseconds<br>
 no wonder the cables have to be as short as possible )<br>
 Afterwards, hookup real motors to see if I get faster speeds and higher resolution<br>
-( I can get > 2meters/min at full step (.0075mm each) and hope for smaller smoother stepping )<br><br>
+( I can get > 2meters/min at full step (.0075mm each) already just bitbanging gpio pins<br>
+but I hope for smaller, smoother stepping )<br><br>
 07dec2018<br>
 pcbs for PICnc stepgen all built,<br>
 but fear set in and i decided to try out some cheap SPI hdwr before using them.<br>
