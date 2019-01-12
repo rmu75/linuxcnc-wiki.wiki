@@ -1,3 +1,16 @@
+12jan2019<br>
+Milestone! I got the picnc board running with SPI comms!<br>
+only a simple test so far<br>
+but I was able to command 1000 mm move on X axis at 100 scale<br>
+I only got the picnc.axis.0.position-fb to respond ( no real hardware yet)<br>
+It was hell getting this far but looks like I can get real motion now<br>
+A lot of wiring and programming errors were fixed, <br>
+mostly due to 'toodamnsmall-and-imgoingblind-itis'<br>
+Next, cleanup code and wiring <br>
+Dang these SCLK pulses are in the nanoseconds<br>
+no wonder the cables have to be as short as possible )<br>
+Afterwards, hookup real motors to see if I get faster speeds and higher resolution<br>
+( I can get > 2meters/min at full step (.0075mm each) and hope for smaller smoother stepping )<br><br>
 07dec2018<br>
 pcbs for PICnc stepgen all built,<br>
 but fear set in and i decided to try out some cheap SPI hdwr before using them.<br>
