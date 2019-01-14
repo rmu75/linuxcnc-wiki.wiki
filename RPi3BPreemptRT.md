@@ -1,6 +1,8 @@
 14jan2019<br>
 got 3 axis cfg running at 5meters per minute :-) 80mm/sec <br>
 dunno how fast my drives and machine can handle but this hdwr stepgen works!<br>
+got scope shots at 4800mm/min, 12uS pulses at 10Khz (0.0075mm stepsize) CLEAN! <br>
+see gallery at bottom pf page<br>
 12jan2019<br>
 Milestone! I got the picnc board running with SPI comms!<br>
 only a simple test so far<br>
@@ -756,6 +758,7 @@ back to outline [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?RPi3BPreemptRT#outline
 || too dang small! || ![picnc-v21-detail.jpg]({{ site.baseurl }}/images/picnc-v21-detail.jpg) || too dang small! ||
 || openocdprogrammer || ![OpenOCDpicProgrammer.jpg]({{ site.baseurl }}/images/OpenOCDpicProgrammer.jpg) || openocdprogrammer ||
 || dual MCP23S17 || ![DIY-MCP23S17-RPi-SPI.jpg]({{ site.baseurl }}/images/DIY-MCP23S17-RPi-SPI.jpg) || extra 32 io over SPI ||
+|| 12uS step pulses || ![12uSstep-100usPeriod-10khzFreq-14jan2019.jpg]({{ site.baseurl }}/images/12uSstep-100usPeriod-10khzFreq-14jan2019.jpg) || 10kHz pulse rate ||
 
 
 [http://wiki.linuxcnc.org/uploads/BreadboardedControl.png](http://wiki.linuxcnc.org/uploads/BreadboardedControl.png)
