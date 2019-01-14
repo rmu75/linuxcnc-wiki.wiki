@@ -1,3 +1,6 @@
+14jan2019<br>
+got 3 axis cfg running at 5meters per minute :-) 80mm/sec <br>
+dunno how fast my drives and machine can handle but this hdwr stepgen works!<br>
 12jan2019<br>
 Milestone! I got the picnc board running with SPI comms!<br>
 only a simple test so far<br>
