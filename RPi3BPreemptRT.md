@@ -1,3 +1,15 @@
+17jan2019 got all 3 axis running at 1200mm/min no errors for 4 reps of 3Dchips so far <br>
+I saw the on board DRV8825 pololu drivers getting very hot ( losened the glue on heat sinks!) <br>
+So i have a fan on them now.<br>
+I also saw that X was cooler than Y&Z by a lot.<br>
+But thats due to X being used very little in 3Dchips <br>
+So I added G10 L2 P0 X0 Y0 Z10 R45 to the program to load X more<br>
+Now with fan all drives run cool to touch<br>
+I continue repeats of 3Dchips45deg looking for longevity<br>
+NB: the DRV8825 has a current limiting pot that needs setting BEFORE hooking up motors for first time<br>
+Hahaha the typical very important thing found too late<br>
+This current adjustment makes a BIG difference in running<br>
+I may have lost a few lives on these cats by not knowing that earlier<br>
 14jan2019<br>
 got 3 axis cfg running at 5meters per minute :-) 80mm/sec <br>
 dunno how fast my drives and machine can handle but this hdwr stepgen works!<br>
