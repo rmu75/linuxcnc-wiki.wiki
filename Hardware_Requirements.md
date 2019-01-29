@@ -1,4 +1,4 @@
-= This information was current when LinuxCNC was called EMC2 and when Ubuntu  8.04 was new.=
+# This information was current when LinuxCNC was called EMC2 and when Ubuntu  8.04 was new.
 # ie some time around 2008. It should be viewed as currently unreliable
 
 
