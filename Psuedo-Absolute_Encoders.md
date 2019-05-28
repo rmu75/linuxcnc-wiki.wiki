@@ -1,5 +1,4 @@
-<big> '''This information is now suprceeded, the behaviour has been built-in to the 7i49 resolver driver.''' </big>
-
+'''This information is now suprceeded, the behaviour has been built-in to the 7i49 resolver driver.'''
 
 
 My Holbrook lathe has servo motors with Resolvers and a Mesa 7i49 card. This means that the angular position of the motor shaft is always known with a great degree of accuracy. But the system does not know how many full turns from the home position it is, so has to perform a homing move. 
