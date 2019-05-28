@@ -1,4 +1,4 @@
-+This information is now suprceeded, the behaviour has been built-in to the 7i49 resolver driver.
+<big> '''This information is now suprceeded, the behaviour has been built-in to the 7i49 resolver driver.'''</big>
 
 
 
