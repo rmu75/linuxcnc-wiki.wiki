@@ -5,7 +5,7 @@ Also see  [https://github.com/SebKuzminsky/linux-rtai-build](https://github.com/
 I don't know why I didn't use it...
 
 
-### Installing RTAI
+## Installing RTAI
 
 Commands marked with # specify root, commands marked with $ are user commands.
 
@@ -49,7 +49,7 @@ $ sudo make deb-pkg
 
 YOU NOW HAVE KERNEL PACKAGES FOR AN RTAI KERNEL (in /usr/src ) 
 
-## Make RTAI application packages
+### Make RTAI application packages
 
 4.) Configure, build and install RTAI (MUST BE BOOTED INTO YOUR NEW RTAI KERNEL)
 
@@ -79,7 +79,7 @@ Install them
 $ sudo dpkg -i rtai-modules-4.14.132_5.2.2_amd64.deb
 
 
-### Make LinuxCNC Packages
+## Make LinuxCNC Packages
 
 First get the LinuxCNC source:
 
