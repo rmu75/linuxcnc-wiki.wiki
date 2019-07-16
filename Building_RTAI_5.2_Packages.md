@@ -11,25 +11,25 @@ Commands marked with # specify root, commands marked with $ are user commands.
 
 1.) Download the RTAI source
 
-$ git clone [https://github.com/NTULINUX/RTAI.git](https://github.com/NTULINUX/RTAI.git)
+    $ git clone [https://github.com/NTULINUX/RTAI.git](https://github.com/NTULINUX/RTAI.git)
 
 ### Make patched kernel packages
 
 2.) Patch kernel with IPIPE, in this case we use 4.14.132
 
-$ sudo rm -rf /usr/src/000*.patch /usr/src/linux
-$ cd /usr/src
-$ sudo wget [https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.14.132.tar.xz](https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.14.132.tar.xz)
-$ sudo tar xf linux-4.14.132.tar.xz
-$ sudo  ln -sfv linux-4.14.132 linux
-$ sudo cp -aLv /path/to/this/RTAI-git-tree/ksrc/patches/v4.14.132/*.patch /usr/src/
-$ cd linux
-$ sudo patch -p1 < ../0001*.patch
-$ sudo patch -p1 < ../0002*.patch
-$ sudo patch -p1 < ../0003*.patch
-$ sudo patch -p1 < ../0004*.patch
-$ sudo make olddefconfig
-$ sudo make menuconfig
+    $ sudo rm -rf /usr/src/000*.patch /usr/src/linux
+    $ cd /usr/src
+    $ sudo wget [https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.14.132.tar.xz](https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.14.132.tar.xz)
+    $ sudo tar xf linux-4.14.132.tar.xz
+    $ sudo  ln -sfv linux-4.14.132 linux
+    $ sudo cp -aLv /path/to/this/RTAI-git-tree/ksrc/patches/v4.14.132/*.patch /usr/src/
+    $ cd linux
+    $ sudo patch -p1 < ../0001*.patch
+    $ sudo patch -p1 < ../0002*.patch
+    $ sudo patch -p1 < ../0003*.patch
+    $ sudo patch -p1 < ../0004*.patch
+    $ sudo make olddefconfig
+    $ sudo make menuconfig
 
 // Differs here from NTULinux //
 
