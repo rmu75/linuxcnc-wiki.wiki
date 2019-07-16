@@ -15,27 +15,27 @@ $ git clone [https://github.com/NTULINUX/RTAI.git](https://github.com/NTULINUX/R
 
 2.) Patch kernel with IPIPE, in this case we use 4.14.132
 
-# rm -rf /usr/src/000*.patch /usr/src/linux
-# cd /usr/src
-# wget [https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.14.132.tar.xz](https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.14.132.tar.xz)
-# tar xf linux-4.14.132.tar.xz
-# ln -sfv linux-4.14.132 linux
-# cp -aLv /path/to/this/RTAI-git-tree/ksrc/patches/v4.14.132/*.patch /usr/src/
-# cd linux
-# patch -p1 < ../0001*.patch
-# patch -p1 < ../0002*.patch
-# patch -p1 < ../0003*.patch
-# patch -p1 < ../0004*.patch
-# make olddefconfig
-# make menuconfig
+$ sudo rm -rf /usr/src/000*.patch /usr/src/linux
+$ cd /usr/src
+$ sudo wget [https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.14.132.tar.xz](https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.14.132.tar.xz)
+$ sudo tar xf linux-4.14.132.tar.xz
+$ sudo  ln -sfv linux-4.14.132 linux
+$ sudo cp -aLv /path/to/this/RTAI-git-tree/ksrc/patches/v4.14.132/*.patch /usr/src/
+$ cd linux
+$ sudo patch -p1 < ../0001*.patch
+$ sudo patch -p1 < ../0002*.patch
+$ sudo patch -p1 < ../0003*.patch
+$ sudo patch -p1 < ../0004*.patch
+$ sudo make olddefconfig
+$ sudo make menuconfig
 
 // Differs here from NTULinux //
 
 in the menu configuration select General Config -> Local version - append to kernel release  
 Use "-rtai-amd64". This will avoid a problem later with RTAI config needing two parameters.
 
-# make
-# make install && make modules_install
+# sudo make
+# sudo make install && sudo make modules_install
 
 On debian this will automatically update grub and set the system to boot from the new kernel. 
 
@@ -46,7 +46,6 @@ If the kernel boots you can now make kernel packages:
 sudo make deb-pkg
 
 YOU NOW HAVE KERNEL PACKAGES FOR AN RTAI KERNEL (in /usr/src ) 
-
 
 
 4.) Configure, build and install RTAI (MUST BE BOOTED INTO YOUR NEW RTAI KERNEL)
