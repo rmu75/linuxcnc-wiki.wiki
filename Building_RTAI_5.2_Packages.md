@@ -13,7 +13,7 @@ Commands marked with # specify root, commands marked with $ are user commands.
 
 $ git clone [https://github.com/NTULINUX/RTAI.git](https://github.com/NTULINUX/RTAI.git)
 
-## Make patched kernel packages
+### Make patched kernel packages
 
 2.) Patch kernel with IPIPE, in this case we use 4.14.132
 
