@@ -13,6 +13,8 @@ Commands marked with # specify root, commands marked with $ are user commands.
 
 $ git clone [https://github.com/NTULINUX/RTAI.git](https://github.com/NTULINUX/RTAI.git)
 
+## Make patched kernel packages
+
 2.) Patch kernel with IPIPE, in this case we use 4.14.132
 
 $ sudo rm -rf /usr/src/000*.patch /usr/src/linux
@@ -34,8 +36,8 @@ $ sudo make menuconfig
 in the menu configuration select General Config -> Local version - append to kernel release  
 Use "-rtai-amd64". This will avoid a problem later with RTAI config needing two parameters.
 
-# sudo make
-# sudo make install && sudo make modules_install
+$ sudo make
+$ sudo make install && sudo make modules_install
 
 On debian this will automatically update grub and set the system to boot from the new kernel. 
 
@@ -43,10 +45,11 @@ REBOOT (and check with uname -r that the new kernel is running: 4.14.132-rtai-am
 
 If the kernel boots you can now make kernel packages:
 
-sudo make deb-pkg
+$ sudo make deb-pkg
 
 YOU NOW HAVE KERNEL PACKAGES FOR AN RTAI KERNEL (in /usr/src ) 
 
+## Make RTAI application packages
 
 4.) Configure, build and install RTAI (MUST BE BOOTED INTO YOUR NEW RTAI KERNEL)
 
@@ -76,7 +79,7 @@ Install them
 $ sudo dpkg -i rtai-modules-4.14.132_5.2.2_amd64.deb
 
 
-5.) LinuxCNC
+### Make LinuxCNC Packages
 
 First get the LinuxCNC source:
 
