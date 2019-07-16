@@ -88,6 +88,7 @@ $ git clone [https://github.com/LinuxCNC/linuxcnc.git](https://github.com/LinuxC
 Select the branch you want to build:
 
 $ git checkout 2.8
+
 $ git pull
 
 You must first apply all patches to LinuxCNC located in the linuxcnc_patches
