@@ -14,3 +14,6 @@ net lube-ps-float-sw lube.pressuresw_floatsw <= hm2_5i25.0.7i77.0.0.input-14
 
 The component can be downloaded here:
 upload:lube.py
+
+There is a little fileformat error in the original lube.py and it does not start with Python as it should.You can open lube.py with VIM and do a :set fileformat=unix it should work fine! 
+Or you use this upload:lube(fixed).py and rename it to lube.py it should work properly. 
