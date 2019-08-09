@@ -1,4 +1,6 @@
-__ Mesaflash __
+## Mesaflash
+
+---
 
 Mesaflash is a tool for configuring Mesa cards
 It is available pre-compiled from the LinuxCNC repository
