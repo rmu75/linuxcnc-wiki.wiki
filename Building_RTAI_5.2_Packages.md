@@ -44,6 +44,13 @@ On debian this will automatically update grub and set the system to boot from th
 
 REBOOT (and check with uname -r that the new kernel is running: 4.14.132-rtai-amd64
 
+If it boots to the busybox boot to the old kernel then run these commands JT
+
+  cd /usr/src/linux
+  sudo make modules_install
+  sudo make install
+
+
 If the kernel boots you can now make kernel packages:
 
     $ sudo make deb-pkg
