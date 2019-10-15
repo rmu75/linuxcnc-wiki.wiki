@@ -15,14 +15,14 @@ Commands marked with # specify root, commands marked with $ are user commands.
 
 ### Make patched kernel packages
 
-2.) Patch kernel with IPIPE, in this case we use 4.14.132
+2.) Patch kernel with IPIPE, in this case we use 4.14.148
 
     $ sudo rm -rf /usr/src/000*.patch /usr/src/linux
     $ cd /usr/src
-    $ sudo wget [https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.14.132.tar.xz](https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.14.132.tar.xz)
-    $ sudo tar xf linux-4.14.132.tar.xz
-    $ sudo  ln -sfv linux-4.14.132 linux
-    $ sudo cp -aLv /path/to/this/RTAI-git-tree/ksrc/patches/v4.14.132/*.patch /usr/src/
+    $ sudo wget [https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.14.148.tar.xz](https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.14.148.tar.xz)
+    $ sudo tar xf linux-4.14.148.tar.xz
+    $ sudo  ln -sfv linux-4.14.148 linux
+    $ sudo cp -aLv /path/to/this/RTAI-git-tree/ksrc/patches/v4.14.148/*.patch /usr/src/
     $ cd linux
     $ sudo patch -p1 < ../0001*.patch
     $ sudo patch -p1 < ../0002*.patch
@@ -73,7 +73,7 @@ git tag -a 5.2.2-linuxcnc -m "experimental RTAI debs for LinuxCNC"
 
 update the changelog:
     $ debian/update-dch-from-git
-    $ debian/configure 4.14.132 rtai amd64
+    $ debian/configure 4.14.148 rtai amd64
 
 build packages:
     $ dpkg-buildpackage
@@ -84,7 +84,7 @@ There will also be an error about package signing and gpg, I need to find out ho
 YOU SHOULD NOW HAVE PACKAGES FOR RTAI. (in the level below /RTAI )
 
 Install them
-    $ sudo dpkg -i rtai-modules-4.14.132_5.2.2_amd64.deb
+    $ sudo dpkg -i rtai-modules-4.14.148_5.2.2_amd64.deb
 
 
 ## Make LinuxCNC Packages
