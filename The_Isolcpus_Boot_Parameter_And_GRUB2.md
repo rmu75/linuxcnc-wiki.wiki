@@ -51,7 +51,7 @@ Updated for 12.04 pae kernels by John A. Stewart (aka Cnc-For-Model-Engineers) o
 
 Updated with isolcpus=1,2,3 (for quad core), nohlt, and idle=poll options (all disabled by default) by Marty Vona on 20141008.
 
-## # Latency Testing with RTAI >3.x
+## # Latency Testing with RTAI >3.10
 
 There is a new scheduler in RTAI for 3.10 and 3.14. It no longer requires any isolcpus settings. 
 
