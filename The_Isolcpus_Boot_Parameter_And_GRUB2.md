@@ -64,7 +64,7 @@ RTAI is now up to 5.2.3 for LinuxCNC and should be available in the next release
 
 ## # Latency Testing with 3.4-9-rtai-686-pae
 
-The test results below were performed when isolcpus was broken and acted just the opposite of the way it should have. The results are only saved here for historical purposes.(Updated by Bari 20191124)
+The test results below were performed when isolcpus was broken and acted just the opposite of the way it should have. The results are only saved here for historical purposes.  (Updated by Bari 20191124)
 
 Wheezy LXDE, 3.4-9-rtai-686-pae, version 3.4.55-3 linuxcnc, Gigabyte F2A85X-UP4, A10 6800K 4-core APU
 
