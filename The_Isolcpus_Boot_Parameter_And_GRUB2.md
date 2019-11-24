@@ -51,7 +51,20 @@ Updated for 12.04 pae kernels by John A. Stewart (aka Cnc-For-Model-Engineers) o
 
 Updated with isolcpus=1,2,3 (for quad core), nohlt, and idle=poll options (all disabled by default) by Marty Vona on 20141008.
 
+## # Latency Testing with RTAI >3.x
+
+There is a new scheduler in RTAI for 3.10 and 3.14. It no longer requires any isolcpus settings. 
+
+RTAI is now up to 5.2.3 for LinuxCNC and should be available in the next release. (November 2019)
+
+[https://github.com/NTULINUX/RTAI](https://github.com/NTULINUX/RTAI)
+
+[http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Building_RTAI_5.2_Packages](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Building_RTAI_5.2_Packages)
+
+
 ## # Latency Testing with 3.4-9-rtai-686-pae
+
+The test results below were performed when isolcpus was broken and acted just the opposite of the way it should have. The results are only saved here for historical purposes.(Updated by Bari 20191124)
 
 Wheezy LXDE, 3.4-9-rtai-686-pae, version 3.4.55-3 linuxcnc, Gigabyte F2A85X-UP4, A10 6800K 4-core APU
 
@@ -114,9 +127,3 @@ To save the kernel parameter in Wheezy so it boots with it every time edit:
 Then run: 
 
 update-grub
-
-## # Latency Testing with 3.14 RTAI
-
-There is a new scheduler in RTAI for 3.10 and 3.14. It no longer requires any isolcpus settings. 
-
-3.14 RTAI is in the testing stage at the time of this writing (September 2014). It should be in the official Linuxcnc release in the near future.
