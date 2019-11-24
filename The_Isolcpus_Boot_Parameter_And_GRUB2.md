@@ -61,6 +61,13 @@ RTAI is now up to 5.2.3 for LinuxCNC and should be available in the next release
 
 [http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Building_RTAI_5.2_Packages](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Building_RTAI_5.2_Packages)
 
+## # Latency with preempt_rt
+
+isolcpus= should be set for the highest core in the CPU. The core numbers start counting at 0 vs 1.
+ 
+isolcpus=3 for a 4-core CPU.
+
+isolcpus=5 for a 6-core CPU.
 
 ## # Latency Testing with 3.4-9-rtai-686-pae
 
