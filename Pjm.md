@@ -11,30 +11,30 @@ and pictures of the machine and its build etc. The [YouTube](YouTube.html) stuff
 
 The mill generally looks like this as of April 2009;
 
-[http://www.pjmarsh.co.uk/cam/newcnc2.png](http://www.pjmarsh.co.uk/cam/newcnc2.png) 
-[http://www.pjmarsh.co.uk/cam/newcnc1.png](http://www.pjmarsh.co.uk/cam/newcnc1.png)
+[https://www.pjmarsh.co.uk/cam/newcnc2.png](https://www.pjmarsh.co.uk/cam/newcnc2.png) 
+[https://www.pjmarsh.co.uk/cam/newcnc1.png](https://www.pjmarsh.co.uk/cam/newcnc1.png)
 
 The Dremel attachment for PCB routing is shown below; 
 
-[http://www.pjmarsh.co.uk/cam/cnc3.jpg](http://www.pjmarsh.co.uk/cam/cnc3.jpg)
+[https://www.pjmarsh.co.uk/cam/cnc3.jpg](https://www.pjmarsh.co.uk/cam/cnc3.jpg)
 
 (Feb 2009) The DC motor has been replaced with a Yakasawa VS606V7 VFD and ABB 3 phase motor. A 'Z Axis' control box has been mounted on the head to give an additional E-Stop button, Z up and down buttons, and a multi use encoder currently configured for spindle speed over-ride.
 
-[http://www.pjmarsh.co.uk/cam/motor_spindle_etc.jpg](http://www.pjmarsh.co.uk/cam/motor_spindle_etc.jpg)
+[https://www.pjmarsh.co.uk/cam/motor_spindle_etc.jpg](https://www.pjmarsh.co.uk/cam/motor_spindle_etc.jpg)
 
 (Oct 2009) The 7i43 interface controls all aspects of the machine, including 4 X stepper motors, variable frequency pulse train output for the VFD, limit switches,estop, and the MPG pendant for XYZA control. Other useful controls have been added including a single step button and a multi purpose encoder currently set for tweaking the spindle speed.
 
 The electronics and associated rats-nest have been now been put into a solid metal enclosure.
 
-[http://www.pjmarsh.co.uk/cam/newcnc3.png](http://www.pjmarsh.co.uk/cam/newcnc3.png)
+[https://www.pjmarsh.co.uk/cam/newcnc3.png](https://www.pjmarsh.co.uk/cam/newcnc3.png)
 
 As mentioned, the 7i43 controls all the machines functions. The picture below shows the current line up of I/O cards. At the top is a 7I37TA which gives 16 opto isolated inputs, and 8 isolated outputs. Currently only the isolated inputs are used, mostly for normally closed limit switches, inductive proximity sensors and various buttons etc. Below this card is the 7I42TA card which gives 24 I/O lines with appropriate protection against over voltage etc. This card is used to output step/direction signals to the stepper drivers, pulse train output to the VFD along with spindle direction, machine enable signals etc. Finally, below that is the 7i43 card with direct encoder inputs from the spindle, multi purpose encoder and the MPG pendant. The nice thing about this card is that it totally removes the software step-generation and input clocking from the PC, this means that it can clock input signals from encoders at a very fast rate - the 360ppr spindle encoder is easily and precisely read when running at the top motor speed of 6000RPM (The 7i43 encoder clock runs at 50MHz!). Rigid tapping was tested in a block of plastic with an M3 tap and was easily done at 1500RPM, I expect with some tweaking of the Z axis speed, this could be improved upon. I would certainly say that if you are building a stepper CNC machine, certainly consider using a 7i43 to control your machine, it was a little daunting at first, but after chatting through the ideas with the #EMC IRC folks, it seemed to be fairly straight forward. Migrating the old par-port control over to the 7i43 took several evenings, most of the time was spent re-jigging the limit switch hardware!
 
-[http://www.pjmarsh.co.uk/cam/7i43mods.jpg](http://www.pjmarsh.co.uk/cam/7i43mods.jpg)
+[https://www.pjmarsh.co.uk/cam/7i43mods.jpg](https://www.pjmarsh.co.uk/cam/7i43mods.jpg)
 
 Finally, the general layout of the AXIS screen for my CNC mill is shown below. The Pyvcp is used to give some additional 'handy' functions;
 
-[http://www.pjmarsh.co.uk/cam/AXIS2.3.4.png](http://www.pjmarsh.co.uk/cam/AXIS2.3.4.png)
+[https://www.pjmarsh.co.uk/cam/AXIS2.3.4.png](https://www.pjmarsh.co.uk/cam/AXIS2.3.4.png)
 
 If you have questions or comments on my mill, please pop in to the #emc IRC channel and ask.
 
@@ -56,4 +56,4 @@ Possible 'nice to haves'
     - investigate head tilt under EMC2 control
     - upgrade steppers to servos
 
-My config files for the 7i43 stepper setup are online at [http://www.pjmarsh.co.uk/cam/7i43/hm2-pjm/](http://www.pjmarsh.co.uk/cam/7i43/hm2-pjm/) - please feel free to pick through them!
+My config files for the 7i43 stepper setup are online at [https://www.pjmarsh.co.uk/cam/7i43/hm2-pjm/](https://www.pjmarsh.co.uk/cam/7i43/hm2-pjm/) - please feel free to pick through them!
