@@ -11,16 +11,16 @@ and pictures of the machine and its build etc. The [YouTube](YouTube.html) stuff
 
 The mill generally looks like this as of April 2009;
 
-[https://www.pjmarsh.co.uk/cam/newcnc2.png](https://www.pjmarsh.co.uk/cam/newcnc2.png) 
-[https://www.pjmarsh.co.uk/cam/newcnc1.png](https://www.pjmarsh.co.uk/cam/newcnc1.png)
+[https://pjmarsh.co.uk/cam/newcnc2.png](https://pjmarsh.co.uk/cam/newcnc2.png) 
+[https://pjmarsh.co.uk/cam/newcnc1.png](https://pjmarsh.co.uk/cam/newcnc1.png)
 
 The Dremel attachment for PCB routing is shown below; 
 
-[https://www.pjmarsh.co.uk/cam/cnc3.jpg](https://www.pjmarsh.co.uk/cam/cnc3.jpg)
+[https://pjmarsh.co.uk/cam/cnc3.jpg](https://pjmarsh.co.uk/cam/cnc3.jpg)
 
 (Feb 2009) The DC motor has been replaced with a Yakasawa VS606V7 VFD and ABB 3 phase motor. A 'Z Axis' control box has been mounted on the head to give an additional E-Stop button, Z up and down buttons, and a multi use encoder currently configured for spindle speed over-ride.
 
-[https://www.pjmarsh.co.uk/cam/motor_spindle_etc.jpg](https://www.pjmarsh.co.uk/cam/motor_spindle_etc.jpg)
+[https://pjmarsh.co.uk/cam/motor_spindle_etc.jpg](https://pjmarsh.co.uk/cam/motor_spindle_etc.jpg)
 
 (Oct 2009) The 7i43 interface controls all aspects of the machine, including 4 X stepper motors, variable frequency pulse train output for the VFD, limit switches,estop, and the MPG pendant for XYZA control. Other useful controls have been added including a single step button and a multi purpose encoder currently set for tweaking the spindle speed.
 
