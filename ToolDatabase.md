@@ -117,11 +117,13 @@ CREATE TABLE tools (
     spindle_hrs REAL DEFAULT 0.0,
     distance    REAL DEFAULT 0.0,
     in_use      BOOLEAN DEFAULT 1
+    max_rpm     REAL DEFAULT -1
 );
 
 The toolID is a unique identifier for a physical tool. It might conceivably be related to anything from the concept of "the 10mm end mill" to an RFID chip embedded in the toolholder. In the typical simple situation the ToolID and T-number are likely to be the same integer, but the toolID can be alphanumeric if preferred. 
 The T-number refers to a tool type, and is directly equivalent to the T number in G-code. 
 The "geom" entry is a key to the geom_group that defines the tool offsets and shape. It is acceptable for this number to refer directly to a an "offset" if there is no requirement to store tool shape data, or support compound offsets (for example base and wear). 
+max_rpm (added 20200224) is intended to limit the speed of unbalanced cutters. Set to zero for no rotation allowed (a probe, for example). -1 indicates no limit. 
 
 The expectation is that in the default case much of the complexity of the database structure would be concealed by the tool-table editor. 
 
