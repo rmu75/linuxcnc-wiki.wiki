@@ -19,7 +19,7 @@ Similar things could be done with m-codes. We might want to add built in interpr
 Propoal By JeffT
 Something that might work. There are a few out there. The one I have used is Fanuc Custom Macro B.
 
-Parametric programming. It allows the user to do many things. The book that got me started is "Parametric Programming for Computer Numerical Control Machine Tools and Touch Probes" by Mike Lynch. ISBN 0-87263-481-7 or [https://shops.ae/](https://shops.ae/)
+Parametric programming. It allows the user to do many things. The book that got me started is "Parametric Programming for Computer Numerical Control Machine Tools and Touch Probes" by Mike Lynch. ISBN 0-87263-481-7 or [https://shops.ae/books/](https://shops.ae/books/)
 Setup somewhere in the code to interpret a predefined set of variables and math functions.
 
 This would allow the user to write and possible share as many canned cycles as they can dream up.
