@@ -43,7 +43,7 @@ Even with your additional components, the instructions above give you a standard
 ### # Installing to existing Ubuntu systems using debs of bleeding-edge and other recent git versions
 Precompiled packages of the most recent software in our [<nowiki>LinuxCNC</nowiki> git](http://git.linuxcnc.org/gitweb?p=linuxcnc.git;a=summary) repo are automatically built, and are available to be installed. Many users will find installing these more convenient than building from source. The set of available packages and instructions on how to use them are available on the [<nowiki>LinuxCNC</nowiki> buildbot](http://buildbot.linuxcnc.org/).
 
-== These build-from-source instructions are terribly out of date, use the official documents at [http://linuxcnc.org/docs/2.8/html/code/building-linuxcnc.html](http://linuxcnc.org/docs/2.8/html/code/building-linuxcnc.html)
+# These build-from-source instructions are terribly out of date, use the official documents at [http://linuxcnc.org/docs/master/html/code/building-linuxcnc.html](http://linuxcnc.org/docs/master/html/code/building-linuxcnc.html)
 ## # Installing to Ubuntu 10.04 or 8.04 from source
 
 These instructions make extensive use of the Linux command-line interface in which commands are typed into a Terminal. If you are not familiar with this mode of operation, you should take time to learn it.
