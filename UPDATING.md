@@ -1,3 +1,6 @@
+# This page is no longer relevant, please use the update instructions here:
+## [http://linuxcnc.org/docs/html/getting-started/updating-linuxcnc.html](http://linuxcnc.org/docs/html/getting-started/updating-linuxcnc.html)
+
 The purpose of this page is to describe changes to update your configuration files to work with a newer version of emc.
 
 <b>Always back up your working configuration before making changes to it</b>
