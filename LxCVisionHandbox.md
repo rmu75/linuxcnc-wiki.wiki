@@ -6,14 +6,39 @@ provide a well documented way to controll <b>Mill Turn</b> and <b>EDM</b> machin
 <b>Althoug it is a part of the <nowiki>LxCvision</nowiki> projekt the handbox can bee used with any <nowiki>LinuxCNC</nowiki> machine with a spare ethernet port.</b> 
 
 The <nowiki>LxCVision</nowiki> Handbox can bee build with simple of the shelf componants and 
-features a 3,5" touchscreen, 8 buttons and a Joggweel (quadrature encoder). <br>
+features a 3,5" touchscreen, 7 buttons and a Joggweel (quadrature encoder). <br>
 A <b>arduino due</b> is used as its brains and a <b>3,5" Nextion Touchscreen</b> enables the user to easely coustomize the user interface.<br>
+
+## Working Principal:
+
 
  
 ## Bill of materials:
 
-* <b>1 Arduino Due</b> (The Due or a similar arduino compatible board with an ARM processor is needed becaus of the reaction speed required from a CNC pendant) 
+* <b>1 Arduino Due</b> without headers (The Due or a similar arduino compatible board with an ARM processor is needed becaus of the reaction speed required from a CNC pendant) 
 
 * <b>1 Nextion 3,5" Touch display</b> (Any Nextion Display from the Enhanced or Intelligent Series can be used) 
 
-* <b>1 <nowiki>EasyCAT</nowiki> shield</b> for the Arduino
+* <b>1 <nowiki>EasyCAT</nowiki> shield</b> for the Arduino (Used as interface with the <nowiki>EtherCAT</nowiki> network that connects the pendant with the CNC computer)
+
+* <b>1 rotary switch </b> (3 to 6 positions depending on the number of axis that need to be controlled)
+
+* <b>5 momentary switches</b> with build in LEDs (1 Red, 1Green and 3 of a diffrent color)
+
+* <b>2 momnetary switches</b> without LEDs 
+
+* <b>1 rotary quadrature encoder</b> (used for the joggwheel, preferable 100 positions/rotation)
+
+* <b>1 enclosure </b> that feels nice in the hand (the enclosure needs to be roughtly 120x200x30mm in order to fit the 3,5" display and the arduino)
+
+* <b>1 cable grommet</b> (preferably with stress relief, diameter is dependant on the cable you use)
+
+* <b>1 shielded cable</b> with 5 wire pairs (4 pairs for the <nowiki>EtherCAT</nowiki> and 1 pair for power, lenght is dependant on the machine the pendant will be instaled on)
+
+* <b>some lenghts of wire</b> for connecting the varius commponants
+
+* <b>15 - 20 10k ohm resisors</b> (needed as pulldown or pullup resistors for the arduino)
+
+* <b>thick plastic foil</b> for insulating the components from each other (foil sheets for overhad projectors are ideal for this task)
+
+## System Requirements:
