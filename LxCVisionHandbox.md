@@ -1,4 +1,4 @@
-![LxCVisionHandbox_img1.jpg]({{ site.baseurl }}/images/LxCVisionHandbox_img1.jpg)
+![lxcvisionhandbox_img1.png]({{ site.baseurl }}/images/lxcvisionhandbox_img1.png)
 # <nowiki>LxCVision</nowiki> Handbox
 
 The aim of this projekt is to create a remote pendant for jogging and setup, from scratch.<br>
