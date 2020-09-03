@@ -1,4 +1,5 @@
-<html><img style="float:right" src="http://wiki.linuxcnc.org/uploads/Ausführen.png" alt="![Ausführen.png]({{ site.baseurl }}/images/Ausführen.png)"></html>
+<html><img style="float:right" src="http://wiki.linuxcnc.org/uploads/Ausführen.png" alt=![Ausführen.png]({{ site.baseurl }}/images/Ausführen.png) ></html>
+![Ausführen.png]({{ site.baseurl }}/images/Ausführen.png) 
 # <nowiki>LxCVision</nowiki> Handbox
 
 The aim of this projekt is to create a remote pendant for jogging and setup, from scratch.<br>
