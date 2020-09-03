@@ -1,5 +1,4 @@
 <html><img style="float:right; width:234px; height:414px;" src="http://lxcvision.net/web_images/lxcvisionhandbox_img1.png" ></html>
-![Ausführen.png]({{ site.baseurl }}/images/Ausführen.png) 
 # <nowiki>LxCVision</nowiki> Handbox
 
 The aim of this projekt is to create a remote pendant for jogging and setup, from scratch.<br>
