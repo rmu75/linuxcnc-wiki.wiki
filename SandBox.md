@@ -25,6 +25,7 @@ The down side of this is that the image must remain in place and each look at th
 That's all folks!
 
 ![brg_thrust_diag.jpg]({{ site.baseurl }}/images/brg_thrust_diag.jpg)
+![Ausfuehren.png]({{ site.baseurl }}/images/Ausfuehren.png)
 
 [Test New Page](Test_New_Page.html)
 
