@@ -1,4 +1,4 @@
-<html><img style="float:right" src="http://wiki.linuxcnc.org/uploads/Ausführen.png" alt=![Ausführen.png]({{ site.baseurl }}/images/Ausführen.png) ></html>
+<html><img style="float:right; width:234px; height:414px;" src="http://lxcvision.net/web_images/lxcvisionhandbox_img1.png" ></html>
 ![Ausführen.png]({{ site.baseurl }}/images/Ausführen.png) 
 # <nowiki>LxCVision</nowiki> Handbox
 
