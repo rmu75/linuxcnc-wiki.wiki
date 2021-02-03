@@ -1,5 +1,7 @@
 ## Scancodes for use with the HAL "sendkeys" component.
-||
+
+
+
 ||KEY_ESC|| 1||
 ||KEY_1|| 2||
 ||KEY_2|| 3||
@@ -415,7 +417,7 @@
 ||KEY_IMAGES||0x1ba||
 ||KEY_NOTIFICATION_CENTER||0x1bc||
 ||KEY_PICKUP_PHONE||0x1bd||
-||KEY_HANGUP_PHONE}}0x1be||
+||KEY_HANGUP_PHONE||0x1be||
 ||KEY_DEL_EOL||0x1c0||
 ||KEY_DEL_EOS||0x1c1||
 ||KEY_INS_LINE||0x1c2||
