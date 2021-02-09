@@ -1,3 +1,5 @@
+This page illustrates how to identify pins available on a hal_input joypad device.
+
 ## Step 1 Identify your joypad
 In a terminal window type:
 
