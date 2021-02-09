@@ -63,10 +63,6 @@ Next, add yourself to the plugdev group.
 
 == Logitech F310 Specific Absolute Axes and Button Pins ===
 
-1 You must have the manual control tab selected for halui jog to work. It will not work when the MDI tab is selected
-
-2 You must press and hold a number button then move the joystick to get movement. 
-
 This is the joypad I used
 
 ![LogitechF310.jpg]({{ site.baseurl }}/images/LogitechF310.jpg)
