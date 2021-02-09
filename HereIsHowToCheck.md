@@ -25,20 +25,20 @@ Now, after you've plugged your joypad, load the hal_input component with the cor
 
   halcmd: <b>loadusr -W hal_input -KRAL Dual</b>
 
-Now we load one halmeter to check the axes values:
+Now we load halmeter to check the axes values:
   
   halcmd: <b>loadusr halmeter</b>
 
-the little halmeter window should open, click on select and you will see all pins created by hal_input:
+The "Select Item To Probe" window should open and you will see all pins created by hal_input:
 
   ![select.png]({{ site.baseurl }}/images/select.png)
 
-select the position of the desired joystick axis, and click on the position; now you should see the little halmeter window showing the position value for that axis:
+Select the position pin of the desired joystick axis, the little Halmeter window will show the position value for that axis as you move the joystick.
 
   ![meter.png]({{ site.baseurl }}/images/meter.png)
 
-If it is 0 and you are not moving the joypad, everything is fine. Try to move your joypad in order to see which is the axis.0
-You can check all other axes if you want, however if the first outputs the right values, others should do the same. 
+Try to move your joypad in order to see which is the axis.0
+You can check all other axes and buttons if you want. 
 
 
 
