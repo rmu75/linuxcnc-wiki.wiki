@@ -1,30 +1,46 @@
-## hal_joystick has been depreciated from EMC 2.4
+## Step 1 Identify your joypad
+In a terminal window type:
 
-First open a terminal.
-Type:
+<b>less /proc/bus/input/devices </b>
+
+The output will look something like this:
+
+    I: Bus=0003 Vendor=046d Product=c216 Version=0300
+    N: Name="Logitech Logitech Dual Action"
+    P: Phys=usb-0000:00:03.2-2/input0
+    S: Sysfs=/class/input/input3
+    H: Handlers=event3 js0
+    B: EV=b
+    B: KEY=fff 0 0 0 0 0 0 0 0 0
+    B: ABS=30027
+
+Don't proceed until you identify your joypad! You need to find a unique pattern in the output fields to specify your device. In my case I chose "Dual". See the <b>Input Specification</b> section of [http://linuxcnc.org/docs/html/man/man1/hal_input.1.html](http://linuxcnc.org/docs/html/man/man1/hal_input.1.html) for details.
+
+## Step 2 Check what's available on your joypad.
+In a terminal window type:
 
   <b>$ halrun </b>
 
-now, after you've plugged your joypad, load the hal_joystick component (I will assume that the address of your joypad is /dev/input/js0, the default if you have only one joypad attached):
+Now, after you've plugged your joypad, load the hal_input component with the correct input specification from step 1.
 
-  halcmd: <b>loadusr hal_joystick -d /dev/input/js0 -p joypad</b>
+  halcmd: <b>loadusr -W hal_input -KRAL Dual</b>
 
-now we load one halmeter to check the axes values:
+Now we load one halmeter to check the axes values:
   
   halcmd: <b>loadusr halmeter</b>
 
-the little halmeter window should open, click on select and you will see all pins created by hal_joystick:
+the little halmeter window should open, click on select and you will see all pins created by hal_input:
 
-  ![select.jpg]({{ site.baseurl }}/images/select.jpg)
+  ![select.png]({{ site.baseurl }}/images/select.png)
 
-select the first axis, and click <i>apply</i>; now you should see the little halmeter window shoving the value for that axis:
+select the position of the desired joystick axis, and click on the position; now you should see the little halmeter window showing the position value for that axis:
 
-  ![meter.jpg]({{ site.baseurl }}/images/meter.jpg)
+  ![meter.png]({{ site.baseurl }}/images/meter.png)
 
 If it is 0 and you are not moving the joypad, everything is fine. Try to move your joypad in order to see which is the axis.0
-You can check all other axes if ou want, however if the first outputs the right values, others should do the same. If things are not that good, you could try to calibrate your joypad using <i>jscal</i> (install the package <i>joystick</i> from synaptic)
+You can check all other axes if you want, however if the first outputs the right values, others should do the same. 
 
-[BACK](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Using_A_Joypad_To_Move_Your_CNC_Machine)
+
 
 
 
