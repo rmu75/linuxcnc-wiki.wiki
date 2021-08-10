@@ -1,4 +1,4 @@
-The AXIS Documentation is [here](http://linuxcnc.org/docs/html/gui_axis.html)
+The AXIS Documentation is [here](http://linuxcnc.org/docs/html/gui/axis.html)
 
 AXIS is a front-end for <nowiki>LinuxCNC</nowiki>. AXIS is intended to be a modern-looking user interface for with preview and backplot. It is implemented primarily in Python, with the user interface rendered by Tk and OpenGL. It is intended to be mostly keystroke-compatible with xemc and mini.
 
