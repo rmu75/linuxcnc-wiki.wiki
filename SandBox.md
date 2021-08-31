@@ -1,7 +1,6 @@
 [EditingEmacsSource](EditingEmacsSource.html)
 
 This is a sandbox page.  Try out editing here because there is nothing important or sacred on this page
-moomoomoomoo Here I am
 
 A test addition to the page
 
@@ -133,7 +132,7 @@ use the color picker in gEdit to give some nice colors to your ngc-files =)
 The ngc.lang file is configured to automatically highlight files with the text/ngc mime-type, Ubuntu marks the .ngc-files as text/plain, if follow these instructions the .ngc-files are automatically marked as text/ngc.
 
 from the command-line:
-:sudo gedit /usr/share/mime/packages/freedesktop.org.xml
+:xudo gedit /usr/share/mime/packages/freedesktop.org.xml
 
 add these lines to the document (not at the beginning, but between 2 other <mime-type> elements)
 
