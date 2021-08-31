@@ -38,3 +38,5 @@ the actual encoder signal and not commanded rpm.
 Anders
 
 It is mandatory to have quadrature encoder and index signal for rigid tapping.
+
+Test Edit
