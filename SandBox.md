@@ -1,6 +1,6 @@
 [EditingEmacsSource](EditingEmacsSource.html)
 
-This is a sandbox page.  Try out editing here because there is nothing important or sacred on this page
+This is a sandbox page.  Try out editing here because there is nothing important or sacred on this page, except this.
 
 The following code tests a table
 
