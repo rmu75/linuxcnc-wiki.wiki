@@ -2,8 +2,6 @@
 
 This is a sandbox page.  Try out editing here because there is nothing important or sacred on this page
 
-A test addition to the page
-
 The following code tests a table
 
 ||'''Column A'''||'''Column B'''||'''Column C'''||
