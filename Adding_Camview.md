@@ -76,7 +76,7 @@ Replace NAME-OF-YOUR-DISTRIBUTION with one of supported distributions. Currently
     hardy (ubuntu8.04), only small subset of packages 
 
 Mind the gap after "/" and before "NAME-OF-YOUR-DISTRIBUTION".
-For exaple: deb [http://psha.org.ru/debian/](http://psha.org.ru/debian/) lucid contrib
+For example: deb [http://psha.org.ru/debian/](http://psha.org.ru/debian/) lucid contrib
 
 And save the modified file.
 
