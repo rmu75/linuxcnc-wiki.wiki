@@ -74,6 +74,7 @@ Replace NAME-OF-YOUR-DISTRIBUTION with one of supported distributions. Currently
     precise (ubuntu12.04), currently only camunits packages,
     lucid (ubuntu10.04)
     hardy (ubuntu8.04), only small subset of packages 
+    buster
 
 Mind the gap after "/" and before "NAME-OF-YOUR-DISTRIBUTION".
 For example: deb [http://psha.org.ru/debian/](http://psha.org.ru/debian/) lucid contrib
@@ -87,6 +88,10 @@ $ wget -O- [http://psha.org.ru/debian/pubkey.gpg](http://psha.org.ru/debian/pubk
 Note
 
 Fingerprint: 511F B52F 0C2A F4D8 2C09 C782 AA4F 0D0A 0AC6 427D
+
+Note: Buster does not include wget, but apt-key can be used instead.
+
+$ sudo apt-key adv --fetch-keys [http://psha.org.ru/debian/pubkey.gpg](http://psha.org.ru/debian/pubkey.gpg)
 
 
 ### Update
