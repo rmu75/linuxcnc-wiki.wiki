@@ -147,8 +147,9 @@ Then add the [XHC_HB04_CONFIG] and [XHC_HB04_BUTTONS] sections from the xhc-hb04
   goto-zero   = halui.mdi-command-00
   start-pause = std_start_pause
   rewind      = halui.program.step
-  # probe-input for simulating a probe:
-  probe-z     = motion.probe-input
+  # probe-input for simulating a probe, [
+  # note: not compatible with the pncconf generated HAL files. uncomment to enable.
+  # probe-z     = motion.probe-input
   macro-3     = halui.mdi-command-03
   half        = halui.spindle.stop
   zero        = ""
