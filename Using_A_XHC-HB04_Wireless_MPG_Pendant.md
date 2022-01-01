@@ -113,7 +113,7 @@ The sim configurations use a single halfile: xhc-hb04.tcl.  This halfile can be 
     [HAL]
     <existing entries here>
   HALFILE=xhc-hb04.tcl
-  HALFILE=monitor_xhc-hb04.tcl
+  HALFILE=monitor-xhc-hb04.tcl
   HALUI = halui
 
 Then add the [XHC_HB04_CONFIG] and [XHC_HB04_BUTTONS] sections from the xhc-hb04-layout*.ini file to your ini file.  Edit to suit e.g. for 3 axis (no A axis) remove the 4th parameter from the "coords", "coefs" and "scales" lines.  A "-" (minus) in front of the scales parameters will reverse the direction i.e. scales = "1 -1 1" will reverse the Y axis.
