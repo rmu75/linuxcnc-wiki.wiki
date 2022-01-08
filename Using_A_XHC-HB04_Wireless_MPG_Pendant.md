@@ -178,7 +178,7 @@ If LinuxCNC stops and complains about missing halui items:
 * halui.home-all not found: besides not having loaded halui this pin is only available if you set HOME_SEQUENCE in the ini file (see Integrators Manual; if you don't want to set HOME_SEQUENCE option remove also the corresponding entry in xhc-hb04.hal)
 * depending on your machine configuration (e.g. as a lathe) some pins may not be available and give an error (e.g. axis.3.jog-scale) so you have to remove or change them from xhc-hb04.hal
 
-= Slow MPG Acceleration=
+# Slow Acceleration
 
 * If you have slow acceleration with the jog wheel, make an entry in the  [XHC_HB04_CONFIG] of your .ini file with mpg_accels = 50 50 50 (choose the value a little less than the axis acceleration value to give you a nice smooth jog). The version of xhc-hb04.tcl in the current distributions default to an accel value of 1.0 units/second^2 if no value is given for mpg_accels, which is very slow.  
 
