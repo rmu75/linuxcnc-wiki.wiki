@@ -185,13 +185,13 @@ So, what should you document?  The list that follows probably should be the mini
 
 :Publication IPC/WHMA-A-620 covers the Requirements and Acceptance for Cable and Wire Harness Assemblies.  This publication describes acceptability criteria for producing crimped, mechanically secured, or soldered interconnections and the associated lacing/restraining criteria associated with cable and harness assemblies. It is not the intent of this document to exclude any acceptable procedure used to make the electrical connection.  A 2002 version of this document can be downloaded from the following URL.
 
-:http://www.gartechenterprises.com/downloads/IPC-A-620.pdf
+:https://roycroft.us/LinuxCNC/ipc-a-720s.pdf
 
 :3. Understanding EMC (Electromagnetic Compatibility) Phenomena
 
 :A publication from Groupe Schneider goes into depth about what Electromagnetic interference is and how to design your system with it in mind.  This is a great document is you want to know the what and why of electromagnetic interference.  It discusses in detail, cables, grounds, types of interference, chassis connections, filters and more.  A very good source of information to those who want to know more on the topic.  You can download a copy of the 200+ page PDF from the following URL:
 
-:http://www.engineering.schneider-electric.dk/Attachments/ia/instal/electromagnetic_compatibility_install_guide.pdf
+:https://roycroft.us/LinuxCNC/electromagnetic_compatibility_install_guide.pdf
 
 '''Acknowledgements'''
 
