@@ -185,7 +185,7 @@ So, what should you document?  The list that follows probably should be the mini
 
 :Publication IPC/WHMA-A-620 covers the Requirements and Acceptance for Cable and Wire Harness Assemblies.  This publication describes acceptability criteria for producing crimped, mechanically secured, or soldered interconnections and the associated lacing/restraining criteria associated with cable and harness assemblies. It is not the intent of this document to exclude any acceptable procedure used to make the electrical connection.  A 2002 version of this document can be downloaded from the following URL.
 
-:https://roycroft.us/LinuxCNC/ipc-a-720s.pdf
+:https://roycroft.us/LinuxCNC/ipc-a-620s.pdf
 
 :3. Understanding EMC (Electromagnetic Compatibility) Phenomena
 
