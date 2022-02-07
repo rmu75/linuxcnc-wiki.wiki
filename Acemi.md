@@ -30,18 +30,17 @@ I'm currently running <nowiki>LinuxCNC</nowiki> 2.3.3 on Debian Lenny with the R
 '''Some videos of my machines which are controlled by <nowiki>LinuxCNC</nowiki>:'''
 
 * Scara robot
-:[Scara video 1](http://video.google.com/videoplay?docid=3940699428479771797)
-:[Scara video 2](http://video.google.com/videoplay?docid=-3169845979166910419)
-:[Scara video 3](http://video.google.com/videoplay?docid=-5794745296301373684)
-:[Scara video 4](http://video.google.com/videoplay?docid=860235830940925547)
+:[Scara video 1](https://youtu.be/Zl2NUDJL5Uk)
+:[Scara video 2](https://youtu.be/kzDL9Qx883I)
+:[Scara video 3](https://youtu.be/CFt3R4IUz24)
+:[Scara video 4](https://youtu.be/dDO2QMgAeeI)
 
 * Wire forming machine
-:[Wire forming machine video 1](http://video.google.com/videoplay?docid=-6149760148113323570)
-:[Wire forming machine video 2](http://video.google.com/videoplay?docid=-2832840563618722393)
+:[Wire forming machine video](https://youtu.be/YegMbA_lrN4)
 
 * The button machine which has a CNC station controlled by EMC2 
-:[Button machine video 1](http://video.google.com/videoplay?docid=-3553706214941907670)
-:[Button machine video 2](http://video.google.com/videoplay?docid=-1474096251054496728)
+:[Button machine video 1](https://youtu.be/FjcBEJsxrPI)
+:[Button machine video 2](https://youtu.be/1cZUrg8wwuA)
 
 * Parallel arms which carry the packages
-:[Parallel arms video 1](http://video.google.com/videoplay?docid=8231035926654147675)
+:[Parallel arms video 1](https://youtu.be/x7upRR1Axbw)
