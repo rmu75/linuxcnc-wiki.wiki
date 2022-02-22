@@ -12,6 +12,8 @@ Use [Here](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?HereIsHowToCheck) to learn h
 
 This is the joypad I used:
 
+NOTE: LinuxCNC 2.9 renames btn-joystick to btn_trigger.
+
 ![LogitechF310.jpg]({{ site.baseurl }}/images/LogitechF310.jpg)
 
 The Logitech F310 supports 6 absolute axes and twelve buttons. See [http://linuxcnc.org/docs/html/man/man1/hal_input.1.html](http://linuxcnc.org/docs/html/man/man1/hal_input.1.html) for the full pin names for these axes and buttons.
@@ -35,7 +37,7 @@ Button Names
 * base4 - "10" or "START".
 * base5 - Left joystick press.
 * base6 - Right joystick press.
-* joystick - "1" or "X".
+* joystick - "1" or "X". Renamed trigger in LinuxCNC 2.9.
 * thumb - "2" or "A".
 * thumb2 - "3" or "B".
 * top - "4" or "Y"
@@ -63,19 +65,19 @@ Make sure you have the TWOPASS and HALUI lines.
 Open up the filename assigned by POSTGUI_HALFILE and add the following two lines for an xyz machine
 
     <b>source joypad_jog_speed.hal</b>
-    <b>source joypad_xyz_postgui.hal</b>
+    <b>source joypad_xyz.hal</b>
 
 or for an xz lathe:
 
     <b>source joypad_jog_speed.hal</b>
-    <b>source joypad_xz_postgui.hal</b>
+    <b>source joypad_xz.hal</b>
 
 With a Logitech F310 and these changes you should be able to skip to Step 4 and begin enjoying your remote pendant jogging.
 If you have a different device, you may want to review the [Here](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?HereIsHowToCheck) and follow through the steps modifying the files from the zip.
 
 Enjoy
 JTrantow
-
+(Special Thanks to John Gee for double-checking my changes.)
 
 ## Step 1 Add the hal_input
 
@@ -92,7 +94,7 @@ JTrantow
 
     This feature makes the joypad safer to use as you must press one of three buttons before the joystick will move the machine. 
 
-![joystick_jog_speed.jpg]({{ site.baseurl }}/images/joystick_jog_speed.jpg)
+![joystick_jog_speed_v3.jpg]({{ site.baseurl }}/images/joystick_jog_speed_v3.jpg)
 
     Open joypad_jog_speed.hal. 
 
@@ -119,6 +121,10 @@ You can change the buttons that select the jog-speed by changing the net lines w
 
     <b>net joy-speed-sel0 <= joy_or2_sel0.out  => joy_mux4.sel0</b>
     <b>net joy-speed-sel1 <= joy_or2_sel1.out  => joy_mux4.sel1</b>
+
+2.9 and later
+
+    <b>net slow   <= joy_or2_sel0.in0 => input.0.btn-trigger                # Button for selecting first jog speed.</b>
 
 2.8 and later:
 
