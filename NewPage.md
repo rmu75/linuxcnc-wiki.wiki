@@ -161,4 +161,56 @@
 <p>bit to 0.45 and test again.</p>
 
 <p>End of example</p>
+
+<p>===Repeat that procedure making smaller and smaller changes to FF1 value as required, soon you should see a nice horizontal line with really small changes and move the axis without causing a fault.</p>
+
+<p>===Now increase the jog velocity to 500mm/minute or 20in/minute</p>
+
+<p>Repeat the above procedure again with really small changes of the FF1 value until you can jog back and forth without error and with a nice horizontal line on the scope.</p>
+
+<p>===Increase the jog velocity again to twice that, repeat the above procedure.</p>
+
+<p>===After several minor adjustments you will have a smooth and fast moving axis with a nice nearly flat f-error line on the scope and stopping on a dime ! If you have a bit of oscillation at the start and the end of a move on the scope line, try to add a REALLY small amount of FF2, 10 times smaller than FF1 at least, or lower.</p>
+
+<p>===Added on 07.05.2017===</p>
+
+<p>===In case you get a jagged line that goes slowly up or down while joging at a higher speed, you should add a bit of I-gain and D-gain. The values for this should be realy smal in most cases but sometimes I might need to be up to half of the P value. D should be extreemly smal, and from experience in most cases should be left at 0 as any smal value will mess the tuning.</p>
+
+<p>+++Advice+++</p>
+
+<p>Never try to gues the values, you end up loosing to much time. Servo tuning is not hard, especialy after reading the very concise tutorial by JT, and a perfect explanation on how PID loop works using a car analogy by Andy, both of them on this forum. It is a procedure, and as such should be followed with great attention to details, and no skipping on anything. If something is not working as it should, stop, check everything, read on what the causes could be, and try again.</p>
+
+<p>Added 22.08.2019</p>
+
+<p>-PCW mentioned several times that the FF1 value can be:</p>
+
+<p>You either calculate FF1 (10/velocity@10V) or</p>
+
+<p>scale the analog output in velocity in which case FF1 = 1.0</p>
+
+<p>Explanation: that is in case you know the maximum velocity the drive/motor combo can do at 10V analog input to the drive.</p>
+
+<p>An initial P value of 1 is probably OK</p>
+
+<p>Remove the maxerror lines in the hal file, if you dont have the maxerror lines removed, you will no be able to tune.</p>
+
+<p>Thank you, PCW Added 29.12.2019</p>
+
+<p>Blatantly copied and pasted from a post made by PCW regarding H bridge drives:</p>
+
+<p>Bare H-bridge drives running PM DC motors behave somewhat like velocity mode servos (with quite low velocity feedback gain) So they end up being somewhere between velocity and torque mode.</p>
+
+<p>That is, you are setting the average motor drive voltage with the PWM value. This sets the approximate motor velocity because the motor will accelerate to a velocity where the generated back EMF is close to the supplied voltage. If the motor impedance was zero, you would have close to a perfect velocity mode servo, but the impedance is substantial which leads to the low</p>
+
+<p>inherent feedback gain.</p>
+
+<p>Normally for Hbridges, I would start with a low P value and tune the D term as high as possible without excessive buzzyness, then set FF1 so that the actual position does not lead or lag the commanded position at full speed, then I would tune FF2 so that the actual position does not lead or lag the commanded position during acceleration</p>
+
+<p>Then I would tune P as high as possible without oscillation, overshoot and then when everything else is close, add as much I term as possible without instability.</p>
+
+<p>Thank you, PCW.</p>
+
+<p>Please feel free to voice your advice, critique, additional info etc. Regards,</p>
+
+<p>Tom</p>
 </html>
