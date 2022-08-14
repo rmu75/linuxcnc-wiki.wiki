@@ -1,3 +1,14 @@
+## New 2.9 Master ebuild
+## August, 2022
+[https://github.com/NTULINUX/ntu_overlay/tree/main/sci-electronics/linuxcnc](https://github.com/NTULINUX/ntu_overlay/tree/main/sci-electronics/linuxcnc)
+<br>
+# TODO:
+# Fix documentation install directory (upstream bug?)
+# Add CNC category to graphical menu drop-down
+# Implement USE flags
+# Check for PREEMPT_RT
+# Maybe RTAI at some point <br>
+
 <html><table border="0" bgcolor="#e3c3c3"><tr><td align="left"><div class=wikitext>
 <b>Disclaimer:</b><br>
 This worked for me and there are surely things to improve. None of the other ways I found on the web and in this wiki worked anymore with a recent Gentoo distribution since I tried in 2016. So I made this stuff now - December 2017 on a Thinkpad T43p (2GHz, 1GB RAM, Parport, ATI, 1600x1200).
