@@ -25,7 +25,7 @@
 ||[bmp2cnc](http://www.mattshaver.com/cncutils/bmp2cnc-0.22.tgz)|| 3D CAM||  GPL || 0.22 || Command line program to convert bitmaps to g-code, runs in Linux, DOS and Windows|| 
 ||[BoardCAD](http://www.boardcad.org/)|| 3D CAM|| GPL || 2.1? || Java-based CAD/CAM for surfboard design, creates toolpaths for ||
 ||[CamBam](http://www.cambam.info/ref/ref.linux/)|| 2.5D CAM || Commercial / GPL for Linux || 0.9.4N Beta 4 2012.12.24 || Linux or Windows application to create CAM files (gcode) from CAD source files (DXF,STL,3DS or RAW) or its own internal geometry editor||
-||[CAMmill](http://www.multixmedia.org/cammill/)|| 2.5D CAM || GPL3 || Beta || Linux and Mac-OSX application to create CAM files (gcode) from DXF-Drawings||
+||[CAMmill](https://github.com/cammill/cammill)|| 2.5D CAM || GPL3 || Beta || Linux and Mac-OSX application to create CAM files (gcode) from DXF-Drawings||
 ||[CamOCC](http://code.google.com/p/cam-occ/)|| 3D CAM || GPL2+ || 2r123 2010.09 || Uses Opencascade.  Not very functional, but a good place to start for anyone who wants to experiment with OCC. Development appears stalled. ||
 ||[cam.py](http://web.media.mit.edu/~neilg/fab/dist/cam.py)|| 2.5D CAM||Non-Commercial|| 11/9/03 (what date is this?) || SVG DXF STL JPEG Excellon Gerber to multiple CAM formats. Primary link broken: try [cam.py](http://fab.cba.mit.edu/classes/MIT/863.03/topics/machining/nc/cam.py) instead. ||
 ||[CAMVOX](http://camvox.sourceforge.net/)|| 3D CAM || GPL|| unk || A project in C++ and Python, using constructive solid geometry for the design and a voxel space to calculate tool paths. CSG => voxel is currently working. No end-user software available. ||
@@ -75,6 +75,7 @@
 ||[stl-to-dxf](http://timeguy.com/cradek/stl-to-dxf)|| 3D converter|| GPL2+ || unk || Python script to convert STL to 3D DXF||
 ||[VectorSection](http://scratchcomputing.com/projects/vectorsection/)||2D converter||Perl/GPL|| 2006.04.25(?) || command line drawing format converter (alpha). Primary link broken. Try [WaybackMachine](http://web.archive.org/web/20080919224308/http://scratchcomputing.com/projects/vectorsection/) instead. ||
 || [FlatCam](http://flatcam.org/) || 2D CAM for PCB engraving || MIT || || 2D CAM for PCB engraving.  Trace isolation routing.  Handles 2-sided boards. ||
+||[ViaConstructor](https://github.com/multigcs/viaconstructor/)|| 2.5D CAM || GPL3 || 0.2 || Python based Linux application to create CAM files (gcode) from DXF and SVG-Drawings||
 
 
 CAD programs for Linux:
