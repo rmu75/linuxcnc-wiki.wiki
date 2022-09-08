@@ -74,6 +74,14 @@ The individual pins are addressed simply by their numbers, as per the base parpo
 
 :net anewsignal => parport.1.pin-03.in
 
+# PCI LPT Card Status
+||'''Card Vendor'''||'''Model'''||'''Chip/s Used'''||'''PCI ID's'''||'''Tested Working with EPP'''||'''Tested Working with Step / Dir'''||'''LCNC Version Used'''||'''Comments'''||
+||  ||   ||   || xx ||  ||  ||  ||  ||
+
+# PCIe LPT Card Status
+||'''Card Vendor'''||'''Model'''||'''Chip/s Used'''||'''PCI ID's'''||'''Tested Working with EPP'''||'''Tested Working with Step / Dir'''||'''LCNC Version Used'''||'''Comments'''||
+|| Vantec || UGT-PCE20PL  || ASIX MCS9865IV-AA || 9710:9865 || Not Tested || OK || 2.8, 2.9 || Dual Port Card, Pic: [https://forum.linuxcnc.org/38-general-linuxcnc-questions/46705-vantec-2-port-parallel-pcie-card-ugt-pce20pl#gallery](https://forum.linuxcnc.org/38-general-linuxcnc-questions/46705-vantec-2-port-parallel-pcie-card-ugt-pce20pl#gallery) ||
+
 ### Links:
 
 [http://linuxcnc.org/docs/2.6/html/hal/parallel_port.html](http://linuxcnc.org/docs/2.6/html/hal/parallel_port.html)   (Parallel Port Driver)
