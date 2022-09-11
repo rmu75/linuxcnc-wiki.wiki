@@ -81,7 +81,8 @@ The individual pins are addressed simply by their numbers, as per the base parpo
 # PCIe LPT Card Status
 ||'''Card Vendor'''||'''Model'''||'''Chip/s Used'''||'''PCI ID's'''||'''Tested Working with EPP'''||'''Tested Working with Step / Dir'''||'''LCNC Version Used'''||'''Comments'''||'''Tested Date'''||
 || Vantec || UGT-PCE20PL  || ASIX MCS9865IV-AA || 9710:9865 || Not Tested || OK || 2.8, 2.9 || Dual Port Card, Pic: [https://forum.linuxcnc.org/38-general-linuxcnc-questions/46705-vantec-2-port-parallel-pcie-card-ugt-pce20pl#gallery](https://forum.linuxcnc.org/38-general-linuxcnc-questions/46705-vantec-2-port-parallel-pcie-card-ugt-pce20pl#gallery) || Sept. '22 ||
-
+|| Generic China  || CH382  || WCH CH382 || 1c00:3050  || Not Tested || OK || 2.8, 2.9 || 1P 0S, Poor Quality, but <$10 Data sheets:  [http://www.wch-ic.com/downloads/CH382DS0_PDF.html](http://www.wch-ic.com/downloads/CH382DS0_PDF.html)   http://www.wch-ic.com/downloads/CH382DS1_PDF.html || Sept. '22 ||
+|| Generic China  || CH382  || WCH CH382 || 1c00:3250  || Not Tested || OK || 2.8, 2.9 || 1P 2S, low cost || Sept. '22 ||
 ### Links:
 
 [http://linuxcnc.org/docs/2.6/html/hal/parallel_port.html](http://linuxcnc.org/docs/2.6/html/hal/parallel_port.html)   (Parallel Port Driver)
