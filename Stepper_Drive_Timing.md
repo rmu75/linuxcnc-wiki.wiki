@@ -73,3 +73,4 @@ Times listed are in nanoseconds (ns). Multiply microseconds (us) by 1000 to get 
 ||Pololu||A4988 Stepper Motor Driver Carrier||1000||1000||200||200||Rising Edge||http://www.pololu.com/catalog/product/1182/||
 ||Pololu||DRV8825 Stepper Motor Driver Carrier||1900||1900||650||650||Rising Edge||http://www.pololu.com/catalog/product/2132/||
 ||cnc4you||[CW5045](CW5045.html)||2000||8000||5000||5000||Rising Edge||http://cnc4you.co.uk/resources/CW5045.pdf||
+||*Aliexpress etc.||TB6600 Fake (TB67S109)||5000||5000||?||?||Rising Edge||https://toshiba.semicon-storage.com/info/TB67S109AFTG_datasheet_en_20190228.pdf?did=14642&prodName=TB67S109AFTG||
