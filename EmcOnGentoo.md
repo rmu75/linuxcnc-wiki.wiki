@@ -1,4 +1,4 @@
-Here is the new easy to follow and install for LinuxCNC and Gentoo (Oct 2023):
+## Here is the new easy to follow and install for LinuxCNC and Gentoo (Oct 2023):
 
 [https://openlunchbox.com/mw19/index.php/HOWTO:_Gentoo_for_LinuxCNC](https://openlunchbox.com/mw19/index.php/HOWTO:_Gentoo_for_LinuxCNC)
 
