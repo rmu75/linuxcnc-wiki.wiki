@@ -1,4 +1,13 @@
-The information on this page is very outdated, incomplete and will not work like this without a lot of work. Look at [GentooPreemtrt](GentooPreemtrt.html) to get a more actual and simple way.
+Here is the new easy to follow and install for LinuxCNC and Gentoo (Oct 2023):
+
+[https://openlunchbox.com/mw19/index.php/HOWTO:_Gentoo_for_LinuxCNC](https://openlunchbox.com/mw19/index.php/HOWTO:_Gentoo_for_LinuxCNC)
+
+
+## The information below on this page is very outdated, incomplete and will not work like this without a lot of work.
+
+The documentation below is being kept for historical purposes only.
+
+[GentooPreemtrt](GentooPreemtrt.html) is also outdated.
 
 This page describe how to compile and install EMC2 on Gentoo using portage.
 This howto is targeted for experienced Linux user. User are expected to atleast be able to compile a kernel without much difficulty.
