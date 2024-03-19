@@ -6,7 +6,7 @@ With Lathes this is even more complicated since tool shapes, lengths and positio
 
 ## Version 2.8.0-pre3 and later
 
-Tool table supports 1000 tools instead of only 56 (commit [b51ef8c](https://github.com/LinuxCNC/linuxcnc/commit/b51ef8cc3c560b6c44d095814988a3f972bc0763))
+Tool table now supports 1000 tools instead of only 56 (commit [b51ef8c](https://github.com/LinuxCNC/linuxcnc/commit/b51ef8cc3c560b6c44d095814988a3f972bc0763))
 
 ## Version 2.4.x and later
 
