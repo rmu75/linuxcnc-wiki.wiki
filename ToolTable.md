@@ -4,6 +4,10 @@ Tool tables are used to compensate for the physical dimensions of cutting tools,
 
 With Lathes this is even more complicated since tool shapes, lengths and position can vary greatly.
 
+== Version 2.8.0-pre3 and later==
+
+Tool table supports 1000 tools instead of only 56 (commit [b51ef8c](https://github.com/LinuxCNC/linuxcnc/commit/b51ef8cc3c560b6c44d095814988a3f972bc0763))
+
 ## Version 2.4.x and later
 
 Starting with Version 2.4.x the tool table format was changed. This is a brief description of it. 
