@@ -1,6 +1,169 @@
-This page has been edited to reflect the agreement to rebrand (the earlier name) as LinuxCNC. (Remove this line after awhile).
+# Linuxcnc Hardware
 
-----
+# Hardware to run the LinuxCNC software
+A computer is required to run LinuxCNC itself.
+
+Minimum computer requirements can be found in the LinuxCNC docs: [http://linuxcnc.org/docs/stable/html/getting-started/system-requirements.html](http://linuxcnc.org/docs/stable/html/getting-started/system-requirements.html)
+
+The most common is to use a x86 computer (standard Intel / AMD computer)
+
+ARM computers such as the Raspberry Pi or Orange Pi can be used
+
+# Hardware Interface to CNC machine
+There are multiple different ways to interface between LinuxCNC controller software, and CNC hardware (such as stepper / servo drivers, limit switches, inputs and outputs etc.)
+
+Interfaces include:
+
+* Parallel Port
+* Ethernet
+* Ethercat
+* PCI / PCIe
+* SPI (where the computer has a native SPI interface, such as Raspberry Pi)
+* USB ('''''not''''' realtime interface)
+
+A mix of different interfaces can be used. For example, a combination of ethercat for servo drives, and parallel port for additional General Purpose Inputs / Outputs (GPIO)
+
+Some of these solutions are usable for all aspects of hardware interfacing, and some have specific roles (e.g. non-realtime GPIO, for an operator inferface).
+
+## Parallel Port
+Using onboard motherboard parallel port, or a PCI/PCIe parallel port card.
+
+## Parallel Port Software Interface
+Realtime (time critical) tasks such as step generation are done in software on the LinuxCNC host - this means the parallel port interface is much more sensitive to the LinuxCNC computer's latency.
+
+Advantages:
+
+* Low cost
+* Simple configuration
+
+Disadvantages:
+
+* Sensitive to the LinuxCNC computer's latency
+* Limited inputs/outputs 
+* Some PCI/PCIe parallel port cards do not work well or do not properly support the required EPP mode
+
+
+## Parallel Port FPGA Communication
+Realtime (time critical) tasks such as step generation are done in hardware (not on the computer)
+
+### Mesa via Parallel Port
+:Mesa use Field-programmable gate array (FPGA) interfaced via parallel port - e.g. 7i43
+
+:Website: [http://mesanet.com/](http://mesanet.com/)    Store: [http://store.mesanet.com/](http://store.mesanet.com/)
+
+### Pico Systems via Parallel Port
+:http://pico-systems.com/univstep.html
+
+
+## Ethernet
+### Mesa Ethernet
+:Mesa cards with a Field-programmable gate array (FPGA), interfaced to LinuxCNC computer via Ethernet. Time critical (realtime) tasks are performed on the FPGA card.
+
+:Multiple ethernet interface FPGA cards are available, with many expansion cards
+
+:Website: [http://mesanet.com/](http://mesanet.com/)    Store: [http://store.mesanet.com/](http://store.mesanet.com/)
+
+### Remora Ethernet
+:Realtime requirements are offloaded onto a controller board. Multiple differnet controller boards are supported - see Remora docs.
+
+:Note that some of these controller boards (e.g. NVEM, EC300, EC500) are designed / sold for use with Mach3. Use with LinuxCNC requires flashing new firmware, which has been developed by the LinuxCNC community. The manufacturer does not support LinuxCNC.
+
+:Expatria Technologies PicoBOB-DLX was designed for LinuxCNC Remora.
+
+:Remora docs: [https://remora-docs.readthedocs.io](https://remora-docs.readthedocs.io)
+
+As of March 2024:
+: <nowiki>
+STM32 based controller boards
+
+    NVEM - an STM32F207 based board with Ethernet PHY chip, originally intended for Mach3. [No longer in production, Legacy Support - no new features]
+
+    EC500 - an STM32F407 based board with Ethernet PHY chip, originally intended for Mach3. [No longer in production, Legacy Support - no new features]
+
+    Expatria Technologies Flexi-HAL with uFlexiNET Ethernet adapter - an STM32F446 based board with W5500 Ethernet SPI adapter designed for Remora
+
+iMX RT1052 based controller boards
+
+    NVEM, EC300 & EC500 - iMXRT1052 based controller boards with Ethernet PHY chip, originally intended for Mach3. [In active development]
+
+RP2040 based controller boards
+
+    WIZnet W5500-EVB-Pico - Raspberry Pi RP2040 based development board with on-board W5500 Ethernet SPI adapter
+
+    Expatria Technologies PicoBOB-DLX - Raspberry Pi RP2040 based board with on-board W5500 Ethernet SPI adapter designed for Remora
+</nowiki>
+
+### Litex-CNC
+:This project aims to make a generic CNC firmware and driver for FPGA cards which are supported by LiteX. Configuration of the board and driver is done using json-files. The supported boards are the Colorlight boards 5A-75B and 5A-75E, as these are fully supported with the open source toolchain.
+
+:Colorlight 5A-75B and 5A-75E cards are designed as a LED receiver card - it outputs to LED matrix panels. These cards have outputs only - hardware modification is required to enable use for inputs. Soldering required. Output buffers can be replaced with an input buffer.
+
+:https://litex-cnc.readthedocs.io
+
+
+### LinuxCNC-RIO
+:RealtimeIO for LinuxCNC based on an FPGA
+
+:Ethernet interface can be used with a Ethernet to SPI interface.
+
+:https://github.com/multigcs/LinuxCNC-RIO
+
+
+== Ethercat ===
+:Beckhoff EtherCAT(TM) and compatible systems can be made to work with LinuxCNC using the open source etherlab software.
+
+:EtherCAT is the open real-time Ethernet network originally developed by Beckhoff.
+:The [EtherCat](EtherCat.html) master (LinuxCNC computer) uses a standard ethernet (network) interface - no special hardware is needed on the master. The slaves use special hardware.
+:There are many [EtherCat](EtherCat.html) slave devices available including servo drives, stepper drives, input, output interfaces, VFDs, and others.
+
+:https://github.com/linuxcnc-ethercat/linuxcnc-ethercat
+
+== PCI / PCIe
+### Mesa
+:Mesa PCI / PCIe cards with a Field-programmable gate array (FPGA). Time critical (realtime) tasks are performed on the FPGA card.
+
+:Multiple daughter / expansion cards are available
+
+:Website: [http://mesanet.com/](http://mesanet.com/)    Store: [http://store.mesanet.com/](http://store.mesanet.com/)
+
+== SPI 
+SPI = Serial Peripheral Interface. SPI interfaces can be found on single board computers like Raspberry Pi, or Orange Pi. SPI interface is _not_ generally present on standard computers (AMD/Intel).
+
+
+### Remora SPI
+Realtime requirements are offloaded onto a controller board. [https://remora-docs.readthedocs.io](https://remora-docs.readthedocs.io)
+
+### <nowkik>LinuxCNC-RIO</nowiki>
+RealtimeIO for LinuxCNC based on an FPGA
+
+[https://github.com/multigcs/LinuxCNC-RIO](https://github.com/multigcs/LinuxCNC-RIO)
+
+### Mesa
+Mesa cards with a Field-programmable gate array (FPGA), interfaced to LinuxCNC computer via SPI. Time critical (realtime) tasks are performed on the FPGA card.
+
+Example: 7C80 for Raspberry Pi
+
+Website: [http://mesanet.com/](http://mesanet.com/)    Store: [http://store.mesanet.com/](http://store.mesanet.com/)
+
+
+## USB
+USB devices cannot be used to control motors or perform other __"real time"__ tasks.
+
+### LinuxCNC_ArduinoConnector
+This Project enables you to connect an Arduino to LinuxCNC and provides as many IO's as you could ever wish for. This Software is used as IO Expansion for LinuxCNC.
+It is NOT intended for timing and security relevant IO's. Don't use it for Emergency Stops or Endstop switches!
+
+Site: [https://github.com/AlexmagToast/LinuxCNC_ArduinoConnector](https://github.com/AlexmagToast/LinuxCNC_ArduinoConnector)
+
+
+
+
+
+
+
+
+
+# OLD INFO
 
 ## Supported Hardware
 The purpose of this page is to describe the electronics that interfaces your PC to your CNC machine.  For information on selecting a PC to run LinuxCNC, please see  [Hardware Requirements](Hardware_Requirements.html).
@@ -93,109 +256,4 @@ Not a definitive list, by far.
 ::2.5V, 3.3V and 5V logic compatible inputs, 350 kHz maximum Step pulse frequency.
 :[Motion Control Products MSD542](http://www.motioncontrolproducts.com/drives/msd542-microstepping-drive.php?cat=2).
 ::1 axis, RMS 3A, microstepping drive. Looks identical to the Keling KL- 5042 (I think they are both Leadshine drives).
-:[Granite Devices](http://www.granitedevices.fi/) 
-::Up to 160V 40A servo-drive cards for DC, AC, BLDC and linear servo motors. 
-::For brush-DC servo motors, one drive can control two motors yielding cost around 100 euros/axis.
-:[stepperworld.com sp3](http://stepperworld.com) 
-::3 axis stepper drive - sp3 from stepperworld.com. [pin setup](http://stepperworld.com/images/K38setup.gif)
-:[www.rutex.com](http://www.rutex.com) 
-::Servo drives, both brush and brushless.
-:STMBL open-source 2kW brushless servo drive, connects directly as a Mesa smart-serial device but also can be controlled by step.dir, analog etc signal. 
-[https://github.com/rene-dev/stmbl](https://github.com/rene-dev/stmbl)
-:[Semis Co.](http://www.semis-bg.eu/) 
-::Manufactures up to 12kW peak power analogue and STEP/DIR servo-drives.
-:[mechapro.de](http://www.mechapro.de/mechapro-e.html)
-::stepper drives, breakout boards with relays, motors and more.
-::e.g. micro-steping 1 axis 2A 39 Euro, 4A 76euro, 3axis 2A 98 Euro nice quality (some items are kits, others are ready to use). Bigger drivers up to 10A/90V.
-::might be a good option if you live in Europe
-:[PoLabs](https://www.poscope.com/)
-::Postep25-32, 1 axis, 2.5A, 1x, 2x, 4x, 8x, 16x, 32x microsteping, 17,00 EUR per axis, very good thermal design
-::Postep60-256, 1 axis, 6A, 1x- 256x microsteping, 54,90 EUR per axis, very good thermal design
-
-### PCI and PCIe Parallel Port Cards
-:[Parallel port cards](Parallel_port_cards.html) allow the addition of parallel ports beyond the built-in port on PC motherboards. These may be used for realtime functions such as software PWM and step/dir, or for user functions such as controlling coolant, tool changers, relays, etcetera. Nearly any card will work with pin changing functions (hal_parport), but very few cards are compatible with EPP, which is used with parallel port connected FPGA signal generators and controllers. Several LPT cards and their test results are listed here.<br><br>
-:PCI EPP Cards
-::[Startech](Startech.html) (Sunix/SUN1888)
-::[SIIG](SIIG.html)
-:PCIe EPP Cards
-::Dual port Vantec [UGT-PCE20PL](https://forum.linuxcnc.org/38-general-linuxcnc-questions/46705-vantec-2-port-parallel-pcie-card-ugt-pce20pl)
-::Parallel port cards that use the ASIX [MCS9901](MCS9901.html)
-:PCI SPP Cards
-::NetMos - Most parallel port cards use one of the [NetMos](NetMos.html) chips
-
-### SPI BUS Boards
-:Boards that use [Remora](https://github.com/scottalford75/Remora) firmware to connect Rpi's and similar to a microcontroller board over SPI bus.
-::SKR V2  STM32F407VGT6
-
-### Breakout Boards, Power Supplies etc.
-:[CNC4PC](http://www.cnc4pc.com/motion-control/breakout-boards.html)
-::$41.60 C1G - Parallel Port Interface Card (For Geckos)
-:[PMDX](http://www.pmdx.com/)
-::Breakout Boards and other accessories for step and direction controls
-:[LinuxCNC Breakout Board](http://www.ijohnsen.com/blog/linuxcnc-mach3-breakout-board/)
-::Parallel Port Breakout Board found on ebay and aliexpress for under $10
-
-### VFD's
-<html><img style="float:right" src="http://wiki.linuxcnc.org/uploads/gs2_100.jpg"></html>
-:Variable Frequency Drives are generally used to drive three phase spindle motors. Variable-frequency drives are also known as adjustable-frequency drives (AFD), variable-speed drives (VSD), AC drives, microdrives or inverter drives. Since the voltage is varied along with frequency, these are sometimes also called VVVF (variable voltage variable frequency) drives. Since the spindle motor is often the only truly three phase component of a CNC machine, a VFD may be used to convert a machine to single phase by either using an overrated three phase input drive or a drive designed as a single phase input drive. Voltage conversion is also a common feature that can allow one to use, for instance, a 460 Volt motor from 240 Volt mains. See: [http://en.wikipedia.org/wiki/Variable-frequency_drive](http://en.wikipedia.org/wiki/Variable-frequency_drive)
-
-:Common I/O are; the front panel,or digital inputs such as start, stop, forward, reverse, etcetera, along with analog speed as +/- 5 or 10 Volts, or Modbus RTU and Modbus Ethernet. For use with LinuxCNC, the digital, analog, and Modbus I/O are the most interesting.
-
-:[VFD Digital/Analog Interface](VFD_Digital/Analog_Interface.html)
-:[VFD Modbus](VFD_Modbus.html)
-### Encoder & Resolver Interfaces
-:Pico Systems has a line of products to connect proprietary position feedback devices to LinuxCNC systems and others CNC controls.
-:[Fanuc Converter](http://pico-systems.com/osc2.5/catalog/product_info.php?products_id=8)
-::The original Fanuc "Red Cap" motors had quadrature encoders, but the commutation information was proprietary.  They call these "Pulse Coders."  We have a converter that converts these signals to standard "Hall" signals that can be used with Pico Systems brushless drives or other makes.
-:[Fanuc Serial Converter](http://pico-systems.com/osc2.5/catalog/product_info.php?products_id=34)
-::Fanuc Serial Pulse Coders give a serial data stream when interrogated.  We have a converter that converts this data to quadrature with index, plus standard commutation signals.
-:[Resolver to Quadrature Converter](http://pico-systems.com/osc2.5/catalog/product_info.php?products_id=32)
-::Resolver to quadrature converter converts a brushless resolver to a quadrature resolution of 4096 counts/rev, with index.
-:[Panasonic Converter](http://pico-systems.com/osc2.5/catalog/product_info.php?products_id=11)
-::Panasonic converter for MUMS-series motors.  Again, they have proprietary commutation info, this converts it to industry-compatible "Hall" signals.
-
-### Human Interface
-:[ModIO](ModIO.html)
-
-### DIY hardware known to work with LinuxCNC
-
-:[LiniStepper](http://www.piclist.com/techref/io/stepper/linistep/index.htm)
-::The open-source [LiniStepper motor driver](http://www.piclist.com/techref/io/stepper/linistep/index.htm) is known to work with LinuxCNC: [video of a Linisteppers driving a Sherline 2000](http://www.youtube.com/watch?v=8S0URMiZyXo), [configuration settings](http://www.piclist.com/techref/io/stepper/linistep/EMC.htm) It is Microchip PIC based and supports full, half (at full power), as well as 6th and 18th microstepping with linear smoothing, for small to medium sized Unipolar motors. The [source](http://www.piclist.com/techref/io/stepper/linistep/lini_asm.txt), [circuit](http://www.piclist.com/images/member/RB-ezy-Q33/LiniV2_sch.gif), and several [user contributed board layouts](http://www.piclist.com/techref/io/stepper/linistep/mods.htm#layouts) are available as well as [full kits](http://www.piclist.com/techref/io/stepper/linistep/index.htm#kits) with pre-programmed PIC chips. It uses [PMinMO connector](http://pminmo.com/misc/interface.htm) so you can mix and match with the drivers and BOB's from [PMinMO](http://pminmo.com) including those listed below.
-:L297/L298 stepper driver
-::A single-sided board based on the L297/L298 chipset.  up to 46V supply, 2A/motor, constant-current chopper.  For bipolar motors.  Half- or full-stepping with step and direction inputs.  PDF format for DIY pcb.  Thru-hole components. [PMinMO.com L297-8](http://pminmo.com/PMinMOwiki/index.php5?title=L297-8)
-::A three axis driver based on the L297/L298 chipset. Available as a kit (THT) or PCB only (double-sided board, industrial quality).  Up to 43V supply, 2A/motor, constant-current chopper.  For bipolar motors.  Half- or full-stepping with step and direction inputs.[mechapro 3D-Step](http://www.mechapro.de/step3d-e.html)
-:[Pluto-P Servo](http://linuxcnc.org/docs/2.1/html/hal/pluto_servo.html)
-::An FPGA board with open-source firmware and LinuxCNC driver.  4x20kHz PWM, 4x8MHz quadrature, 10+ digital outputs, 8+ digital inputs.  Uses EPP parallel port.  Needs compatible servo amplifiers (up/down or pwm+direction input), such as L298 servo driver (below)
-:L298 servo driver
-::A single sided board based on the L298 H-bridge.  Up to 46V supply, 2A/motor.  For DC servo motors with TTL-level encoder outputs.  Driven by PWM input.  PNG images of schematic. So far this has only run cradek's lathe experimentally, but the results are good and with the new parallel port "x mode" (8 outputs, 9 inputs, supported on some but not all parallel ports) it may be possible to run a 3 or 4 axis machine with this scheme.  [http://emergent.unpythonic.net/projects/01142347802](http://emergent.unpythonic.net/projects/01142347802)
-::A diagram of the hal connections in the etch-servo hal example distributed with LinuxCNC is available upload:EtchHalDiagram.pdf .
-:Medium Current Quadrature Drive Servo System
-::This is a full servo board up to 7amp +-24v. Its on board DSPic processor reads quadrature position signals from LinuxCNC stepgen type 2 and uses an onboard PID loop driving a current amplifier to keep the actual position close to the commanded position. Drive setup is through a serial port. It is best suited for 12 to 25 volt dc/servo motors with TTL encoders. Pic source code is GPL. PCB eagle project provided as well as milling and drilling G code files for machining the board with LinuxCNC. [http://members.shaw.ca/swstuff/dspic-servo.html](http://members.shaw.ca/swstuff/dspic-servo.html)
-:[AVR](AVR.html) (in very early development)
-::Parallel port to AVR fast hardware signal generator and counter
-:[ARM](ARM.html)
-::Might be used for a parallel port interface similar to the AVR above, but faster. May also be fast enough to run Linux, RTAI and/or LinuxCNC by itself, such as on a Beagle Board.
-:[FPGA](FPGA.html) (and CPLD)
-::May be the ultimate in LinuxCNC peripheral speed. Popular for PCI and parallel port I/O interface cards. This page explores this technology to see if it might be useful to the beginning developer, integrator or DIY'er.
-:[Bridges - Half, Full, Three Phase](Bridges_-_Half,_Full,_Three_Phase.html)
-::Power drivers for switched and PWM control of motors or other high voltage or high current loads
-
-### Toy designs
-:Low-current stepper driver
-::A single-sided board based on the ULN2803 darlington chip.  Simple, but very low current, <500mA/motor.  Not recommended for anything but a toy.  Half- or full-stepping with 4 winding activation signals per axis.  PNG images of schematic and board. This design could be adapted to drive 3-axes, because there are 12 available outputs. [http://axis.unpythonic.net/etchcnc](http://axis.unpythonic.net/etchcnc)
-
-:[RC Servo Test](RC_Servo_Test.html)
-::I can't think of any CNC application, but LinuxCNC's PWM and pyVCP can be used to test RC servos.
-
-=== other hardware we've heard about, but we don't know if it will work or not ==
-
-* [rt-8p8c](https://code.google.com/p/rt-8p8c/): an ethernet based interface for LinuxCNC. Probably still under development.
-* [picnc](https://code.google.com/p/picnc/): a Raspberry Pi PIC32 expansion board. Probably still under development.
-
-### Hardware that doesn't work
-
-* USB devices cannot be used to control motors or perform other "real time" tasks.  Some USB devices which appear as keyboards, joysticks, and mice can be used for user interface tasks through the hal_input driver.
-* See [HardwareDesign](HardwareDesign.html) for details of USB, RS232, and Ethernet interfaces.
-
-### What about the machines?
-If you want to see pictures of big iron, check out the [Case Studies](Case_Studies.html) page
+:[http://www.granite
