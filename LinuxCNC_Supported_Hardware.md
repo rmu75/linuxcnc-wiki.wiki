@@ -149,6 +149,8 @@ SPI = Serial Peripheral Interface. SPI interfaces can be found on single board c
 ## USB
 USB devices cannot be used to control motors or perform other "real time" tasks.
 
+USB to Parallel port converters ARE not usable / suitable for CNC use. 
+
 ### <nowiki>LinuxCNC_ArduinoConnector</nowiki>
 :This Project enables you to connect an Arduino to <nowiki>LinuxCNC</nowiki> and provides as many IO's as you could ever wish for. This Software is used as IO Expansion for <nowiki>LinuxCNC</nowiki>.
 :It is NOT intended for timing and security relevant IO's. Don't use it for Emergency Stops or Endstop switches!
