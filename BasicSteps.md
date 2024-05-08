@@ -1,8 +1,9 @@
 [Pasos Basicos en Espanol](Pasos_Basicos_en_Espanol.html)
 
 ## Log in before editing pages
+
 Because of wiki-spamming bots, this wiki now requires that you log in before editing pages. Anyone can log in. You don't have to register or anything.<br>  
-Click the 'Preferences' link (it's on the very bottom of the page).<br>
+this can be done on [Preferences](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?action=editprefs) <br>
 
 Choose a name for yourself, and in the box marked 'Administrator Password' enter the name of our mascot, whose picture is in the upper right of this page.  If you don't know his name, please ask someone involved with the linuxcnc project.  Sorry for this.  Previously we had the wiki password right here, but it allowed spammers to vandalize the wiki and we've unfortunately had to remove it now. <br>
 
@@ -10,7 +11,8 @@ Now, each page will have an 'Edit' link at the bottom. <br>
 Make sure that your browser will accept session cookies from wiki.linuxcnc.org.
 
 ## Help with Markup
-Most text will appear as you type it, but HTML and/or special wiki codes can be used to enhance appearance. Text formatting info for this wiki can be found at: [http://www.usemod.com/cgi-bin/wiki.pl?TextFormattingRules](http://www.usemod.com/cgi-bin/wiki.pl?TextFormattingRules)
+Most text will appear as you type it, but HTML and/or special wiki codes can be used to enhance appearance.
+Text formatting info for this wiki can be found at: [usemod.com](https://www.usemod.org/cgi-bin/wiki.pl?TextFormattingRules)
 
 You can see the result of your edits by using the "preview" button at the bottom of the edit window. The recomposed page will be shown below the "preview" button. Remember to "save" after you get the preview to appear as you intended.
 
@@ -32,7 +34,7 @@ You can also create external links that display the text of your choice by enclo
 
 Finally, if you are a bit nervous of saving your first edits, you can see those scratchings on the [SandBox](SandBox.html) page without fear that you will trash anything important.
 
-Full documentation on using this wiki can be found at: [http://www.usemod.com/cgi-bin/wiki.pl](http://www.usemod.com/cgi-bin/wiki.pl)
+Full documentation on using this wiki can be found at: [usemod.org](https://www.usemod.org/cgi-bin/wiki.pl?UseModWiki)
 
 ## Some notes on style
 <nowiki>When choosing page names, don't make them too long.  [LinuxCNCOnDebian](LinuxCNCOnDebian.html) and [LinuxCNC on debian](LinuxCNC_on_debian.html) are both better names than [ApageDescribingHowToInstallLinuxCNCOnDebian.</nowiki>](ApageDescribingHowToInstallLinuxCNCOnDebian.</nowiki>.html)
@@ -49,8 +51,8 @@ Don't type in extra carriage returns&mdash;the wiki breaks lines at each one, ma
 
 Do please add a 'page current as of month/year', your name would be good too if you started the page<br>
 
-This is how you use an uploaded image:
+This is how you use an uploaded image: <nowiki> ![chips-happy.png]({{ site.baseurl }}/images/chips-happy.png) </nowiki>
 
-![chips-happy.png]({{ site.baseurl }}/images/chips-happy.png)
-<br>Go get 'em!
+![chips-happy.png]({{ site.baseurl }}/images/chips-happy.png) <br>
+Go get 'em!
 
