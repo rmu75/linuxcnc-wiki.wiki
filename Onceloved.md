@@ -20,3 +20,6 @@
 *
 *
 *
+## &#25105;&#20351;&#29992;&#30340;&#20869;&#26680;&#21442;&#25968;
+
+* quiet isolcpus=3 irqaffinity=0,1,2 idle=poll acpi_irq_nobalance nosoftlockup i915.enable_rc6=0 i915.enable_dc=0 i915.disable_power_well=0 i915.enable_execlists=0 i915.powersave=0 cpufreq.off hugepages=1024 numa_balancing=disable nmi_watchdog=0 noht nohalt mce=ignore_ce clocksource=tsc tsc=reliable intel_idle.max_cstate=0 processor.max_cstate=0 intel.max_cstate=0 processor_idle.max_cstate=0 hpet=disable clocksource=tsc tsc=reliable igb.EEE=0 pcie_aspm=off  r8169.eee_enable=0 radeon.dpm=0
