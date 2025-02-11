@@ -6,7 +6,11 @@
 : echo 8 > /proc/irq/$irq/smp_affinity
 :done
 
-*
+* &#35774;&#32622;&#20013;&#26029;&#24310;&#36831;&#21644;&#31105;&#29992;&#33410;&#33021;
+:ethtool -C eno1 rx-usecs 0
+:ethtool -C eno1 tx-usecs 0
+:ethtool --set-eee eno1 eee off
+
 *
 *
 *
