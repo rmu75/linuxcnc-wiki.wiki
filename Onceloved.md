@@ -3,7 +3,7 @@
 * IRQ_LIST_ENP2S0=$(cat /proc/interrupts | grep enp2s0 | awk '{print $1}' | sed 's/://')
 ::for irq in $IRQ_LIST_ENP2S0; do
 :    echo 8 > /proc/irq/$irq/smp_affinity
-:done
+::done
 
 * 22
 * 33
