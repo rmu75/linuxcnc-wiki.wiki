@@ -1,9 +1,10 @@
 ## ethercat&#20248;&#21270;&#25351;&#21335;
 
-* IRQ_LIST_ENP2S0=$(cat /proc/interrupts | grep enp2s0 | awk '{print $1}' | sed 's/://')
-::for irq in $IRQ_LIST_ENP2S0; do
-:    echo 8 > /proc/irq/$irq/smp_affinity
-::done
+* &#23545;&#20110;&#20013;&#26029;&#21495;&#27599;&#27425;&#24320;&#26426;&#37117;&#21464;&#21270;&#24773;&#20917;&#20351;&#29992;&#19979;&#38754;&#20195;&#30721;&#33719;&#21462;&#20013;&#26029;&#21495;
+:IRQ_LIST_ENP2S0=$(cat /proc/interrupts | grep enp2s0 | awk '{print $1}' | sed 's/://')
+:for irq in $IRQ_LIST_ENP2S0; do
+: echo 8 > /proc/irq/$irq/smp_affinity
+:done
 
 *
 *
