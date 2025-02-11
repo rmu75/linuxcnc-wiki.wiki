@@ -53,7 +53,9 @@ Realtime (time critical) tasks such as step generation are done in hardware (not
 
 ### Pico Systems via Parallel Port
 Stepper Controllers : [https://picosystems.store/product-category/stepper-controllers/](https://picosystems.store/product-category/stepper-controllers/)
+
 PWM servo controllers : [https://picosystems.store/product-category/pwm-servo-systems/](https://picosystems.store/product-category/pwm-servo-systems/)
+
 Analog servo interface (PPMC) : [https://picosystems.store/product-category/analog-servo-interface-ppmc/](https://picosystems.store/product-category/analog-servo-interface-ppmc/)
 
 
