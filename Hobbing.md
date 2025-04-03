@@ -1,9 +1,12 @@
 Setting up EMC2 for hobbing. 
 
 As show in this video:
-[http://www.youtube.com/user/blyndpew#p/a/f/0/ZhICrb0Tbn4](http://www.youtube.com/user/blyndpew#p/a/f/0/ZhICrb0Tbn4)
+[https://youtu.be/ZhICrb0Tbn4?si=Dl4K2JV4SXZi_UoL](https://youtu.be/ZhICrb0Tbn4?si=Dl4K2JV4SXZi_UoL)
+And later developed:
+[https://youtu.be/xdE46yvckbM?si=kNpARCeeRW_zoHRu](https://youtu.be/xdE46yvckbM?si=kNpARCeeRW_zoHRu)
 
-The hardware aspects are fairly clearly shown in the video, the only other things needed are a Pyvcp panel with a spinbox in it for tooth count (which should be wired to the invert.0.in pin in the posgui.hal file, and these some extra lines in the main HAL file:
+
+The hardware aspects are fairly clearly shown in the first video, the only other things needed are a Pyvcp panel with a spinbox in it for tooth count (which should be wired to the invert.0.in pin in the posgui.hal file, and these some extra lines in the main HAL file:
 <pre>
 
 loadrt invert count=1	# no divide in hal, so use invert and scale
