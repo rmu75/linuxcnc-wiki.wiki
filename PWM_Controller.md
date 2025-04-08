@@ -1,6 +1,8 @@
 The Pico Systems PWM Controller board controls up to 4 servo axes powered by
 a servo drive that accepts a PWM drive signal.  (Several boards can be "daisy-chained" together, if needed, on the same parallel
 port, to handle more than 4 axes.)
+To purchase this product, please see [https://picosystems.store/product-category/pwm-servo-systems/](https://picosystems.store/product-category/pwm-servo-systems/)
+
 Pico systems makes compatible servo amps for both brushed and brushless motors, but the PWM controller can also be used with servo amps from other manufacturers.
 
 Pico Systems can also provide very cost effective servo amps compatible with this controller for
