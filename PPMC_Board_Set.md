@@ -1,4 +1,5 @@
 The Pico Systems PPMC boards in the minimum configuration control up to 4 servo axes powered by a servo amplifier that accepts an analog velocity command signal. (This system can be expanded by plugging additional boards into the motherboard, to handle more than 4 axes, additional I/O, extra encoders for spindle or MPG, etc.)
+To purchsas pruducts in this family please see [https://picosystems.store/product-category/analog-servo-interface-ppmc/](https://picosystems.store/product-category/analog-servo-interface-ppmc/)
 
 The DAC board produces +/- 10 V velocity command signals.  The encoder board can take either single-ended or differential
 quadrature signals from the encoder.  It will also take an index signal, if present.  This board has 4 axes of 24-bit encoder counters to read position from the encoders. LinuxCNC will sign-extend and overflow the 24-bit count to a signed 32-bit integer and then convert to a floating-point value. The digital filter on the encoder inputs limits the encoder count rate to roughly 500,000 counts/second (per axis). If you should need a higher count rate, a simple change can allow this to be increased.
