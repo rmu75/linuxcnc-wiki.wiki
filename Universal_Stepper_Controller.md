@@ -1,6 +1,7 @@
 The Pico Systems Universal Stepper Controller board controls up to 4 axes using Step & Direction signals.
 (Multiple boards can be "daisy-chained" together, if needed, on the same parallel
 port for more axes.)
+See [https://picosystems.store/product-category/stepper-controllers/](https://picosystems.store/product-category/stepper-controllers/)   to buy this product.
 
 This board produces step pulses of adjustable pulse width to control any stepper driver
 or servo drive that accepts step and direction signals.  It can also generate full-step
