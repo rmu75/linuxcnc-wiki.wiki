@@ -228,6 +228,7 @@
 * * [The isolcpus boot parameter and GRUB2](The_isolcpus_boot_parameter_and_GRUB2.html)
 * * [Best Wiring Practices](Best_Wiring_Practices.html) This page describes some best wiring practices when wiring up your CNC machine.
 * * [Example of New Page](Example_of_New_Page.html) This is an example of how to create a new page
+* * [Simulating a hm2_eth driver](Simulating_a_hm2_eth_driver.html) - Component for mocking/stub a hm2_eth driver, e.g. mesacard 7i76e
 
 ### Why won't <nowiki>LinuxCNC</nowiki> run on Windows?
 #<nowiki>LinuxCNC</nowiki> runs in real-time, to give smooth motion.  This is critical to accuracy and machine life.  Hard real-time is not available on Windows in a price range many can afford... especially those interested in using a PC-based control.
