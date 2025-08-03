@@ -39,10 +39,10 @@ This project currently includes simulation support for:
 
 ## Idea and Workflow
 
-    Use the same .ini and .hal files for both real and simulated machines.
-    At startup, a Tcl script checks whether the hardware is reachable (via ping).
-    If not reachable, the mocked version (component) of the hardware is loaded.
-    Additional simulation components can then be included based on this logic.
+Use the same .ini and .hal files for both real and simulated machines.
+At startup, a Tcl script checks whether the hardware is reachable (via ping).
+If not reachable, the mocked version (component) of the hardware is loaded.
+Additional simulation components can then be included based on this logic.
 
 For details and latest version, please checkout the github project page on: [https://github.com/pkl42/linuxcnc_components_sim](https://github.com/pkl42/linuxcnc_components_sim)
 
