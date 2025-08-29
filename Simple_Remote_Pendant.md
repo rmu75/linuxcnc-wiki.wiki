@@ -12,7 +12,7 @@ Use [Here](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?HereIsHowToCheck) to learn h
 
 This is the joypad I used:
 
-NOTE: LinuxCNC 2.9 renames btn-joystick to btn_trigger.
+NOTE: LinuxCNC 2.9 renames btn-joystick to btn-trigger.
 
 ![LogitechF310.jpg]({{ site.baseurl }}/images/LogitechF310.jpg)
 
