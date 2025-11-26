@@ -34,7 +34,7 @@ Review of open issues:
 
 * * Chatlog **
 
-[19:59] Welcome to LinuxCNC Meeting!For help on using [BigBlueButton](BigBlueButton.html) see these (short) tutorial videos.To join the audio bridge click the phone button.  Use a headset to avoid causing background noise for others.Um per Telefon teilzunehmen, wählen Sie +49 381 498 5162.Geben Sie danach diese PIN ein: 446 982 240 und bestätigen Sie mit der # Drücken Sie die Taste 0 Taste Ihres Telefons, um sich stumm bzw. freizuschalten.
+[19:59] Welcome to LinuxCNC Meeting!For help on using [BigBlueButton](BigBlueButton.html) see these (short) tutorial videos.To join the audio bridge click the phone button.  Use a headset to avoid causing background noise for others.Um per Telefon teilzunehmen, wählen Sie *redacted*. Geben Sie danach diese PIN ein: *redacted* und bestätigen Sie mit der # Drücken Sie die Taste 0 Taste Ihres Telefons, um sich stumm bzw. freizuschalten.
 
 [20:06] andypugh: Can you hear me this time?
 
