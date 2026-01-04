@@ -1,19 +1,17 @@
-# LinuxCNC dev meeting 2026-01-04
 Linuxcnc dev meeting 2026-01-04
 
 andy, hansu, nico, rene, rich, robert
 
 *   trajectory planner: have detailed look at how it works
-    *   forum post: [https://forum.linuxcnc.org/38-general-linuxcnc-questions/33459-linuxcnc-s-curve-accelerations?start=510](https://forum.linuxcnc.org/38-general-linuxcnc-questions/33459-linuxcnc-s-curve-accelerations?start=510)
-    *   PR: [https://github.com/LinuxCNC/linuxcnc/pull/3683](https://github.com/LinuxCNC/linuxcnc/pull/3683)
-    *   do the soft limits work if you are homed and low jerk?
-    *   don't put comments after a number (one of the ini parsers blows up)
-    *   [https://www.doc88.com/p-9119146814737.html](https://www.doc88.com/p-9119146814737.html)
-
+* *   forum post: [https://forum.linuxcnc.org/38-general-linuxcnc-questions/33459-linuxcnc-s-curve-accelerations?start=510](https://forum.linuxcnc.org/38-general-linuxcnc-questions/33459-linuxcnc-s-curve-accelerations?start=510)
+* *   PR: [https://github.com/LinuxCNC/linuxcnc/pull/3683](https://github.com/LinuxCNC/linuxcnc/pull/3683)
+* *   do the soft limits work if you are homed and low jerk?
+* *   don't put comments after a number (one of the ini parsers blows up)
+* *   [https://www.doc88.com/p-9119146814737.html](https://www.doc88.com/p-9119146814737.html)
 *   status FreeCAD cooperation
 *   Rich Colvin / rosette lathe / Rose Engine Butler [https://roseenginebutler.com](https://roseenginebutler.com)
-    *   addon to linuxcnc
-    *   setup wizard (?) with predefined motors / interfaces / 
+* *   addon to linuxcnc
+* *   setup wizard (?) with predefined motors / interfaces / 
 
 *   who is building the docs? buildbot? buildbot2?
 *   Trixie 2.9.8 ISO status
@@ -26,8 +24,7 @@ Issues
 *   hal\_gpio in
 *   #3627 - robert PR
 *   #3286 in progress
-    *   vital systems will get back into linuxcnc with ethercat motenc card
-
+* *   vital systems will get back into linuxcnc with ethercat motenc card
 *   #2734: do it (?)
 *   #2331: nearly finished
 *   #2116: petter, nico volunteers to proof-read
@@ -35,11 +32,10 @@ Issues
 *   #1529: closed
 *   #3658: probably done
 *   #3391: ping bertho
-    *   more separation between components? more packages?
-    *   more work for andy
-    *   maybe add separate script to install runtime deps
-    *   assigned to steffen
-
+* *   more separation between components? more packages?
+* *   more work for andy
+* *   maybe add separate script to install runtime deps
+* *   assigned to steffen
 *   #3380: closed
 *   #3238
 *   #3185: closed
@@ -47,12 +43,11 @@ Issues
 *   #3057: hansu
 *   #3032: hansu, almost done (man1, man3)
 *   #2994: rene
-    *   FreeCAD interface: ?
-    *   tooltable db conversion
-    *   smoothcore
-    *   ISO13399
-    *   mtconnect
-
+* *   FreeCAD interface: ?
+* *   tooltable db conversion
+* *   smoothcore
+* *   ISO13399
+* *   mtconnect
 *   #2949
 *   #2884: depends on noparam
 
